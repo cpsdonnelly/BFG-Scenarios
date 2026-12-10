@@ -14,6 +14,7 @@ He now has a collection of fan-made scenario PDFs:
 - Starblade
 - the Tournament Mission Pack
 - Warp Storm, Planet Killer, Invasion
+- Tactica Voidis (a 317-page compilation of most of the above plus the Armada and Blue Book scenarios; version 1.1)
 - BFG Advanced Scenarios
 
 This project has two phases:
@@ -89,6 +90,15 @@ The PDFs in `sources/` were compressed to fit upload limits; every page of every
   - Never treat a page with no extracted text as blank. Check `ocr_pages/`, and look at the rendered page before deciding it holds nothing.
   - The same OCR caution applies: check numbers against the image.
 - **Files over 24MB were split into parts** named `<file> (part N of M).pdf`. Treat the parts as one publication.
+
+### Step 0: duplicate check (every publication, before reading it in full)
+
+Many files reprint each other (Tactica Voidis reprints most of the library; the Annual reprints Warp Storm; Fanatic Online repeats Fanatic Magazine; the Advanced Scenarios revise the Tournament Pack). For every publication or issue, before the content index or catalogue work:
+
+1. Read its contents page (or scan its headings) first.
+2. Match each title against `catalogue/scenarios.json`, `catalogue/content_index.md`, `reference/scenario_checklist.md` and `reference/booklet_rules/14_scenarios.md`. For titles with no match, search the extracted text of the whole library (`grep -il` over `pdftotext` output) before calling them new; listing titles and OCR spellings often differ.
+3. Skip what is a straight reprint and spend the time on the rest. Compare the text of a reprint only when the file says it was revised.
+4. Record the result: an identical reprint gets one catalogue entry listing every source; a revised text gets its own entry that cross-references the other; a booklet scenario gets a short `in_booklet: yes` entry. Add the publication to the duplicate-check table in `catalogue/PROGRESS.md`.
 
 ### Step 1: content index (all zines)
 

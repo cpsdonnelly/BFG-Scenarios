@@ -1,0 +1,1082 @@
+[
+ {
+  "section": "ARMADA",
+  "page": 10,
+  "title": null
+ },
+ {
+  "section": "ARMADA",
+  "title": "Chance Encounter",
+  "page": 12
+ },
+ {
+  "section": "ARMADA",
+  "title": "Rearguard Attack",
+  "page": 13
+ },
+ {
+  "section": "ARMADA",
+  "title": "Alien Intervention",
+  "page": 14
+ },
+ {
+  "section": "ARMADA",
+  "title": "Above Belis Corona",
+  "page": 15
+ },
+ {
+  "section": "ARMADA",
+  "title": "Daemon Blockade",
+  "page": 17
+ },
+ {
+  "section": "ARMADA",
+  "title": "Navigate the Storm",
+  "page": 18
+ },
+ {
+  "section": "ARMADA",
+  "title": "Macharia’s End",
+  "page": 19
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "page": 20,
+  "title": null
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "Cruiser Clash",
+  "page": 22
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "Cruiser Clash Alt ...",
+  "page": 23
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "The Bait",
+  "page": 24
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "The Raiders",
+  "page": 25
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "Surprise Attack",
+  "page": 26
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "Blockade Run",
+  "page": 27
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "Convoy",
+  "page": 28
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "Planetary Assault",
+  "page": 31
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "Escalating Engagement",
+  "page": 33
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "Exterminatus",
+  "page": 34
+ },
+ {
+  "section": "BATTLEFLEET GOTHIC",
+  "title": "Fleet Engagement",
+  "page": 36
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "page": 38,
+  "title": null
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "The Road to Hell",
+  "page": 40
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "An Unexpected Encounter",
+  "page": 41
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Brace for Impact",
+  "page": 42
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Capture the Station",
+  "page": 43
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "The Black Hole",
+  "page": 44
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Wrecks O’Plenty",
+  "page": 45
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Manna from the Heaven",
+  "page": 46
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "The Road to Hell",
+  "page": 47
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "The Influence of Space Power",
+  "page": 48
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Battle on the Edge of the Warp",
+  "page": 50
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Scavenger Hunt",
+  "page": 51
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "The Black Hole",
+  "page": 53
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Sink the Bismark",
+  "page": 54
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Supply Run",
+  "page": 56
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "An Unexpected Encounter",
+  "page": 57
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Battle in the Derelict Base",
+  "page": 58
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Capture the Research Platform",
+  "page": 60
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Retrieve the Salvage",
+  "page": 62
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Protect the Salvage",
+  "page": 63
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Brace for Impact",
+  "page": 64
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Wrecks O’ Plenty",
+  "page": 65
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Neutron Star",
+  "page": 66
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Shepard Moon",
+  "page": 68
+ },
+ {
+  "section": "BFG ADVANCED SCENARIOS",
+  "title": "Hide N’ Seek",
+  "page": 69
+ },
+ {
+  "section": "BFG BBGM",
+  "page": 70,
+  "title": null
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Raiders",
+  "page": 72
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Points of Interest",
+  "page": 74
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Defensive Ring",
+  "page": 75
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Convoy",
+  "page": 76
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Chance Encounter",
+  "page": 78
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Blockade Run",
+  "page": 80
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Retrieval",
+  "page": 81
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "The Bait",
+  "page": 82
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Star Fort Assault",
+  "page": 83
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Escalating Engagement",
+  "page": 84
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Exterminatus",
+  "page": 85
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Fleet Engagement",
+  "page": 87
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Planetary Assault",
+  "page": 89
+ },
+ {
+  "section": "BFG BBGM",
+  "title": "Patrol War",
+  "page": 91
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "page": 92,
+  "title": null
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Treasure Fleet",
+  "page": 94
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Evacuation",
+  "page": 96
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Cadian Line",
+  "page": 98
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Ahriman’s Arrival",
+  "page": 100
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Rath’s Last Stand",
+  "page": 102
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Reconnaissance Run",
+  "page": 103
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Desperate Search",
+  "page": 105
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Critical Intercept",
+  "page": 107
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Carrier Clash",
+  "page": 108
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Execution Hour",
+  "page": 110
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "The Siege",
+  "page": 112
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "The Defence of Macragge",
+  "page": 114
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "The Battle of Numitor",
+  "page": 115
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "The Battle of the Cold Passage",
+  "page": 117
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "They Come Only to Murder",
+  "page": 120
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Into the Nebula",
+  "page": 121
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "The Gauntlet",
+  "page": 123
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Parol’s Bait",
+  "page": 124
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Pelucidar",
+  "page": 125
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Warp Space",
+  "page": 127
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Hold the Line",
+  "page": 130
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Apotheosis",
+  "page": 133
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "The Crown Belt",
+  "page": 136
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Bairsten Prime",
+  "page": 137
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Laurentix",
+  "page": 138
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Belis Corona",
+  "page": 140
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Cruiser Crash at Hydrass",
+  "page": 141
+ },
+ {
+  "section": "BFG MAGAZINE",
+  "title": "Evacuation of Sy’lkell",
+  "page": 142
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "page": 144,
+  "title": null
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Capture the Hulk",
+  "page": 146
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Death of the Governor",
+  "page": 147
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Gunnery Practice",
+  "page": 148
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Guns of Naravona",
+  "page": 149
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Incident at Kravertus II",
+  "page": 150
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Line of Gehenna",
+  "page": 152
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Recon in Force",
+  "page": 153
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Shadow of the Comet",
+  "page": 154
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Tearing the Flanks",
+  "page": 155
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "The Fall of Great Armada",
+  "page": 156
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "The Longest Travel",
+  "page": 157
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Ambush",
+  "page": 158
+ },
+ {
+  "section": "BOOK OF NEMESIS",
+  "title": "Titan Clash",
+  "page": 159
+ },
+ {
+  "section": "FANATIC ONLINE",
+  "page": 160,
+  "title": null
+ },
+ {
+  "section": "FANATIC ONLINE",
+  "title": "The Port Maw Blockade",
+  "page": 162
+ },
+ {
+  "section": "FANATIC ONLINE",
+  "title": "The Fate of the Abhorrence",
+  "page": 164
+ },
+ {
+  "section": "FANATIC ONLINE",
+  "title": "Surprise at Lachlon II",
+  "page": 165
+ },
+ {
+  "section": "FANATIC ONLINE",
+  "title": "Reunion at Daemon Run",
+  "page": 167
+ },
+ {
+  "section": "FANATIC ONLINE",
+  "title": "The Wolf Packs",
+  "page": 169
+ },
+ {
+  "section": "FANATIC ONLINE",
+  "title": "Tau Space, Tau Trade",
+  "page": 172
+ },
+ {
+  "section": "FANATIC ONLINE",
+  "title": "Planet Fall",
+  "page": 173
+ },
+ {
+  "section": "INVASION",
+  "page": 174,
+  "title": null
+ },
+ {
+  "section": "INVASION",
+  "title": "The Chart",
+  "page": 176
+ },
+ {
+  "section": "INVASION",
+  "title": "Conquest",
+  "page": 177
+ },
+ {
+  "section": "INVASION",
+  "title": "Breakthrough",
+  "page": 178
+ },
+ {
+  "section": "INVASION",
+  "title": "Head of the Snake",
+  "page": 179
+ },
+ {
+  "section": "INVASION",
+  "title": "Retrieval",
+  "page": 181
+ },
+ {
+  "section": "INVASION",
+  "title": "Defensive Ring",
+  "page": 182
+ },
+ {
+  "section": "INVASION",
+  "title": "Port Maw",
+  "page": 183
+ },
+ {
+  "section": "PLANET KILLER",
+  "page": 184,
+  "title": null
+ },
+ {
+  "section": "PLANET KILLER",
+  "title": "The Blockade",
+  "page": 186
+ },
+ {
+  "section": "PLANET KILLER",
+  "title": "The Baiting Violator",
+  "page": 187
+ },
+ {
+  "section": "PLANET KILLER",
+  "title": "The Eldar Enter the War",
+  "page": 188
+ },
+ {
+  "section": "PLANET KILLER",
+  "title": "Escalation",
+  "page": 189
+ },
+ {
+  "section": "PLANET KILLER",
+  "title": "The Liberation of Phillipa II",
+  "page": 190
+ },
+ {
+  "section": "PLANET KILLER",
+  "title": "Space Hulk Convoy",
+  "page": 193
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "page": 194,
+  "title": null
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Hunter-Prey",
+  "page": 196
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Light and Darkness",
+  "page": 197
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Stolen Goods",
+  "page": 198
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Barrage",
+  "page": 199
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Crossfire",
+  "page": 200
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Silent Strike",
+  "page": 201
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Hunter Cadre",
+  "page": 203
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Another Day, Another Plan",
+  "page": 204
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Into Darkness",
+  "page": 205
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Into the Claw",
+  "page": 206
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Supply and Demand",
+  "page": 207
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Nightmares",
+  "page": 208
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Spirit Within, Spirit Without",
+  "page": 209
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Rising Shadow",
+  "page": 210
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Abandon All Hope",
+  "page": 211
+ },
+ {
+  "section": "PROJECT DISTANT DARKNESS",
+  "title": "Ever Dream",
+  "page": 212
+ },
+ {
+  "section": "STARBLADE",
+  "page": 214,
+  "title": null
+ },
+ {
+  "section": "STARBLADE",
+  "title": "Dark Crescent Moon",
+  "page": 216
+ },
+ {
+  "section": "STARBLADE",
+  "title": "Veil of Sorrow",
+  "page": 217
+ },
+ {
+  "section": "STARBLADE",
+  "title": "A Path of Shadows",
+  "page": 218
+ },
+ {
+  "section": "STARBLADE",
+  "title": "Grace",
+  "page": 219
+ },
+ {
+  "section": "STARBLADE",
+  "title": "Tragedy Within the Heart",
+  "page": 220
+ },
+ {
+  "section": "STARBLADE",
+  "title": "Unravelling Visions",
+  "page": 222
+ },
+ {
+  "section": "STARBLADE",
+  "title": "A Prophecy Untold",
+  "page": 223
+ },
+ {
+  "section": "STARBLADE",
+  "title": "Tears in Motion",
+  "page": 224
+ },
+ {
+  "section": "STARBLADE",
+  "title": "Starblade",
+  "page": 225
+ },
+ {
+  "section": "WARP RIFT",
+  "page": 226,
+  "title": null
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Forcing the Mobeel Narrows",
+  "page": 228
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Siege of Fularis",
+  "page": 230
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Choir of a Thousand Voices",
+  "page": 232
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Assassination",
+  "page": 234
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Eliarenath’s Gift",
+  "page": 236
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Space Wolf: Wolf Hunt",
+  "page": 238
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Space Wolf: Hunter Hunted",
+  "page": 239
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Who Goes There?",
+  "page": 240
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Cat and Mouse",
+  "page": 241
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "The Solar Collectors",
+  "page": 242
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Eldar Hunt: Asteroids",
+  "page": 243
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Eldar Hunt: The Haven",
+  "page": 244
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Convoy Battle",
+  "page": 245
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Fall of Ar’cianr",
+  "page": 247
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Unknown Weapons",
+  "page": 249
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Fannon’s Patrol",
+  "page": 250
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Minor Engagement",
+  "page": 251
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Surprise Attack (Limante)",
+  "page": 252
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Falling Down",
+  "page": 254
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Darkening Technology Raid",
+  "page": 255
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Looting the Hulk: Race for the Hulk",
+  "page": 257
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Looting the Hulk: The Perimeter",
+  "page": 258
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Pirate Hulks",
+  "page": 259
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Ork Convoy Raid",
+  "page": 260
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Ork Station Raid",
+  "page": 261
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Imperial Counter-Strike",
+  "page": 262
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Death and Glory!",
+  "page": 264
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Rear Guard Action",
+  "page": 265
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Down the Slot",
+  "page": 266
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Wrecking Yard",
+  "page": 267
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Planetary Assault",
+  "page": 268
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Take the Stations!",
+  "page": 269
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Ork Twin Raids One",
+  "page": 271
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Ork Twin Raids Two",
+  "page": 272
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Battles in the Warp",
+  "page": 273
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Engagement Variant",
+  "page": 274
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Contact!",
+  "page": 276
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Hammer Needs Anvil",
+  "page": 278
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Diversions",
+  "page": 279
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Commerce Raiders",
+  "page": 280
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "The Master Node",
+  "page": 281
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Let Them Burn!",
+  "page": 283
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Kill the Hive",
+  "page": 284
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Asteroids?",
+  "page": 285
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Ahbtospar’s Folly",
+  "page": 286
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Do Not Falter!",
+  "page": 287
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "The Trap",
+  "page": 288
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "The Eisner Incident",
+  "page": 289
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Engagement at Norduun",
+  "page": 290
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "The Fall of Hydra",
+  "page": 292
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "The Shattered Gate",
+  "page": 294
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Battle of Srinagar",
+  "page": 295
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "The Gauntlet",
+  "page": 296
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Parol’s Bait",
+  "page": 297
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Defence of Pelucidar",
+  "page": 298
+ },
+ {
+  "section": "WARP RIFT",
+  "title": "Scavengers Assemble",
+  "page": 299
+ },
+ {
+  "section": "WARP STORM",
+  "page": 300,
+  "title": null
+ },
+ {
+  "section": "WARP STORM",
+  "title": "The Battle of Callavell",
+  "page": 302
+ },
+ {
+  "section": "WARP STORM",
+  "title": "Convoy Variants",
+  "page": 304
+ },
+ {
+  "section": "WARP STORM",
+  "title": "Hunter, Prey",
+  "page": 307
+ },
+ {
+  "section": "WARP STORM",
+  "title": "Torpedo Run",
+  "page": 309
+ },
+ {
+  "section": "CHANGE LOG",
+  "page": 312,
+  "title": null
+ }
+]

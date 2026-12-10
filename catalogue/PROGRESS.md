@@ -12,6 +12,22 @@
 | Project_Distant_Darkness | 3 | done |
 | Warp_Rift | 50 | done |
 | Warp_Storm_Planet_Killer | 3 (Warp Storm in two parts) | done |
+| Tactica_Voidis | 1 (317 pages, image only, no OCR) | contents page checked; pages not indexed yet (see `duplicates_tactica_voidis.md`) |
+
+## Step 0: duplicate check (see CLAUDE.md)
+
+Contents-page check against the rest of the library, publication by publication.
+
+| Publication | Duplicate check |
+|---|---|
+| Tactica Voidis | done: `catalogue/duplicates_tactica_voidis.md` (202 listed; 3 new, none else outside the library; text of reprints not compared) |
+| BFG Advanced Scenarios vs Tournament Pack | done in the catalogue (each Advanced scenario cross-references its Tournament Pack original) |
+| 2002 Annual vs Warp Storm | done in the catalogue (Convoy Variants, Space Marine scenarios) |
+| Fanatic Online 04 vs Fanatic Magazine 7 (Privateer) | noted in the content index |
+| Booklet scenarios | flagged `in_booklet` in the catalogue and index |
+| Everything else (BFG Magazine, Warp Rift, Fanatic, Distant Darkness, Starblade, Nemesis, Invasion, Planet Killer) | not checked systematically; do it as each is catalogued, using the Tactica Voidis list as a map of what reprints what |
+
+Tactica Voidis shows where to look: it reprints Armada, Blue Book, Advanced Scenarios, Tournament Pack, BFG Magazine 4-19, Book of Nemesis, Fanatic Online, Invasion, Planet Killer, Distant Darkness, Starblade, Warp Rift 5-50 and Warp Storm. Its three new scenarios are Points of Interest, Star Fort Assault and Patrol War (section "BFG BBGM", added in version 1.1).
 
 ## Step 2: scenario catalogue
 
@@ -31,6 +47,7 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 | Project Distant Darkness | | |
 | Warp Storm and Planet Killer | | |
 | Warp Rift | | |
+| Tactica Voidis (3 new scenarios; OCR needed first) | | |
 | Review file, shortlist | | last |
 
 ## Notes for later sessions

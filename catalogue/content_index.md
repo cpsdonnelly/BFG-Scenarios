@@ -1366,3 +1366,9 @@ PDF page 63 has no text.
 | FAQ 2026 (in progress) | 60-61 | Q&A/FAQ | |
 | A Battlefleet Gothic History | 62-63 | other | |
 | Moose Musings: Mathematical Musing 2 (Italianmoose) | 65-80 | tactics | Monte-Carlo hit probabilities by ship, target and range. |
+
+## Tactica_Voidis
+
+### Tactica Voidis (version 1.1): `Battlefleet Gothic - Tactica Voidis.pdf`, 317 PDF pages, no text layer except the contents (PDF 9-10)
+
+A compilation, not yet indexed page by page. Printed page = PDF page - 1. Sections, with printed start pages: Armada 10 (7 scenarios), Battlefleet Gothic 20 (Blue Book, 11), BFG Advanced Scenarios 38 (6 Advanced plus the 18 Tournament Pack missions), BFG BBGM 70 (14 scenarios, 3 of them new), BFG Magazine 92 (28), Book of Nemesis 144 (13), Fanatic Online 160 (7), Invasion 174 (7), Planet Killer 184 (6), Project Distant Darkness 194 (16), Starblade 214 (9), Warp Rift 226 (56), Warp Storm 300 (4), Change Log 312. Every scenario is mapped to its other source in `duplicates_tactica_voidis.md`.

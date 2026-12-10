@@ -32,6 +32,11 @@ Source contradicts itself: TP B2 mislabelled "Disgraced Ship" heading; TP B6 7/4
 ## Owner's standing rules (full list in CLAUDE.md)
 Never invent rules. Source wording verbatim (allowed: cut flavour, fix typos, British spelling, swap page pointers). Any wording you write for a reader goes to a review file. XR beats Remastered; Eldar use MMS v2.0. British English, no em dashes, no "not X but Y", no hedging. No single word wrapping in table cells. Look at rendered output before claiming anything is fixed (`scenarios.md` tables have not been render-checked yet). Scope: rules, forces, set-up, special rules, victory conditions, ship stats only; no art or fluff. Do not add caveats about publishers' ownership; the owner ruled on that.
 
+## Tactica Voidis and duplicate checks (added later)
+- `sources/Tactica_Voidis/` is an 81 MB, 317-page compilation (v1.1, living document) that reprints most of the library. Only its contents pages have text; the rest is images, and no OCR exists yet (tesseract was not installed in the session that added it). `catalogue/duplicates_tactica_voidis.md` maps every listed title to its other source (built by `tools/dupcheck/build_tv_crossref.py` from `tools/dupcheck/tactica_voidis_toc.json`).
+- Three scenarios exist nowhere else: Points of Interest, Star Fort Assault, Patrol War (the BFG BBGM section). Ask the owner what BBGM stands for and whether to catalogue them. Six Ork raid titles (Pirate Hulks, Ork Convoy Raid, Ork Station Raid, Ork Twin Raids One and Two, Planetary Assault) were not found by title in the library text; look at Warp Rift 28 and 29 pages.
+- Standing task: run the duplicate check (CLAUDE.md, Step 0) on every publication before cataloguing it. Reprints compared by title only so far; compare text where the Tactica Voidis copy might be an edited version ("Minor edits to wording", change log 1.01).
+
 ## Next actions, in order
 1. Magazine 11-19 (start with Numitor, Mag 12 PDF 14-19, partly read), then Fanatic, Distant Darkness (opponents inferred, confirm), Warp Storm / Planet Killer, Warp Rift. Commit and merge to main after each publication.
 2. Shortlist, review file, render check of `scenarios.md`, then stop for the owner's picks.
