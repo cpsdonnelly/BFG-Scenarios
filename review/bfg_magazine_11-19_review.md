@@ -4,7 +4,7 @@ Ciarán, these are the points I could not settle from the sources. Each one is a
 
 ## Source is silent
 
-**M1. Battle of the Cold Passage: no victory conditions or game length.** What: the refight (BFG Magazine 13, PDF p.14-15) gives forces, deployment and a warp gate, but no victory conditions, game length or turn limit. Why: source silent. Proposed: leave it as a catalogue entry only, or ask John Lambshead's text for the missing part (the article may continue on p.16, which I did not read). Decision:
+**M1. Battle of the Cold Passage: no victory conditions or game length.** What: the refight (BFG Magazine 13, PDF p.14-15) gives forces, deployment and a warp gate, but no victory conditions, game length or turn limit. Why: source silent. Proposed: leave it as a catalogue entry only, or check whether the article continues on PDF p.16, which I did not read. Decision:
 
 **M2. Cerberus 1 Into the Nebula: Signalling Problems sub-plot.** What: the Imperial Olympus group has Signalling Problems sub-plots (BFG Magazine 13, PDF p.30), and Warp Space (Mag 14) applies the same sub-plot. The booklet's sub-plot tables have no Signalling Problems entry, and I did not find its effects on the pages read. Why: source silent (effects not located). Proposed: find the effects on the PDF p.29-30 page image or in the article's sub-plot list, then add them. Decision:
 
