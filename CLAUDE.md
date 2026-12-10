@@ -238,8 +238,9 @@ victory conditions, unclear text).
   community already shares. We extract only the game content (rules, forces, set-up, special
   rules, victory conditions, ship stats) and never the art, fluff or whole articles. Nothing
   extracted may be sold.
-- **Collaborators** need Write access to both repos, work on their own branch, and never push
-  to `main`. Ciarán approves merges.
+- **Collaborators** need Write access to both repos. Owner ruling: anyone with Write access may
+  push and merge, including to `main`. Prefer a fast-forward push after each batch; never
+  force-push or rewrite history on `main`.
 - **Unclear text.** Never guess silently. Give your best reading, mark it, and list the question.
   Where a zine rule contradicts XR, keep the zine's text and add the question. Your own
   wording still goes in a review file for Ciarán before it is used anywhere.

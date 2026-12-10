@@ -45,8 +45,9 @@ The finished text exists twice: the extraction in this repo, and the hand-off co
 ## Contributing
 
 Anyone with Claude Code can take a bundle. Collaborators need Write access to
-`cpsdonnelly/bfg` and to this repo (the owner adds them under Settings, Collaborators). Work on
-your own branch and never push to `main`. The owner approves every merge.
+`cpsdonnelly/bfg` and to this repo (the owner adds them under Settings, Collaborators). Anyone
+with Write access may push and merge, including to `main`. Prefer a fast-forward push after each
+batch; never force-push or rewrite history on `main`.
 
 ## Scope
 
