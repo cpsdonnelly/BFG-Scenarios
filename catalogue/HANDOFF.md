@@ -1,0 +1,37 @@
+# Handoff for the next Claude (read this, then CLAUDE.md and README.md)
+
+## Where things stand
+Phase 1 (audit) is partly done. Phase 2 has not started and must not start until the owner (Ciaran) picks scenarios.
+- Step 1, `catalogue/content_index.md`: done for all 8 publications and audited against `ocr_pages/`.
+- Step 2, scenario catalogue: 76 entries written (BFG Advanced Scenarios, Tournament Mission Pack, Book of Nemesis, Starblade, 2002 Annual and Invasion, BFG Magazine 1-10).
+- Not yet catalogued: BFG Magazine 11-19, Fanatic Magazine and Fanatic Online, Project Distant Darkness, Warp Storm and Planet Killer, Warp Rift. `catalogue/PROGRESS.md` lists the scenarios to find in each.
+- Step 3 not started: `catalogue/shortlist.json` (10-15 ranked, one-line reasons), then `review/scenario_catalogue_review.md` (S1 format from CLAUDE.md). Then STOP and wait for the owner's pick.
+- Every scenario in `reference/scenario_checklist.md` must map to an entry or be reported "listed but not found". Listing titles often differ from printed titles.
+
+## How the catalogue is built
+- Source of truth: `catalogue/data/*.json`, one file per publication group. Add a new file per batch.
+- `python3 tools/build_scenarios.py` validates (required fields, no em dash, non-empty `xr_conflicts`, enums) and writes `catalogue/scenarios.json` and `scenarios.md`.
+- `tools/gen/*.py` are the scripts that generated the JSON so far (`common.py` has the helpers). `tools/pagetools/` has `pages.py` (render page pairs for viewing), `wr.py`, `locate.py`, `starts.py`, `firsts.py`, `brief.py`. Edit the JSON directly for fixes, or rerun a generator, not both.
+- Extracted text: regenerate with `pdftotext -layout` into a scratch dir. Pages with no text layer are in `ocr_pages/<publication>/<file>.pNNN.txt`. View the page image for every number, range and table.
+- `xr_text` is rendered as a quote only if 30 characters or more.
+- Never write "none" for `xr_conflicts` without recording what was checked. Frequent XR conflict: attack rating (XR rolls N D6 and takes the best; many zines roll one die plus the rating).
+
+## Counting rules
+Identical reprints get one entry listing every source. Revised texts get separate entries that cross-reference. Booklet scenarios get short `in_booklet: yes` entries. Campaign-linked, 40K-linked and solitaire missions get entries with a flag.
+
+## Review file items so far (to write up)
+Source contradicts itself: TP B2 mislabelled "Disgraced Ship" heading; TP B6 7/4/1 points vs the pack framework; TP A2 Protect the Planet with no planet placed; Defensive Ring VP wording. Source silent: Ambassador battleship profile; Execution Hour sub-plot effects; missing table, planet and rift sizes; First Blood and Auxiliary Fleet undefined. Decisions: keep the tournament framework outside a tournament?; Boarding Party and Deadline need a 40K game; boarding a rift, wreck or moon. Plus XR conflicts and a closing list of spelling and pointer changes.
+
+## Repos and git
+- `cpsdonnelly/BFG-Scenarios` (this repo, `/home/user/bfg-scenarios`): working branch `claude/blissful-meitner-4kdr30`. The owner wants frequent merges to `main`: `git push origin HEAD:main` when it fast-forwards. Do both after each batch.
+- `cpsdonnelly/BFG` (simulator, `/home/user/BFG`, branch `claude/blissful-meitner-4kdr30`, in sync with main). Never edit its code or `bfgxr/`. It holds `docs/CLAIMS.md` and `docs/BRIEFING_SCENARIO_EXTRACTION.md`. Extraction (after picks) means: claim a bundle row in CLAIMS.md first, write `extracted/<bundle>/<scenario>.md` here, copy finished bundles to `scenarios/fanzine/<bundle>/` in BFG. This repo is the master until the bundle merges, then BFG is. Open pull requests only when asked.
+- Shallow-clone quirk: the stop hook may report phantom "unpushed commits". Fix with `git fetch origin +refs/heads/<branch>:refs/remotes/origin/<branch>`.
+- Commit trailers: `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>` and `Claude-Session: https://claude.ai/code/session_01Bm5rcrQ1dgTbFjrP2TC4De`. No model names elsewhere.
+- GitHub MCP is retired: use git and `gh api` only.
+
+## Owner's standing rules (full list in CLAUDE.md)
+Never invent rules. Source wording verbatim (allowed: cut flavour, fix typos, British spelling, swap page pointers). Any wording you write for a reader goes to a review file. XR beats Remastered; Eldar use MMS v2.0. British English, no em dashes, no "not X but Y", no hedging. No single word wrapping in table cells. Look at rendered output before claiming anything is fixed (`scenarios.md` tables have not been render-checked yet). Scope: rules, forces, set-up, special rules, victory conditions, ship stats only; no art or fluff. Do not add caveats about publishers' ownership; the owner ruled on that.
+
+## Next actions, in order
+1. Magazine 11-19 (start with Numitor, Mag 12 PDF 14-19, partly read), then Fanatic, Distant Darkness (opponents inferred, confirm), Warp Storm / Planet Killer, Warp Rift. Commit and merge to main after each publication.
+2. Shortlist, review file, render check of `scenarios.md`, then stop for the owner's picks.
