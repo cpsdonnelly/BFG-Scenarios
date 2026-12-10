@@ -30,6 +30,14 @@ This repo is separate from Ciarán's BFG simulator project (`cpsdonnelly/bfg`). 
 
 Do phase 1 completely before starting phase 2. Don't build any scenario until Ciarán has picked it.
 
+## Current focus (owner instruction, December 2026)
+
+Look primarily at scenarios, and do not read the rules. For now:
+
+- Index and catalogue scenarios first. Skip rules articles, tactics and fiction beyond a one-line index row.
+- Do not do deep XR rules checks. Leave `xr_conflicts` as a short note of what is visible in the scenario itself plus "XR check deferred (owner instruction)". The detailed checks come back later.
+- Note every ship, fleet vessel or character ship you meet in `catalogue/ships_to_revisit.md` and move on. Do not read or transcribe ship stats until the owner asks.
+
 ## Folder layout
 
 ```
