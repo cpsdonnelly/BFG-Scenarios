@@ -30,6 +30,12 @@ This repo is separate from Ciarán's BFG simulator project (`cpsdonnelly/bfg`). 
 
 Do phase 1 completely before starting phase 2. Don't build any scenario until Ciarán has picked it.
 
+## How to work (owner instruction, December 2026)
+
+- **Report, do not ask.** Do not stop to ask for approval. Do the work, tell Ciarán what you did, and let him review it afterwards. The review files (`review/`) are where he reviews; changes that need his sign-off before they enter the supplement go there, so nothing reaches the supplement unreviewed.
+- **Shelve what is unclear.** If something is unclear or a source does not settle it, say exactly what is unclear, record it (`missing_or_unclear` in the catalogue entry and the relevant review file), shelve it, and carry on with other work. Return to shelved items later. Never guess silently, and never block the whole task on one question.
+- **Other bots work alongside you. Use the claim system.** Before starting any batch (an extraction bundle, or a catalogue batch such as "BFG Magazine 11-19"), fetch `docs/CLAIMS.md` in `cpsdonnelly/BFG` on every working branch, check nobody holds it, add your own row (one active, up to three next), push at once, then start. Never edit another session's row. Release the claim when the batch is merged. Also fetch `origin` here before each batch: another bot may have pushed catalogue files; merge rather than overwrite, and add a new `catalogue/data/<batch>.json` per batch so two bots do not edit the same file. As of 2026-12-10 the Scenario bundles table in `CLAIMS.md` was empty.
+
 ## Current focus (owner instruction, December 2026)
 
 Look primarily at scenarios, and do not read the rules. For now:
