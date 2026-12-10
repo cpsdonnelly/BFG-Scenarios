@@ -25,6 +25,7 @@ Contents-page check against the rest of the library, publication by publication.
 | 2002 Annual vs Warp Storm | done in the catalogue (Convoy Variants, Space Marine scenarios) |
 | Fanatic Online 04 vs Fanatic Magazine 7 (Privateer) | noted in the content index |
 | Booklet scenarios | flagged `in_booklet` in the catalogue and index |
+| Fanatic Magazine 7 / Fanatic Online 04 (Privateer) | done 2026-12-10: same article in both files; compared by section, not word by word. Damocles Part II scenarios and Battle Over Kotol not found by title in the Tactica Voidis contents text |
 | BFG Magazine 11-19 | done 2026-12-10: 'Old Battlefleet Gothic Magazine 12' is a second scan of issue 12 (same articles, checked page by page in the index); Tactica Voidis map used for every reprint; text not compared |
 | Everything else (BFG Magazine, Warp Rift, Fanatic, Distant Darkness, Starblade, Nemesis, Invasion, Planet Killer) | not checked systematically; do it as each is catalogued, using the Tactica Voidis list as a map of what reprints what |
 
@@ -44,7 +45,7 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 | 2002 Annual and Invasion | 11 | done |
 | BFG Magazine 1-10 | 19 | done |
 | BFG Magazine 11-19 | 21 (`data/bfg_mag_c.json`) | done 2026-12-10: all 13 checklist rows mapped; Magazine 11 and 15 have no scenarios; shelved items in `review/bfg_magazine_11-19_review.md` |
-| Fanatic Magazine and Fanatic Online | | |
+| Fanatic Magazine and Fanatic Online | 11 (`data/fanatic_batch.json`; Battle Over Kotol counted once) | done 2026-12-10 (Fanatic Magazine 1, 2, 7 and Online 26, 27, 28, 34, 53, 69); Magazines 3-6, 8-10 hold no scenarios by the index |
 | Project Distant Darkness | | |
 | Warp Storm and Planet Killer | | |
 | Warp Rift | | |
