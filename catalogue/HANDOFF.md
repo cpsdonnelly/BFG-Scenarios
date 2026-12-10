@@ -3,7 +3,7 @@
 ## Where things stand
 Phase 1 (audit) is partly done. Phase 2 has not started and must not start until the owner (Ciaran) picks scenarios.
 - Step 1, `catalogue/content_index.md`: done for all 8 publications and audited against `ocr_pages/`.
-- Step 2, scenario catalogue: 76 entries written (BFG Advanced Scenarios, Tournament Mission Pack, Book of Nemesis, Starblade, 2002 Annual and Invasion, BFG Magazine 1-10).
+- Step 2, scenario catalogue: 79 entries written (BFG Advanced Scenarios, Tournament Mission Pack, Book of Nemesis, Starblade, 2002 Annual and Invasion, BFG Magazine 1-10, and the three Tactica Voidis scenarios that appear nowhere else).
 - Not yet catalogued: BFG Magazine 11-19, Fanatic Magazine and Fanatic Online, Project Distant Darkness, Warp Storm and Planet Killer, Warp Rift. `catalogue/PROGRESS.md` lists the scenarios to find in each.
 - Step 3 not started: `catalogue/shortlist.json` (10-15 ranked, one-line reasons), then `review/scenario_catalogue_review.md` (S1 format from CLAUDE.md). Then STOP and wait for the owner's pick.
 - Every scenario in `reference/scenario_checklist.md` must map to an entry or be reported "listed but not found". Listing titles often differ from printed titles.
@@ -37,6 +37,14 @@ Never invent rules. Source wording verbatim (allowed: cut flavour, fix typos, Br
 - Three scenarios exist nowhere else: Points of Interest, Star Fort Assault, Patrol War (the BFG BBGM section). Ask the owner what BBGM stands for and whether to catalogue them. Six Ork raid titles (Pirate Hulks, Ork Convoy Raid, Ork Station Raid, Ork Twin Raids One and Two, Planetary Assault) were not found by title in the library text; look at Warp Rift 28 and 29 pages.
 - Standing task: run the duplicate check (CLAUDE.md, Step 0) on every publication before cataloguing it. Reprints compared by title only so far; compare text where the Tactica Voidis copy might be an edited version ("Minor edits to wording", change log 1.01).
 
+## Owner instructions added late in the last session (also in CLAUDE.md)
+- Scenarios first. Do not read the rules. Skip rules articles, tactics and fiction beyond a one-line index row. No deep XR checks for now: write `xr_conflicts` as what is visible in the scenario plus "XR check deferred (owner instruction)" (the validator needs the list non-empty). Earlier entries keep the XR checks already done; do not strip them unless asked.
+- Ships: note them in `catalogue/ships_to_revisit.md` and move on. Do not read ship stats until asked. The file is seeded with 108 ship-design articles and the scenario profile gaps.
+- Anyone with Write access may push and merge to `main` (fast-forward, never force). Push both: `git push origin HEAD HEAD:main`. The stop hook may warn of an unpushed commit; it is a stale tracking ref in this clone, fix with `git fetch origin +refs/heads/<branch>:refs/remotes/origin/<branch>`.
+- Open question for the owner: what "BBGM" stands for. Warp Rift 49's editorial calls it "Battlefleet Gothic BBGM - fan edits to try and achieve a better competitive balance". The nine Blue Book scenarios in that Tactica Voidis section may be edited versions of the booklet's; compare them with `reference/booklet_rules/14_scenarios.md` when rules checks come back.
+- Tactica Voidis: only its three new scenarios are catalogued. Six Ork raid titles (Pirate Hulks, Ork Convoy Raid, Ork Station Raid, Ork Twin Raids One and Two, Planetary Assault) were not found by title; look in Warp Rift 28 and 29 page images (The Spreading War). OCR for that book does not exist (tesseract was not installed); read page images.
+
 ## Next actions, in order
+0. Duplicate check (CLAUDE.md Step 0) on BFG Magazine 11-19 using `catalogue/duplicates_tactica_voidis.md` as the map of what reprints what; then catalogue what remains.
 1. Magazine 11-19 (start with Numitor, Mag 12 PDF 14-19, partly read), then Fanatic, Distant Darkness (opponents inferred, confirm), Warp Storm / Planet Killer, Warp Rift. Commit and merge to main after each publication.
 2. Shortlist, review file, render check of `scenarios.md`, then stop for the owner's picks.
