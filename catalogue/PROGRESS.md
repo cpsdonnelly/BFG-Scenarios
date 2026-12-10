@@ -25,6 +25,7 @@ Contents-page check against the rest of the library, publication by publication.
 | 2002 Annual vs Warp Storm | done in the catalogue (Convoy Variants, Space Marine scenarios) |
 | Fanatic Online 04 vs Fanatic Magazine 7 (Privateer) | noted in the content index |
 | Booklet scenarios | flagged `in_booklet` in the catalogue and index |
+| BFG Magazine 11-19 | done 2026-12-10: 'Old Battlefleet Gothic Magazine 12' is a second scan of issue 12 (same articles, checked page by page in the index); Tactica Voidis map used for every reprint; text not compared |
 | Everything else (BFG Magazine, Warp Rift, Fanatic, Distant Darkness, Starblade, Nemesis, Invasion, Planet Killer) | not checked systematically; do it as each is catalogued, using the Tactica Voidis list as a map of what reprints what |
 
 Tactica Voidis shows where to look: it reprints Armada, Blue Book, Advanced Scenarios, Tournament Pack, BFG Magazine 4-19, Book of Nemesis, Fanatic Online, Invasion, Planet Killer, Distant Darkness, Starblade, Warp Rift 5-50 and Warp Storm. Its three new scenarios are Points of Interest, Star Fort Assault and Patrol War (section "BFG BBGM", added in version 1.1).
@@ -42,7 +43,7 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 | Starblade | 9 | done |
 | 2002 Annual and Invasion | 11 | done |
 | BFG Magazine 1-10 | 19 | done |
-| BFG Magazine 11-19 | | next: Numitor, Cold Passage, They Come Only to Murder, Cerberus 1-4, Belis Corona 1-4, Hydrass, Sy'Lklell, Apotheosis etc. |
+| BFG Magazine 11-19 | 21 (`data/bfg_mag_c.json`) | done 2026-12-10: all 13 checklist rows mapped; Magazine 11 and 15 have no scenarios; shelved items in `review/bfg_magazine_11-19_review.md` |
 | Fanatic Magazine and Fanatic Online | | |
 | Project Distant Darkness | | |
 | Warp Storm and Planet Killer | | |
