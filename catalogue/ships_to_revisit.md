@@ -150,3 +150,14 @@ Rules for adding to it: when a scenario or article needs a ship or profile, add 
 ## C. Tactica Voidis
 
 Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no other stats given. Ramilies star fort (Star Fort Assault): relies on the booklet profile.
+
+## D. Fanatic Magazine and Fanatic Online scenarios (added 2026-12-10)
+
+- Damocles Gulf Crusade Part II (Fanatic Magazine 1): Tau Security Orbital Cluster and Tau Security Orbital Station profiles (Assault on Pra'yen); Nicassar Dhow, Demiurg Stronghold and Bastion cruisers (Pursuit at Resvar Six, rules in BFG Magazine 6 and 10).
+- Privateer (Fanatic Magazine 7 and Online 04): Wolf Packs fleet list and ordnance roll; Tau Commerce Protection Fleets list (Messenger, Defender class, allies, orbital); Commerce Representative.
+- Reunion at Daemon Run (Online 26): Grey Knights and Chaos historical ships, including the Favoured Concubine (character ship, Online 60fc) and Divine Blade.
+- Surprise at Lachlon II (Online 27): Legatus Stygies (Emperor class, hits set at 10 for this scenario), Foe-Reaper (Repulsive grand cruiser), space station profile.
+- The Port Maw Blockade (Online 28): Styx and Devastation minelayer profiles, Lux Imperator, Hammer of Justice, Unforgivable, Death Bringer.
+- The Fate of the Abhorrence (Online 34): Abhorrence (Desolator), Undeniable (Vengeance), Crown of Steel (Tyrant), Shrouded (Shadow), Eclipse, Hellbore, Acconite, Nightshade and Hemlock profiles.
+- Battle Over Kotol (Online 53): Avenger and White Pride (Cobra escorts), Defiance (Mars heavy cruiser), Indomitable; battle stations, orbital weapons platforms, planetary battery emplacements and airbase profiles.
+- Planet Fall (Online 69): Tezench's Gift (Desolator), Medusa V orbital defences (up to 250 points).
