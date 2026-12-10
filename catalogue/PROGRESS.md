@@ -47,7 +47,7 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 | Project Distant Darkness | | |
 | Warp Storm and Planet Killer | | |
 | Warp Rift | | |
-| Tactica Voidis (3 new scenarios; OCR needed first) | | |
+| Tactica Voidis (3 new scenarios) | 3 | done (tv-points-of-interest, tv-star-fort-assault, tv-patrol-war); rest of the book is reprints, see `duplicates_tactica_voidis.md` |
 | Review file, shortlist | | last |
 
 ## Notes for later sessions

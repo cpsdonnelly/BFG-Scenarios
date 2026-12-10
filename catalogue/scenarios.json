@@ -3286,6 +3286,182 @@
   "notes": "Part of a nine-scenario narrative. Historical vessels are fixed named ships with set Leadership; damage and critical hits carry over between scenarios 1-2."
  },
  {
+  "group": "Tactica Voidis (BFG BBGM section)",
+  "source": "Tactica Voidis (BFG BBGM section)",
+  "author": "BBGM Team (as printed)",
+  "in_booklet": "no",
+  "ocr": "no",
+  "ocr_note": "No text layer; read from page images at 75 and 170 dpi, numbers checked on the map crops.",
+  "generic": "yes",
+  "factions_required": "any",
+  "id": "tv-points-of-interest",
+  "title": "Points of Interest",
+  "pages": "Tactica Voidis, printed p.74 (PDF p.75), scenario 43",
+  "forces": "Both fleets up to 750 points.",
+  "type": "battle",
+  "diagram": "simple",
+  "length": "about 1 page",
+  "summary": "Seven Contact Markers: one in the middle of the table and six more placed as on the map (45cm and 20cm spacings). Each player sets up one ship or squadron at a time, not further than 15cm from their long table edge (deployment strips 15cm deep, markers start 60cm from the defender's edge). A ship that contacts a marker activates it: the marker is removed and 2D6 is rolled on a table of 'Points of Interest' (warp rift, boarding by a Warp Beast, Ship Experience test, a piece of hull to carry off the table, extra objectives of boarding, ramming or crippling, free resources, an Alien Raider, a valuable wreck worth D3 points). The player who completes the most Points of Interest wins.",
+  "special_rules": [
+   "Contact Markers revealed by contact and resolved on a 2D6 table",
+   "Points of Interest score instead of Victory Points",
+   "Markers carried off the table edge; the enemy may steal them by boarding or destroying the carrier",
+   "Warp Beast and Alien Raider results"
+  ],
+  "xr_dependencies": [
+   "s.39 Terrain & Celestial Phenomena",
+   "s.37 Disengaging",
+   "Boarding and ramming (core rules)",
+   "Contact markers (booklet scenario Convoy, 14_scenarios.md)",
+   "Warp Beasts (05_rogue-traders.md, Pirate Raid table)"
+  ],
+  "xr_conflicts": [
+   {
+    "topic": "Warp Beast result differs from the booklet's",
+    "source_text": "Your Ship is boarded by a Warp Beast (Tyranid Cruiser with claws and 8 hits, determine starting facing with a scatter dice), the player who kills it completes this Point of Interest!",
+    "xr_section": "05_rogue-traders.md (Warp Beasts)",
+    "xr_text": "2D6 Warp Beasts! These use the profile and rules of Behemoth protoforms ... Giant Warp Beast! This uses the profile and rules of a Carnivore bioship",
+    "effect": "The scenario's Warp Beast is a single Tyranid cruiser with claws and 8 hits, with no profile for armour, speed, turn or shields. XR's Warp Beasts are Behemoth protoforms or a Carnivore bioship. The two are not the same unit; the source gives too little to build its version."
+   },
+   {
+    "topic": "Alien Raider is defined in a section the source does not contain",
+    "source_text": "An Alien Raider appears as described in the Special Celestial Phenomena section",
+    "xr_section": "n/a",
+    "effect": "No such section is in Tactica Voidis (not in its contents). A New Celestial Phenomena article with an Alien Raider exists as Fanatic Online 20np; the booklet has Alien Intervention (14_scenarios.md) but no Alien Raider rule found. Which rule is meant is not settled."
+   },
+   "Checked: first turn (D6, winner chooses) and game length (fleet destroyed or disengages, six turns) are stated and need no XR change. The scenario scores by Points of Interest, so s.38 Victory Points is not used."
+  ],
+  "missing_or_unclear": [
+   "Table size is not stated.",
+   "'This Ship or Squadron must pass a Ship Experience test (roll 2D6 higher than the current Leadership)': higher than Leadership reads like a typo for equal or lower; XR's Ship Experience (15_campaigns.md s.4) is a campaign rule, not a test.",
+   "The result for 2 (warp rift) says 'Pass the Leadership Test on 3D6 for navigation' without saying what a failure does or whether the marker counts as completed.",
+   "Result 3: the Warp Beast has no stats; how a ship 'kills' it is not given.",
+   "Result 11: Alien Raider unspecified; result 12 'D3 successful Points of Interest' counts as D3 completions, not stated whether D3 are rolled per marker.",
+   "Whether markers hold their completed state for the whole game and whether one marker can be activated by several ships is not stated."
+  ],
+  "notes": "Points-of-interest race with a random reward table. Needs a decision on the Warp Beast and Alien Raider before it can be built. Appears only in Tactica Voidis (added in version 1.1)."
+ },
+ {
+  "group": "Tactica Voidis (BFG BBGM section)",
+  "source": "Tactica Voidis (BFG BBGM section)",
+  "author": "BBGM Team (as printed)",
+  "in_booklet": "no",
+  "ocr": "no",
+  "ocr_note": "No text layer; read from page images at 75 and 170 dpi, numbers checked on the map crops.",
+  "generic": "yes",
+  "factions_required": "any",
+  "id": "tv-star-fort-assault",
+  "title": "Star Fort Assault",
+  "pages": "Tactica Voidis, printed p.83 (PDF p.84), scenario 50",
+  "forces": "Both fleets up to 1000 points. A Ramilies class star fort in the centre of the table is owned jointly (two quadrants each). No other Defence.",
+  "type": "battle",
+  "diagram": "simple",
+  "length": "about 1 page",
+  "summary": "Ramilies star fort at the table centre with its docking piers facing the edges. The higher D6 chooses deployment A or B and sets up a flagship parallel to a long table edge in zone 1 or 2 (zones are 30cm deep; the gap between zones on the same edge is 60cm); the other player takes the opposite zone in the same variant. After set-up, a D6 per quadrant gives the first player to set up the two highest quadrants and the other player the two lowest. Each fleet fires only at the enemy-owned quadrants; the fort fires at the closest target, lances to 45cm, launch bays empty. Six turns or until a fleet is destroyed or disengages.",
+  "special_rules": [
+   "Star fort quadrants split between the players",
+   "Fort shoots at the closest target, lances limited to 45cm",
+   "Launch bays empty and cannot be reloaded",
+   "Basilica weapons controlled by the player with more hits in his two quadrants",
+   "Quadrants may Brace For Impact; Basilica controller may use Lock On and may pass Leadership Tests to ignore the closest target",
+   "Each quadrant removes D6 blast markers individually",
+   "Fleets can target only enemy-owned quadrants",
+   "Quadrant destroyed 200 VP, crippled 100 VP"
+  ],
+  "xr_dependencies": [
+   "01_imperial-navy.md Ramilies Star Fort (quadrants, basilica, damage)",
+   "18_appendix-3-special-damage-tables.md (Star Fort critical hits and catastrophic damage)",
+   "s.38 Victory Points",
+   "s.11 Shields & Blast Markers",
+   "Brace For Impact and Lock On (special orders)"
+  ],
+  "xr_conflicts": [
+   {
+    "topic": "Victory Points for star fort quadrants",
+    "source_text": "A Destroyed Enemy quadrant is worth 200 Victory Points, a Crippled quadrant 100.",
+    "xr_section": "s.38 Victory Points",
+    "xr_text": "Each capital ship, escort squadron, and defence installation that is completely destroyed at the end of the game awards the opposing player a number of victory points equal to that unit/squadron's total points value",
+    "effect": "XR scores a Defence by its points value (the booklet gives the Ramilies 875 points) and a crippled one at 25%. The scenario sets flat 200 and 100 per quadrant. Keep the scenario's values with a note, or propose an adaptation."
+   },
+   {
+    "topic": "Blast marker removal",
+    "source_text": "Each quadrant removes D6 Blast Markers individually.",
+    "xr_section": "01_imperial-navy.md Ramilies Star Fort",
+    "xr_text": "Each quadrant has its own shields; blast markers go against the matching edge of the base and affect that quadrant plus the two adjacent, and in the end phase D6 are removed from the whole model.",
+    "effect": "XR removes D6 for the whole fort; the scenario gives each quadrant its own D6."
+   },
+   {
+    "topic": "Lance range and weapons",
+    "source_text": "the star fort ... always targets the closest target, lances can only fire up to 45cm.",
+    "xr_section": "01_imperial-navy.md Ramilies Star Fort Defence",
+    "xr_text": "Quadrant: Macrobatteries 60cm FP12; Lances 60cm FP5",
+    "effect": "The scenario shortens lance range to 45cm; macrobatteries are not limited."
+   },
+   {
+    "topic": "Basilica",
+    "source_text": "The Basilica weapons may be controlled by a player with more hits remaining in total in both of his quadrants.",
+    "xr_section": "01_imperial-navy.md Ramilies Star Fort",
+    "xr_text": "Basilica weapons operate under every quadrant's orders simultaneously ... The basilica cannot be targeted separately by enemy attacks",
+    "effect": "The scenario gives control of the Basilica weapons to one player at a time. XR's rule that they work under every quadrant's orders is replaced; ties and changes of control during the game are not covered."
+   },
+   "Checked: first turn, game length, deployment against s.38 and the star fort rules. The star fort is crippled per quadrant at 6 damage points in XR; the scenario's 'Crippled quadrant' follows that."
+  ],
+  "missing_or_unclear": [
+   "Table size not stated.",
+   "Quadrant hits, shields and turrets are not stated; the scenario relies on the booklet's Ramilies profile.",
+   "Rotation: the source does not say whether the fort rotates (XR lets the owner choose before the game).",
+   "Command and Leadership for each owner's quadrants (the fort has no fleet commander) are not defined.",
+   "How a tie in the quadrant dice is 'not clearly defined' is left to a re-roll; ties in Basilica control (equal hits) are not covered.",
+   "Whether a destroyed quadrant's 'asteroid field' effect from XR applies is not said.",
+   "Which fleet scores quadrants it owns, and whether a quadrant counts for the other side when destroyed, is implied but not stated (opponent presumed)."
+  ],
+  "notes": "Two fleets fight round a star fort they share. Uses the Ramilies rules in the booklet with several overrides; it needs XR decisions. Appears only in Tactica Voidis (version 1.1)."
+ },
+ {
+  "group": "Tactica Voidis (BFG BBGM section)",
+  "source": "Tactica Voidis (BFG BBGM section)",
+  "author": "BBGM Team (as printed)",
+  "in_booklet": "no",
+  "ocr": "no",
+  "ocr_note": "No text layer; read from page images at 75 and 170 dpi, numbers checked on the map crops.",
+  "generic": "yes",
+  "factions_required": "any",
+  "id": "tv-patrol-war",
+  "title": "Patrol War",
+  "pages": "Tactica Voidis, printed p.91 (PDF p.92), scenario 55",
+  "forces": "Both fleets picked to an equal points value. Each fleet splits into three divisions: a main division of 40% to 60% of the total (e.g. 500 to 750 points of a 1250 fleet, 400 to 600 of a 1000 fleet) and two reserve divisions with no restrictions on size.",
+  "type": "battle",
+  "diagram": "simple",
+  "length": "about 0.5 page",
+  "summary": "Each player has only the main division on the table at the start. Four deployment zones A to D lie in the table corners outside a diamond (the diamond is 90cm along the long axis and 60cm along the short axis from the centre). The higher D6 places first in one zone; the enemy takes the opposite zone (D for A, C for B). Each player secretly picks one reserve division that stays out of the battle (players know what is in the enemy divisions). At the start of the third game turn the remaining reserve divisions arrive from a random table edge: roll D6 per division, 1 left short edge, 2-3 top long edge, 4-5 bottom long edge, 6 right short edge. The game ends when a fleet disengages or is destroyed. Both score Victory Points as normal.",
+  "special_rules": [
+   "Three divisions per fleet",
+   "Secret choice of one reserve division that never arrives",
+   "Reserves enter at the start of the third turn from a random edge"
+  ],
+  "xr_dependencies": [
+   "s.38 Victory Points",
+   "s.37 Disengaging",
+   "Edge entry for reserves (no booklet rule found that matches)"
+  ],
+  "xr_conflicts": [
+   "Checked: victory by VP as normal agrees with s.38; the end condition 'one Fleet disengages or is destroyed' agrees with the booklet's use of disengagement; no unit-level rules from the original BFG are used, so no XR conflict found.",
+   {
+    "topic": "Reserve entry not defined",
+    "xr_section": "s.37 Disengaging",
+    "effect": "Ships that disengage from the table 'may not return during the game' (XR). Reserve arrivals therefore need their own rule; the scenario's own text covers it only as 'enter the Battlefield from a random table edge'."
+   }
+  ],
+  "missing_or_unclear": [
+   "Total points, table size and the Celestial Phenomena set-up ('any method mutually agreed') are not stated.",
+   "How a ship that enters from a table edge sets its facing, speed and first move is not given.",
+   "Whether the reserve division that stays out counts as 'disengaged' for VP: the main text says the fleet does 'not participate', so presumably no VP either way; not stated.",
+   "The map labels the four corners A to D; whether 'D for A, C for B' means the zones are diagonal opposites is read from the picture only.",
+   "Whether the third-turn arrival is by roll per division or one roll for both is not stated ('roll a D6 to choose it according to the picture')."
+  ],
+  "notes": "Reserves scenario for larger games. Only in Tactica Voidis (version 1.1)."
+ },
+ {
   "group": "BFG Tournament Mission Pack (AdeptiCon 2007-2010; booklet by Paolo Barbero)",
   "source": "BFG Tournament Mission Pack",
   "in_booklet": "no",
