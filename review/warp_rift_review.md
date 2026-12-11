@@ -640,4 +640,44 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR268. Battle of Srinagar.** What: Cantatum Bellum placement: 'where the Defender wants' is printed; the source does not limit the Defender's choice on this point. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 268.
+## Nest Raid (Warp Rift 49, June 2026 (file WarpRift49.pdf), PDF p. 37 (printed 37))
+
+**WR269. Nest Raid.** What: Egg value: the special rules give 'full' and 'half' victory points for eggs, and the victory table gives 200 and 100. The source does not say that 200 and 100 are the full and half values, though that is the likely reading. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR270. Nest Raid.** What: Winner: the winner is 'the player that has the most eggs', but the victory points are 'all other victory points are awarded as normal'. The source does not say whether the most eggs decides the game regardless of victory points, or only in case of a tie. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR271. Nest Raid.** What: LD test: the leadership value used is not stated (presumably the ship's own leadership value). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR272. Nest Raid.** What: Egg passing: 'at the end of a movement phase' is printed; the source does not say whether passing is allowed when the ships are not in their own player's turn. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR273. Nest Raid.** What: Psultoroth egg: the eggs are a scenario token, but the scenario does not say what a token is or how many there are in the nest. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Planetary Disease (Warp Rift 49, June 2026 (file WarpRift49.pdf), PDF p. 38 (printed 38))
+
+**WR274. Planetary Disease.** What: Roles: the source does not say who is the attacker and who is the defender, except that the attacker's objective is intelligence and the defender places the planet. The roles are assumed to be the two players, but the source does not give a rule for choosing them. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR275. Planetary Disease.** What: Planet placement: '10cm away from the edge of the defender's deployment zone is a large planet' does not say whether the 10cm is measured from the zone's inner or outer edge. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR276. Planetary Disease.** What: Low orbit points: the source says 'for every ship that goes into low orbit from the attacker's side' gain 20 points immediately, and 'for every turn in low orbit without going mad', a further 20. It does not say how the defender's points interact with these, or whether the same ship counts twice. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR277. Planetary Disease.** What: Going mad: 'lost hull points' is used, but the source does not say whether this counts hull points lost by the ship in the current game only, or all hull points. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR278. Planetary Disease.** What: Madness table, entry 6: 'if they are unable to fire against any of their own ships, make two rolls on the critical hit table' is printed as a consequence of an inability to fire. The source does not say whether this is a separate condition or the same two rolls. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR279. Planetary Disease.** What: Madness table, entry 4: 'move from the low orbit' refers to 'the higher table'. The source does not define the higher table on this scenario's table. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## The Corpse (Warp Rift 49, June 2026 (file WarpRift49.pdf), PDF p. 39 (printed 39))
+
+**WR280. The Corpse.** What: Corpse statistics: 'armour value of 4 and HP of 15' are printed. The booklet's rules for a non-ship object with hit points are not checked. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR281. The Corpse.** What: Gunnery table: 'it counts as a capital ship closing' is printed. The source does not say which closing column or distance the corpse uses. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR282. The Corpse.** What: Multiplayer: 'can be played as a multiplayer scenario with more than the usual two fleets' is printed, but the set-up for more than two fleets is not described (the set-up says two sides opposite each other). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR283. The Corpse.** What: Extraction roll: 'roll a D6: this is the number of squads you have extracted' does not say whether this number is limited by the squads currently on the corpse, or whether any surplus is lost. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR284. The Corpse.** What: Harvest squad landing: 'roll 1D6: this is the number of squads you have successfully launched' does not say whether the roll is made once per pod or once per shooting phase. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR285. The Corpse.** What: Destroying teams: 'on a roll of 5 D3 ... on a roll of 6 D6' is printed; the source does not say whether one roll is made per hit, or whether a 1-4 result does nothing. Read as one roll per hit, with 1-4 doing nothing. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 285.

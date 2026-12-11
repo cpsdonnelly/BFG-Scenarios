@@ -8779,6 +8779,138 @@
   "notes": "Warp Rift 48 (February 2026). Deployment diagram on PDF p.27 shows the Defender zone (30cm from edges), the Attacker's zone 1-3 along the bottom edge (15cm deep), zone 4-6 along the right edge, and the sunward edges (top and left). Checked against the image. The Scenario Background and Italianmoose's RAT article on PDF p.28 are not transcribed."
  },
  {
+  "id": "wr-nest-raid",
+  "title": "Nest Raid",
+  "source": "Warp Rift 49, June 2026 (file WarpRift49.pdf)",
+  "pages": "PDF p. 37 (printed 37)",
+  "author": "Si (Grotesque Misalignment)",
+  "in_booklet": "no",
+  "type": "small-game",
+  "generic": "yes",
+  "factions_required": "any",
+  "forces": "Can be played at any point level, but 500-1250 points are recommended.",
+  "special_rules": [
+   "Egg carrier: players must allocate the designation of 'egg carrier' to a capital ship. This ship may not harvest eggs. The egg carrier may hold any number of eggs; all other ships can hold only one at a time. The egg carrier may not pass any eggs to other ships, though other ships can pass eggs to each other or to the carrier.",
+   "Passing eggs: to pass an egg, the ships must be within 10cm of each other at the end of a movement phase. The player must declare that they are passing an egg over.",
+   "Collecting eggs: at the end of a player's turn, any ships in base contact or in the nest may make a LD test. If they succeed, they have managed to harvest a Psultoroth egg. Orks roll 3d6 and choose the two lowest.",
+   "Battlezone: the area of the system and celestial phenomena are rolled using the standard method. In the centre of the table is a Psultoroth nest, a 15cm diameter circle.",
+   "Set-up: fleets are set up opposite each other along the long table edge, no more than 20cm from the table edge.",
+   "First turn: players roll off to determine who places first; players then alternate placing a ship.",
+   "Egg victory points: full victory points are awarded for each egg successfully held in the egg carrier at the end of the game. The carrier may disengage from the game as per standard rules, and the eggs it leaves the game with are retained. If the carrier is destroyed during the game, any eggs it was carrying are lost. Half victory points are awarded for each egg held by any other ship which has survived or left the game. The printed table gives 200 for each egg in the carrier and 100 for each egg in other ships.",
+   "Victory conditions: the winner is the player that has the most eggs held by any ship at the end of the game. All other victory points are awarded as normal, so the loser of the game may still attain more victory points overall.",
+   "Game length: the game must last no more than 2 and a half hours."
+  ],
+  "xr_dependencies": [
+   "Leadership test (booklet core rules; the LD test is not defined in the scenario)",
+   "Battlezone generator and celestial phenomena (booklet core rules; not checked)",
+   "Disengaging (booklet core rules; not checked)",
+   "Base contact and passing ordnance or items between ships (booklet core rules; not checked)"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Egg value: the special rules give 'full' and 'half' victory points for eggs, and the victory table gives 200 and 100. The source does not say that 200 and 100 are the full and half values, though that is the likely reading. Shelved.",
+   "Winner: the winner is 'the player that has the most eggs', but the victory points are 'all other victory points are awarded as normal'. The source does not say whether the most eggs decides the game regardless of victory points, or only in case of a tie. Shelved.",
+   "LD test: the leadership value used is not stated (presumably the ship's own leadership value). Shelved.",
+   "Egg passing: 'at the end of a movement phase' is printed; the source does not say whether passing is allowed when the ships are not in their own player's turn. Shelved.",
+   "Psultoroth egg: the eggs are a scenario token, but the scenario does not say what a token is or how many there are in the nest. Shelved."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 1 page of rules text",
+  "notes": "Warp Rift 49 (June 2026). Psultoroth swarms and eggs are scenario fluff for a token; no creature profile is printed. Art not used."
+ },
+ {
+  "id": "wr-planetary-disease",
+  "title": "Planetary Disease",
+  "source": "Warp Rift 49, June 2026 (file WarpRift49.pdf)",
+  "pages": "PDF p. 38 (printed 38)",
+  "author": "Si (Grotesque Misalignment)",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "any (Eldar and Orks have madness modifiers)",
+  "forces": "Can be played at any point level, but 500-1250 points are recommended.",
+  "special_rules": [
+   "Battlezone: place celestial phenomena using the rulebook or in a mutually agreed fashion, but it must include a large planet: 10cm away from the edge of the defender's deployment zone is a large planet. The defender may place this as if it is their last ship when deploying their fleet.",
+   "Set-up: players set up along short edges opposite each other. Deployment zones are no more than 20cm from the table edge.",
+   "First turn: players roll off to determine who places first; players then alternate placing a ship.",
+   "Objective: the attacker's objective is to gain vital intelligence of the planetary disease.",
+   "Low orbit points: for every ship that goes into low orbit (see the BFG rulebook) from the attacker's side, gain 20 victory points immediately. For every turn the ship is in low orbit without going mad, gain a further 20 victory points.",
+   "Defender points: the defender gains 20 victory points for every ship which caused damage to an enemy vessel whilst in low orbit in a turn. They also gain 20 victory points for every enemy vessel which did not go into low orbit at any point during the game.",
+   "Going mad: make a leadership test using the leadership value of a ship minus its lost hull points during the game. For escorts, every lost escort from the squadron will reduce the leadership value. Any ship in low orbit must make a madness test at the beginning of its turn. Eldar are particularly susceptible to madness: they are at -1 for leadership. Orks are already mad: they are at +2 leadership for madness checks.",
+   "Madness table: if the ship fails its leadership roll, the crew goes mad and makes a roll on the table below. 1: the crew can no longer undertake vital tasks to pilot the ship effectively; in the next turn the ship may only move at half speed, may not turn and may not shoot. 2: the crew have decided that they need to seek pleasure in all its forms; the ship must move directly towards the nearest table edge (return to high orbit) in its next move phase and it will not shoot. 3: the crew begin to attack one another, causing damage to vital systems; roll 2d6 on the critical hit table, and in the next phase the ship may only move at half speed and may not turn. 4: the crew feel an unending terror, and make an immediate move of 2d6 towards the nearest table edge (they return to the higher table and move from the low orbit). 5: the crew become inordinately emboldened; they make a 2d6 move towards the nearest enemy ship, resolving a shooting attack on the ship at the end of the move step. 6: the crew believe they must attack their own side; they make an immediate shooting attack against the nearest model in their force (including allies) and must fire all weapons they can against that ship. If they are unable to fire against any of their own ships, make two rolls on the critical hit table; in this instance the intense paranoia results in the crew purposefully trying to destroy their own systems.",
+   "Game length: the game must last no more than 2 and a half hours.",
+   "Victory conditions: the winner is the player who collected the most scenario-specific victory points. Other victory points are collected as standard, so it is possible for the loser of the game to secure more victory points overall."
+  ],
+  "xr_dependencies": [
+   "Low orbit and high orbit (booklet core rules and high orbit rules; the source refers to 'the BFG rulebook')",
+   "Critical hit table (booklet core rules; not checked)",
+   "Leadership tests and modifiers (booklet core rules; not checked)",
+   "Shooting attacks and move steps (booklet core rules; not checked)",
+   "Eldar and Ork faction rules (booklet 09_eldar.md and 11_orks.md; the madness modifiers are scenario rules and were not checked against them)"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Roles: the source does not say who is the attacker and who is the defender, except that the attacker's objective is intelligence and the defender places the planet. The roles are assumed to be the two players, but the source does not give a rule for choosing them. Shelved.",
+   "Planet placement: '10cm away from the edge of the defender's deployment zone is a large planet' does not say whether the 10cm is measured from the zone's inner or outer edge. Shelved.",
+   "Low orbit points: the source says 'for every ship that goes into low orbit from the attacker's side' gain 20 points immediately, and 'for every turn in low orbit without going mad', a further 20. It does not say how the defender's points interact with these, or whether the same ship counts twice. Shelved.",
+   "Going mad: 'lost hull points' is used, but the source does not say whether this counts hull points lost by the ship in the current game only, or all hull points. Shelved.",
+   "Madness table, entry 6: 'if they are unable to fire against any of their own ships, make two rolls on the critical hit table' is printed as a consequence of an inability to fire. The source does not say whether this is a separate condition or the same two rolls. Shelved.",
+   "Madness table, entry 4: 'move from the low orbit' refers to 'the higher table'. The source does not define the higher table on this scenario's table. Shelved."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages of rules text",
+  "notes": "Warp Rift 49 (June 2026). The scenario background (a planet overridden by a mania-inducing bacteria) and the fluff are not transcribed. The large planet's placement is the only map feature; no dimensioned map is printed. Art not used."
+ },
+ {
+  "id": "wr-the-corpse",
+  "title": "The Corpse",
+  "source": "Warp Rift 49, June 2026 (file WarpRift49.pdf)",
+  "pages": "PDF p. 39 (printed 39)",
+  "author": "Si (Grotesque Misalignment)",
+  "in_booklet": "no",
+  "type": "small-game",
+  "generic": "yes",
+  "factions_required": "any (Orks have a bonus to extraction rolls)",
+  "forces": "Can be played at any point level, but 500-1250 points are recommended. Can be played as a multiplayer scenario with more than the usual two fleets.",
+  "special_rules": [
+   "Battlezone: place celestial phenomena using the rulebook or in a mutually agreed fashion, but it must include a large planet (as printed). In the centre of the table is the corpse of a stellar fauna, mounted on a 60mm base (battleship size).",
+   "Set-up: players set up opposite each other along the long table edge. Deployment zones are no further than 20cm from the table edge.",
+   "First turn: players roll off to determine who places first; players then alternate placing a ship.",
+   "Harvest squads: to harvest flesh from the corpse, you must launch 'harvest squads' onto it. In the shooting phase you may elect to fire pods of harvest squads at the corpse instead of shooting. When within 10cm of the corpse, roll 1D6: this is the number of squads you have successfully launched at the corpse. For each squad successfully landed you gain 20 victory points, and subsequently for each full turn they are on the corpse until they are killed or extracted. If they are extracted, you bank the victory points they harvested.",
+   "Extraction: to extract harvest squads, you must successfully burn retros with any ship whilst within 10cm of the corpse and elect to extract. Roll a D6: this is the number of squads you have extracted. You may elect to take any of the squads you currently have on the corpse. Orks gain +2 to their extraction squad rolls, as their obsession with dead animals means they favour sending extraction squads onto the corpse.",
+   "Destroying squads: to destroy harvest squads on the corpse, you must first target the corpse with any shooting action. The corpse has an armour value of 4 and HP of 15. For the purposes of the gunnery table, it counts as a capital ship closing. Any successful hits on the corpse whilst there are extraction teams on it have a chance of destroying teams: roll another D6 for every hit. On a roll of 5, D3 extraction teams are destroyed; on a roll of 6, D6 extraction teams are destroyed. The player shooting chooses which extraction teams are destroyed; all successes must be allocated, even if this means the shooting player destroys their own teams.",
+   "Game length: the game must last no more than 2 and a half hours.",
+   "Victory conditions: the winner is the player with the most victory points from harvesting. Other victory points are still in play, so the winner may have fewer victory points than the loser overall. Destroying the corpse does not carry additional victory points."
+  ],
+  "xr_dependencies": [
+   "Retros burn and extraction (booklet core rules; 'burn retros' is not defined in the scenario; not checked)",
+   "Gunnery table and capital ship closing (booklet core rules; not checked)",
+   "Shooting, armour and hit points of a non-ship object (booklet core rules; not checked)",
+   "Ork faction rules (booklet 11_orks.md; the +2 bonus is a scenario rule)"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Corpse statistics: 'armour value of 4 and HP of 15' are printed. The booklet's rules for a non-ship object with hit points are not checked. Shelved.",
+   "Gunnery table: 'it counts as a capital ship closing' is printed. The source does not say which closing column or distance the corpse uses. Shelved.",
+   "Multiplayer: 'can be played as a multiplayer scenario with more than the usual two fleets' is printed, but the set-up for more than two fleets is not described (the set-up says two sides opposite each other). Shelved.",
+   "Extraction roll: 'roll a D6: this is the number of squads you have extracted' does not say whether this number is limited by the squads currently on the corpse, or whether any surplus is lost. Shelved.",
+   "Harvest squad landing: 'roll 1D6: this is the number of squads you have successfully launched' does not say whether the roll is made once per pod or once per shooting phase. Shelved.",
+   "Destroying teams: 'on a roll of 5 D3 ... on a roll of 6 D6' is printed; the source does not say whether one roll is made per hit, or whether a 1-4 result does nothing. Read as one roll per hit, with 1-4 doing nothing. Shelved."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages of rules text",
+  "notes": "Warp Rift 49 (June 2026). The background sentence on PDF p.39 is not transcribed. The corpse is a model on a 60mm base, not a printed profile; no map. Art not used."
+ },
+ {
   "id": "ws-callavell",
   "title": "The Battle of Callavell",
   "source": "Warp Storm (White Dwarf Presents)",
