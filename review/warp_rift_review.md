@@ -272,4 +272,70 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR109. Death and Glory 2: Rear Guard Action.** What: The game length and the victory conditions beyond retreat are not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 109.
+## Down the 'Slot' (First Scenario of the Black Star Express set) (Warp Rift 29 (The Spreading War pt.2, third entry), PDF p. 19-20)
+
+**WR110. Down the 'Slot' (First Scenario of the Black Star Express set).** What: The Imperial mission is not stated (the Renegade mission is). Read as 'stop the Renegades', which the source does not say. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR111. Down the 'Slot' (First Scenario of the Black Star Express set).** What: The Renegade 'jump' exit is '20cm from the far short table edge' on one table edge; the source's entry edge is 'the short table edge', and the far edge is read as the opposite short edge. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR112. Down the 'Slot' (First Scenario of the Black Star Express set).** What: The example (2 torpedo bombers attack the Iconoclast transport, and 2 attack the light cruiser) says the attack on the transport is not resolved until the following Ordinance phase. The rule that makes this apply is 'meaning that a replacement of 4 torpedo bombers cannot enter the battle table for another turn'. Read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR113. Down the 'Slot' (First Scenario of the Black Star Express set).** What: The 'Iconoclast escorts are worth 25 points extra on top of the normal 30 points' is read as written; the source does not say what 30 points is (the Iconoclast's value or the squadron's). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Down the Slot, pt. 2: Through the Wrecking Yard! (Warp Rift 29 (The Spreading War pt.2, third entry), PDF p. 20-21)
+
+**WR114. Down the Slot, pt. 2: Through the Wrecking Yard!.** What: The capture rule's crew formula is described in terms of the Blue Book boarding rules, which are not in the library. The booklet's boarding rules are not checked, so the formula cannot be checked here. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR115. Down the Slot, pt. 2: Through the Wrecking Yard!.** What: The Renegade heavy cruiser's launch capability: 'may be launch capable, or not' is read as the choice of the Renegade player; the source does not say who chooses. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR116. Down the Slot, pt. 2: Through the Wrecking Yard!.** What: The 'crippled captured warship' rule: the source says captured ships may 'only manoeuvre within the limits of any damage', which is vague for ships with no damage. Read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR117. Down the Slot, pt. 2: Through the Wrecking Yard!.** What: The source says that a crew section lost on an attacked ship 'must log the lost crew on the ship's register'. The register is not defined in the scenario. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Planetary Assault (Third Scenario of the Black Star Express set) (Warp Rift 29 (The Spreading War pt.2, third entry), PDF p. 21-22)
+
+**WR118. Planetary Assault (Third Scenario of the Black Star Express set).** What: The mission-complete and victory text continues on page 22, which is not fully read for this entry. Victory conditions are therefore incomplete here. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR119. Planetary Assault (Third Scenario of the Black Star Express set).** What: The 'assault ship' is defined on page 22 (not read for this entry); its use here is as the source states. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR120. Planetary Assault (Third Scenario of the Black Star Express set).** What: The source says the scenario 'combines two other scenarios from the books'. Which two are not named in the text. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR121. Planetary Assault (Third Scenario of the Black Star Express set).** What: Leadership test for the Renegade ships: 'unmodified by leader re-rolls' is read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Take the Stations! (Warp Rift 29 (The Spreading War pt.2, fourth entry: Rebellion), PDF p. 23-24)
+
+**WR122. Take the Stations!.** What: 'Dorsal critical hits are ignored' (small station) and 'dorsal weapons eliminate lances' (large station) use the same term for different effects. Read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR123. Take the Stations!.** What: The 'plasma engine explosion' rule refers to a critical hit effect that is not defined in this scenario. Booklet critical hit table not checked. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR124. Take the Stations!.** What: The Rebel and Renegade 'orbital factory or battle-station' and 'orbital mining or battle-station' are listed as 'one each'; the source does not say whether either is the 'large' or 'small' station described in the set-up. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR125. Take the Stations!.** What: The 'Mission complete' sentence says 'victory points are as normally awarded' and then adds the 50% bonus. Read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR126. Take the Stations!.** What: The source's 'Fighting on another table' section (a 40k-style table with stations) is a suggestion, not a rule, and is not catalogued. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR127. Take the Stations!.** What: The Renegade 'do-away' boarding action is written as a term ('do-away') with no definition. Read as 'run a Boarding Action as normal'. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Ork Twin Raids One (Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion), PDF p. 26-27)
+
+**WR128. Ork Twin Raids One.** What: If the first battle is equal, the source says the second scenario 'will be, or disadvantaged'; the text is unclear on how the second battle is then chosen. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR129. Ork Twin Raids One.** What: The Ork mission (what the Orks must do to win) is not stated in the text read. The source gives only the planet targets and scoring. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR130. Ork Twin Raids One.** What: The 'laser silo' and 'orbital weapons platform' values are in the Blue Rulebook, not in this issue. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR131. Ork Twin Raids One.** What: The Imperial entry roll: the three possible entry rolls (turn one 5+, turn two 3+, turn three automatic) are read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR132. Ork Twin Raids One.** What: The source's 'rebels and their allies' note (paying off the Orks with weapons) is flavour, and is not a rule. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Ork Twin Raids Two (Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion), PDF p. 27)
+
+**WR133. Ork Twin Raids Two.** What: The Ork entry in scenario two: 'a roll of 4+ on turn two is successful', and 'enters automatically on turn three' is read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR134. Ork Twin Raids Two.** What: The planet's airbases and laser silos are numbered in the source, but the marker or model placement for each is 'as per the rules for attacking planet fixtures in the rulebook' (not in this issue). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR135. Ork Twin Raids Two.** What: The scenario uses 'Blue Rulebook page 72' for the set-up and does not give the set-up in this issue. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR136. Ork Twin Raids Two.** What: The source does not state the victory conditions beyond the scoring paragraph. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 136.

@@ -1036,5 +1036,247 @@
   "ocr": "no",
   "length": "about 2 pages",
   "notes": "Second scenario of the fleet battles (The Spreading War pt.1). Tactica Voidis: 'Rear Guard Action' is a duplicate (row 265, WR 28). Index lists it at pages 27."
+ },
+ {
+  "id": "wr-down-the-slot",
+  "title": "Down the 'Slot' (First Scenario of the Black Star Express set)",
+  "source": "Warp Rift 29 (The Spreading War pt.2, third entry)",
+  "pages": "PDF p. 19-20",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial vs Renegade/Rebel",
+  "forces": "Imperial: 12 Bombers, 4 Torpedo Bombers, 4 Fighters (all as ordinance markers); 1 Sword class escort as the Special communications vessel. Renegade: 1 light cruiser (not launch capable); 5 Iconoclast escorts (one squadron). No points values are given.",
+  "special_rules": [
+   "Imperial ordinance: placed near the Renegade entry point as 'contact markers'. Four numbered markers are used, with a written note of which numbers are actual ordinance. Markers are placed within attack range of the Renegade force, and replaced with the correct ordinance markers after the Renegade force's first move. If a marker is placed in a planet or other table feature, it may be fired on by any Renegade ship in range.",
+   "Ordinance markers are replaced once they have been destroyed or removed from play, or have completed attack missions, but only in groups of four markers of the same type (bombers only, or fighters only) within a grouping, on the next Imperial turn.",
+   "Set-up: using Armada page 136, set up the tabletop using the random method for placing features. The Renegade force must traverse the length of the table. Attacks come from all sides.",
+   "The special Sword class escort (the communications ship) must be on the table somewhere. It may be set up anywhere on the table to start, and must 'drift' 10cm if not otherwise moved. It is not meant to be a combat ship, although it has its guns. It carries special multiwavelength optical telescopes and communications gear, which make the ordinance attacks possible without carrier ships staying near the table.",
+   "If the communications ship is destroyed or forced to retreat from the battle table, all new Imperial ordinance attacks stop. Ordinance still on the table may complete attacks; only new replacement ordinance from off the table ceases.",
+   "Mission: the Renegade fleet must traverse the entire table, from one short table edge to the exit point 20cm from the far short table edge (the jump).",
+   "Scoring: play as a repeat battle, where opponents change sides, replay the scenario, add the results together and compare scores. Each ship is worth its normal victory points, plus the Iconoclasts are each worth an extra 25 points on top of the normal 30 points.",
+   "Special torpedoes: if all players agree, the special torpedoes may be used. It is recommended that only one attack by the torpedo bombers is allowed to any special torpedo type.",
+   "Mission (the Iconoclasts): the Iconoclast escorts are carrying urgently needed wargear and soldiers to the Renegade warfront on a nearby planet. If the supplies get through, the Imperial ground forces will be ground under the heels of the Iconoclasts. For both sides these are 'mission critical' supplies."
+  ],
+  "xr_dependencies": [
+   "Armada page 136, 'The Gauntlet', for the random table set-up (Armada, not in the library)",
+   "Ordinance markers, torpedo bombers and special torpedoes (booklet core rules, not checked)",
+   "Iconoclast escorts (booklet fleet lists, not checked)",
+   "Terrain placement (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "The Imperial communications ship's ordinance control is scenario-specific. The Armada set-up page is older than XR. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Imperial mission is not stated (the Renegade mission is). Read as 'stop the Renegades', which the source does not say.",
+   "The Renegade 'jump' exit is '20cm from the far short table edge' on one table edge; the source's entry edge is 'the short table edge', and the far edge is read as the opposite short edge.",
+   "The example (2 torpedo bombers attack the Iconoclast transport, and 2 attack the light cruiser) says the attack on the transport is not resolved until the following Ordinance phase. The rule that makes this apply is 'meaning that a replacement of 4 torpedo bombers cannot enter the battle table for another turn'. Read as written.",
+   "The 'Iconoclast escorts are worth 25 points extra on top of the normal 30 points' is read as written; the source does not say what 30 points is (the Iconoclast's value or the squadron's)."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 3 pages",
+  "notes": "Part of the 'Black Star Express' set (the third entry of The Spreading War pt.2). Tactica Voidis: 'Down the Slot' reprints under the title 'Down the Slot' (row 266, WR 29). Index lists the set at pages 19-22."
+ },
+ {
+  "id": "wr-down-the-slot-2-wrecking-yard",
+  "title": "Down the Slot, pt. 2: Through the Wrecking Yard!",
+  "source": "Warp Rift 29 (The Spreading War pt.2, third entry)",
+  "pages": "PDF p. 20-21",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial vs Renegade/Rebel",
+  "forces": "Imperial: 12 Bombers, 8 Torpedo Bombers, 8 Fighters (all as ordinance markers); 1 Sword class escort (communications ship); assault boats (unlimited, see special rules). Renegade: 1 heavy cruiser (may be launch capable, or not); 1 cruiser (not launch capable); 6 Iconoclast escorts.",
+  "special_rules": [
+   "Play as Down the Slot, pt. 1, with these differences. At any time after the first Imperial turn, the Imperial bombers or torpedo bombers may be substituted with assault boats. Assault boats enter the table only in groups of four ordinance markers, as in pt. 1.",
+   "Capture rule: each assault boat has the equivalent of one 'crew point', as described in the Boarding Actions in the Blue Rulebook. In the Boarding Action formula, the crew points from the attacking assault boats are used. Instead of a successful attack point being marked against ship hull or hit points, crew points from the warship are removed. If more crew points are lost from the attacked ship than the attacking crew has, the warship has been taken; if the attacked ship has inflicted hits on the attackers, that number of attacker crew points is removed from the equation.",
+   "A crew section lost on an attacked ship that has regained control must be logged on the ship's register. A captured warship is 'crippled' and operates as any crippled ship for the rest of the battle; it may only manoeuvre within the limits of any damage (crippled or not).",
+   "Mission: as pt. 1, except that the Imperial commander may also capture nearly destroyed, crippled enemy cruisers. Captured ships count victory points as if destroyed for the capturing player. Destroyed Iconoclasts are worth an extra 25 victory points. Change sides, replay the scenario, with or without special torpedoes, and compare scores for final player victory.",
+   "Background: Captain Fitch dispatched assault boats, saved and stored on the carriers, to capture a light cruiser that had been crippled in an attack on a convoy. The aim is to destroy any surviving renegades and take possession of the cruiser, not 'hit and run'."
+  ],
+  "xr_dependencies": [
+   "Down the Slot, pt. 1 (same article, catalogued above)",
+   "Boarding Actions in the Blue Rulebook (Blue Book, not in the library; the booklet's boarding rules not checked)",
+   "Assault boats and crew points (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "The capture rule uses 'the Blue Rulebook' boarding actions, an older rules set, in place of the booklet's rules. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The capture rule's crew formula is described in terms of the Blue Book boarding rules, which are not in the library. The booklet's boarding rules are not checked, so the formula cannot be checked here.",
+   "The Renegade heavy cruiser's launch capability: 'may be launch capable, or not' is read as the choice of the Renegade player; the source does not say who chooses.",
+   "The 'crippled captured warship' rule: the source says captured ships may 'only manoeuvre within the limits of any damage', which is vague for ships with no damage. Read as written.",
+   "The source says that a crew section lost on an attacked ship 'must log the lost crew on the ship's register'. The register is not defined in the scenario."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "Second scenario of the Black Star Express set (The Spreading War pt.2). Tactica Voidis: 'Down the Slot, pt 2' is not listed by title in the library text; the duplicates list shows 'Down the Slot' (row 266, WR 29)."
+ },
+ {
+  "id": "wr-planetary-assault-spreading-war",
+  "title": "Planetary Assault (Third Scenario of the Black Star Express set)",
+  "source": "Warp Rift 29 (The Spreading War pt.2, third entry)",
+  "pages": "PDF p. 21-22",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial vs Renegade/Rebel (planet with airfields)",
+  "forces": "Imperial: 2,000 points of warships; 5 transports (cargo or troop) at no points cost. Up to four ships may be launch capable, to a maximum of 16 markers of launch bay capacity; a specialised carrier cruiser is permitted but may not exceed the launch capacity limit. An assault ship may be used, but it counts against the 16-marker limit while providing assault boats. Renegade: 1,200 points of warships; 2 airfields on the planet. One warship may be launch capable. 12 ordinance markers are available from the planet's airfields, starting on turn three (bombers, fighters and assault boats are available every other turn).",
+  "special_rules": [
+   "Set-up: using the set-up on page 150 of the Armada rulebook, set up the battle table. The Renegades have no operational space stations or orbital defences; these were destroyed or damaged when the rebels first attacked, and replacement equipment has not been delivered. Only Renegade and Rebel fleet units are above the planet.",
+   "Renegade deployment: Renegade and Rebel ships are in orbit around the planet, within 20cm of the planet's rim. All ships in the Renegade fleet must pass a Leadership test (unmodified by leader re-rolls; each ship is on its own) to begin moving and fighting. The Renegade objective is escape. Double victory points are earned for ships that escape off the table, by any table edge.",
+   "Imperial deployment: the Imperial forces enter on turn one from either short table edge.",
+   "Mission: not only must the Renegade fleet be destroyed, but where possible enemy warships are to be captured, using the same Capture Rules as the Wrecking Yard scenario. Imperial warships carry assault boats for two purposes: to land special assault teams on damaged enemy ships to seize control, and to land troops to support the Imperial ground forces. Assault boat points costs are added to each Imperial ship able to launch ordinance.",
+   "Planet landing: the fleet must first subdue the planet's rebel airfields. There are two; each is defended by ground weapons of strength '2' lances at 30cm range. Imperial ships must get into low orbit (within 30cm of the airbase weapons) and destroy each facility, which takes 4 hits against an armour strength of 6, with one shield. Once both bases are destroyed, no further ordinance can be launched; while under attack, the bases can still launch ordinance. If one base is destroyed, half the ordinance is unavailable.",
+   "Victory points: the source's mission-complete text continues on the next page and is not fully read for this entry (see missing_or_unclear)."
+  ],
+  "xr_dependencies": [
+   "Armada rulebook page 150 (not in the library)",
+   "Launch capacity and assault ships (booklet core rules, not checked)",
+   "Capture Rules (the Wrecking Yard scenario, catalogued above)",
+   "Planetary ground weapons and low orbit (booklet core rules and Planetary Assault in the booklet campaign material, not checked)"
+  ],
+  "xr_conflicts": [
+   "Set-up refers to Armada page 150, an older rules set. The booklet's planetary and low-orbit rules are not checked. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The mission-complete and victory text continues on page 22, which is not fully read for this entry. Victory conditions are therefore incomplete here. Shelved.",
+   "The 'assault ship' is defined on page 22 (not read for this entry); its use here is as the source states.",
+   "The source says the scenario 'combines two other scenarios from the books'. Which two are not named in the text.",
+   "Leadership test for the Renegade ships: 'unmodified by leader re-rolls' is read as written."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 3 pages",
+  "notes": "The third scenario of the Black Star Express set (The Spreading War pt.2). Tactica Voidis: 'Planetary Assault' is listed as probably a duplicate, not found by title in the library text (row 268). Index lists the set at pages 19-22."
+ },
+ {
+  "id": "wr-take-the-stations",
+  "title": "Take the Stations!",
+  "source": "Warp Rift 29 (The Spreading War pt.2, fourth entry: Rebellion)",
+  "pages": "PDF p. 23-24",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial (Navy and Marines) vs renegades and rebels, with stations, airbase and asteroid defence platform",
+  "forces": "Imperial 1st force (Marines): 1 Marine battle barge, 4 Marine strike cruisers, 8 Marine escorts. Imperial 2nd force (Navy): 1 battle-cruiser (may have launch bays), 1 cruiser, 1 light cruiser, 6 escorts. Renegade and Rebel: 1 battleship (may have launch bays), 3 cruisers (one may have launch bays), 1 orbital factory or battle-station above the planet, 1 orbital mining or battle-station near the asteroids, 1 airbase on the planet, 1 asteroid defence platform. The source says the Renegade and Rebel forces may be built from the Imperial fleet lists, and Chaos fleet lists may be used, but not Chaos Marines.",
+  "special_rules": [
+   "Table set-up: on a standard 4 x 6 table, a medium planet 60cm from one short table edge and 60cm from one long table edge. 30cm further along the same long edge, start an asteroid field (10-12cm wide, 25cm long, curved away from the planet toward the table centre). On the opposite long edge, measure 40cm from the centre of the edge and start another asteroid field (mirroring the first, 35cm long by 12-15cm wide, curving the other way).",
+   "Large station: placed 15cm from the planet's edge. Treated as a warship with armour 5+, one shield, 10 hits of hull, 8 weapons batteries (all around), three lances (all around) and 2 turrets. For critical hits it is treated as a warship, and its weapon power is halved. A critical hit on dorsal weapons eliminates lances until repaired. Hits on manoeuvre and engines have no effect except where extra hull points are lost. A plasma engine explosion is treated as a warship again.",
+   "Small orbital station: 6 hits, one shield, 2 turrets, armour 5+, 8 weapons batteries (all around). Dorsal critical hits are ignored. It is placed in the larger asteroid field (furthest from the planet), approximately centred on the field edge closest to the planet.",
+   "Airbase on the planet: 2 turrets, one shield, 4 weapons batteries, 4 hits at armour 6+, and 4 ordinance markers able to launch every other turn. Space station and planet weapons batteries and lances have a range of 30cm.",
+   "Entry: Renegade ships enter from the small table edge nearest the planet on turn one. Imperial forces enter from the opposite table edge.",
+   "Imperial Navy mission: secure the star system for the Imperium, with as much of the installation intact as possible for the Imperial Navy to use. Once the orbiting stations are reduced in capability (crippled), the Marines can go in and capture the stations. The Marines are to disable and capture any enemy ships in the system, as well as capture any base or other facility on the planet below the battle-station.",
+   "Capture: the capture procedure is the same as the earlier scenario, using the Boarding Action rules from the rulebook. The number of crew points equals the remaining hit points of a ship, so 3 hits remaining equals 3 crew points. Each assault boat carries one crew point. Captured ships have no weapons and can only escape off the new owner's entry points. Crippled ships are still crippled for movement. If the game ends before newly captured ships have manoeuvred off the table, there is no penalty. The airbase can be attacked from low orbit, and Thunderhawks may land Marines there; the number of base hits remaining is its number of crew points, like a ship.",
+   "Marines: each Thunderhawk from a Marine ship also carries one attacker, and counts as 2 crew points in the assault. The +2 for Marines in the formula still applies, and is only applied once, however many assaults there are. These assaults can be combined with normal ship-to-ship and teleporter attacks in one Boarding Action. Critical hits still apply, but hits on the hull do not destroy the ship being attacked; hits are on crew points. Critical hits do not apply to the attacker if no vessel takes part, so no check is rolled.",
+   "Renegade assault boats: the same rule applies to attack crews instead of hull points, or the Renegades may run a Boarding Action as normal. The Renegades have no capture mission.",
+   "Mission complete: victory points as normally awarded, except that a captured ship is worth its normal victory points plus an extra 50% in points. The large station is worth 30 points if destroyed and 60 points if captured; the small orbital station is worth 15 points if destroyed and 30 if captured; the planet's airbase is worth 15 points if captured and 5 if destroyed."
+  ],
+  "xr_dependencies": [
+   "Boarding Action rules (rulebook, not checked against the booklet)",
+   "Thunderhawk and Marine ships (booklet 03_space-marines.md, not checked)",
+   "Imperial Navy fleet lists (booklet 01_imperial-navy.md, not checked)",
+   "Chaos fleet lists (booklet 07_chaos.md, not checked)",
+   "Crippled ships and critical hits (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Stations are treated as warships with their own hit and battery values, which the booklet's space station rules may not match. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "'Dorsal critical hits are ignored' (small station) and 'dorsal weapons eliminate lances' (large station) use the same term for different effects. Read as written.",
+   "The 'plasma engine explosion' rule refers to a critical hit effect that is not defined in this scenario. Booklet critical hit table not checked.",
+   "The Rebel and Renegade 'orbital factory or battle-station' and 'orbital mining or battle-station' are listed as 'one each'; the source does not say whether either is the 'large' or 'small' station described in the set-up.",
+   "The 'Mission complete' sentence says 'victory points are as normally awarded' and then adds the 50% bonus. Read as written.",
+   "The source's 'Fighting on another table' section (a 40k-style table with stations) is a suggestion, not a rule, and is not catalogued.",
+   "The Renegade 'do-away' boarding action is written as a term ('do-away') with no definition. Read as 'run a Boarding Action as normal'. Shelved."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 3 pages",
+  "notes": "First scenario of the fourth entry (Rebellion) of The Spreading War pt.2. The Set-Up text refers to the stations by their description, not a fixed model. Tactica Voidis: 'Take the Stations!' reprints this title (row 269, WR 29); text not compared. Index lists the set at pages 23-27."
+ },
+ {
+  "id": "wr-ork-twin-raids-1",
+  "title": "Ork Twin Raids One",
+  "source": "Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion)",
+  "pages": "PDF p. 26-27",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial vs Orks (the rebels and their allies may also appear, per the source's note)",
+  "forces": "Both players write two fleet rosters, one at 1,200 points and one at 1,500 points, and put each roster in its own envelope. Each player adds two envelopes with the same number of blank sheets, so each has four envelopes. The envelopes are shaken up in a shallow box, and each player picks envelopes until one holds a fleet roster; that roster is the force for the first battle. The Ork force may have 3 ships with launch bays in the larger force and 2 in the smaller. The Imperial player may have 2 ships with launch bays in both forces. Captain Fitch's capital ships may each have one special crew skill from the Crew Skills list (Campaign section of the Blue Rulebook), and escorts may have one only if they are in squadrons of three or more. Only the Ork flagship in each force may have one crew skill. If the first battle is unbalanced, the reverse holds in the second scenario.",
+  "special_rules": [
+   "Planet defences (scenario one): the planet has 1 airbase, protected by 2 laser silos, and 2 orbital weapons platforms (see the Blue Rulebook pages 142 and 146). These are the Ork targets. A marker is placed on the planet for each base, and a marker or model is placed just outside a medium planet's gravity well for each orbital platform.",
+   "Set-up: one battle table is set up using the Blue Rulebook page 76 for the first scenario, for the planet feature only. The source recommends no other features (for example asteroids).",
+   "Entry: the Ork force is placed 30cm into the table from the short table edge farthest from the planet. This table edge is the Ork entry point. The Orks have the first turn.",
+   "Imperial entry: the Imperial player chooses one long table edge. On turn one it rolls 1D6, and on 5+ enters 30cm in from the Ork entry edge, along the long edge chosen. If not, on turn two a roll of 3+ brings it in 60cm from the Ork entry edge along the long edge first selected. If it still has not entered, it enters automatically on turn 3 at a point 60cm from the Ork entry point, along the long edge first selected.",
+   "Scoring: all planetary installations and ships have a victory point cost. If the Orks fail to destroy any planetary installations or orbital platforms, the Imperial player receives a bonus equal to the points cost of each installation, in addition to points for destroying or crippling enemy ships.",
+   "Note on models: identical ships from a collection are not needed; these scenarios do not require 2,700 points of models. The source suggests that the scenarios can be adapted to 40k, and to Rogue Trader or Apocalypse games with larger transports."
+  ],
+  "xr_dependencies": [
+   "Blue Rulebook pages 76 (set-up) and 142 and 146 (planet defences), not in the library",
+   "Crew skills (Campaign section of the Blue Rulebook, not in the library; booklet 17_appendix-2-refits-and-crew-skills.md may cover them, not checked)",
+   "Planetary installations and orbital platforms (booklet core rules, not checked)",
+   "Imperial and Ork fleet lists (booklet 01_imperial-navy.md and 11_orks.md, not checked)"
+  ],
+  "xr_conflicts": [
+   "Set-up and planet defences refer to the Blue Rulebook (older rules). The booklet's planetary defence and orbital platform rules are not checked. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "If the first battle is equal, the source says the second scenario 'will be, or disadvantaged'; the text is unclear on how the second battle is then chosen. Shelved.",
+   "The Ork mission (what the Orks must do to win) is not stated in the text read. The source gives only the planet targets and scoring.",
+   "The 'laser silo' and 'orbital weapons platform' values are in the Blue Rulebook, not in this issue.",
+   "The Imperial entry roll: the three possible entry rolls (turn one 5+, turn two 3+, turn three automatic) are read as written.",
+   "The source's 'rebels and their allies' note (paying off the Orks with weapons) is flavour, and is not a rule."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 4 pages (both twin raids and the set-up)",
+  "notes": "The fifth entry of The Spreading War pt.2 is a pair of linked raids, 'Ork Twin Raids One' and 'Ork Twin Raids Two'. Tactica Voidis: both are probable duplicates, not found by title in the library text (rows 271 and 272). The fifth entry's introduction is on page 26; the scenarios are on pages 26-27. The scenario entry is the first of the pair."
+ },
+ {
+  "id": "wr-ork-twin-raids-2",
+  "title": "Ork Twin Raids Two",
+  "source": "Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion)",
+  "pages": "PDF p. 27",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial vs Orks",
+  "forces": "Uses the same two-roster envelope process as Ork Twin Raids One. The second scenario's Ork and Imperial forces are the reverse of scenario one. Captain Fitch's crew-skill and launch-bay limits are as in scenario one.",
+  "special_rules": [
+   "Planet defences (scenario two): the planet has two airbases, each protected by 2 laser silos. These are again the Ork targets. Orbital weapons platforms are placed just outside a medium planet's gravity well, as in scenario one.",
+   "Set-up: the second scenario's set-up is from the Blue Rulebook page 72. The source recommends no other features (for example asteroids), other than the planet.",
+   "Imperial entry: the Imperial force enters first, from one short table edge, racing for the planet.",
+   "Ork entry: the Ork player chooses one long table edge before the first move, writing the choice down, and keeps it unknown to its opponent until it is used. On turn two a roll of 4+ on 1D6 is needed for the Ork force to enter. If it does not enter on turn two, it enters automatically on turn three. When it enters, it may enter at any point on the selected long table edge, but not closer than 45cm to the Imperial force already on the table.",
+   "Scoring: as in scenario one. All planetary installations and ships have a victory point cost. If the Orks fail to destroy any planetary installations or orbital platforms, the Imperial player receives a bonus equal to the points cost of each installation, in addition to points for destroying or crippling enemy ships.",
+   "Assault boats from the ships may be used to assault planets (not just hit and run or attack ships). The source says those assault boats are big enough to carry more than a squad of Marines. The source calls this 'a combination of bombardment and troop assaults'."
+  ],
+  "xr_dependencies": [
+   "Blue Rulebook page 72 (set-up, not in the library)",
+   "Assault boats and planetary assault (booklet core rules and the booklet's Planetary Assault material, not checked)",
+   "Planet defences and orbital platforms (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Set-up refers to the Blue Rulebook page 72. The booklet's planetary assault rules are not checked. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Ork entry in scenario two: 'a roll of 4+ on turn two is successful', and 'enters automatically on turn three' is read as written.",
+   "The planet's airbases and laser silos are numbered in the source, but the marker or model placement for each is 'as per the rules for attacking planet fixtures in the rulebook' (not in this issue).",
+   "The scenario uses 'Blue Rulebook page 72' for the set-up and does not give the set-up in this issue.",
+   "The source does not state the victory conditions beyond the scoring paragraph."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "Second of the pair of linked Ork twin raids (The Spreading War pt.2). Tactica Voidis: 'Ork Twin Raids Two' is a probable duplicate, not found by title (row 272). The planet-based scenario uses Blue Rulebook pages; they are not in the library."
  }
 ]
