@@ -83,7 +83,7 @@ def render(entries, shortlist):
         out.append("Ranked. Reasons are one line each; the full entries follow.")
         out.append("")
         for i, s in enumerate(shortlist, 1):
-            out.append(f"{i}. **{s['title']}** ({s['source']}). {s['reason']}")
+            out.append(f"{i}. **{s['title']}**, {s['source']}. {s['reason']}")
     else:
         out.append("(Not yet written.)")
     out += ["", "## Summary table", "",

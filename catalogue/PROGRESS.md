@@ -12,7 +12,7 @@
 | Project_Distant_Darkness | 3 | done |
 | Warp_Rift | 50 | done |
 | Warp_Storm_Planet_Killer | 3 (Warp Storm in two parts) | done |
-| Tactica_Voidis | 1 (317 pages, image only, no OCR) | contents page checked; pages not indexed yet (see `duplicates_tactica_voidis.md`) |
+| Tactica_Voidis | 1 (317 pages, image only, no OCR) | contents page checked; pages not indexed yet (not done page by page; reprints matched by title) (see `duplicates_tactica_voidis.md`) |
 
 ## Step 0: duplicate check (see CLAUDE.md)
 
@@ -50,7 +50,7 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 | Warp Storm and Planet Killer | 10 (`data/warp_storm_planet_killer.json`: Warp Storm 4, Planet Killer 1 6) | done 2026-12-11; Convoy Run Variants already in the Annual entry; shelved items in `review/warp_storm_planet_killer_review.md` (WSPK1-19) |
 | Warp Rift | 55 (`data/warp_rift.json`) | done 2026-12-11; issues 5-50 as indexed; shelved items in `review/warp_rift_review.md`; Tactica Voidis rows checked for title only (text not compared) |
 | Tactica Voidis (3 new scenarios) | 3 | done (tv-points-of-interest, tv-star-fort-assault, tv-patrol-war); rest of the book is reprints, see `duplicates_tactica_voidis.md` |
-| Review file, shortlist | | last |
+| Shortlist and review | 13 picks (`shortlist.json`) | done 2026-12-11; `review/shortlist_review.md`; render check of `scenarios.md` done (Chromium, 1120px, no single-word cell wraps); waiting for the owner's picks |
 
 ## Notes for later sessions
 

@@ -4,7 +4,9 @@
 Phase 1 (audit) is partly done. Phase 2 has not started and must not start until the owner (Ciaran) picks scenarios.
 - Step 1, `catalogue/content_index.md`: done for all 8 publications and audited against `ocr_pages/`.
 - Step 2, scenario catalogue: 204 entries written across every publication in the list (`catalogue/data/*.json`). Warp Rift (55 entries) was the last batch, completed 2026-12-11. `catalogue/PROGRESS.md` has the per-publication status and the titles that were listed but found under another name.
-- Step 3 not started: `catalogue/shortlist.json` (10-15 ranked, one-line reasons), then `review/scenario_catalogue_review.md` (S1 format from CLAUDE.md). Then STOP and wait for the owner's pick.
+- Step 3 done (2026-12-11): `catalogue/shortlist.json` holds 13 ranked picks with one-line reasons; `review/shortlist_review.md` gives the owner the S1 table to pick from, plus the excluded Remastered-sourced items (Norduun, Srinagar) and the Haven MMS 1.6 question. The render check of `catalogue/scenarios.md` is done (see below). Work now waits for the owner's picks; phase 2 must not start before them.
+- Render check (2026-12-11): `scenarios.md` rendered in Chromium at 1120px and checked by script and by eye. No single-word table cell wraps: summary-table ids use non-breaking hyphens (U+2011) for display only, so search the JSON id, not the rendered one. Re-run at about 900px if it is read on a narrow screen.
+- Warp Rift source of truth: `catalogue/data/warp_rift.json` and `review/warp_rift_review.md` are now edited directly. The generator scripts (`wr05.py`, `merge.py`, `review.py`) were kept only in a scratch folder and are not in the repo; do not rerun them, or the edits and group headings will be lost.
 - Every scenario in `reference/scenario_checklist.md` must map to an entry or be reported "listed but not found". Listing titles often differ from printed titles.
 
 ## How the catalogue is built
@@ -46,5 +48,6 @@ Never invent rules. Source wording verbatim (allowed: cut flavour, fix typos, Br
 
 ## Next actions, in order
 0. Duplicate check (CLAUDE.md Step 0) on BFG Magazine 11-19 using `catalogue/duplicates_tactica_voidis.md` as the map of what reprints what; then catalogue what remains.
-1. Done: every publication is catalogued. Remaining Phase 1 work is the shortlist, the review file and the render check of `scenarios.md`.
-2. Shortlist, review file, render check of `scenarios.md`, then stop for the owner's picks.
+1. Done: every publication is catalogued; the shortlist, its review file and the render check are done.
+2. Open, not blocking: index Tactica Voidis page by page (`catalogue/PROGRESS.md` says the pages are not indexed; the three new scenarios are catalogued); compare reprint text where a text layer exists; the audit items A5 (20 Distant Darkness entries lack `summary`) and A8 (Tactica Voidis text comparison needs OCR).
+3. Stop for the owner's picks from `review/shortlist_review.md`. Do not start phase 2 before them.
