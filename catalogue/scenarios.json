@@ -7932,6 +7932,59 @@
   "notes": "Second of the pair of linked Ork twin raids (The Spreading War pt.2). Tactica Voidis: 'Ork Twin Raids Two' is a probable duplicate, not found by title (row 272). The planet-based scenario uses Blue Rulebook pages; they are not in the library."
  },
  {
+  "id": "wr-fleet-engagement-variant",
+  "title": "Fleet Engagement Variant",
+  "source": "Warp Rift, Encyclopedia Gothica article (issue printed as 30, December 2010; file warprift32.pdf; Tactica Voidis and the index call it issue 32)",
+  "pages": "PDF p. 10-11 (printed 10-11)",
+  "author": "Dan Lee",
+  "in_booklet": "variant",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "any",
+  "forces": "Both fleets are picked to an equal points value. The article gives no fleet size or ship limits.",
+  "special_rules": [
+   "Set-up: each player secretly notes numbered tokens, one for each ship or squadron, and places them anywhere along their table edge. An extra decoy token may be deployed for every three ships or squadrons.",
+   "Token profile: speed 15cm, turn 45 degrees, moves as a cruiser, no weapons, cannot be attacked by the enemy. A squadron other than escorts revealed as a token is 'unmaskable' by the resulting massed energy signature.",
+   "Removing a token: at the start of its turn, a player may remove a token and replace it with the ship or squadron it represents. The ship or squadron faces the same way as the marker and, for a squadron, all its vessels are within 10cm of the marker. It may then move, shoot, etc. as normal for the rest of the game.",
+   "Reveal by leadership test: after an enemy ship has moved, if it is within sensor range (see the table) of a marker, it may make a leadership test, with applicable re-rolls allowed, for each token in range. If the test is passed, the token is removed and replaced as described above. If the test is failed, the token remains.",
+   "Revealed ships and squadrons: a revealed ship or squadron must take a leadership test (only re-rolls from the ship or squadron are allowed). If the test is passed, it behaves normally for the rest of the game. If it is failed, it has no shields or turrets (or any fleet equivalents) until the start of its next turn, but may then behave normally for the rest of the game.",
+   "Mimic engines: if a token is revealed and it has mimic engines, it is automatically assumed to pass the leadership test to behave normally. This replaces the normal rules for mimic engines in this scenario.",
+   "Sensor ranges: strike craft base contact; escorts 30cm; cruisers (all varieties) 30cm; battleships 30cm; space stations (all varieties) 50cm.",
+   "Stealth: the ships power down and drift towards the enemy. The fleet is deployed as tokens (see the first special rule).",
+   "Picket: the escorts and strike craft are deployed in the escort and strike craft zone, 15cm deep and parallel to the table half's edge. Cruisers and battleships are deployed in the cruiser and battleship zone, which is 30cm from each side edge and 15cm from the escort zone. Strike craft may be deployed as a single deployment, as many as the carriers are normally allowed to launch; if so, all carriers begin the game empty and must reload ordnance before they can launch any more.",
+   "Convoy: ships are deployed up to 30cm from the board edge, all facing the same direction. Each ship must be deployed within 10cm of a previously deployed ship, not counting the first.",
+   "Guard Down: ships are deployed on the table half, at least 30cm from any table edge, all facing the same short table edge chosen by the player. Ships are placed, wherever possible, at least 15cm from any other ship, not counting members of their own squadron.",
+   "Set-up choice: after the attacker and defender are determined, each player selects stealth, a picket, or a convoy. If both players pick stealth, the attacker uses stealth and the defender uses guard down. If both players pick picket, the defender uses picket and the attacker must use guard down.",
+   "First turn: both players roll a d6. The player with the highest leadership admiral receives +1, the player with the most escorts receives +1, and the player with the fastest ship receives +1. The winner of the roll may choose whether to go first or second. Re-roll ties.",
+   "Game length: until one fleet is fully disengaged or totally destroyed.",
+   "Victory conditions: both fleets score victory points as normal. To win, a player must get more than 10% of the game size in points more than the opponent, for example over 150 points more in a 1500 point engagement."
+  ],
+  "xr_dependencies": [
+   "Fleet engagement (booklet Blue Book scenario; this variant replaces its deployment)",
+   "Mimic engine (booklet 08_dark-eldar.md, 'Spectral Plating and the Mimic Engine'); the article does not say which mimic rule it means",
+   "Base contact (sensor term, not checked against booklet)",
+   "Leadership tests and re-rolls, shields and turrets, reloading ordnance (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Mixed set-up choices are not covered. The text covers both stealth, both picket and the guard down results, but not stealth against picket, stealth against convoy, picket against convoy, or any pair involving convoy. The first line says each player selects one of the three options, so the result of these pairings is not stated.",
+   "Sensor ranges: the table does not say whose ship size applies. It could be the size of the enemy ship that moved, or the size of the ship the marker represents, which the moving player does not know. Shelved.",
+   "Decoy tokens: 'for every three ship/squadron' does not say whether a fleet of one or two ships gets a decoy, or whether a partial group rounds up or down. The booklet's own rounding rulings cover this kind of wording, but this article does not refer to them. Shelved.",
+   "Mimic engines: the article says the normal rules for mimic engines are replaced, but it does not say which rules, or give an example. The booklet's Dark Eldar mimic engine rule (08_dark-eldar.md) and the Adeptus Mechanicus Mimic Drive (02_adeptus-mechanicus.md) are different things. Shelved.",
+   "Guard Down: 'wherever possible' is attached to the 15cm spacing. It is unclear whether it also relaxes the 30cm edge distance. Shelved.",
+   "Picket and convoy: 'If both players pick picket, the defender uses picket and the attacker must use guard down' is the only clear picket rule. The picket zone depths come from the diagram ('escort and strike craft deployment zone', 15cm deep). The article does not give the zone's lateral extent, so the diagram is the only source. Shelved.",
+   "Leadership admiral: 'the player with the highest leadership admiral' does not say what happens if a fleet has no admiral. Shelved.",
+   "Issue number: the printed page says Warp Rift Issue 30, December 2010. The index, duplicates table and file name say issue 32. Left as printed in the source field, shelved for the owner to confirm.",
+   "Tactica Voidis: the duplicates table lists 'Fleet Engagement' only as the Blue Book and BBGM scenarios. The Warp Rift variant is not in its table (text not compared)."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "length": "about 3 pages of rules text, plus the picket diagram",
+  "notes": "Near-duplicate of the booklet's Fleet Engagement (Blue Book). The article's Designer's notes (PDF p.11) say stealth rules assume ships reveal at about 50cm, and that guard down can penalise a player heavily by design. Battlezone: 'Setup celestial phenomena in any mutually agreeable manner.' Ship names: none. The picket diagram is a dimensioned diagram with two zones and a 'your opponent's table half' label; it is redrawn in phase 2 only if chosen."
+ },
+ {
   "id": "ws-callavell",
   "title": "The Battle of Callavell",
   "source": "Warp Storm (White Dwarf Presents)",

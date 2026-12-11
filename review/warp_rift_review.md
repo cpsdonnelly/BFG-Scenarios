@@ -338,4 +338,24 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR136. Ork Twin Raids Two.** What: The source does not state the victory conditions beyond the scoring paragraph. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 136.
+## Fleet Engagement Variant (Warp Rift, Encyclopedia Gothica article (issue printed as 30, December 2010; file warprift32.pdf; Tactica Voidis and the index call it issue 32), PDF p. 10-11 (printed 10-11))
+
+**WR137. Fleet Engagement Variant.** What: Mixed set-up choices are not covered. The text covers both stealth, both picket and the guard down results, but not stealth against picket, stealth against convoy, picket against convoy, or any pair involving convoy. The first line says each player selects one of the three options, so the result of these pairings is not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR138. Fleet Engagement Variant.** What: Sensor ranges: the table does not say whose ship size applies. It could be the size of the enemy ship that moved, or the size of the ship the marker represents, which the moving player does not know. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR139. Fleet Engagement Variant.** What: Decoy tokens: 'for every three ship/squadron' does not say whether a fleet of one or two ships gets a decoy, or whether a partial group rounds up or down. The booklet's own rounding rulings cover this kind of wording, but this article does not refer to them. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR140. Fleet Engagement Variant.** What: Mimic engines: the article says the normal rules for mimic engines are replaced, but it does not say which rules, or give an example. The booklet's Dark Eldar mimic engine rule (08_dark-eldar.md) and the Adeptus Mechanicus Mimic Drive (02_adeptus-mechanicus.md) are different things. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR141. Fleet Engagement Variant.** What: Guard Down: 'wherever possible' is attached to the 15cm spacing. It is unclear whether it also relaxes the 30cm edge distance. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR142. Fleet Engagement Variant.** What: Picket and convoy: 'If both players pick picket, the defender uses picket and the attacker must use guard down' is the only clear picket rule. The picket zone depths come from the diagram ('escort and strike craft deployment zone', 15cm deep). The article does not give the zone's lateral extent, so the diagram is the only source. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR143. Fleet Engagement Variant.** What: Leadership admiral: 'the player with the highest leadership admiral' does not say what happens if a fleet has no admiral. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR144. Fleet Engagement Variant.** What: Issue number: the printed page says Warp Rift Issue 30, December 2010. The index, duplicates table and file name say issue 32. Left as printed in the source field, shelved for the owner to confirm. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR145. Fleet Engagement Variant.** What: Tactica Voidis: the duplicates table lists 'Fleet Engagement' only as the Blue Book and BBGM scenarios. The Warp Rift variant is not in its table (text not compared). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 145.
