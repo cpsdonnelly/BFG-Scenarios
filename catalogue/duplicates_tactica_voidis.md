@@ -4,7 +4,9 @@ Source: `sources/Tactica_Voidis/Battlefleet Gothic - Tactica Voidis.pdf` (317 PD
 A compilation, "a living document" (change log: version 1.1 and 1.01, both dated 03.12.26), assembled from the files already in `sources/`. Only the contents pages (PDF 9-10) have a text layer; every other page is an image with no OCR yet. Scenarios are renumbered and reformatted into one layout (Forces, Battlezone, Set-up, First Turn, Special Rules, Game Length, Victory Conditions).
 Version 1.1 added the BFG BBGM section (scenarios 42-55, printed pages 70-91).
 
-"Text not compared" means the match is by title and, where stated, by finding the title in the original file. Wording may have been edited ("Minor edits to wording" in 1.01), so compare text before treating the Tactica Voidis copy as identical.
+Update 2026-12-11: the whole book is now OCRed (`ocr_pages/Tactica_Voidis/`). Each former "text not compared" row now carries the share of its word triples (OCR text of the Tactica Voidis pages) found in the best-matching source file in the library. 65% or more is a straight reprint (OCR noise and column order explain the rest); lower values are not proof of an edit and need a look at the page; 0 means no usable OCR text.
+
+"Text not compared" earlier meant the match is by title and, where stated, by finding the title in the original file. Wording may have been edited ("Minor edits to wording" in 1.01), so compare text before treating the Tactica Voidis copy as identical.
 
 ## Summary
 
@@ -85,149 +87,149 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | BFG BBGM | 87 | Fleet Engagement | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
 | BFG BBGM | 89 | Planetary Assault | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
 | BFG BBGM | 91 | Patrol War | NEW | In no other file in the library (page checked by eye) |
-| BFG Magazine | 94 | Treasure Fleet | Duplicate (text not compared) | BFG Magazine 4: m04-treasure-fleet |
-| BFG Magazine | 96 | Evacuation | Duplicate (text not compared) | BFG Magazine 4: m04-evacuation |
-| BFG Magazine | 98 | Cadian Line | Duplicate (text not compared) | BFG Magazine 5: m05-cadian-line |
-| BFG Magazine | 100 | Ahriman’s Arrival | Duplicate (text not compared) | BFG Magazine 6: m06-ahriman |
-| BFG Magazine | 102 | Rath’s Last Stand | Duplicate (text not compared) | BFG Magazine 7: m07-rath-last-stand |
-| BFG Magazine | 103 | Reconnaissance Run | Duplicate (text not compared) | BFG Magazine 8: m08-antioc-1 |
-| BFG Magazine | 105 | Desperate Search | Duplicate (text not compared) | BFG Magazine 8: m08-antioc-2 |
-| BFG Magazine | 107 | Critical Intercept | Duplicate (text not compared) | BFG Magazine 8: m08-antioc-3 |
-| BFG Magazine | 108 | Carrier Clash | Duplicate (text not compared) | BFG Magazine 8: m08-antioc-4 |
-| BFG Magazine | 110 | Execution Hour | Duplicate (text not compared) | BFG Magazine 8: m08-execution-hour |
-| BFG Magazine | 112 | The Siege | Duplicate (text not compared) | BFG Magazine 9: m09-siege |
-| BFG Magazine | 114 | The Defence of Macragge | Duplicate (text not compared) | BFG Magazine 10: m10-macragge |
-| BFG Magazine | 115 | The Battle of Numitor | Duplicate (text not compared) | BFG Magazine 12 |
-| BFG Magazine | 117 | The Battle of the Cold Passage | Duplicate (text not compared) | BFG Magazine 13 |
-| BFG Magazine | 120 | They Come Only to Murder | Duplicate (text not compared) | BFG Magazine 13 |
-| BFG Magazine | 121 | Into the Nebula | Duplicate (text not compared) | BFG Magazine 13 |
+| BFG Magazine | 94 | Treasure Fleet | Duplicate (OCR text overlap 76%: reprint) | BFG Magazine 4: m04-treasure-fleet |
+| BFG Magazine | 96 | Evacuation | Duplicate (OCR text overlap 79%: reprint) | BFG Magazine 4: m04-evacuation |
+| BFG Magazine | 98 | Cadian Line | Duplicate (OCR text overlap 67%: reprint) | BFG Magazine 5: m05-cadian-line |
+| BFG Magazine | 100 | Ahriman’s Arrival | Duplicate (OCR text overlap 75%: reprint) | BFG Magazine 6: m06-ahriman |
+| BFG Magazine | 102 | Rath’s Last Stand | Duplicate (OCR text overlap 83%: reprint) | BFG Magazine 7: m07-rath-last-stand |
+| BFG Magazine | 103 | Reconnaissance Run | Duplicate (OCR text overlap 75%: reprint) | BFG Magazine 8: m08-antioc-1 |
+| BFG Magazine | 105 | Desperate Search | Duplicate by title (OCR text overlap 60%: low, check by eye) | BFG Magazine 8: m08-antioc-2 |
+| BFG Magazine | 107 | Critical Intercept | Duplicate (OCR text overlap 83%: reprint) | BFG Magazine 8: m08-antioc-3 |
+| BFG Magazine | 108 | Carrier Clash | Duplicate (OCR text overlap 87%: reprint) | BFG Magazine 8: m08-antioc-4 |
+| BFG Magazine | 110 | Execution Hour | Duplicate (OCR text overlap 73%: reprint) | BFG Magazine 8: m08-execution-hour |
+| BFG Magazine | 112 | The Siege | Duplicate (OCR text overlap 65%: reprint) | BFG Magazine 9: m09-siege |
+| BFG Magazine | 114 | The Defence of Macragge | Duplicate (OCR text overlap 68%: reprint) | BFG Magazine 10: m10-macragge |
+| BFG Magazine | 115 | The Battle of Numitor | Duplicate (OCR text overlap 69%: reprint) | BFG Magazine 12 |
+| BFG Magazine | 117 | The Battle of the Cold Passage | Duplicate (OCR text overlap 69%: reprint) | BFG Magazine 13 |
+| BFG Magazine | 120 | They Come Only to Murder | Duplicate (OCR text overlap 82%: reprint) | BFG Magazine 13 |
+| BFG Magazine | 121 | Into the Nebula | Duplicate (OCR text overlap 74%: reprint) | BFG Magazine 13 |
 | BFG Magazine | 123 | The Gauntlet | In booklet | BFG Magazine 14 |
 | BFG Magazine | 124 | Parol’s Bait | In booklet | BFG Magazine 14 |
 | BFG Magazine | 125 | Pelucidar | In booklet | BFG Magazine 14 |
-| BFG Magazine | 127 | Warp Space | Duplicate (text not compared) | BFG Magazine 14 |
-| BFG Magazine | 130 | Hold the Line | Duplicate (text not compared) | BFG Magazine 14 |
-| BFG Magazine | 133 | Apotheosis | Duplicate (text not compared) | BFG Magazine 14 |
-| BFG Magazine | 136 | The Crown Belt | Duplicate (text not compared) | BFG Magazine 16 |
-| BFG Magazine | 137 | Bairsten Prime | Duplicate (text not compared) | BFG Magazine 16 |
-| BFG Magazine | 138 | Laurentix | Duplicate (text not compared) | BFG Magazine 16 |
-| BFG Magazine | 140 | Belis Corona | Duplicate (text not compared) | BFG Magazine 16 |
-| BFG Magazine | 141 | Cruiser Crash at Hydrass | Duplicate (text not compared) | BFG Magazine 19 |
-| BFG Magazine | 142 | Evacuation of Sy’lkell | Duplicate (text not compared) | BFG Magazine 19 |
-| Book Of Nemesis | 146 | Capture the Hulk | Duplicate (text not compared) | Book of Nemesis: nem-capture-hulk |
-| Book Of Nemesis | 147 | Death of the Governor | Duplicate (text not compared) | Book of Nemesis: nem-death-governor |
-| Book Of Nemesis | 148 | Gunnery Practice | Duplicate (text not compared) | Book of Nemesis: nem-gunnery-practice |
-| Book Of Nemesis | 149 | Guns of Naravona | Duplicate (text not compared) | Book of Nemesis: nem-guns-naravona |
-| Book Of Nemesis | 150 | Incident at Kravertus II | Duplicate (text not compared) | Book of Nemesis: nem-kravertus |
-| Book Of Nemesis | 152 | Line of Gehenna | Duplicate (text not compared) | Book of Nemesis: nem-line-gehenna |
-| Book Of Nemesis | 153 | Recon in Force | Duplicate (text not compared) | Book of Nemesis: nem-recon-force |
-| Book Of Nemesis | 154 | Shadow of the Comet | Duplicate (text not compared) | Book of Nemesis: nem-shadow-comet |
-| Book Of Nemesis | 155 | Tearing the Flanks | Duplicate (text not compared) | Book of Nemesis: nem-tearing-flanks |
-| Book Of Nemesis | 156 | The Fall of Great Armada | Duplicate (text not compared) | Book of Nemesis: nem-great-armada |
-| Book Of Nemesis | 157 | The Longest Travel | Duplicate (text not compared) | Book of Nemesis: nem-longest-travel |
-| Book Of Nemesis | 158 | Ambush | Duplicate (text not compared) | Book of Nemesis: nem-ambush |
-| Book Of Nemesis | 159 | Titan Clash | Duplicate (text not compared) | Book of Nemesis: nem-titan-clash |
-| Fanatic Online | 162 | The Port Maw Blockade | Duplicate (text not compared) | Fanatic Online 28pmb |
-| Fanatic Online | 164 | The Fate of the Abhorrence | Duplicate (text not compared) | Fanatic Online 34fota |
-| Fanatic Online | 165 | Surprise at Lachlon II | Duplicate (text not compared) | Fanatic Online 27salii |
-| Fanatic Online | 167 | Reunion at Daemon Run | Duplicate (text not compared) | Fanatic Online 26radr |
-| Fanatic Online | 169 | The Wolf Packs | Duplicate (text not compared) | Fanatic Magazine 7 Privateer / Fanatic Online 04 (Scenario I) |
-| Fanatic Online | 172 | Tau Space, Tau Trade | Duplicate (text not compared) | Fanatic Magazine 7 Privateer / Fanatic Online 04 |
+| BFG Magazine | 127 | Warp Space | Duplicate (OCR text overlap 78%: reprint) | BFG Magazine 14 |
+| BFG Magazine | 130 | Hold the Line | Duplicate (OCR text overlap 77%: reprint) | BFG Magazine 14 |
+| BFG Magazine | 133 | Apotheosis | Duplicate (OCR text overlap 74%: reprint) | BFG Magazine 14 |
+| BFG Magazine | 136 | The Crown Belt | Duplicate (OCR text overlap 85%: reprint) | BFG Magazine 16 |
+| BFG Magazine | 137 | Bairsten Prime | Duplicate (OCR text overlap 90%: reprint) | BFG Magazine 16 |
+| BFG Magazine | 138 | Laurentix | Duplicate (OCR text overlap 79%: reprint) | BFG Magazine 16 |
+| BFG Magazine | 140 | Belis Corona | Duplicate (OCR text overlap 82%: reprint) | BFG Magazine 16 |
+| BFG Magazine | 141 | Cruiser Crash at Hydrass | Duplicate (OCR text overlap 68%: reprint) | BFG Magazine 19 |
+| BFG Magazine | 142 | Evacuation of Sy’lkell | Duplicate (OCR text overlap 77%: reprint) | BFG Magazine 19 |
+| Book Of Nemesis | 146 | Capture the Hulk | Duplicate (OCR text overlap 90%: reprint) | Book of Nemesis: nem-capture-hulk |
+| Book Of Nemesis | 147 | Death of the Governor | Duplicate (OCR text overlap 87%: reprint) | Book of Nemesis: nem-death-governor |
+| Book Of Nemesis | 148 | Gunnery Practice | Duplicate (OCR text overlap 84%: reprint) | Book of Nemesis: nem-gunnery-practice |
+| Book Of Nemesis | 149 | Guns of Naravona | Duplicate (OCR text overlap 79%: reprint) | Book of Nemesis: nem-guns-naravona |
+| Book Of Nemesis | 150 | Incident at Kravertus II | Duplicate (OCR text overlap 68%: reprint) | Book of Nemesis: nem-kravertus |
+| Book Of Nemesis | 152 | Line of Gehenna | Duplicate (OCR text overlap 75%: reprint) | Book of Nemesis: nem-line-gehenna |
+| Book Of Nemesis | 153 | Recon in Force | Duplicate (OCR text overlap 79%: reprint) | Book of Nemesis: nem-recon-force |
+| Book Of Nemesis | 154 | Shadow of the Comet | Duplicate (OCR text overlap 87%: reprint) | Book of Nemesis: nem-shadow-comet |
+| Book Of Nemesis | 155 | Tearing the Flanks | Duplicate (OCR text overlap 83%: reprint) | Book of Nemesis: nem-tearing-flanks |
+| Book Of Nemesis | 156 | The Fall of Great Armada | Duplicate (OCR text overlap 93%: reprint) | Book of Nemesis: nem-great-armada |
+| Book Of Nemesis | 157 | The Longest Travel | Duplicate (OCR text overlap 94%: reprint) | Book of Nemesis: nem-longest-travel |
+| Book Of Nemesis | 158 | Ambush | Duplicate (OCR text overlap 78%: reprint) | Book of Nemesis: nem-ambush |
+| Book Of Nemesis | 159 | Titan Clash | Duplicate by title (OCR text overlap 64%: low, check by eye) | Book of Nemesis: nem-titan-clash |
+| Fanatic Online | 162 | The Port Maw Blockade | Duplicate (OCR text overlap 82%: reprint) | Fanatic Online 28pmb |
+| Fanatic Online | 164 | The Fate of the Abhorrence | Duplicate (OCR text overlap 87%: reprint) | Fanatic Online 34fota |
+| Fanatic Online | 165 | Surprise at Lachlon II | Duplicate (OCR text overlap 88%: reprint) | Fanatic Online 27salii |
+| Fanatic Online | 167 | Reunion at Daemon Run | Duplicate (OCR text overlap 65%: reprint) | Fanatic Online 26radr |
+| Fanatic Online | 169 | The Wolf Packs | Duplicate (OCR text overlap 78%: reprint) | Fanatic Magazine 7 Privateer / Fanatic Online 04 (Scenario I) |
+| Fanatic Online | 172 | Tau Space, Tau Trade | Duplicate (OCR text overlap 86%: reprint) | Fanatic Magazine 7 Privateer / Fanatic Online 04 |
 | Fanatic Online | 173 | Planet Fall | Duplicate (battlezone text checked; rest not compared) | Fanatic Online 69pf |
-| Invasion | 176 | The Chart | Duplicate (text not compared) | Invasion: inv-chart |
-| Invasion | 177 | Conquest | Duplicate (text not compared) | Invasion: inv-conquest |
-| Invasion | 178 | Breakthrough | Duplicate (text not compared) | Invasion: inv-breakthrough |
-| Invasion | 179 | Head of the Snake | Duplicate (text not compared) | Invasion: inv-head-snake |
-| Invasion | 181 | Retrieval | Duplicate (text not compared) | Invasion: inv-retrieval |
-| Invasion | 182 | Defensive Ring | Duplicate (text not compared) | Invasion: inv-defensive-ring |
-| Invasion | 183 | Port Maw | Duplicate (text not compared) | Invasion: inv-port-maw |
+| Invasion | 176 | The Chart | Duplicate (OCR text overlap 84%: reprint) | Invasion: inv-chart |
+| Invasion | 177 | Conquest | Duplicate (OCR text overlap 78%: reprint) | Invasion: inv-conquest |
+| Invasion | 178 | Breakthrough | Duplicate (OCR text overlap 79%: reprint) | Invasion: inv-breakthrough |
+| Invasion | 179 | Head of the Snake | Duplicate (OCR text overlap 66%: reprint) | Invasion: inv-head-snake |
+| Invasion | 181 | Retrieval | Duplicate (OCR text overlap 87%: reprint) | Invasion: inv-retrieval |
+| Invasion | 182 | Defensive Ring | Duplicate (OCR text overlap 84%: reprint) | Invasion: inv-defensive-ring |
+| Invasion | 183 | Port Maw | Duplicate (OCR text overlap 74%: reprint) | Invasion: inv-port-maw |
 | Planet Killer | 186 | The Blockade | Duplicate (title found in Planet Killer 1) | Planet Killer 1 (Fanatic Press); catalogue pending |
 | Planet Killer | 187 | The Baiting Violator | Duplicate (title found in Planet Killer 1) | Planet Killer 1 (Fanatic Press); catalogue pending |
 | Planet Killer | 188 | The Eldar Enter the War | Duplicate (title found in Planet Killer 1) | Planet Killer 1 (Fanatic Press); catalogue pending |
 | Planet Killer | 189 | Escalation | Duplicate (title found in Planet Killer 1) | Planet Killer 1 (Fanatic Press); catalogue pending |
 | Planet Killer | 190 | The Liberation of Phillipa II | Duplicate (title found in Planet Killer 1) | Planet Killer 1 (Fanatic Press); catalogue pending |
 | Planet Killer | 193 | Space Hulk Convoy | Duplicate (title found in Planet Killer 1) | Planet Killer 1 (Fanatic Press); catalogue pending |
-| Project Distant Darkness | 196 | Hunter-Prey | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 197 | Light and Darkness | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 198 | Stolen Goods | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 199 | Barrage | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 200 | Crossfire | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 201 | Silent Strike | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 203 | Hunter Cadre | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 204 | Another Day, Another Plan | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 205 | Into Darkness | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 206 | Into the Claw | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 207 | Supply and Demand | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 208 | Nightmares | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 209 | Spirit Within, Spirit Without | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 210 | Rising Shadow | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 211 | Abandon All Hope | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Project Distant Darkness | 212 | Ever Dream | Duplicate (text not compared) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
-| Starblade | 216 | Dark Crescent Moon | Duplicate (text not compared) | Starblade |
-| Starblade | 217 | Veil of Sorrow | Duplicate (text not compared) | Starblade |
-| Starblade | 218 | A Path of Shadows | Duplicate (text not compared) | Starblade |
-| Starblade | 219 | Grace | Duplicate (text not compared) | Starblade |
-| Starblade | 220 | Tragedy Within the Heart | Duplicate (text not compared) | Starblade |
-| Starblade | 222 | Unravelling Visions | Duplicate (text not compared) | Starblade |
-| Starblade | 223 | A Prophecy Untold | Duplicate (text not compared) | Starblade |
-| Starblade | 224 | Tears in Motion | Duplicate (text not compared) | Starblade |
-| Starblade | 225 | Starblade | Duplicate (text not compared) | Starblade (the poem is part of the same file) |
-| Warp Rift | 228 | Forcing the Mobeel Narrows | Duplicate (title found in issue; text not compared) | WR 5 |
-| Warp Rift | 230 | Siege of Fularis | Duplicate (title found in issue; text not compared) | WR 5 |
-| Warp Rift | 232 | Choir of a Thousand Voices | Duplicate (title found in issue; text not compared) | WR 9 |
-| Warp Rift | 234 | Assassination | Duplicate (title found in issue; text not compared) | WR 10 |
-| Warp Rift | 236 | Eliarenath’s Gift | Duplicate (title found in issue; text not compared) | WR 11 |
-| Warp Rift | 238 | Space Wolf: Wolf Hunt | Duplicate (title found in issue; text not compared) | WR 13 |
-| Warp Rift | 239 | Space Wolf: Hunter Hunted | Duplicate (title found in issue; text not compared) | WR 13 |
-| Warp Rift | 240 | Who Goes There? | Duplicate (title found in issue; text not compared) | WR 14 |
-| Warp Rift | 241 | Cat and Mouse | Duplicate (title found in issue; text not compared) | WR 15 |
-| Warp Rift | 242 | The Solar Collectors | Duplicate (title found in issue; text not compared) | WR 15 |
-| Warp Rift | 243 | Eldar Hunt: Asteroids | Duplicate (title found in issue; text not compared) | WR 16 (corrected from WR 36; pp.48-49) |
-| Warp Rift | 244 | Eldar Hunt: The Haven | Duplicate (title found in issue; text not compared) | WR 16 (corrected from WR 36; pp.48-49) |
-| Warp Rift | 245 | Convoy Battle | Duplicate (title found in issue; text not compared) | WR 19 |
-| Warp Rift | 247 | Fall of Ar’cianr | Duplicate (title found in issue; text not compared) | WR 20 |
-| Warp Rift | 249 | Unknown Weapons | Duplicate (title found in issue; text not compared) | WR 20 |
-| Warp Rift | 250 | Fannon’s Patrol | Duplicate (title found in issue; text not compared) | WR 21 |
-| Warp Rift | 251 | Minor Engagement | Duplicate (title found in issue; text not compared) | WR 22 |
-| Warp Rift | 252 | Surprise Attack (Limante) | Duplicate (title found in issue; text not compared) | WR 23 |
-| Warp Rift | 254 | Falling Down | Duplicate (title found in issue; text not compared) | WR 24 |
-| Warp Rift | 255 | Darkening Technology Raid | Duplicate (title found in issue; text not compared) | WR 25 |
-| Warp Rift | 257 | Looting the Hulk: Race for the Hulk | Duplicate (title found in issue; text not compared) | WR 28 |
-| Warp Rift | 258 | Looting the Hulk: The Perimeter | Duplicate (title found in issue; text not compared) | WR 28 |
+| Project Distant Darkness | 196 | Hunter-Prey | Duplicate (OCR text overlap 84%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 197 | Light and Darkness | Duplicate (OCR text overlap 88%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 198 | Stolen Goods | Duplicate (OCR text overlap 73%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 199 | Barrage | Duplicate (OCR text overlap 88%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 200 | Crossfire | Duplicate (OCR text overlap 88%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 201 | Silent Strike | Duplicate (OCR text overlap 85%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 203 | Hunter Cadre | Duplicate (OCR text overlap 70%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 204 | Another Day, Another Plan | Duplicate (OCR text overlap 74%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 205 | Into Darkness | Duplicate (OCR text overlap 80%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 206 | Into the Claw | Duplicate (OCR text overlap 88%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 207 | Supply and Demand | Duplicate (OCR text overlap 83%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 208 | Nightmares | Duplicate (OCR text overlap 83%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 209 | Spirit Within, Spirit Without | Duplicate (OCR text overlap 71%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 210 | Rising Shadow | Duplicate (OCR text overlap 90%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 211 | Abandon All Hope | Duplicate (OCR text overlap 91%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Project Distant Darkness | 212 | Ever Dream | Duplicate (OCR text overlap 65%: reprint) | Project Distant Darkness (Main, Ch. I or Ch. II); catalogue pending |
+| Starblade | 216 | Dark Crescent Moon | Duplicate (OCR text overlap 69%: reprint) | Starblade |
+| Starblade | 217 | Veil of Sorrow | Duplicate (OCR text overlap 74%: reprint) | Starblade |
+| Starblade | 218 | A Path of Shadows | Duplicate (OCR text overlap 71%: reprint) | Starblade |
+| Starblade | 219 | Grace | Duplicate (OCR text overlap 69%: reprint) | Starblade |
+| Starblade | 220 | Tragedy Within the Heart | Duplicate by title (OCR text overlap 38%: low, check by eye) | Starblade |
+| Starblade | 222 | Unravelling Visions | Duplicate (OCR text overlap 77%: reprint) | Starblade |
+| Starblade | 223 | A Prophecy Untold | Duplicate (OCR text overlap 79%: reprint) | Starblade |
+| Starblade | 224 | Tears in Motion | Duplicate (OCR text overlap 70%: reprint) | Starblade |
+| Starblade | 225 | Starblade | Duplicate by title (OCR text overlap 46%: low, check by eye) | Starblade (the poem is part of the same file) |
+| Warp Rift | 228 | Forcing the Mobeel Narrows | Duplicate (OCR text overlap 71%: reprint) | WR 5 |
+| Warp Rift | 230 | Siege of Fularis | Duplicate (OCR text overlap 65%: reprint) | WR 5 |
+| Warp Rift | 232 | Choir of a Thousand Voices | Duplicate (OCR text overlap 79%: reprint) | WR 9 |
+| Warp Rift | 234 | Assassination | Duplicate (OCR text overlap 78%: reprint) | WR 10 |
+| Warp Rift | 236 | Eliarenath’s Gift | Duplicate by title (OCR text overlap 54%: low, check by eye) | WR 11 |
+| Warp Rift | 238 | Space Wolf: Wolf Hunt | Duplicate (OCR text overlap 76%: reprint) | WR 13 |
+| Warp Rift | 239 | Space Wolf: Hunter Hunted | Duplicate (OCR text overlap 76%: reprint) | WR 13 |
+| Warp Rift | 240 | Who Goes There? | Duplicate (OCR text overlap 68%: reprint) | WR 14 |
+| Warp Rift | 241 | Cat and Mouse | Duplicate (OCR text overlap 79%: reprint) | WR 15 |
+| Warp Rift | 242 | The Solar Collectors | Duplicate (OCR text overlap 82%: reprint) | WR 15 |
+| Warp Rift | 243 | Eldar Hunt: Asteroids | Duplicate by title (OCR text overlap 52%: low, check by eye) | WR 16 (corrected from WR 36; pp.48-49) |
+| Warp Rift | 244 | Eldar Hunt: The Haven | Duplicate by title (OCR text overlap 62%: low, check by eye) | WR 16 (corrected from WR 36; pp.48-49) |
+| Warp Rift | 245 | Convoy Battle | Duplicate (OCR text overlap 78%: reprint) | WR 19 |
+| Warp Rift | 247 | Fall of Ar’cianr | Duplicate (OCR text overlap 81%: reprint) | WR 20 |
+| Warp Rift | 249 | Unknown Weapons | Duplicate (OCR text overlap 80%: reprint) | WR 20 |
+| Warp Rift | 250 | Fannon’s Patrol | Duplicate (OCR text overlap 79%: reprint) | WR 21 |
+| Warp Rift | 251 | Minor Engagement | Duplicate by title (OCR text overlap 64%: low, check by eye) | WR 22 |
+| Warp Rift | 252 | Surprise Attack (Limante) | Duplicate by title (OCR text overlap 52%: low, check by eye) | WR 23 |
+| Warp Rift | 254 | Falling Down | Duplicate (OCR text overlap 69%: reprint) | WR 24 |
+| Warp Rift | 255 | Darkening Technology Raid | Duplicate (OCR text overlap 65%: reprint) | WR 25 |
+| Warp Rift | 257 | Looting the Hulk: Race for the Hulk | Duplicate by title (OCR text overlap 54%: low, check by eye) | WR 28 |
+| Warp Rift | 258 | Looting the Hulk: The Perimeter | Duplicate by title (OCR text overlap 52%: low, check by eye) | WR 28 |
 | Warp Rift | 259 | Pirate Hulks | Revised copy (text read from OCR; see tv-pirate-hulks-revised) | Warp Rift 28 (Drifting Hulks), Scenario 2; Tactica gives the source as Warp Rift 26, which does not contain it |
 | Warp Rift | 260 | Ork Convoy Raid | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
 | Warp Rift | 261 | Ork Station Raid | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
-| Warp Rift | 262 | Imperial Counter-Strike | Duplicate (title found in issue; text not compared) | WR 28 |
-| Warp Rift | 264 | Death and Glory! | Duplicate (title found in issue; text not compared) | WR 28 |
-| Warp Rift | 265 | Rear Guard Action | Duplicate (title found in issue; text not compared) | WR 28 |
-| Warp Rift | 266 | Down the Slot | Duplicate (title found in issue; text not compared) | WR 29 |
-| Warp Rift | 267 | Wrecking Yard | Duplicate (title found in issue; text not compared) | WR 29 |
+| Warp Rift | 262 | Imperial Counter-Strike | Duplicate by title (OCR text overlap 48%: low, check by eye) | WR 28 |
+| Warp Rift | 264 | Death and Glory! | Duplicate by title (OCR text overlap 48%: low, check by eye) | WR 28 |
+| Warp Rift | 265 | Rear Guard Action | Duplicate by title (OCR text overlap 53%: low, check by eye) | WR 28 |
+| Warp Rift | 266 | Down the Slot | Duplicate by title (OCR text overlap 49%: low, check by eye) | WR 29 |
+| Warp Rift | 267 | Wrecking Yard | Duplicate by title (OCR text overlap 41%: low, check by eye) | WR 29 |
 | Warp Rift | 268 | Planetary Assault | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
-| Warp Rift | 269 | Take the Stations! | Duplicate (title found in issue; text not compared) | WR 29 |
+| Warp Rift | 269 | Take the Stations! | Duplicate by title (OCR text overlap 45%: low, check by eye) | WR 29 |
 | Warp Rift | 271 | Ork Twin Raids One | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
 | Warp Rift | 272 | Ork Twin Raids Two | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
-| Warp Rift | 273 | Battles in the Warp | Duplicate (title found in issue; text not compared) | WR 30 |
-| Warp Rift | 274 | Engagement Variant | Duplicate (title found in issue; text not compared) | WR 32 |
-| Warp Rift | 276 | Contact! | Duplicate (title found in issue; text not compared) | WR 32 |
-| Warp Rift | 278 | Hammer Needs Anvil | Duplicate (title found in issue; text not compared) | WR 34 |
-| Warp Rift | 279 | Diversions | Duplicate (title found in issue; text not compared) | WR 34 |
-| Warp Rift | 280 | Commerce Raiders | Duplicate (title found in issue; text not compared) | WR 38 |
-| Warp Rift | 281 | The Master Node | Duplicate (title found in issue; text not compared) | WR 40 |
-| Warp Rift | 283 | Let Them Burn! | Duplicate (title found in issue; text not compared) | WR 40 |
-| Warp Rift | 284 | Kill the Hive | Duplicate (title found in issue; text not compared) | WR 41 |
-| Warp Rift | 285 | Asteroids? | Duplicate (title found in issue; text not compared) | WR 41 |
-| Warp Rift | 286 | Ahbtospar’s Folly | Duplicate (title found in issue; text not compared) | WR 42 |
-| Warp Rift | 287 | Do Not Falter! | Duplicate (title found in issue; text not compared) | WR 42 |
-| Warp Rift | 288 | The Trap | Duplicate (title found in issue; text not compared) | WR 42 |
-| Warp Rift | 289 | The Eisner Incident | Duplicate (title found in issue; text not compared) | WR 43 |
-| Warp Rift | 290 | Engagement at Norduun | Duplicate (title found in issue; text not compared) | WR 44 |
-| Warp Rift | 292 | The Fall of Hydra | Duplicate (title found in issue; text not compared) | WR 45 |
-| Warp Rift | 294 | The Shattered Gate | Duplicate (title found in issue; text not compared) | WR 47 |
-| Warp Rift | 295 | Battle of Srinagar | Duplicate (title found in issue; text not compared) | WR 48 |
+| Warp Rift | 273 | Battles in the Warp | Duplicate by title (OCR text overlap 50%: low, check by eye) | WR 30 |
+| Warp Rift | 274 | Engagement Variant | Duplicate by title (OCR text overlap 41%: low, check by eye) | WR 32 |
+| Warp Rift | 276 | Contact! | Duplicate by title (OCR text overlap 46%: low, check by eye) | WR 32 |
+| Warp Rift | 278 | Hammer Needs Anvil | Duplicate by title (OCR text overlap 57%: low, check by eye) | WR 34 |
+| Warp Rift | 279 | Diversions | Duplicate by title (OCR text overlap 46%: low, check by eye) | WR 34 |
+| Warp Rift | 280 | Commerce Raiders | Duplicate by title (OCR text overlap 56%: low, check by eye) | WR 38 |
+| Warp Rift | 281 | The Master Node | Duplicate by title (OCR text overlap 43%: low, check by eye) | WR 40 |
+| Warp Rift | 283 | Let Them Burn! | Duplicate by title (OCR text overlap 56%: low, check by eye) | WR 40 |
+| Warp Rift | 284 | Kill the Hive | Duplicate by title (OCR text overlap 59%: low, check by eye) | WR 41 |
+| Warp Rift | 285 | Asteroids? | Duplicate by title (OCR text overlap 53%: low, check by eye) | WR 41 |
+| Warp Rift | 286 | Ahbtospar’s Folly | Duplicate by title (OCR text overlap 59%: low, check by eye) | WR 42 |
+| Warp Rift | 287 | Do Not Falter! | Duplicate by title (OCR text overlap 56%: low, check by eye) | WR 42 |
+| Warp Rift | 288 | The Trap | Duplicate (OCR text overlap 67%: reprint) | WR 42 |
+| Warp Rift | 289 | The Eisner Incident | Duplicate by title (OCR text overlap 57%: low, check by eye) | WR 43 |
+| Warp Rift | 290 | Engagement at Norduun | Duplicate by title (OCR text overlap 45%: low, check by eye) | WR 44 |
+| Warp Rift | 292 | The Fall of Hydra | Duplicate (OCR text overlap 67%: reprint) | WR 45 |
+| Warp Rift | 294 | The Shattered Gate | Duplicate by title (OCR text overlap 50%: low, check by eye) | WR 47 |
+| Warp Rift | 295 | Battle of Srinagar | Duplicate by title (OCR text overlap 47%: low, check by eye) | WR 48 |
 | Warp Rift | 296 | The Gauntlet | In booklet | Mag 14 scenario, already in the booklet (listed again in the Warp Rift block) |
 | Warp Rift | 297 | Parol’s Bait | In booklet | Mag 14 scenario, already in the booklet (listed again in the Warp Rift block) |
 | Warp Rift | 298 | Defence of Pelucidar | In booklet | Mag 14 scenario, already in the booklet (listed again in the Warp Rift block) |
-| Warp Rift | 299 | Scavengers Assemble | Duplicate (title found in issue; text not compared) | WR 50 |
-| Warp Storm | 302 | The Battle of Callavell | Duplicate (text not compared) | Warp Storm |
-| Warp Storm | 304 | Convoy Variants | Duplicate (text not compared) | Warp Storm and 2002 Annual (ann-convoy-variants) |
-| Warp Storm | 307 | Hunter, Prey | Duplicate (text not compared) | Warp Storm |
-| Warp Storm | 309 | Torpedo Run | Duplicate (text not compared) | Warp Storm |
+| Warp Rift | 299 | Scavengers Assemble | Duplicate by title (OCR text overlap 62%: low, check by eye) | WR 50 |
+| Warp Storm | 302 | The Battle of Callavell | Duplicate (OCR text overlap 67%: reprint) | Warp Storm |
+| Warp Storm | 304 | Convoy Variants | Duplicate by title (OCR text overlap 28%: low, check by eye) | Warp Storm and 2002 Annual (ann-convoy-variants) |
+| Warp Storm | 307 | Hunter, Prey | Duplicate (OCR text overlap 93%: reprint) | Warp Storm |
+| Warp Storm | 309 | Torpedo Run | Duplicate (OCR text overlap 72%: reprint) | Warp Storm |
