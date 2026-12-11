@@ -1,21 +1,30 @@
-ART - NIGTANOVA
+NIGTANOVA
 
-SGENARIO FORTY-TWO
+SCENARIO FORTY-TWO
 
 RAIDERS
 
-SOURGE | FG GEGM
+SOURCE | BFG BEGM
+
+AUTHOR | BEG TEAM
 
 TRANSPORT
-SHIP
-CAPAGITY
+SHIP GAPACITY
+
 Q-ship, Decoy 0
-Transport, Armed Freighter, Tau or 1
+
+ITransport, Armed Freighter, Tau or j
+
 Eldar Transport
+
 Heavy Transport, Fuel Tanker, Repair
-Tender, Ork Landa, Tau Merchant 2
-‘Transport
+
+'Tender, Ork Landa, Tau Merchant +]
+
+Transport
+
 High Conveyor 4
+
 GAME LENGTH
 
 The Game continues for eight turns, or until one Fleet
@@ -28,10 +37,6 @@ The Attacker must Destroy the Transports so that the
 Real Capacity of Destroyed Transports is more than
 half of the Target Capacity. Due to the random nature
 of this Scenario it’s possible to roll Real Capacity so low
-that victory is unachievable, in that case the Attacker
+that victory ase the Attacker
 has to destroy every Transport to win.
-
-AUTHOR | BEGM TEAM
-
-con)
 

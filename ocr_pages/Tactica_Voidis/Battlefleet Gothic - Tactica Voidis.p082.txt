@@ -1,6 +1,8 @@
-SGENARIO FORTY-EIGHT
+SCENARIO FORTY-EIGHT
 
-SOURGE | FG GEGM
+RETRIEVAL
+
+SOURCE | BFG BEGM
 
 FORGES
 
@@ -28,19 +30,21 @@ Players alternate placing Ships/Squadrons until all have
 been placed. No Ships may be closer than 60cm to an
 Enemy Ship.
 
-DERELIGTS PLACEMENT ~
+I
+
+‘DERELIGTS PLAGEMENT.
 
 FIRST TURN
 
-Both players roll a Dé. The higher scoring player may
+Both players roll a D6. The higher scoring player may
 choose to go first or second.
 
-SPEGIAL RULES
+SPECIAL RULES
 
 To determine which of the derelicts has the artefact, an
 arbitrary side rolls a D6 before the game begins and
 
-AUTHOR | BEGM TEAM
+AUTHOR | BEG TEAM
 
 informs the players if they got the right number each
 time they search derelicts. To search a derelict, a Ship
@@ -54,14 +58,14 @@ If there’s no way to keep the number hidden from
 players (like if there are only two of you playing), then
 roll a D6 when the first Hulk number is revealed, on a
 roll of 1 the Ship has found it! If the first search wasn’t
-so lucky, to search the next Hulk roll a D5 (you can
+so lucky, to search the next Hulk roll a DS (you can
 take a D10 or roll a D6 and reroll any sixes), on a roll of
 1 the Ship has found it! Keep searching, lowering the
-number of dice sides until you find the artefact.
+number of dice sides until you find the artefact,
 
 The opposing player may steal the artefact by
 damaging the Ship carrying it to such an extent that it
-becomes a Hulk and moving to it within 5cm. Also, in
+becomes a Hulk and moving to it within 5cm, Also, in
 the event of a successful Boarding action on the Ship
 carrying the artefact it is stolen.
 
@@ -72,16 +76,16 @@ may only be transferred once per turn.
 Once aboard any Ship the artefact starts to radiate a
 strong field so any Ship or Squadron of Escorts with
 the artefact cannot Disengage from the table willingly
-in any manner. If by any circumstance a Ship with the
+in any manner. Ifby any circumstance a Ship with the
 artefact moves off the table edge it drops the artefact
 marker on the table where it left the Battlefield.
 
 GAME LENGTH
 
-The Game lasts for six turns or until one of the Fleets is
+‘The Game lasts for six turns or until one of the Fleets is
 Destroyed or Disengages, whichever comes first.
 
-VICTORY CONDITIONS
+VIETORY CONDITIONS
 
 The Fleet in possession of the artefact at the end of the
 Game is the winner.

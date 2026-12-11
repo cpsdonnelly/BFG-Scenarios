@@ -1,30 +1,20 @@
-SGENARIO FORTY-SIX
+SCENARIO FORTY-SIX
 
-eee GHANGE ENCOUNTER
-
-SOURGE | GEG GEGM
-
-AUTHOR | BEG TEAM
+SOURCE | BFG BEGM
 
 FORGES
 
-OPPONENT'S GHOIGE
-
 Both Fleets are up to 750 points value.
 
-YOUR GHOIGE == SPHERE WEDGE CROSS
-BATTLEZONE 7 2 1
-Celestial Phenomena can be set up in any mutually SPHERE B A (dgrey)/C | A (d.grey)/D
-a bl (d.grey) (d.grey)
+BATTLEZONE
 
-greeable manner.
-A (white)/C | D (d.grey)/D
-WEDGE | (white) (white) B
+Celestial Phenomena can be set up in any mutually
+agreeable manner.
 
-SET-UP AE
-After setting up the Battlefield every player rolls 2 Sub- CROSS ae ts B B
+SET-UP
+
+After setting up the Battlefield every player rolls 2 Sub-
 plots instead of the usual 1 before everything else. Roll
-
 for additional Sub-plots if the Race rules or an already
 rolled Sub-plot requires you to do so.
 
@@ -34,7 +24,7 @@ the table below and use the set-up indicated.
 
 Sphere: This formation attempts to spread the Fleet
 broadly so that it envelops the Enemy Fleet,
-surrounding it as the Ships close in. The sphere is
+surrounding it as the Ships close in, The sphere is
 vulnerable to a wedge formation which will break
 through the closing net.
 
@@ -48,11 +38,24 @@ Cross: A formation which spreads Ships out to run
 parallel with the Enemy Fleet, keeping them on the
 broadside for an extended engagement.
 
+CHANGE ENCOUNTER
+
+AUTHOR | BGI TEAM
+
+OPPONENT'S GHOIGE
+YOUR GHOIGE SPHERE WEDGE GROSS
+A(dgreyyiC | A (dgrey)/D
+eS B (d.grey) (d.grey)
+A(whitey/C | D(dgrey)/D
+WEDGE | (white) (white) B
+A (white)/D
+cross | “(ie B B
+
 Notes: Ina split result (i.e., A (d.grey)/D (d.grey)) both
-players roll a D6 to see which set-up is used. The player
+players roll a D6 to see which set-up is used, The player
 whose fastest Ship has a higher Speed than any Enemy
 Ship adds +1 to his dice roll. The Fleet with the best
-Fleet Commander (i.e., highest Leadership) adds +1 to
+Fleet Commander (i.¢., highest Leadership) adds +1 to
 its roll. The Fleet with the most Escort Ships adds +1.
 The winner of the dice roll may choose which set-up to
 use. Once the set-up has been determined, both players
@@ -69,3 +72,4 @@ several divisions. When this happens the Fleet must
 deploy at least one Ship or Squadron in each division
 available.
 
+CONTINUED ON NEXT PAGE

@@ -1,18 +1,10 @@
-SGENARIO FORTY-SIX
+aes
 
-GHANGE ENGOUNTER
+SCENARIO FORTY-SIX
 
-SOURGE | FG GEGM
+CHANGE ENCOUNTER
 
-Approach Angle
-
-The set-up maps have arrows indicating the approach
-angle for the opposing Fleets. As Ships are deployed,
-they must be orientated so that they are travelling in
-the same direction as the arrows in their division.
-
-AUTHOR | BEGM TEAM
-
+SOURCE | BFG BEGM AUTHOR | BEG TEAM
 FIRST TURN
 
 Once all Ships have been deployed both players roll a
@@ -30,13 +22,18 @@ as Destroyed.
 VICTORY CONDITIONS
 
 The player who completes the most Sub-plots is the
-winner. If the number of completed Sub-plots is equal
+winner, If the number of completed Sub-plots is equal
 then the Game is a draw. If the Sub-plot requires to win
 the Game to complete it then the player may count it as
 completed if he scored more Victory Points than his
 opponent.
 
-ART - MOHZART
+Approach Angle
 
-con)
+The set-up maps have arrows indicating the approach
+angle for the opposing Fleets. As Ships are deployed,
+they must be orientated so that they are travelling in
+the same direction as the arrows in their division.
+
+ART ~ MIOHZART
 

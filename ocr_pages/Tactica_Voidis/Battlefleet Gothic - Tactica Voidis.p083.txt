@@ -1,8 +1,8 @@
-PURSUING SHIPS
-
 SCENARIO FORTY-NINE
 
-SOURGE | GEG GEGM
+THE BAIT
+
+SOURCE | BFG BEGM
 
 FORGES
 
@@ -16,25 +16,25 @@ This Scenario is most likely to take place in the outer
 reaches at the edge of a system, or in deep space near
 the jump point. If you are using a random Battlezone
 Generator, roll a D6: 1-3 = outer reaches, 4-6 = deep
-space.
+space,
 
 SET-UP
 
 The Attacker places his Flagship in the centre of the
-table, facing one of the short edges. The Defender’s
-Fleet is deployed along the short table edge 60cm away
+table, facing one of the short edges. The Defender’
+Fleet is deployed along the short table edge 60cm z
 behind it or more as shown in the picture. The rest of
 the Attacker’s Fleet enters from the table edge in front
-of it as reinforcements (see the Special Rules section).
+of itas reinforcements (see the Special Rules section).
 
-FLEEING SHIP
+‘FLEEING SHIP
 
-FIRST TURN
+‘HEINFOACING SHIPS
 
 The Attacker rolls a D6, on a 6 the Defender takes the
-first turn, on 1-5 the Attacker takes the first turn.
+first turn, on 1-5 the Attacker takes the first turn,
 
-AUTHOR | BEG TEAM
+AUTHOR | BGI TEAM
 
 SPEGIAL RULES
 
@@ -65,9 +65,9 @@ VICTORY CONDITIONS
 Standard Victory Points are earned for Ships Crippled
 or Destroyed.
 
-‘Tf your battle plan’s working, it’s
+‘If your battle plan’s working, it’s
 probably a trap.
 
-~ Kolton Phae, On Military
--: Matters, 739.M41
+- Kolton Phae, On Military
+Matters, 739.M41
 

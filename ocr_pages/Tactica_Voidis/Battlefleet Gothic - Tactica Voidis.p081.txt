@@ -1,8 +1,10 @@
-SGENARIO FORTY-SEVEN
+“
+
+SCENARIO FORTY-SEVEN
 
 GLOGKADE RUN
 
-SOURGE | GEG GEGM
+SOURCE | BFG BEGM
 
 FORGES
 
@@ -26,14 +28,14 @@ start facing in any direction, but may not be placed
 within 60cm of the Attacker’s table edge. The Attacker
 then sets up his force within 15cm of his table edge.
 
-_ ATTACKERS TABLE EDGE
+/ATTAGKER'S TABLE EDGE __ 1StM. t
 
 FIRST TURN
 
-Both players roll a Dé and the player with the highest
+Both players roll a D6 and the player with the highest
 score may choose whether to go first or second.
 
-AUTHOR | BEG TEAM
+AUTHOR | BGI TEAM
 
 GAME LENGTH
 
@@ -53,8 +55,8 @@ Disengaged for the Defender’s Victory Points as usual.
 The side with the most Victory Points wins.
 
 ‘Though we travel in darkness, we
-steer ever towards the light:
+steer ever towards the light.
 
-~ Iyanna Arienal, Spiritseer,
+- Iyanna Arienal, Spiritseer,
 the Angel of Iyanden
 

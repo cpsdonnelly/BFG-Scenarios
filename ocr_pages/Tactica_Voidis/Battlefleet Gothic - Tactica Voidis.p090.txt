@@ -1,14 +1,14 @@
-SGENARIO FIFTY-FOUR
+SCENARIO FIFTY-FOUR
 
 PLANETARY ASSAULT
 
-SOURGE | FG GEGM
+SOURCE | BFG BEGM
 
 FORGES
 
 Both Fleets are picked to an equal points value. The
 Defender may roll randomly for Defences or may
-spend an extra D6 x 10 points on Planetary Defences
+spend an extra Dé6 x 10 points on Planetary Defences
 for every 500 points (or part) in his Fleet.
 
 The Attacker adds Transports to his Fleet by rolling on
@@ -30,23 +30,23 @@ Tyranids don’t add any Transports to their Fleet.
 
 Necrons don’t attack in this Scenario.
 
-IMPERIAL NAVY, ADEPTUS MEGHANIGUS, ORDO
+IMPERIAL NAVY, ADEPTUS MECHANICS, ORDO
 
-O06 ROLL
-XENOS, GREY KNIGHTS, CHADS
+O6 ROLL
+XENOS, GREY KNIGHTS, GHADS
 1-3 3 Transports
-4-5 Heavy Transport
+45 Heavy Transport
 6 High Conveyor Transport
-O06 ROLL ORKZ
-1-4 3 Transports
+O6 ROLL ORKZ
+14 3 Transports
 5 Ork Landa
 6 Ork Rok
-06 ROLL TAU
-1-4 3 Tau Transports
+D6 ROLL TAU
+14 3 Tau Transports
 5 Merchant Transport
 6 Kroot Warsphere (basic profile)
 
-AUTHOR | BEGM TEAM
+AUTHOR | BEG TEAM
 
 BATTLEZONE
 
@@ -58,14 +58,18 @@ stretched for 60cm from that edge.
 Roll a D6 for tabletop features in each of six 30cm x
 60cm zones in high orbit and refer to the table below.
 
-~. PLANET-SURFAGE | =
+_ PLANET SURFAGE
 
-LOW ORBIT AREA
+‘OW ORBIT AREA
 
-O6 ROLL STELLAR PHENOMENA
+HIGH ORBIT AREA
+
+STELLAR PHENOMENA
+
+OG ROLL STELLAR PHENOMENA
 1 Asteroid field
 2-3 Gas and dust cloud
-4-5 D3 gas and dust clouds
+45 D3 gas and dust clouds
 6 Moon
 
 SET-UP
@@ -87,8 +91,8 @@ not on the table yet.
 
 On the Defender’s first turn only his Defences are
 present on the table. At the end of the Defender’s first
-turn roll a single D6. On a roll of 1-4 place a Contact
+turn roll a single D6. Ona roll of 1-4 place a Contact
 Marker at the correspondingly numbered 1-4 point as
-displayed on the picture below. On a roll of 5-6 do not
+displayed on the picture below. Ona roll of 5-6 do not
 place any Contact Markers.
 

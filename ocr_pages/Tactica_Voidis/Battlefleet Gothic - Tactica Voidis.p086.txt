@@ -1,18 +1,18 @@
-SGENARIO FIFTY-TWO
+SCENARIO FIFIY-TWO
 
 EXTERMINATUS
 
-SOURGE | FG GEGM
+SOURCE | BFG BEGM
 
 FORGES
 
-Both Fleets are picked to an equal points value.
+Both Fleets are picked to an equal points value,
 
 The Attacker chooses a Fleet up to this points value
 and nominates specialised Exterminator Ships. The
 Attacker may nominate a Ship to become an
 Exterminator for every 1,000 points (or part) in his
-Fleet (i.e., up to 1,000 points = one Exterminator,
+Fleet (i.¢., up to 1,000 points = one Exterminator,
 1,001-2,000 points = two Exterminators, etc.).
 Nominate any Capital Ship with a prow weapon to be
 an Exterminator: one of the Ship’s prow armament is
@@ -34,7 +34,7 @@ BATTLEZONE
 The Battle is fought in the primary or inner biosphere.
 Nominate one short table edge as the planet’s surface.
 The Low Orbit area is stretched for 60cm from that
-edge. Roll a Dé to determine the size of a planet to see
+edge. Roll a D6 to determine the size of a planet to see
 if you need to generate rings or moons: 1 = small, 2-5 =
 medium, 6 = large. Roll for other Celestial Phenomena
 as usual but don’t generate any inside the Low Orbit
@@ -54,35 +54,31 @@ start of the Game. The remainder of the defending
 Fleet may be deployed anywhere on the tabletop facing
 the Enemy, but not within 30cm of a table edge and not
 in the Low Orbit. Planetary Defences may be deployed
-as usual within 15cm of any Celestial Phenomena or
+al within 15cm of any Celestial Phenomena or
 anywhere in the deployment zone if no Phenomena
 were rolled.
 
 The Attacker sets up his entire Fleet within 15cm of the
 table edge which is furthest from the planet surface.
 
-AUTHOR | BEGM TEAM
+AUTHOR | BEG TEAM
 
-IIEFENDER OEPLOYIENT
-(OW ORBIT AREA, one 3
+E IDEENDER DEPLOYMENT
+{OW ORBIT ARER.- are
 
-PLANET SURFACE
-
--ATTAGKER DEPLOYMENT
-
--|
+PLANET SURFAGE
 
 FIRST TURN
 
 Each player rolls a D6 and the player with the higher
 score may choose whether to go first or second.
 
-SPEGIAL RULES
+SPECIAL RULES
 
 The Exterminator/s must enter Low Orbit and move to
 within 45cm of the planet table edge. At the start of
 each turn that an Exterminator is within 45cm of the
-planet table edge with the planet in its prow arc, roll a
+planet table edge with the planet in its prow are, roll a
 D6. Ona roll of 4 or more it activates its Armageddon
 Weapon and triggers a catastrophic event that will
 obliterate all life on the planet! The Armageddon
@@ -90,15 +86,15 @@ Weapon cannot be used while the Ship has unrepaired
 Prow Critical Damage.
 
 The Defending Fleet rolls for the arrival of its patrols at
-the start of each of the Defender’s turns. Roll a Dé for
+the start of each of the Defender’s turns. Roll a D6 for
 each defending Capital Ship and Escort Squadron
 which is not in play and compare it to the table below.
 
-SHIP'S SPEED SGORE TO ARRIVE
+SHIP'S SPEED SCORE TO ARRIVE
 
 Up to 20cm 5+
-25cm 4+
-30cm or more 3+
+25cm 44
+30cm or more 34
 
 “Target eradicated. That which
 burns shall ever be blessed.

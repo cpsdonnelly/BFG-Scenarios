@@ -1,6 +1,6 @@
-SGENARIO FIFTY-THREE
+SCENARIO FIFTY-THREE
 
-SOURGE | FG GEGM
+SOURCE | BFG BEGM
 
 FORGES
 
@@ -14,19 +14,17 @@ bombardment range, but they could take place
 anywhere. Celestial Phenomena can be set up in any
 mutually agreeable manner.
 
-SET-UP
-
 Each player must secretly choose one of the following
-formations. Compare the two formations chosen on
+formations, Compare the two formations chosen on
 the table below and use the set-up indicated.
 
 Sphere: This formation attempts to spread the Fleet
 broadly so that it envelops the Enemy Fleet,
-surrounding it as the Ships close in. The sphere is
+surrounding it as the Ships close in, The sphere is
 vulnerable to a wedge formation which will break
 through the closing net.
 
-Wedge: A wedge is easily surrounded by more
+Wedge: A wedge is casily surrounded by more
 complex formations such as the sphere and cross.
 However a wedge keeps the Fleet closely packed
 together for mutual support and allows it to storm
@@ -36,19 +34,25 @@ Cross: A formation which spreads Ships out to run
 parallel with the Enemy Fleet, keeping them on the
 broadside for an extended engagement.
 
-AUTHOR | BEGM TEAM
+AUTHOR | BEG TEAM
 
-OPPONENT'S CHOIGE
-YOUR GHOIGE = SPHERE WEDGE CROSS
-smmene | on | Agen | Atty
-wanae | Memicye [Piagan |
-cross | “ ae P B B
+OPPONENT'S GHOIGE
+YOUR GHOIGE SPHERE WEDGE GROSS
+A(dgrey)iC | A (dgrey)/D
 
-Notes: Ina split result (i.e., A (d.grey)/D (d.grey)) both
+Sta ND u (dgrey) (dgrey)
+
+A (white | D(dgreyy/D
+WEDGE | (white) (white) B
+
+A (white)/D
+cuss | ee B B
+
+Notes: Ina split result (ie., A (d.grey)/D (d.grey)) both
 players roll a D6 to see which set-up is used. The player
 whose fastest Ship has a higher Speed than any Enemy
 Ship adds +1 to his dice roll. The Fleet with the best
-Admiral (i.e., highest Leadership) adds +1 to its roll.
+Admiral (ie, highest Leadership) adds +1 to its roll.
 The Fleet with the most Escort Ships adds +1. The
 winner of the dice roll may choose which set-up to use.
 Once the set-up has been determined, both players roll
@@ -64,10 +68,13 @@ several divisions. When this happens the Fleet must
 deploy at least one Ship or Squadron in each division
 available.
 
+a
+
 ‘As an Ensign, I served once with Captain Leoten Semper. He was
-a bold man; and never let the enemy set the rules of the. :
-engagement. Captain Semper always used to say it was better to
-make them danee to your tune than the other way.around.
+a bold man, and never let the enemy set the rules of the
+engagement. Captain Semper always used to say.it was better to
+
+make them dance to your tune than the other way around,
 
 - Admiral Joachim Wellax
 

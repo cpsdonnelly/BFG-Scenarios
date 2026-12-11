@@ -142,6 +142,17 @@ Ranked. Reasons are one line each; the full entries follow.
 | star‑7‑prophecy | Starblade VII: A Prophecy Untold | Starblade | campaign-linked | no | no | no |
 | star‑8‑tears | Starblade VIII: Tears in Motion | Starblade | campaign-linked | no | no | no |
 | star‑9‑starblade | Starblade IX: Starblade | Starblade | campaign-linked | no | no | no |
+| tv‑bbgm‑raiders | Raiders (BBGM version) | Tactica Voidis (BFG BBGM section) | raid | yes | variant | yes |
+| tv‑bbgm‑defensive‑ring | Defensive Ring (BBGM version, scenario 44) | Tactica Voidis (BFG BBGM section) | raid | yes | no | yes |
+| tv‑bbgm‑convoy | Convoy (BBGM version) | Tactica Voidis (BFG BBGM section) | raid | yes | variant | yes |
+| tv‑bbgm‑chance‑encounter | Chance Encounter (BBGM version) | Tactica Voidis (BFG BBGM section) | battle | yes | variant | yes |
+| tv‑bbgm‑blockade‑run | Blockade Run (BBGM version) | Tactica Voidis (BFG BBGM section) | raid | yes | variant | yes |
+| tv‑bbgm‑retrieval | Retrieval (BBGM version) | Tactica Voidis (BFG BBGM section) | battle | yes | no | yes |
+| tv‑bbgm‑the‑bait | The Bait (BBGM version) | Tactica Voidis (BFG BBGM section) | battle | yes | variant | yes |
+| tv‑bbgm‑escalating‑engagement | Escalating Engagement (BBGM version) | Tactica Voidis (BFG BBGM section) | battle | yes | variant | yes |
+| tv‑bbgm‑exterminatus | Exterminatus (BBGM version) | Tactica Voidis (BFG BBGM section) | battle | yes | variant | yes |
+| tv‑bbgm‑fleet‑engagement | Fleet Engagement (BBGM version) | Tactica Voidis (BFG BBGM section) | battle | yes | variant | yes |
+| tv‑bbgm‑planetary‑assault | Planetary Assault (BBGM version) | Tactica Voidis (BFG BBGM section) | battle | no | variant | yes |
 | tv‑points‑of‑interest | Points of Interest | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
 | tv‑star‑fort‑assault | Star Fort Assault | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
 | tv‑patrol‑war | Patrol War | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
@@ -3263,6 +3274,267 @@ A duel at the Eye: D6 warp rifts, D3 gas/dust clouds and D3 asteroid fields, no 
 - Whether 'defeat Barha'desh' means destroying the flagship, killing the Warmaster by Bridge Smashed, or crippling it.
 
 **Notes.** Part of a nine-scenario narrative. Historical vessels are fixed named ships with set Leadership; damage and critical hits carry over between scenarios 1-2.
+
+### Tactica Voidis (BFG BBGM section, edited versions)
+
+#### Raiders (BBGM version) (`tv-bbgm-raiders`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.72-73 (PDF p.73-74), scenario 42. Author: BBGM Team (as printed; the section lists Bear, Binexis, DarthGoogle, Mazilka). Type: raid. Generic: yes. Factions: any (Tau, Orks, Eldar and Dark Eldar roll on their own transport columns). In booklet: variant (same name as the booklet's The Raiders, but a different scenario: the defender is a fleet plus randomly rolled Transports with Decoys and Q-ships). OCR: yes (Tesseract at 150 dpi on this session; tables and the last sentence of Victory Conditions have gaps and were not checked against the page image.). Diagram: simple. Rules text: about 2 pages.*
+
+A raid on a defender made of a 1000-point fleet plus randomly rolled transports, some of which are secretly Decoys or Q-ships. The attacker (750 points) wins by destroying transports whose real capacity is more than half the apparent target capacity.
+
+**Forces.** Defender: 1000 points plus the Transports rolled from the table. Attacker: up to 750 points.
+
+**Special rules.** Defender rolls 3D6 transports: 1-4 is a D6 roll on the Escort Transport column, 5-6 on the Capital Ship Transport column; all Transports Ld 6 (Eldar, Dark Eldar and Corsair 3-ship squadrons Ld 7); Heavy Transports, Fuel Tankers and Repair Tenders roll an extra D6; on 5-6 secretly a Decoy (zero Transport Capacity, batteries replaced by lances); Q-ships and Decoys are shown as Heavy Transports or ordinary Transports and not revealed until they fire or are fired on; Target Capacity (as the attacker counts it) against Real Capacity (known only to the defender); Defender deploys first, all facing one edge, 30cm from table edges, 20cm apart; no capital ship squadrons; For the first D6 turns all defender ships take -1 Leadership; Transports can only disengage by moving off the table.
+
+**XR and booklet rules relied on.** s.39 Battlezone Generator; s.37 Disengaging; Ship Squadrons (s.8); booklet scenario The Raiders (14_scenarios.md) for the set-up and the Leadership penalty.
+
+**Conflicts with XR.**
+
+- The set-up, first turn, 8-turn game and -1 Leadership for D6 turns match the booklet's The Raiders. The forces (defender 1000 points plus rolled Transports, attacker 750) and the victory condition (attacker must destroy Transports worth more than half the Target Capacity, instead of the highest Victory Points) differ.
+- XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- Transport profiles (Armed Freighter, Q-ship, Heavy Transport, Fuel Tanker, Repair Tender, High Conveyor, Ork Landa, Tau and Eldar Transports) are not in the scenario; Q-ships and Decoys need ship stats (ships_to_revisit.md).
+- The Transport table columns, the Capacity table (0, 1, 2, 4) and the 'victory ... ase the Attacker has to destroy every Transport to win' sentence are OCR text with gaps; read the page image before use.
+- The deployment diagram is not described in the text; whether a map is printed was not checked.
+
+**Notes.** Compare with the booklet's The Raiders before choosing; this is a stronger randomised variant, not a reprint.
+
+#### Defensive Ring (BBGM version, scenario 44) (`tv-bbgm-defensive-ring`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.75 (PDF p.76), scenario 44. Author: BBGM Team (as printed). Type: raid. Generic: yes. Factions: any. In booklet: no. OCR: yes (Tesseract at 150 dpi; the map and the Defences table were not checked against the image.). Diagram: simple. Rules text: about 1 page.*
+
+A raid by 600 points (half escorts) on a 300-point defender with a central orbital dock or space station and three random defences. Both fleets arrive from Contact Markers. The attacker wins by destroying the central station.
+
+**Forces.** Attacker: 600 points total, at least half of the points in Escort Squadrons. Defender: 300 points, plus three rolls on a Defences table.
+
+**Special rules.** Six numbered Contact Markers 60cm from each other and from the table centre; each side's whole fleet arrives from a Contact Marker picked by D6; Defender rolls D6: 1-4 an orbital dock, 5-6 a space station, in the centre; Three rolls on the Defences table (orbital platforms, Fireships, Defence Monitors, System Escort, Defence and Control Cruisers, Minefield) with maximum counts and re-rolls; Defences within 15cm of Celestial Phenomena, or anywhere if there are none; platforms may squadron with the dock or station.
+
+**XR and booklet rules relied on.** s.39 Battlezone Generator, Celestial Phenomena; Orbital defences, space stations and defence monitors (booklet defences rules); Contact Markers as in the booklet's Convoy.
+
+**Conflicts with XR.**
+
+- Does not match the Invasion scenario of the same name (inv-defensive-ring: equal points, 30 per cent on orbital defences). Text compared for this entry; the title is from the contents row, the page title was not read by eye.
+- XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- The page title is missing from the OCR; 'Defensive Ring' is taken from the Tactica Voidis contents row (printed p.75).
+- The Defences table is garbled OCR (D6 and D3 columns misaligned); read the table from the page image before use.
+- Does the Defender's fleet of 300 points include the dock or station, and what are the Defender's fleet's deployment rules? Not stated.
+- Whether the Defender's whole fleet appears from one Contact Marker is as printed; the number of Defences rolls is fixed at three.
+
+**Notes.** Not the same as the Invasion Defensive Ring; a different scenario that happens to share the name.
+
+#### Convoy (BBGM version) (`tv-bbgm-convoy`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.76-77 (PDF p.77-78), scenario 45. Author: BBGM Team (as printed). Type: raid. Generic: yes. Factions: any (Eldar and Tau use their own Transports, Ld 7). In booklet: variant (the booklet's Convoy (narrative); the BBGM text rewrites the forces and attacker generation). OCR: yes (Tesseract at 150 dpi; victory table and ordnance cluster table not checked against the image.). Diagram: simple. Rules text: about 2 pages.*
+
+A convoy of six transports must cross the table past randomly generated, hidden attackers (torpedo salvos, attack craft, escorts, capital ships) from a 750-point fleet. Victory depends on how many Transports get off the far short edge: none, one, two, three or more.
+
+**Forces.** Defender: 2 Squadrons of 3 standard Transports (Ld 6) and a fleet worth up to 300 points. Attacker: generated from a fleet worth up to 750 points by rolling D6 D3+3 times on a table (1-3 deadfall torpedo or attack craft clusters, 4 an escort squadron up to 120 points, 5 a squadron of any three escorts, 6 one capital ship up to 200 points).
+
+**Special rules.** Face-down Contact Markers for the attacker, 30cm apart and 30cm from table edges; doubled up if they do not fit; Markers activate when a convoy vessel moves within 30cm; the attacker may also activate one at the start of their own movement phase (two if convoy ships use Special Orders); Deadfall torpedoes D6+2 Strength, Speed 30cm; Attack Craft clusters D3+1 markers; escort and capital ship deployment on the marker; Ordnance from markers does not count against launch bay limits; only craft and torpedoes in the fleet list may be used; Convoy ships failing to enter by the second turn are lost in the warp; Only Transports that leave by the opposite short table edge count.
+
+**XR and booklet rules relied on.** booklet scenario Convoy (14_scenarios.md) and its Gauntlet variant; Contact Markers; Ordnance rules (s.25-32).
+
+**Conflicts with XR.**
+
+- Compare the booklet's Convoy: forces, attacker generation and victory table differ. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- Result table exact wording (None, One, Two, Three or more Transports) is OCR with gaps in the right column; check the page image.
+- The convoy entry point D6 (which short edge) is as printed; the 45cm exclusion from the long edges is stated.
+
+**Notes.** Closer to the older Blue Book Convoy than the booklet's version; compare before choosing.
+
+#### Chance Encounter (BBGM version) (`tv-bbgm-chance-encounter`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.78-79 (PDF p.79-80), scenario 46. Author: BBGM Team (as printed). Type: battle. Generic: yes. Factions: any. In booklet: variant (the booklet's Chance Encounter; the BBGM version uses 750 points, two sub-plots each and wins on sub-plots completed). OCR: yes (Tesseract at 150 dpi; formation table and set-up maps not checked against the image.). Diagram: complex. Rules text: about 2 pages.*
+
+A 750-point meeting engagement with secret formations (Sphere, Wedge, Cross) deciding the deployment zones, two sub-plots each and victory by most sub-plots completed. The first three turns forbid Leadership-test disengagement.
+
+**Forces.** Both fleets up to 750 points.
+
+**Special rules.** Each player rolls 2 Sub-plots instead of 1 (more if a race rule or sub-plot requires it); Secret choice of Sphere, Wedge or Cross formation; a table of set-ups with split results decided by a D6 with modifiers (+1 fastest ship, +1 best fleet commander, +1 most escorts); Divisions: at least one ship or squadron in each deployment division; approach angle arrows; For the first 3 turns ships cannot disengage using Leadership tests; any ship that leaves the table in the first 3 turns counts as destroyed.
+
+**XR and booklet rules relied on.** Sub-Plots (booklet scenarios section); s.37 Disengaging; booklet Chance Encounter and Fleet Engagement (formation set-up).
+
+**Conflicts with XR.**
+
+- The booklet's Chance Encounter is compared by title only; the BBGM text wins on sub-plots completed, not on victory points. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- The page title is read from OCR as 'CHANGE ENCOUNTER'; taken to be Chance Encounter.
+- The set-up table (cell values and the A/B/C/D set-up maps) is garbled OCR; read it from the page image.
+- 'If the Sub-plot requires to win the Game to complete it then the player may count it as completed if he scored more Victory Points': as printed.
+
+**Notes.** Same formation set-up as the BBGM Fleet Engagement (scenario 53).
+
+#### Blockade Run (BBGM version) (`tv-bbgm-blockade-run`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.80 (PDF p.81), scenario 47. Author: BBGM Team (as printed). Type: raid. Generic: yes. Factions: any. In booklet: variant (the booklet's Blockade Run; BBGM fixes the forces at 1000 and 750 points, eight turns, and scores escaping ships at half points). OCR: yes (Tesseract at 150 dpi; the map was not checked against the image.). Diagram: simple. Rules text: about 1 page.*
+
+The booklet's blockade run with a 1000 against 750 points split, eight turns, and escaping ships worth half their points (a quarter if crippled) as bonus victory points.
+
+**Forces.** Defender: up to 1000 points. Attacker: up to 750 points.
+
+**Special rules.** Table divided lengthways into thirds; the defender rolls a D6 for each blockading ship or squadron to pick its third; Blockading ships may face any way but not within 60cm of the attacker's table edge; the attacker sets up within 15cm of their edge; Attacker scores victory points equal to half the points value of ships moved off via the blockading player's table edge; crippled ships a quarter; Escaping ships count as disengaged for the defender's victory points.
+
+**XR and booklet rules relied on.** s.38 Victory Points; s.37 Disengaging; booklet Blockade Run (14_scenarios.md).
+
+**Conflicts with XR.**
+
+- Compare the booklet's Blockade Run: the booklet gives escaping ships 100 per cent (25 per cent if crippled), six turns, and half the blockader's points for the attacker; BBGM gives 50 per cent (25 per cent crippled), eight turns, 750 against 1000. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- The thirds diagram labels (1st M. etc.) are garbled OCR; read the map from the page image.
+- The BBGM text says the attacker scores half the points value of escapees; whether that is in addition to normal victory points is stated ('In addition').
+
+**Notes.** Numbers differ from the booklet in four places; the structure is the same.
+
+#### Retrieval (BBGM version) (`tv-bbgm-retrieval`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.81 (PDF p.82), scenario 48. Author: BBGM Team (as printed). Type: battle. Generic: yes. Factions: any. In booklet: no. OCR: yes (Tesseract at 150 dpi; derelict placement map not checked against the image.). Diagram: simple. Rules text: about 1 page.*
+
+Six numbered derelict hulks, one holding an artefact. The fleet with the artefact at the end of six turns wins; it cannot disengage while carrying it and can lose it by being crippled to a Hulk or boarded.
+
+**Forces.** Both fleets up to 1000 points.
+
+**Special rules.** Six derelict ships (or markers) numbered 1-6 placed blind, 30cm from each other and table edges; An arbitrary side rolls a D6 secretly to fix which derelict holds the artefact; searching means moving within 5cm; If the number cannot be kept hidden, roll D6 at the first search (1 finds it), then a smaller die at each further search; Artefact stolen by crippling the carrier to a Hulk and moving within 5cm, or by successful boarding; transfer within 5cm once per turn; A ship or escort squadron with the artefact cannot disengage willingly; if it leaves the table it drops the marker.
+
+**XR and booklet rules relied on.** Hulks and boarding (core rules); s.37 Disengaging; Fan scenario Retrieval, Invasion (inv-retrieval).
+
+**Conflicts with XR.**
+
+- Close to the Invasion Retrieval (inv-retrieval) but forces here are 1000 points; the full text was not compared line by line. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- Search dice wording: 'roll a D5 (you can take a D10 or roll a D6 and reroll any sixes)': the OCR reads D5; page image not checked.
+- 'Arbitrary side' rolling the number is not defined.
+
+**Notes.** A near twin of Invasion's Retrieval. Check whether the Invasion version is the better source before choosing.
+
+#### The Bait (BBGM version) (`tv-bbgm-the-bait`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.82 (PDF p.83), scenario 49. Author: BBGM Team (as printed). Type: battle. Generic: yes. Factions: any. In booklet: variant (the booklet's The Bait; BBGM changes the points, first turn and reinforcement scoring). OCR: yes (Tesseract at 150 dpi; diagram not checked against the image.). Diagram: simple. Rules text: about 1 page.*
+
+A decoy flagship in the centre of the table, a defender 60cm behind it, and attacker reinforcements arriving from the front over the turns, worth bonus victory points as they arrive.
+
+**Forces.** Attacker: up to 1000 points. Defender: up to 750 points.
+
+**Special rules.** Attacker's flagship in the centre of the table facing a short edge; defender deployed along the short edge 60cm or more behind it; the rest of the attacker's fleet enters as reinforcements; Attacker rolls a D6: on a 6 the defender takes the first turn, otherwise the attacker; Reinforcements may enter on any turn including turn 1; later ships may be placed up to 30cm along the long edges per turn after the first; Each reinforcing ship or squadron that enters gives the attacker 25 per cent of its victory points worth in addition to the standard calculation.
+
+**XR and booklet rules relied on.** s.38 Victory Points; booklet The Bait (14_scenarios.md).
+
+**Conflicts with XR.**
+
+- Compare the booklet's The Bait. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- Victory conditions are 'standard Victory Points ... Crippled or Destroyed': whether the winner is the higher total is not said.
+- The deployment diagram labels (Fleeing ship, reinforcing ships) not checked against the page image.
+
+**Notes.** Close to the booklet's version in structure; numbers and bonus scoring differ.
+
+#### Escalating Engagement (BBGM version) (`tv-bbgm-escalating-engagement`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.84 (PDF p.85), scenario 51. Author: BBGM Team (as printed). Type: battle. Generic: yes. Factions: any. In booklet: variant (the booklet's Escalating Engagement). OCR: yes (Tesseract at 150 dpi; the placement map was not checked against the image.). Diagram: simple. Rules text: about 1 page.*
+
+Five divisions each, one on the table at the start and the rest arriving one marker at a time from random table edges each end phase. Highest Victory Points wins.
+
+**Forces.** Both fleets picked to an equal points value, split into five divisions each with a Contact Marker.
+
+**Special rules.** Each player randomly chooses one Contact Marker as the starting force, placed 30cm from table edges and 60cm from an enemy marker; ships deployed within 10cm; In the End Phase of each player's turn another marker is chosen at random, a table edge rolled, and the marker placed there (not within 60cm of enemy ships; within 30cm of friends if any are near that edge); Additional ships arrive from the marker at the start of the player's next turn.
+
+**XR and booklet rules relied on.** booklet Escalating Engagement (14_scenarios.md); s.39 sunward edge roll.
+
+**Conflicts with XR.**
+
+- Compare the booklet's Escalating Engagement. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- Two printed words are missing in the OCR on 'divisions' (the sentence breaks after 'represent their divis'); read the page image.
+- Starting forces map not checked.
+
+**Notes.** Printed page note: there is no BBGM scenario 52 between Star Fort Assault and this one; the sequence is 50, 51, 52 Exterminatus.
+
+#### Exterminatus (BBGM version) (`tv-bbgm-exterminatus`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.85-86 (PDF p.86-87), scenario 52. Author: BBGM Team (as printed). Type: battle. Generic: yes. Factions: any. In booklet: variant (the booklet's Exterminatus!). OCR: yes (Tesseract at 150 dpi; part of PDF p.87 is unreadable in the OCR.). Diagram: simple. Rules text: about 2 pages.*
+
+An attack on a planet by Exterminator ships that must reach within 45cm of the surface and roll 4+ each turn to destroy it, against a defender with patrols arriving by speed. The attacker wins if the planet is destroyed; the defender wins if all Exterminators die.
+
+**Forces.** Equal points. Attacker nominates one Exterminator per 1000 points (or part): a capital ship with a prow weapon, one prow weapon replaced by an Armageddon Weapon. Defender may roll for Planetary Defences or spend an extra D6 x 10 points per 500 points, plus up to 25 per cent of fleet points on extra defences.
+
+**Special rules.** Planet surface on a short edge, Low Orbit stretched 60cm; planet size D6 (1 small, 2-5 medium, 6 large); Defender keeps one capital ship or escort squadron per 500 points on patrol, arriving by D6 against speed (up to 20cm 5+, 25cm 4+, 30cm or more 3+); Exterminators move to within 45cm of the planet edge; at the start of each turn there, 4+ on a D6 destroys the planet; not usable with unrepaired Prow critical damage; A rolled patrol arrival: placed on a random table edge neighbouring the Low Orbit area (a final clause of the printed text is cut off in the OCR).
+
+**XR and booklet rules relied on.** booklet Exterminatus! (14_scenarios.md); s.39 planetary defences and Low Orbit; Armageddon Weapon (booklet scenario rule).
+
+**Conflicts with XR.**
+
+- Compare the booklet's Exterminatus!, which uses a table of the turns to destroy the planet; this version rolls 4+. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- Last half of the second page (patrol arrival edge, leadership test to ignore closest target, end of game) is cut off in the OCR; read page 87 image.
+- The map (planet, Low Orbit, defender deployment) not checked.
+
+**Notes.** Printed as scenario 52 (page title OCR 'Fifty-two').
+
+#### Fleet Engagement (BBGM version) (`tv-bbgm-fleet-engagement`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.87-88 (PDF p.88-89), scenario 53. Author: BBGM Team (as printed). Type: battle. Generic: yes. Factions: any. In booklet: variant (the booklet's Fleet Engagement; BBGM version prints the Sphere/Wedge/Cross set-up table). OCR: yes (Tesseract at 150 dpi; table and maps not checked against the image.). Diagram: complex. Rules text: about 2 pages.*
+
+Open fleet battle with secret Sphere, Wedge or Cross formations deciding the deployment zones, no sub-plots, ending when a fleet disengages or is destroyed.
+
+**Forces.** Both fleets picked to an equal points value.
+
+**Special rules.** Secret choice of Sphere, Wedge or Cross; a formation table gives the set-up, with split results resolved by D6 (+1 fastest ship, +1 best Admiral, +1 most escorts); Divisions: at least one ship or squadron in each division; approach angle arrows; No turn limit: the game lasts until one fleet disengages or is destroyed.
+
+**XR and booklet rules relied on.** booklet Fleet Engagement (14_scenarios.md); s.38 Victory Points.
+
+**Conflicts with XR.**
+
+- Compare the booklet's Fleet Engagement. The BBGM text calls the leader the 'Admiral'; XR says fleet commander. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- The formation table and set-up maps (A to D) are garbled OCR; read them from the page image.
+- The page title is missing from the OCR; 'Fleet Engagement' is taken from the Tactica Voidis contents.
+
+**Notes.** Same set-up text as the BBGM Chance Encounter.
+
+#### Planetary Assault (BBGM version) (`tv-bbgm-planetary-assault`)
+
+*Tactica Voidis (BFG BBGM section), Tactica Voidis, printed p.89-90 (PDF p.90-91), scenario 54. Author: BBGM Team (as printed). Type: battle. Generic: no. Factions: any except Necrons (Necrons do not attack; Tyranids add no Transports). In booklet: variant (the booklet's Planetary Assault; BBGM scores by assault points and brings the defender's fleet in as reinforcements). OCR: yes (Tesseract at 150 dpi; assault points table and the contact marker map not checked against the image.). Diagram: complex. Rules text: about 2 pages.*
+
+The attacker's transports fall on the planet while the defender's fleet arrives as reinforcements from Contact Markers. Assault points accrue for ships that hold within 45cm of the surface.
+
+**Forces.** Equal points. Defender may roll for Defences or spend an extra D6 x 10 points per 500 points (or part). Attacker adds Transports by table per 750 points (or part): 3 Transports, a Heavy Transport or a High Conveyor for Imperial factions; Ork Landa or Ork Rok; Tau Merchant or Kroot Warsphere; Eldar and Dark Eldar 3 own Transports (Ld 7) per 1500 points; ships with Drop Pods only 3 Transports per 1500 points.
+
+**Special rules.** Low Orbit 60cm from the planet surface on a long edge; six 30cm x 60cm high-orbit zones roll for phenomena; Defender deploys only Planetary Defences; the defender's fleet arrives at the end of the first turn from a Contact Marker (1-4) or from points 5 or 6 (a 90 degree arc); Attacker moves only Transports in the first turn; the attacker's fleet arrives on turn 2; Assault points (AP) per turn within 45cm of the planet edge doing nothing (table by ship type; halved or reduced when crippled); Attacker wins on 6-10 assault points (10 is a victory); the defender wins if the attacker cannot reach 6 AP.
+
+**XR and booklet rules relied on.** booklet Planetary Assault (14_scenarios.md); Drop Pods rule; s.39 Low Orbit.
+
+**Conflicts with XR.**
+
+- Compare the booklet's Planetary Assault; scoring is by assault points. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- The assault points table is garbled OCR (rows for Daynda or similar, Ork Hulk 10 AP, Tyranid Cyst Spore 1 AP); read it from the page image.
+- The result table lists 0-1, 2-5, 6-9, 10; the text says the attacker wins on 6 or more but 6-9 is a marginal win.
+
+**Notes.** Ork Landa, Rok, Hulk and Kroot Warsphere profiles are not given here (ships_to_revisit.md).
 
 ### Tactica Voidis (BFG BBGM section)
 

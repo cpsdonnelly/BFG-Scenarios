@@ -1,6 +1,6 @@
-SGENARIO FIFTY-THREE
+SCENARIO FIFTY-THREE
 
-SOURGE | BFG BEGM AUTHOR | BEG TEAM
+SOURCE | BFG BEGM AUTHOR | BGI TEAM
 
 FIRST TURN
 
@@ -13,7 +13,7 @@ GAME LENGTH
 The Game lasts until one Fleet Disengages or is
 Destroyed.
 
-VICTORY CONDITIONS
+VIETORY CONDITIONS
 
 Both Fleets score Victory Points as normal and the
 Fleet with the highest Victory Points total wins.
@@ -22,7 +22,6 @@ Approach Angle
 
 The set-up maps have arrows indicating the approach
 angle for the opposing Fleets. As Ships are deployed,
-they must be orientated so that they are travelling in
+they must be orientated so that t e travelling in
 the same direction as the arrows in their division.
 
-88

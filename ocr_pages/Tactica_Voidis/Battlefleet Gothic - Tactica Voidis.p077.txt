@@ -1,8 +1,8 @@
-O06 ROLL
+SCENARIO FORTY-FIVE
 
-SGENARIO FORTY-FIVE
+CONVOY
 
-SOURGE | GEG GEGM
+SOURCE | BFG BEGM
 
 FORGES
 
@@ -17,17 +17,17 @@ Attacker: the Attackers are generated randomly from a
 Fleet worth up to 750 points. Roll Dés on the table
 below D3+3 times.
 
-RESULT
+D6 ROLL RESULT
 
 1 |One deadfall Torpedo or Attack Craft cluster
 
 2 |Two deadfall Torpedoes or Attack Craft clusters
 
 3 |Three deadfall Torpedoes or Attack Craft clusters
-4 __|A Squadron of Escort Ships worth up to 120 points
+4 1A Squadron of Escort Ships worth up to 120 points
 5 |A Squadron of any three Escort Ships
 
-6 {One Capital Ship worth up to 200 points
+6 One Capital Ship worth up to 200 points
 
 BATTLEZONE
 
@@ -38,7 +38,7 @@ Battlezone Generator.
 
 ‘CONVOY ZONE
 
-AUTHOR | BEG TEAM
+AUTHOR | BGI TEAM
 
 SET-UP
 
@@ -51,7 +51,7 @@ cannot fit onto the table, start to double them up by
 placing an extra counter on top of each one already
 placed.
 
-If you don’t have enough forces in your Fleet to fill all
+Ifyou don’t have enough forces in your Fleet to fill al
 the rolled Contact Markers (e.g. you rolled three
 Capital Ships but your Fleet has only two of them) then
 for every Contact Marker you cannot back up with
@@ -70,19 +70,18 @@ FIRST TURN
 The convoy player takes the first turn. The convoy
 moves onto the table from the point indicated. Any
 Ships which do not enter the table on the first turn
-must move on in the second convoy player’s turn. Any
+must move on in the second convoy player’s turn, Any
 convoy Ships which fail to enter play on the second
 turn are considered to be lost in the warp and do not
 take part in the game. If by any circumstance no
 Transports managed to enter play then count them all
 as Destroyed.
 
-SPEGIAL RULES
+SPECIAL RULES
 
 The Attacker’s face down Contact Markers are
 activated by a convoy Vessel moving within 30cm of
 them. Turn the activated Contact Marker face up as
 soon as the Vessel moves within range and then
 
-CONTINUED ON NEXT PAGE >
-
+CONTINUED ON NEXT PAGE ->

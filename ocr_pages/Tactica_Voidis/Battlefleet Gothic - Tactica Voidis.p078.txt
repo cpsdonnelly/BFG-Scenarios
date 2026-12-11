@@ -1,66 +1,58 @@
-SGENARIO FORTY-FIVE
+SCENARIO FORTY-FIVE
 
-SOURGE | FG GEGM AUTHOR | BEGM TEAM
+SOURCE | BFG BEGM
 
-complete the Vessel’s movement. Once the convoy VIETORY CONDITIONS
-
+complete the Vessel’s movement. Once the convoy
 player’s Movement Phase is finished, deploy the
 attacking forces for any activated Contact Markers as
 follows.
 
-The success or failure of the convoy depends on the
-number of Transports which get through. Only
-Transports which cross the board and move off the
-opposite short table edge count for victory purposes.
-
 The Attacker may voluntarily activate one Contact
 Marker at the start of his own Movement Phase to
-represent his forces detecting the approaching convoy. TRANSPORTS
-
-If any of the convoy player’s Ships are using Special EXITING RESULT
-
+represent his forces detecting the approaching convoy.
+If any of the convoy player’s Ships are using Special
 Orders the Attacker may voluntarily activate up to two
+Contact Markers.
 
-Contact Markers. Attackers Win
+Replace the Contact Marker with a
+D6+2 Strength torpedo salvo. The
+Attacker may orientate the Torpedo
+salvo to fire in whichever direction he
+‘wishes. The Torpedoes have a Speed of
+30cm and start moving in the next
+Ordnance Phase.
 
-The defending forces have performed
+Deadfall
+torpedoes
 
-Replace the Contact Marker with a [Reais miserably. The Attackers will feast well on
-D6+2 Strength torpedo salvo. The their captured booty.
-
-Deadfall Attacker may orientate the Torpedo
-
-baw notin salvo to fire in whichever direction he Attackers Marginal Win
-wishes. The Torpedoes have a Speed of A single Transport getting through was
-30cm and start moving in the next One barely worth the risk of sending forces
-Ordnance Phase. into hostile space. If the Attackers can
-Replace the Contact Marker with D3+1 maintain this kind of stranglehold, the
-Attack Craft markers. The Attacker can system is doomed.
+Replace the Contact Marker with D3+1
+Attack Craft markers. The Attacker can
 select any mix of Fighters, Bombers or
+[Assault Boats and may place them
+together into a Wave if he wants. The
+Attack Craft start moving in the next
+Ordnance Phase.
 
-ee Craft Assault Boats and may place them Convoy Marginal Win
-together into a Wave if he wants. The The convoy has been defended adequately,
-Attack Craft start moving in the next TNO — two of the valuable Transports made it.
-Ordnance Phase. More would have been better though.
+Attack Craft
+cluster
 
 Place one Ship from the Squadron on
-top of the Contact Marker. The rest of
-the Squadron is placed in formation with
-Escort Ships  |the first Ship, no closer to the Enemy Three or more
-Squadrons _|than the first Ship placed. The Squadron
+top of the Contact Marker, The rest of
+the Squadron is placed in formation with|
+the first Ship, no closer to the Enemy
+than the first Ship placed. The Squadron
 may be deployed facing in any direction,
 but all the Ships in it must be pointing in
 the same direction.
 
-‘Convoy Win
-
-The convoy has made it through with
-enough Transports to stave off the current
-crisis. Medals and promotions all round!
+Escort Ships
+Squadrons
 
 Place the Capital Ship on top of the
-Capital Ship |Contact Marker, facing in any direction
+Contact Marker, facing in any direction
 the Attacker chooses.
+
+Capital Ship
 
 Note About Ordnance: None of the Attack Craft
 markers that are deployed from the Contact Markers
@@ -70,14 +62,64 @@ available to your Fleetlist (not your Fleet or Race, e.g.
 an Imperial Navy player may deploy Assault Boats
 even without Ships capable of launching them in the
 Fleet as long as there are Ships that have them in the
+Fleetlist).
 
-aaa ‘I only ask for two things in I
+GAME LENGTH
 
+The Game continues until the last Transport leaves the
+table or is Destroyed.
+
+AUTHOR | BEG TEAM
+
+VIETORY CONDITIONS
+
+The success or failure of the convoy depends on the
+number of Transports which get through. Only
+Transports which cross the board and move off the
+opposite short table edge count for victory purposes.
+
+TRANSPORTS
+
+EXITING RESULT
+
+Attackers Win
+
+The defending forces have performed
+miserably. The Attackers will feast well on
+their captured booty.
+
+None
+
+Attackers Marginal Win
+A single Transport getting through was
+barely worth the risk of sending forces
+nto hostile space. If the Attackers can
+maintain this kind of stranglehold, the
+system is doomed,
+
+One
+
+Convoy Marginal Win
+
+pam - two of the valuable Transports made it.
+
+More would have been better though.
+
+‘The convoy has been defended adequately|
+
+Convoy Win
+
+Lthreeor more _ | Lh convoy has made it through with
+
+crisis. Medals and promotions all round!
+
+enough Transports to stave off the current]
+
+‘T only ask for two things in life. A
 stout ship, and the light of the
-GAME LENGTH Emperor to sail her by.
+Emperor to sail her by.
 
-The Game continues until the last Transport leaves the ogue Trader Elizabeth
-table or is Destroyed. : rae
+- Rogue Trader Elizabeth
 
-.- Orleans
+Orleans
 
