@@ -2,7 +2,7 @@
 
 Redraws are in `extracted/redrawn/R2/`. Each has a side-by-side check sheet (source crop left, redraw right) in `extracted/redrawn/R2/compare/`. The source crops are in `extracted/bfg_magazine_a/diagrams/` and `extracted/bfg_magazine_b/diagrams/`. The drawing scripts are `tools/redraw/r2_a.py`, `r2_b1.py`, `r2_b2.py` and `r2_b3.py`. Every redraw was compared with its crop by eye after the last change. Table sizes are never printed in these sources, so every table is drawn at the proportions of the crop.
 
-Sixteen scenarios were redrawn. The three Elaysion maps were not (N8).
+Nineteen scenarios were redrawn. The three Elaysion maps were not (N8).
 
 ## Source silent or ambiguous
 
