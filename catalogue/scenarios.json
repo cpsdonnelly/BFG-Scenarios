@@ -8728,6 +8728,57 @@
   "notes": "Warp Rift 47 (October 2025). The Imperial intelligence dossier and intercepts on PDF p.27 are background and not transcribed. Art not used. Diagram on PDF p.28 shows the deployment zones and the Gate, and is checked against the image."
  },
  {
+  "id": "wr-battle-of-srinagar",
+  "title": "Battle of Srinagar",
+  "source": "Warp Rift 48, February 2026 (file WarpRift48.pdf)",
+  "pages": "PDF p. 27 (printed 27); the Campaign article on PDF p.28 is a separate entry (not catalogued here)",
+  "author": "Gagassi",
+  "in_booklet": "no",
+  "type": "narrative",
+  "generic": "no",
+  "factions_required": "Imperial Navy (Defender) vs Chaos Word Bearers (Attacker)",
+  "forces": "Both fleets are 2000 points. Defender (Imperial Navy): must contain the Saint Aster as flagship and the Group Mistress Athagey as Fleet Commander, and must contain the Cantatum Bellum. Attacker (Chaos Word Bearers): must contain the Dominant Will and the Black Cardinal Kor Phaeron as Fleet Commander.",
+  "special_rules": [
+   "Battlezone: the battle takes place in the primary or inner biosphere. Place a medium terrestrial planet (11-20cm) at the centre of the table with medium gravity. Place a second little terrestrial planet (1-10cm) with medium gravity, in orbit (1-30cm). The source says 'It is Srinagar and its moon'.",
+   "Teleportation: because of interference from the astropathic relay station, teleportation cannot occur in the gravity well of Srinagar.",
+   "Binary system: the system of Srinagar is a binary system; there are two adjacent sunwards. During the battle a Radiation Burst will occur at the beginning of each round: roll 1D6, on a result of 5 or 6 the Radiation Burst occurs (see page 115 of the BFG Remaster Rulebook).",
+   "Defender set-up: the Defender can place his ships anywhere on the table, but at more than 30cm of any edge. The Defender can place ships either on patrol or on standby in high orbit within the planet's gravity wells.",
+   "Attacker set-up: the Attacker can place his fleet within 15cm of one of the edges of the table that is not sunward. The Defender places his ships first. Then roll a D6: on a result of 1-3 the Attacker places his fleet on one edge of the table; on a result of 4-6 the Attacker places his fleet on the other edge (determine which edge corresponds to each result before the roll).",
+   "Cantatum Bellum: the last ship to be placed is the Cantatum Bellum. It is placed between the planet Srinagar and the Attacker fleet where the Defender wants, but at a minimum distance of 15cm of any Attacker ship. The Cantatum Bellum is considered in 'Silent Running' at the start of the battle and cannot be targeted by enemy ships until it attacks first or launches ordnance. In 'Silent Running' the Cantatum Bellum can only move half of its maximum speed and cannot be on special orders. If destroyed, remove it immediately and resolve a massive explosion and treat it as a Warp Drive Implosion.",
+   "Temporary rift: the blast wave creates a temporary rift; use the warp rift rules for the remainder of the game and place it in the place of the (the source's sentence ends here).",
+   "First turn: the players roll a D6. Whoever got the highest may take either the first or second turn.",
+   "Attacker victory conditions: deploy troops on the astropathic relay station of Srinagar and then leave the battlefield. To do so the Attacker needs to launch at least one planetary assault on the planet. To launch a planetary assault a capital ship needs to be in the gravity well of the planet during its turn; when a ship launches a planetary assault it can't do anything else (including firing, move, turn or be on special orders). After that, the Attacker needs to leave the battlefield with at least half his capital ships at one edge of the table that is not sunward. The flagship of the Attacker must be part of the leaving ships.",
+   "Defender victory conditions: prevent the planetary assault and destroy as many Chaos ships as he can. If after 10 rounds there is no planetary assault, or if the enemy flagship is destroyed, the Defender wins the battle. If the Attacker succeeds in launching a planetary assault but leaves with less than half of his ships, it is considered only a Pyrrhic victory."
+  ],
+  "xr_dependencies": [
+   "Planetary assault (booklet 00_core-rules.md, 14_scenarios.md; the source's rules for launching it are not checked against the booklet's)",
+   "Silent Running special order (booklet 17_appendix-2-refits-and-crew-skills.md; not checked)",
+   "Radiation Burst (booklet 00_core-rules.md line 178 and 12_tau-allies.md; the source cites the Remastered rulebook, page 115, which is not the booklet)",
+   "Warp Drive Implosion (booklet damage tables; not checked)",
+   "Warp rift rules (booklet 00_core-rules.md, 'Warp Rifts'; not checked)",
+   "Teleportation and gravity wells (booklet core rules; not checked)",
+   "Binary system and the sunward edge (booklet battlezone rules; not checked)"
+  ],
+  "xr_conflicts": [
+   "The Radiation Burst is sourced to the Remastered rulebook (page 115). XR takes priority over Remastered; the booklet's Radiation Burst is at 00_core-rules.md line 178. The source's wording is kept and the difference is a review item. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Srinagar's position: the battlezone says a medium planet (11-20cm) is at the centre, then a second planet (1-10cm) 'in orbit', and then 'It is Srinagar and its moon'. The sentence does not say which planet is Srinagar. Shelved.",
+   "Binary system: 'there are two adjacent sunwards' is printed, but the source does not say what the two adjacent sunwards are (two stars, or two positions on the sunward edge). Shelved.",
+   "Temporary rift sentence: the printed text ends mid-sentence ('place it in the place of the'). The rift is to replace something (probably the Cantatum Bellum or the planet), but the source does not say what. Shelved for the author's text.",
+   "Silent Running: 'can't be targeted by enemy ships until it attack first or launch ordnances' is printed as printed; the grammar is not corrected in this entry. Shelved for wording.",
+   "Pyrrhic victory: 'it is considered only a Pyrrhic victory' does not name the side. The text is about the Attacker, so the reading is that the Attacker has a Pyrrhic victory, but this is not stated. Shelved.",
+   "Defender win: the text gives the Defender a win after 10 rounds with no planetary assault, or if the enemy flagship is destroyed. The Attacker's win condition is not stated as a single result, and whether the Attacker wins when it leaves with at least half its capital ships is implied, not printed. Shelved.",
+   "Radiation Burst: the source cites Remastered page 115. The booklet's Radiation Burst rule is in 00_core-rules.md. Shelved as an XR check.",
+   "Defender set-up: 'on patrol or on standby in high orbit within the planet's gravity wells' is printed; the source does not say whether ships in high orbit count as placed on the table at the start. Shelved.",
+   "Cantatum Bellum placement: 'where the Defender wants' is printed; the source does not limit the Defender's choice on this point. Shelved."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages of rules text",
+  "notes": "Warp Rift 48 (February 2026). Deployment diagram on PDF p.27 shows the Defender zone (30cm from edges), the Attacker's zone 1-3 along the bottom edge (15cm deep), zone 4-6 along the right edge, and the sunward edges (top and left). Checked against the image. The Scenario Background and Italianmoose's RAT article on PDF p.28 are not transcribed."
+ },
+ {
   "id": "ws-callavell",
   "title": "The Battle of Callavell",
   "source": "Warp Storm (White Dwarf Presents)",

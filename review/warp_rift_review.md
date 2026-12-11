@@ -620,4 +620,24 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR259. The Shattered Gate.** What: Diagram: the deployment map shows 30cm zones on the long edges and a 15cm zone around the gate. The map has no table dimensions beyond the text's 6x4 board. Checked against the image. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 259.
+## Battle of Srinagar (Warp Rift 48, February 2026 (file WarpRift48.pdf), PDF p. 27 (printed 27); the Campaign article on PDF p.28 is a separate entry (not catalogued here))
+
+**WR260. Battle of Srinagar.** What: Srinagar's position: the battlezone says a medium planet (11-20cm) is at the centre, then a second planet (1-10cm) 'in orbit', and then 'It is Srinagar and its moon'. The sentence does not say which planet is Srinagar. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR261. Battle of Srinagar.** What: Binary system: 'there are two adjacent sunwards' is printed, but the source does not say what the two adjacent sunwards are (two stars, or two positions on the sunward edge). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR262. Battle of Srinagar.** What: Temporary rift sentence: the printed text ends mid-sentence ('place it in the place of the'). The rift is to replace something (probably the Cantatum Bellum or the planet), but the source does not say what. Shelved for the author's text. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR263. Battle of Srinagar.** What: Silent Running: 'can't be targeted by enemy ships until it attack first or launch ordnances' is printed as printed; the grammar is not corrected in this entry. Shelved for wording. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR264. Battle of Srinagar.** What: Pyrrhic victory: 'it is considered only a Pyrrhic victory' does not name the side. The text is about the Attacker, so the reading is that the Attacker has a Pyrrhic victory, but this is not stated. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR265. Battle of Srinagar.** What: Defender win: the text gives the Defender a win after 10 rounds with no planetary assault, or if the enemy flagship is destroyed. The Attacker's win condition is not stated as a single result, and whether the Attacker wins when it leaves with at least half its capital ships is implied, not printed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR266. Battle of Srinagar.** What: Radiation Burst: the source cites Remastered page 115. The booklet's Radiation Burst rule is in 00_core-rules.md. Shelved as an XR check. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR267. Battle of Srinagar.** What: Defender set-up: 'on patrol or on standby in high orbit within the planet's gravity wells' is printed; the source does not say whether ships in high orbit count as placed on the table at the start. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR268. Battle of Srinagar.** What: Cantatum Bellum placement: 'where the Defender wants' is printed; the source does not limit the Defender's choice on this point. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 268.
