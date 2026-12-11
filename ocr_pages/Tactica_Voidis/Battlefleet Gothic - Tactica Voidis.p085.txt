@@ -1,0 +1,89 @@
+Wee. 5
+
+SCENARIO FIFTY-ONE
+
+Se ESCALATING ENGAGEMENT
+
+SOURCE | BFG BEGM
+
+FORGES
+
+Both Fleets are picked to an equal points value, Both
+players’ Fleets are split into five divisions. Each player
+takes five Contact Markers to represent their divis
+and assigns part of their Fleet to each Marker. Note
+down which Ships and Squadrons are allocated to each
+marker, There are no restrictions as to what Ships can
+be ina division. Once a division moves onto the table,
+it is not constrained to stick together like a Squadron,
+However, all five Contact Markers must be allocated to
+at least some Ships and they are drawn randomly, so an
+even split of forces is the best. Also be warned that the
+time a division takes to arrive depends on the Speed of
+its slowest Vessel.
+
+BATTLEZONE
+
+Escalating Engagements can occur anywhere from
+deep space to far inside a contested system, hence any
+method for placing Celestial Phenomena which can be
+mutually agreed by the players is acceptable.
+
+SET-UP
+
+At the start of Battle, each player has only one division
+on the tabletop: the others arrive as reinforcements
+later. Each player randomly chooses one Contact
+Marker for their starting force. Roll to see who places
+their marker first. A marker may be placed anywhere
+on the table that is not within 30cm of a table edge or
+within 60cm of an Enemy marker. Once both markers
+have been placed, deploy the Ships from the divisions
+they represent anywhere within 10cm of the marker.
+
+- STARTING FORGES PLACEMENT
+
+ee FIRST TURN
+
+Once all Ships have been deployed both players roll a
+D6 and the player with the higher score has the choice
+of whether to take the first or second turn,
+
+AUTHOR | BGI TEAM
+
+SPEGIAL RULES
+
+In the End Phase of each Player's Turn, the player
+randomly chooses another one of their Contact
+Markers, then rolls a D6 to choose a random table edge
+as for choosing the sunward edge (as shown above) and
+then places the Contact Marker along that table edge
+within the following restrictions:
+
++ The Contact Marker may not be placed within 60cm
+of any Enemy Ships.
+
+«+ If there are friendly Ships within 30cm of the rolled
+table edge the marker must be placed within 30cm of
+them ignoring the previous rule.
+
+If the presence of Enemy Ships prevents the player
+from placing the Contact Marker along the table edge
+then place a Contact Marker in one of the corners of
+that table edge.
+
+At the beginning of a Player’s Turn, he brings
+additional Ships into play from the Contact Marker
+that is already in place on the table.
+
+GAME LENGTH
+
+The Battle lasts until one Fleet Disengages or is
+Destroyed.
+
+VIETORY CONDITIONS
+
+Both Fleets score Victory Points as normal and the
+Fleet with the highest Victory Points total at the end of
+the Battle wins,
+

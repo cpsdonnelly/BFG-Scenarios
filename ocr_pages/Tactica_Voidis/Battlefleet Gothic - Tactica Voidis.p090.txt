@@ -1,0 +1,98 @@
+SCENARIO FIFTY-FOUR
+
+PLANETARY ASSAULT
+
+SOURCE | BFG BEGM
+
+FORGES
+
+Both Fleets are picked to an equal points value. The
+Defender may roll randomly for Defences or may
+spend an extra Dé6 x 10 points on Planetary Defences
+for every 500 points (or part) in his Fleet.
+
+The Attacker adds Transports to his Fleet by rolling on
+the tables below for every 750 points (or part) of his
+Fleet. Transports have a Leadership value of 6. Any
+Fleet containing Capital Ships with the Drop Pods rule
+gets only 3 Transports per every 1500 points of their
+Fleet.
+
+Corsair and Craftworld Eldar get 3 Eldar Transports
+with Leadership 7 per every 1500 points of their Fleet.
+Dark Eldar get 3 Dark Eldar Transports of Leadership
+7 per every 1500 points of their Fleet.
+
+Rogue Traders do not get any free Transports but may
+buy their own from their Fleet List.
+
+Tyranids don’t add any Transports to their Fleet.
+
+Necrons don’t attack in this Scenario.
+
+IMPERIAL NAVY, ADEPTUS MECHANICS, ORDO
+
+O6 ROLL
+XENOS, GREY KNIGHTS, GHADS
+1-3 3 Transports
+45 Heavy Transport
+6 High Conveyor Transport
+O6 ROLL ORKZ
+14 3 Transports
+5 Ork Landa
+6 Ork Rok
+D6 ROLL TAU
+14 3 Tau Transports
+5 Merchant Transport
+6 Kroot Warsphere (basic profile)
+
+AUTHOR | BEG TEAM
+
+BATTLEZONE
+
+A planetary assault normally takes place in the system’s
+primary or inner biosphere. Nominate one long table
+edge as the planet’s surface. The Low Orbit area is
+stretched for 60cm from that edge.
+
+Roll a D6 for tabletop features in each of six 30cm x
+60cm zones in high orbit and refer to the table below.
+
+_ PLANET SURFAGE
+
+‘OW ORBIT AREA
+
+HIGH ORBIT AREA
+
+STELLAR PHENOMENA
+
+OG ROLL STELLAR PHENOMENA
+1 Asteroid field
+2-3 Gas and dust cloud
+45 D3 gas and dust clouds
+6 Moon
+
+SET-UP
+
+The Defender deploys only Planetary Defences on the
+table as usual within 15cm of any Celestial Phenomena.
+The Defender’s Fleet is not deployed yet.
+
+The Attacker sets up his Transports, Landas, Roks,
+Hulks and Warspheres within 15cm of the table edge
+which is opposite to the planet surface. The rest of the
+Fleet is not deployed yet.
+
+FIRST TURN
+
+The Attacker goes first, moving only the Transport
+Ships given by the rules of this Scenario as the Fleet is
+not on the table yet.
+
+On the Defender’s first turn only his Defences are
+present on the table. At the end of the Defender’s first
+turn roll a single D6. Ona roll of 1-4 place a Contact
+Marker at the correspondingly numbered 1-4 point as
+displayed on the picture below. Ona roll of 5-6 do not
+place any Contact Markers.
+

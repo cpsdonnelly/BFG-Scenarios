@@ -1,0 +1,94 @@
+SCENARIO FORTY-EIGHT
+
+RETRIEVAL
+
+SOURCE | BFG BEGM
+
+FORGES
+
+Both Fleets are up to 1000 points.
+
+BATTLEZONE
+
+Set up the table in a mutually agreed fashion or do it
+randomly using the Battlezone Generator.
+
+SET-UP
+
+Players take turns placing the six derelict Ships (or
+Contact Markers to represent them) numbered on the
+bottom from 1 to 6. Make sure they are placed “blind”
+so that neither player knows which number is where.
+No derelict may be closer than 30cm to another or to
+the table edge.
+
+Each player rolls a D6. The higher scoring player sets
+up a Ship or Squadron first anywhere on the table but
+don’t spread out Escort or Capital Ship Squadrons
+more than 30cm between the furthest Ships in them.
+Players alternate placing Ships/Squadrons until all have
+been placed. No Ships may be closer than 60cm to an
+Enemy Ship.
+
+I
+
+‘DERELIGTS PLAGEMENT.
+
+FIRST TURN
+
+Both players roll a D6. The higher scoring player may
+choose to go first or second.
+
+SPECIAL RULES
+
+To determine which of the derelicts has the artefact, an
+arbitrary side rolls a D6 before the game begins and
+
+AUTHOR | BEG TEAM
+
+informs the players if they got the right number each
+time they search derelicts. To search a derelict, a Ship
+must be moved within 5cm of the derelict Hulk. The
+number on the derelict is then revealed. If the number
+matches the result rolled at the start of the Game, then
+the artefact has been found and is transferred to that
+Ship.
+
+If there’s no way to keep the number hidden from
+players (like if there are only two of you playing), then
+roll a D6 when the first Hulk number is revealed, on a
+roll of 1 the Ship has found it! If the first search wasn’t
+so lucky, to search the next Hulk roll a DS (you can
+take a D10 or roll a D6 and reroll any sixes), on a roll of
+1 the Ship has found it! Keep searching, lowering the
+number of dice sides until you find the artefact,
+
+The opposing player may steal the artefact by
+damaging the Ship carrying it to such an extent that it
+becomes a Hulk and moving to it within 5cm, Also, in
+the event of a successful Boarding action on the Ship
+carrying the artefact it is stolen.
+
+A Ship may transfer the artefact to another Ship by
+moving to within 5cm and transferring it. The artefact
+may only be transferred once per turn.
+
+Once aboard any Ship the artefact starts to radiate a
+strong field so any Ship or Squadron of Escorts with
+the artefact cannot Disengage from the table willingly
+in any manner. Ifby any circumstance a Ship with the
+artefact moves off the table edge it drops the artefact
+marker on the table where it left the Battlefield.
+
+GAME LENGTH
+
+‘The Game lasts for six turns or until one of the Fleets is
+Destroyed or Disengages, whichever comes first.
+
+VIETORY CONDITIONS
+
+The Fleet in possession of the artefact at the end of the
+Game is the winner.
+
+If neither Fleet has possession, the Game is a draw.
+

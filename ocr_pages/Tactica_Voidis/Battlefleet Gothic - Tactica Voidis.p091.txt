@@ -1,0 +1,104 @@
+¥
+
+SCENARIO FIFTY-FOUR
+
+SOURCE | BFG BEGM
+
+PLANET SURFACE -
+
+SECOND TURN
+
+The Attacker’s Fleet arrives on the Battlefield from the
+long table edge opposite to the planet’s surface.
+
+If the Defender’s D6 roll was 1-4 then the whole
+Defender’s Fleet arrives from the earlier placed Contact
+Marker facing away from the Low Orbit area in a 180°
+arc.
+
+If the Defender’s D6 roll was 5-6 then the Defender’s
+Fleet arrives from beyond the table edge in points 5 or
+6 ina 90° arc facing away from the short table edge and
+Low Orbit area. The Defender may freely decide which
+Ships are arriving from points 5 or 6.
+
+SPECIAL RULES
+
+Attacking Units must move within 45cm of the planet
+table edge on the Low Orbit zone to send troops to the
+surface and bombard the Enemy positions. For each
+full turn after the Movement Phase an attacking Unit
+spends within 45cm of the planet edge doing nothing
+(no Special Orders, shooting, initiating Boarding
+actions or performing Teleport Attacks, only falling) it
+may score assault points (AP) according to the table
+below. Ifa Unit moves (except by falling to the planet),
+shoots, attempts to go onto any Special Order, initiates
+Boarding actions or launches a Teleport Attack then it
+cannot score assault points this turn,
+
+AUTHOR | BGI TEAM
+
+SHIP ASSAULT POINTS
+
+(Capital Ship (not a iW Daynda
+transport one)
+|Transport 1 AP per turn
+
+Heavy Transport or Tau
+Merchant
+
+2 AP per turn (1 AP per turn if
+Crippled)
+
+High Conveyor
+
+4 AP per turn (2 AP per turn if
+Crippled)
+
+Ship with Drop Pods
+
+2 AP per turn (1 AP per turn if
+
+Crippled)
+Kroot Warsphere 4 AP per turn if landed
+2 AP per turn (1 AP per turn if
+
+lOrk Landa Crippled)
+
+4 AP once iflanded
+[oust 6 Berean
+lOrk Hulk 10 AP once landed
+Iyranid Cyst Spore 1 AP once
+'yranid Bomber LAP once iflanded
+
+GAME LENGTH
+
+The Game lasts until one Fleet is Destroyed or
+Disengages, or victory conditions are met.
+
+VIETORY CONDITIONS
+
+The Defender wins if the Attacker’s Fleet is Destroyed,
+Disengaged or if the Attacker cannot possibly score 6
+assault points or more with Ships remaining on the
+
+table.
+
+The Attacker wins ifhe scores 6-10 assault points or if
+the Defender’s Fleet is Destroyed or Disengaged while
+
+the Attacke
+assault points.
+
+TOTAL ASSAULT POINTS
+
+still has enough Ships to score at least 6
+
+RESULT
+
+0-1 Defender’s victory
+25 Defender’s marginal win
+6-9 Attacker’s marginal win
+10 Attacker’s victory
+

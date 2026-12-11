@@ -1,0 +1,76 @@
+SCENARIO FORTY-FOUR
+
+SOURCE | BFG BEGM
+
+FORGES
+
+Attacker: 600 points total, at least half of the points
+must be Escort Squadrons.
+
+Defender: 300 points.
+
+BATTLEZONE
+
+Set up the table in a mutually agreed fashion or do it
+randomly using the Battlezone Generator.
+
+Place six numbered Contact Markers 60cm apart from
+each other and the table centre as shown on the
+picture.
+
+The Defender rolls a D6. On a 1-4 place an orbital dock
+in the centre of the table. On 5-6 place a space station.
+
+Then the Defender makes three rolls on the Defences
+table below. If the roll requires placing more Defences
+than allowed (more than three defence monitors or
+two minefields, more than three orbital platforms of
+the same kind etc.) then reroll the result, Defences are
+placed as usual no further than 15cm from any
+Celestial Phenomena. If there is none, place them
+
+anywhere on the table. Orbital platforms may be
+Squadroned with the orbital dock or the space station
+in the centre using the usual Squadron rules.
+
+AUTHOR | BEG TEAM
+
+DEFENGES TABLE
+DG ROLL 06 ROLL DEFENCE
+D3 orbital platforms, roll a D3 for each
+lone:
+1-3 1-3 1. Orbital Defence Weapons Platform
+2. Orbital Defence Laser Platform
+3, Orbital Torpedo Launcher
+13 4 — |D3 Fireships
+13 5 [Defence Monitor
+13 6 — |Defence Monitor + D3 Fireships
+46 1 |Defender Class System Escort Cruiser
+n Commander Class System Defence
+-6 2 A
+Cruiser
+4-6 3 [Enforcer Class System Control Cruiser
+46 | 46 [Minefield
+
+FIRST TURN
+
+The Attacker goes first and rolls a Dé to see which
+Contact Marker is used to bring his whole Fleet. Ships
+moving out of the Contact Marker may be facing any
+direction desired.
+
+The Defender rolls a D6 to see which Contact Marker
+is used to bring his whole Fleet. Ships moving out of
+the Contact Marker may be facing any direction
+desired.
+
+GAME LENGTH
+
+The Game lasts for 6 turns or until victory conditions
+are met or the Attacker Disengages.
+
+VIETORY CONDITIONS
+
+The Attacker has to destroy the central orbital
+dock/space station to win.
+

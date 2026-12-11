@@ -1,0 +1,79 @@
+SCENARIO FIFTY
+
+SOURCE | BFG BEGM
+
+FORGES
+
+Both Fleets are up to 1000 points.
+
+BATTLEZONE
+
+Set up Celestial Phenomena in any mutually agreed
+fashion.
+
+SET-UP
+
+Place a Ramilies class star fort in the centre of the table
+with its docking piers facing the edges of the table, no
+other Defence may be present in this Scenario, Each
+player rolls a D6. The higher scoring player chooses
+deployment A or B and sets up a Flagship in parallel to
+the long table edge facing the Ramilies in a zone 1 or 2
+as shown on the pictures below, the second player must
+choose the opposite zone in the same deployment
+variant, Players alternate placing Ships/Squadrons in
+their deployment zones until all have been placed.
+
+After all Ships are set, roll a D6 for each Ramilies
+quadrant, the two quadrants with the highest results
+are owned by the player who went first in set-up, the
+two quadrants with the lowest results are owned by the
+other player. Reroll if ownership isn’t clearly defined.
+
+—
+‘DEPLOYMENT acm
+TONE? DEPLOYMENT A
+
+30cm
+DEPLOYMENT B
+
+FIRST TURN
+
+Both players roll a D6. The higher scoring player may
+choose to go first or second.
+
+SPEGIAL RULES
+
+The fight inside for control of the star fort has come to
+a stalemate. Each quadrant can use its weaponry
+against the Enemy Fleet (not on the fort itself) but the
+star fort is far from optimal operation, and thus always
+targets the closest target, lances can only fire up to
+45cm. The crew and boarding parties are dwindling so
+all launch bays are empty and cannot be reloaded. The
+Basilica weapons may be controlled by a player with
+more hits remaining in total in both of his quadrants.
+Each quadrant can attempt to go onto Brace For
+Impact!, the player who controls the Basilica may pass
+Leadership Tests to ignore the closest target and may
+use Lock On for his quadrants. Each quadrant removes
+D6 Blast Markers individually. All other rules for
+Critical Damage still apply. Shields and Turrets operate
+normally. Fleets can target only the quadrants owned
+by the Enemy.
+
+GAME LENGTH
+
+The Game lasts for six turns or until one of the Fleets is
+Destroyed or Disengages, whichever comes first.
+
+VICTORY GONDIMIONS
+
+Both Fleets score Victory Points as normal and the
+Fleet with the highest Victory Points total wins. A
+Destroyed Enemy quadrant is worth 200 Victory
+Points, a Crippled quadrant 100.
+
+‘DEPLOYMENT
+~ TONE
+

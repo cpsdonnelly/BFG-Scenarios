@@ -1,0 +1,71 @@
+SCENARIO FIFTY-FIVE
+
+PATROL WAR
+
+SOURCE | BFG BEGM
+
+FORGES
+
+Both Fleets are picked to an equal points value. Both
+players’ Fleets are split into three divisions, one main
+division and two reserve divisions. The main division
+must have Ships with their point cost between 40% and
+60% of the total Fleet value (e.g., 500-750 points fora
+1250 Fleet, 400-600 points for a 1000 Fleet ete,). Then
+each player openly splits the rest of their Fleet into two
+reserve divisions with no restrictions to their sizes.
+
+BATTLEZONE
+
+Any method for placing Celestial Phenomena which
+can be mutually agreed by the players is acceptable,
+
+SET-UP
+
+At the start of Battle, each player has only the main
+division on the tabletop. Each player rolls a Dé and the
+higher scoring player places a Ship or Squadron in one
+of the deployment zones as pictured below. The Enemy
+places a Ship or Squadron in the opposite deployment
+zone (D for A, C for B). The players then alternate
+deploying Ships or Squadrons in their zones until all
+Ships from main divisions have been deployed.
+
+Each player in secret decides which one of the reserve
+divisions of their opponent would be delayed and
+won't participate in the Battle at all (remember that
+players know what’s inside the Enemy's divisions).
+Then players declare their decisions at the same time.
+
+aes
+
+AUTHOR | BEG TEAM
+
+FIRST TURN
+
+Both players roll a D6 and the player with the higher
+score has the choice of whether to take the first or
+second turn,
+
+SPEGIAL RULES
+
+At the start of the third Game Turn the remaining
+reserve divisions enter the Battlefield from a random
+table edge, roll a D6 to choose it according to the
+picture below.
+
+GAME LENGTH
+
+The Battle lasts until one Fleet Disengages or is
+Destroyed.
+
+VIETORY CONDITIONS
+
+Both Fleets score Victory Points as normal and the
+Fleet with the highest Victory Points total at the end of
+the Battle wins.
+
+‘The gaze of Alaitoc sees all, there
+will be no escape for you.
+~ Eldorath Starbane
+

@@ -1,0 +1,27 @@
+SCENARIO FIFTY-THREE
+
+SOURCE | BFG BEGM AUTHOR | BGI TEAM
+
+FIRST TURN
+
+Once all Ships have been deployed both players roll a
+D6 and the player with the higher score has the choice
+of whether to take the first or the second turn.
+
+GAME LENGTH
+
+The Game lasts until one Fleet Disengages or is
+Destroyed.
+
+VIETORY CONDITIONS
+
+Both Fleets score Victory Points as normal and the
+Fleet with the highest Victory Points total wins.
+
+Approach Angle
+
+The set-up maps have arrows indicating the approach
+angle for the opposing Fleets. As Ships are deployed,
+they must be orientated so that t e travelling in
+the same direction as the arrows in their division.
+
