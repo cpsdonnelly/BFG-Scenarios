@@ -211,7 +211,7 @@ Ranked. Reasons are one line each; the full entries follow.
 | wr‑the‑trap | The Trap | Warp Rift 42 | battle | yes | no | no |
 | wr‑eisner‑incident | The Eisner Incident (Event Horizon) | Warp Rift 43 | battle | no | no | no |
 | wr‑engagement‑at‑norduun | The Engagement at Norduun | Warp Rift 44 (June 2024) | battle | no | no | no |
-| wr‑fall‑of‑hyra | The Fall of Hyra (Badab Mahlstrom Komplex 2) | Warp Rift 45 (October) | battle | no | no | no |
+| wr‑fall‑of‑hyra | The Fall of Hydra (Badab Mahlstrom Komplex 2) | Warp Rift 45 (October) | battle | no | no | no |
 | wr‑shattered‑gate | The Shattered Gate | Warp Rift 47 (October 2025) | battle | yes | no | no |
 | wr‑battle‑of‑srinagar | Battle of Srinagar | Warp Rift 48 (February 2026) | narrative | no | no | no |
 | wr‑nest‑raid | Nest Raid | Warp Rift 49 (June 2026) | small-game | yes | no | no |
@@ -5087,7 +5087,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 **Notes.** Issue 44 (June 2024). The deployment map is dimensioned and checked against the page image: Convoy 30cm wide top left, depth not printed; Chaos Force B 60cm x 15cm top right; Chaos Force A 30cm x 45cm bottom left; Imperial Forces 60cm x 45cm bottom right. The Warp Gate is on the right edge. The scenario is written against the Remastered rulebook, so it is a candidate for the Remastered-to-XR review. Art not used.
 
-#### The Fall of Hyra (Badab Mahlstrom Komplex 2) (`wr-fall-of-hyra`)
+#### The Fall of Hydra (Badab Mahlstrom Komplex 2) (`wr-fall-of-hyra`)
 
 *Warp Rift 45 (October), PDF p. 40-41 (scenario); pre-made fleet lists PDF p. 38; the event article PDF p. 33-36. Author: not printed on the scenario page; the event article's author is not checked. Type: battle. Generic: no. Factions: Loyalists vs Secessionists (Badab War). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages of rules text, plus the fleet lists.*
 
@@ -5114,7 +5114,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 - Game and rules outside the booklet: the scenario requires Kill Team and One Page Rules (OPR) games played alongside the BFG battle. The OPR effects are printed here but are not part of BFG. Shelved for the owner's decision on whether the event scenario is usable without them.
 - Drop pods: 'the drop pod ... scatters D6 inches' uses inches, while BFG uses centimetres. The OPR unit is printed as inches. Left as printed. Shelved.
 
-**Notes.** Event scenario from the Badab Mahlstrom Komplex 2 event (Hamburg, August 2024). The article describes the event's lore, not rules, and is not transcribed beyond the scenario. Art and photos not used. The first BFG rules entry in the article is on PDF p.40. The scenario header in the file says 'Hydra'; the article title says 'Hyra'.
+**Notes.** Event scenario from the Badab Mahlstrom Komplex 2 event (Hamburg, August 2024). The article describes the event's lore, not rules, and is not transcribed beyond the scenario. Art and photos not used. The first BFG rules entry in the article is on PDF p.40. The scenario header in the file says 'Hydra'; the article title says 'Hyra'. The article header spells the planet 'Hyra'; the scenario heading (PDF p.40) spells it 'Hydra', and the title follows the scenario heading. Spelling shelved for the owner to confirm.
 
 #### The Shattered Gate (`wr-shattered-gate`)
 
