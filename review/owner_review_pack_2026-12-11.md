@@ -912,7 +912,7 @@ Each is a place where the source looks wrong on its face and a plain reading fix
 
 **E5. Siege of Fularis (Warp Rift 5, PDF p.33-35): patrol fleet.** Source: "Both fleets are worth 1500pts each", with up to 2/3 of the defender's fleet (1000 points) defending the planet and the rest "on patrol, worth up to 1/2 of the fleet (750 points)". 1000 + 750 exceeds 1500. Proposed: "1/3 (500 points)", which makes the total 1500. Confidence: medium. Decision:
 
-**E6. Mission Three (Distant Darkness Chapter I): "Burn Retro".** Source: "Subtract 1 if the Mantis is no Burn Retro Special Orders." Proposed: "is not on Burn Retro special orders". Decision:
+**E6. Mission Three (Distant Darkness Chapter I): "Burn Retro".** Source: "Add 1 to the detection roll if the Mantis is on All Ahead Full Special Orders. ... Subtract 1 if the Mantis is no Burn Retro Special Orders." The sentence is the mirror of the All Ahead Full line, so "no" is a slip for "on". Proposed: "is on Burn Retro Special Orders". (My first draft of this item said "not on"; that reading breaks the parallel and was wrong.) Decision:
 
 **E7. Cadian Line (BFG Magazine 5, PDF p.16-18): escort detection.** Source: "moves with 15 cms". Proposed: "within 15cm". Decision:
 
