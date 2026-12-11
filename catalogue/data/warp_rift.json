@@ -684,5 +684,357 @@
   "ocr": "no",
   "length": "about 2 pages",
   "notes": "The page opens with a story (flavour, not catalogued). The scenario is set around Nua'ta, a character in the Distant Darkness background. Tactica Voidis reprints the title (row 254); text not compared. Index lists pages 32-35."
+ },
+ {
+  "id": "wr-darkening-technology-raid",
+  "title": "Darkening Technology Raid",
+  "source": "Warp Rift 25 (Encyclopaedia Gothica, Darkening Technology)",
+  "pages": "PDF p. 11-12",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "any (no faction named; the source suggests any attacker)",
+  "forces": "Defender: 1 light cruiser (or, if unavailable, a unit of 3 Destroyer class escorts); 4 Frigate class escorts parked 20cm from the planet, 15cm from the 'parked' cargo ships; 4 cargo ships in orbit, spaced fairly evenly 10cm from the planet; 4 cargo ships in station keeping 20cm from the planet, midway between the planet and the moon, in a 'box' formation 5cm apart; 2 airfields on the planet, for a total of 4 units maximum per turn (bombers or fighters, or a mix). All cargo ships and the frigates have Ld 6. Attacker: 1 battle cruiser, or equivalent, with fighter and bomber launch ability (no assault boats); or 1 light cruiser, or 4 frigate class escorts if a light cruiser is unavailable.",
+  "special_rules": [
+   "Set-up: place a medium planet directly in the centre of a 4 x 6 table, with a small moon 40cm from the planet, directly between the planet and the centre of a long table edge (which edge is unimportant). No other table dressing is needed.",
+   "Attacker placement: the attacker force is placed 60cm from the planet, with the attacking light cruiser within 7cm of the 'battle edge' (the source's wording), but not closer than 60cm to the planet. This should place the attacker force midway between the planet and one short table edge. The attacker chooses which short table edge.",
+   "Stealth: no ordnance is launched and both ships are 'running silent' with no turns possible, no shields and no energy weapons charged, to prevent discovery.",
+   "Defending light cruiser: patrols 30cm from the planet, directly opposite the attacker force on the other side of the planet, with its bow facing one long table edge. It is in a 30cm out orbit, moves 15cm per turn, and at the end of each movement phase is 30cm from the planet's edge.",
+   "Detection: the attempt to locate the approaching attacker is made once per turn. The planet is the only installation close enough to make the attempt, using Leadership 8 for the planet, modified by the Darkening rules. Success means the patrolling light cruiser breaks orbit and heads directly at the attacker force. Other warships activate against their Leadership value and then move and fight normally from the turn after they activate.",
+   "After discovery: if the turn the attacker is discovered does not begin combat, all weapons are at full strength from the next attacker turn. The energy-weapon restriction applies only in the first combat phase after 'stealth' is dropped.",
+   "Airfields: the planet's airfields launch in the first ordnance phase, placing markers on the planet's centre. Markers move away from the planet normally. It takes 2 ordnance phases to leave the planet. The airfields can launch 3 times (12 markers or units in total), and are then out of craft for the rest of the game. No reloading of ordnance is needed for the airfields.",
+   "Scoring: the attacker force must exit along the short table edge opposite the short edge used to enter the battle. 50 points for each destroyed cargo class ship; normal points for destroyed enemy warships. Any lost attacker vessel subtracts its points cost from the total.",
+   "Raid victory: any number of destroyed enemy ships is a victory. It is only a larger or smaller victory judged against attacker losses and enemy losses.",
+   "Two-player version: a marker is used for the attacker force until it is detected. The 'blip' marker starts on a short table edge, rather than 60cm from the planet. Once the Darkening technology is pierced, the marker is replaced by the proper ships at the distances in the Darkening rules. An enemy fleet may be substituted for transports and cargo craft, adapting one of the ambush scenarios from the rulebooks."
+  ],
+  "xr_dependencies": [
+   "Darkening Technology rules (the same article, Warp Rift 25 pp. 10-11, a rules variant listed in the content index; not read in full for this entry)",
+   "Ld tests and ordnance phases (booklet core rules, not checked)",
+   "Running silent, shields and energy weapons (booklet core rules, not checked)",
+   "Ambush scenarios in the rulebooks (booklet 14_scenarios.md, not checked)"
+  ],
+  "xr_conflicts": [
+   "The Darkening rules are a house rule set in the same article and are not checked against the booklet. The raid cannot be played without them. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The placement sentence is split across columns in the text layer and reads unclearly on the image. The 'battle edge' that the light cruiser is within 7cm of is not defined; the source also uses 'the short edge used to enter the battle' for the exit. Shelved.",
+   "Scoring: the source says the attacker 'must exit the battle' along the opposite short edge, but does not say whether a force that does not exit scores nothing, or loses points, or only the exit bonus is lost.",
+   "The 'raid victory' sentence ('Being a raid, any number of destroyed enemy ships is a victory') is not a defined win condition; the source calls it 'a larger, or smaller, victory'. The result when the attacker is destroyed is not stated.",
+   "The planet's Leadership is 8, 'modified by the Darkening rules'. The modifiers are in the Darkening rules, not read in full here.",
+   "The source's 'Light Cruiser' for the defender is 'if unavailable, a unit of 3 Destroyer class escorts', and the attacker uses 'a light cruiser, or 4 frigate class escorts' as the alternatives. The layout is read from the image.",
+   "The source does not say which faction the defenders belong to (the cargo ships and airfields are generic)."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "Introduction and the attacker mission are on page 11-12; the source's 'Darkening Technology' article (pages 9-11) is by Reg Steiner. Index lists the raid at pages 10-12 and the article at 10. Tactica Voidis reprints the title (row 255, 'Darkening Technology Raid'); text not compared."
+ },
+ {
+  "id": "wr-looting-hulk-race",
+  "title": "Looting the Hulk: Race for the Hulk (Option A)",
+  "source": "Warp Rift 28 (Drifting Hulks article)",
+  "pages": "PDF p. 18",
+  "author": "S.A.N.G.",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "any (the source names Imperial, Chaos and Ork as the main races for realism)",
+  "forces": "Both fleets of equal points. Any size fleet.",
+  "special_rules": [
+   "Set-up: both fleets set up 40cm from the hulk on opposite sides of the table. The hulk is placed in the centre of the table, on a 2p base, and is otherwise a normal battle.",
+   "Boarding: a ship can board the hulk to score extra victory points. Boarding is as usual, except that the boarding crew do not roll to battle an enemy crew, because they are dead.",
+   "Salvage: in the end phase, roll a D6 on the first turn the hulk is boarded: on a 5+ a valuable piece of tech (or something else useful) is found. The boarding player then announces whether it leaves the hulk or searches for more tech. While searching, the crew are boarding and cannot fire weapons or move the boarding ship.",
+   "Search sequence: after a second piece is found, roll a D6 and on a 1 there is no more to be found. After a third, roll a D6 and on a 1 or 2 there is none. After a fourth, it is on a 1, 2 or 3, and so on. If the first search fails, the roll is 4+ next time, then 3+ if it fails again, then 2+. After finding a new tech it is reset to 5+, and with each later failure it goes 4+, 3+, and so on. The tech is stored on the boarding ship.",
+   "Boarded by both sides: if one fleet has already boarded the hulk and the other fleet then boards, the second ship can only board the hulk, not the boarding ship, and makes a normal boarding action with only the race-specific modifiers (Orks, Chaos, Space Marines). The losing side's ship turns into a drifting hulk and loses any tech it holds to the victors. The boarding crews cannot roll for tech in turns in which they fight the boarding actions.",
+   "Towing: a cruiser-sized ship or larger may tow the hulk away by moving into base contact and declaring that it is towing, not boarding. The towing ship moves 10cm each movement phase and otherwise moves normally; the hulk's base stays in base contact with the towing ship. If the towing ship is destroyed, the hulk moves in its last direction at the same speed, and any tech inside the hulk is lost. The hulk stops only if boarded or towed again, or if it moves off the edge of the table.",
+   "The hulk: a cruiser with eight hits, shields equal to those of the ship boarding or towing it (none if no ship is in base contact), armour 5+, critical hits do nothing, and catastrophic damage is not rolled. It can be destroyed.",
+   "Victory points: awarded as normal, plus 50 points for each piece of recovered tech. To recover tech a ship must disengage or move off the table edge with the tech inside it. Each piece of tech inside the ship gives 50 points. Towing the hulk off the table gives D6 x 75 points. Boarding a ship with tech and winning transfers all tech inside it to the winner's ship. If a ship with tech is destroyed, its tech is lost."
+  ],
+  "xr_dependencies": [
+   "Boarding actions (booklet core rules, not checked)",
+   "Towing and base contact (booklet core rules, not checked)",
+   "Tech as a scenario resource (this source only; Option B uses the same idea)",
+   "Space hulk and drifting hulk rules (Warp Rift 28 'Drifting Hulks' article, not read in full)"
+  ],
+  "xr_conflicts": [
+   "The race-specific boarding modifiers (Orks, Chaos, Space Marines) are not checked against the booklet's boarding rules. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The first salvage roll: the source gives a 5+ on the first turn after boarding, but the sequence for 'after finding a second piece' (1 = none) and 'after finding a third piece' (1 or 2 = none) is unclear as to whether the roll is made each end phase after a find. Read as: each find is followed by a roll against the table; the source does not state it in one line.",
+   "The 'hulk' is 'a cruiser with eight hits'. Its 'shields equal to those of the ship boarding or towing it' are unclear when two ships are in contact. Shelved.",
+   "Towing: 'the hulk stops only if boarded or towed again, or if it moves off the edge of the table' is read as written.",
+   "The 'tech' items are not described; the source calls them 'tech (or something else useful)'.",
+   "The boarding crews 'cannot roll to find tech in turns they fight the boarding actions' is read as written."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 3 pages",
+  "notes": "Scenario 1 of the Drifting Hulks article (pages 15-19). The Option B scenario is in the same article (catalogued separately). Tactica Voidis reprints the title (row 257: 'Looting the Hulk: Race for the Hulk'); text not compared."
+ },
+ {
+  "id": "wr-looting-hulk-perimeter",
+  "title": "Looting the Hulk: The Perimeter (Option B)",
+  "source": "Warp Rift 28 (Drifting Hulks article)",
+  "pages": "PDF p. 18",
+  "author": "S.A.N.G.",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "any (the source says any fleet fighting anyone)",
+  "forces": "Defender: a fleet of any size, with up to a quarter of its points stationed within 20cm of the space hulk (area 4), with at least one ship in base contact with the hulk. Attacker: up to half the defending fleet's points.",
+  "special_rules": [
+   "Map: the table is split into areas 1-5 (see the source's map). Defenders deploy in areas 1-3 (green), spaced evenly apart. Ships in areas 1 and 2 face the short table edge that area 3 borders; ships in area 3 face either long table edge. No defending ship may be closer than 60cm to area 4 (the hulk). The attacking fleet is deployed in area 5 (red), at least 40cm from area 4.",
+   "Attacker goal: board and steal tech from the hulk after defeating the smaller defending fleet, steal as much tech as it can, and disengage before the larger fleet can destroy it or tow the hulk away. Tech is carried off by disengaging, and a ship with tech is at -10 speed. The attacker cannot disengage by a Leadership test; it must leave the edge of the board.",
+   "Defender goal: destroy the attackers. The defenders may only try to destroy the hulk after the smaller defending fleet is destroyed. The defending fleet may not search for tech or tow the hulk; the ship that first boards the hulk has found no tech. Defenders may board the hulk, but only to stop it moving if it is towed, or to start a boarding battle if an enemy ship boards it.",
+   "Scoring: victory points are not awarded. Each side scores 1 point for each crippled capital ship or escort squadron and 2 points for each destroyed capital ship or escort squadron. The attacker scores 1 point for each piece of recovered tech and 4 points for towing the hulk off the board. The defender scores 2 points if the hulk is not destroyed, exhausted of tech, or taken off the board.",
+   "The hulk, boarding, towing and tech rules are as in Option A (Race for the hulk), with the perimeter's modifiers."
+  ],
+  "xr_dependencies": [
+   "Option A (Looting the Hulk: Race for the Hulk) for the hulk, boarding and tech rules",
+   "Boarding actions and towing (booklet core rules, not checked)",
+   "Space hulk rules (not read in full)"
+  ],
+  "xr_conflicts": [
+   "Scoring replaces the standard victory points with a points-per-element system. The booklet's victory point rules are not used here. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The sentence on the defender's fleet reads 'up to a quarter of its stationed within 20cms of the space hulk'. The word 'points' is missing from the source. Read as 'up to a quarter of its points'. Shelved for confirmation.",
+   "The map labels areas 1-5 are read from the source's image. Confirm the area sizes before use.",
+   "'The hulk, boarding, towing and tech rules are as in Option A, with the perimeter's modifiers' is a cross-reference the source does not state; the source refers to 'the first scenario' for those rules. Read as the first scenario's rules. The 'perimeter's modifiers' are not defined.",
+   "Victory: the defender's 2 points if the hulk is not destroyed or taken off the board also applies when the hulk has no tech left. The source is clear, but the owner may wish to confirm this is not double counting."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "Option B of the Looting the Hulk scenario (Drifting Hulks article). Tactica Voidis reprints the title (row 258: 'Looting the Hulk: The Perimeter'); text not compared."
+ },
+ {
+  "id": "wr-pirate-hulks-scenario-2",
+  "title": "Pirate Hulks (Scenario 2, untitled in the text)",
+  "source": "Warp Rift 28 (Drifting Hulks article)",
+  "pages": "PDF p. 19",
+  "author": "S.A.N.G.",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "any; the source plays it with fighters and bombers, and a pirate base on each hulk",
+  "forces": "Each hulk is a pirate base with the pirates' fleet; a maximum of six escorts (few pirates have a large fleet). The source's example: 9 fighters, 9 bombers and 3 Firestorms on each side, with the elite fighter squadrons marked out in the fighter rules of Warp Rift 27. No points values are given.",
+  "special_rules": [
+   "Set-up: place the hulks 60cm apart. Each hulk is a pirate base. More than two hulks may be used, and several players may play at once.",
+   "Each hulk has 5+ armour and 8 hits, no turrets or shields, and criticals do nothing.",
+   "Fighter combat (from the source, using its Warp Rift 27 fighter and bomber rules): ordinary fighter squadrons hit each other on a 4+. Two of the nine fighter squadrons per side are elite. When an ordinary squadron faces an elite squadron, it hits on a 5+, and the elite squadron hits on a 3+ (on a 2+ against bombers). When an elite squadron faces an ordinary squadron, they hit each other on a 4+.",
+   "Victory: the main aim for both sides is to destroy the opposing hulk. The source does not give other victory conditions in the text."
+  ],
+  "xr_dependencies": [
+   "Fighter and bomber rules (Warp Rift 27, not checked)",
+   "Elite squadrons (Warp Rift 27, not checked)",
+   "Booklet's attack craft rules (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "The fighter and bomber to-hit rules in this scenario are the source's own (Warp Rift 27) and differ from the booklet's attack craft rules. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The text has no scenario title. The duplicates list calls it 'Pirate Hulks' (row 259); that title is not printed on the pages read. Shelved for the title.",
+   "The fighter to-hit text is hard to read on the image; the rendering above is read from the page. The source does not say whether the elite squadrons' 2+ against bombers replaces the 3+ or applies on top of it. Shelved.",
+   "The source says this is a mini scenario 'which can be played using my rules in warp rift issue 27', so it cannot be played from this issue alone.",
+   "The source's victory is 'destroy the opposing hulk'. Scoring is not given."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "The author calls this scenario 'short', for fighters and bombers only. Tactica Voidis lists 'Pirate Hulks' as a probable duplicate (row 259), not confirmed by title. Index lists Warp Rift 28 for the Drifting Hulks article."
+ },
+ {
+  "id": "wr-spreading-war-raid-1-convoy",
+  "title": "Raid First Scenario: Ork raiders vs Imperial convoy",
+  "source": "Warp Rift 28 (The Spreading War pt.1, raid series)",
+  "pages": "PDF p. 23",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial vs Orks",
+  "forces": "Imperial: 12 cargo supply/fuel ships (no more than 2 of them troop carriers); 2 squadrons of 2 Sword escorts; 1 squadron of 3 destroyers (Cobra or equivalent); 1 Dauntless (or equivalent) light cruiser. Ork raider force: 2 squadrons of 3 Ork escorts (Savages and Ravagers); 2 squadrons of 2 Onslaughts each; 1 Ork Kill Kroozer. Ork escorts may be substituted to fit a player's collection; no ram attacks.",
+  "special_rules": [
+   "Set-up: the battle area is as in the 'Convoy' scenario (page 74 of the rulebook, not in the library). The source suggests the Armada rulebook, page 136 ('The Gauntlet'), for tabletop terrain, and ignores the Ork entry points on the Convoy page.",
+   "Imperial force begins 20cm into the table, measured from a short table edge. Ork forces enter from the opposite short table edge, from either corner, after the first Imperial turn.",
+   "Mission: the Ork mission is to attack and destroy all cargo ships. Each cargo ship is worth 35 points. Normal victory points are awarded for destroying enemy warships on both sides.",
+   "Terms: 'Carrier' includes any ship able to launch ordnance attack craft. 'Assault Ship' is defined in the scenario where it is used."
+  ],
+  "xr_dependencies": [
+   "Convoy scenario (rulebook page 74, not in the library; the booklet's Convoy scenario is in 14_scenarios.md and may be the intended base)",
+   "Armada rulebook page 136, 'The Gauntlet' (not in the library)",
+   "Ork escorts and Kill Kroozer (booklet 11_orks.md, not checked)",
+   "Cargo, troop carriers (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "The 'Convoy' set-up refers to rulebook page 74 and Armada page 136, which are older rule sets. The booklet's Convoy scenario is the XR base. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Victory conditions for the Imperial side and the Ork win/loss are not stated beyond the cargo mission and VP.",
+   "'Assault Ship' is said to be described in the scenario where used, but the text does not define it in this scenario.",
+   "The 'Convoy' set-up page is in a rulebook not in the library, so the table set-up cannot be checked against the source.",
+   "The source's 'Combining the Convoy scenario with a raid is fairly straightforward' is an introduction, not a rule."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "First of three 'Raid' scenarios in The Spreading War pt.1 (Warp Rift 28). The series is meant to follow the storyline; each scenario can be played 'as is'. Tactica Voidis: the Ork convoy raid is not reprinted by title (row 260 'probably duplicate'). Index lists the series at pages 23-24."
+ },
+ {
+  "id": "wr-spreading-war-raid-2-orbital",
+  "title": "Raid Second Scenario: Ork raiders vs Imperial orbital installation",
+  "source": "Warp Rift 28 (The Spreading War pt.1, raid series)",
+  "pages": "PDF p. 23-24",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial vs Orks",
+  "forces": "Imperial: 6 cargo supply/fuel ships; 4 Sword class escorts; 2 Dominator cruisers; 2 Firestorm escorts; 1 orbital terminal station (single weapons battery of strength 8 in a 360-degree fire arc, and 3 bombers and 3 fighters in total, from the text on page 24). Ork raider force: 2 Terror Kroozers; 4 Ravager escorts; 4 Onslaught escorts; 1 Kill Kroozer escorted by 4 Savages; 6 Ramship escorts. Ork escorts may be substituted to fit a player's collection; a ship without attack craft launch capacity must not be substituted with one that has it.",
+  "special_rules": [
+   "Set-up: place a medium or large planet 30cm from the exact centre of the table, to the left or right of centre, toward the short table side. The planet is as close to equidistant from either long table edge as possible. The orbital terminal is placed 20cm from the planet, toward the nearest short table edge, on an imaginary line with the planet's centre. The station is a 'way station' for the system's jump routes. The planets are uninhabitable.",
+   "Imperial forces: all Imperial ships are in three groups, close to the station but no closer than 20cm to the planet. They are 'powered up' and waiting for the 'all clear' to begin their runs into the jump point. The cargo ships are not part of the warships' deployment.",
+   "Imperial groups: the Imperial naval forces are two separate groups made up of 1 Dominator, 2 Sword escorts and 1 Firestorm escort in each Imperial fleet, equalling the force totals above.",
+   "Jumping away: each group starts near the station and makes two consecutive 'All Ahead Full' moves towards the near short table edge. Only the first 'All Ahead Full' move is checked with a command roll; the second is automatic. Ships that have not exited the near table edge after the second move are removed anyway, having successfully jumped into the 'jump path' or 'gate'.",
+   "Ork mission: destroy the station behind the planet.",
+   "Victory points are awarded normally. The scenario is meant for a separate player to command each of the three Imperial groups, to make the stay-or-leave decision a group effort."
+  ],
+  "xr_dependencies": [
+   "Orbital terminal and station weapons (booklet core rules and 06_support-assets.md, not checked)",
+   "Jump and 'All Ahead Full' movement (booklet core rules, not checked)",
+   "Ork escorts and Kill Kroozer (booklet 11_orks.md, not checked)"
+  ],
+  "xr_conflicts": [
+   "The jump-away rule (a command check only on the first All Ahead Full move, and removal of ships that have not exited) is scenario-specific. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Imperial groups' 'stay or leave' decision is for a separate player for each group. The source says the Imperial player's 'Should we stay and fight??' choice is made by the group players; the rule for how the groups decide is not stated.",
+   "The station is described as a 'way station' with 'gate' and 'jump path' terms; the source does not define a gate in this scenario beyond the jump-away removal.",
+   "The Ork Ramship escorts are named but this scenario says 'No Ram shots' only in the first raid; whether ramming is allowed here is not stated in this scenario.",
+   "Victory conditions beyond 'destroy the station' and normal victory points are not stated."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "Second scenario of the raid series; the station's defence line is on page 24 at the top of the column. Tactica Voidis: 'Ork station raid' is a probable duplicate (row 261, not confirmed by title). Index lists the series at pages 23-24."
+ },
+ {
+  "id": "wr-spreading-war-raid-3-counter-strike",
+  "title": "Imperial Counter-Strike",
+  "source": "Warp Rift 28 (The Spreading War pt.1, raid series)",
+  "pages": "PDF p. 24",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial vs Renegade/Chaos",
+  "forces": "Imperial: 4 cruisers; 10 escort class. Renegade/Chaos: 2 cruisers; 6 escort class; 4 liquid-gas container ships (fuel cargo ships will do). Notes: one Imperial cruiser may be a battle cruiser; one Imperial cruiser must have launch bays, and is also equipped with assault boats, bombers and fighters. One renegade cruiser may be a battle cruiser; only one renegade cruiser may have launch bays (choosing none is permitted).",
+  "special_rules": [
+   "Set-up: a large planet centred on a 4 x 6 foot table; the remaining table-top terrain is chosen using the random method for each table section. Two renegade cruisers and three escorts are placed 60cm from one short table edge. The four cargo class ships and three renegade escorts are placed 20cm from the planet's edge closest to a long table edge (in orbit).",
+   "Imperial entry: the Imperial ships enter from the same short table edge as the renegade force that is nearest (60cm), arranged in any manner and in any kind of squadrons the owner wishes, as the first part of turn one.",
+   "Mission: the Imperial mission is to capture the cargo ships by attacking with assault boats. Each assault boat has a crew factor of 1, and each cargo or container ship is crewed by a strength of 1. Use the Boarding Action rules in the main book, and add a crew strength of 1 for each successful assault boat attack that turn.",
+   "Example (from the source): 3 assault boats succeed in attacking a single cargo ship in the Ordnance Phase. The defender has one crew and the attacker has three committed, so the attack is a D6+3 for the attacker against a D6 for the cargo ship. 'Damage' results are crew casualties, not ship damage. A 'Critical Hit' on the attacking ship is ignored.",
+   "Victory points: calculated as normal, except cargo ships are worth 50 points each to whichever side owns one at the end of the game.",
+   "Renegade mission: renegade cargo ships must exit the short table edge opposite the planet, from the renegade cruisers' starting positions. Leaving the table by that route awards zero victory points to the opponent. Leaving the table anywhere else awards full victory points to the opponent. Imperial ships may disengage by exiting any table edge. The renegade player may instead attempt to destroy all Imperial ships.",
+   "Special note: a tally of all victory points earned is kept for each player for all completed scenarios, for later use."
+  ],
+  "xr_dependencies": [
+   "Boarding Action rules (main book, booklet core rules, not checked)",
+   "Assault boats and boarding (booklet core rules, not checked)",
+   "Liquid-gas container ships (booklet core rules and cargo rules, not checked)",
+   "Large planet and table terrain (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "The 'main book' Boarding Action rules are not identified by page here; the booklet's boarding rules are not checked. The victory point tally is kept across this series, which the booklet does not provide. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "'Noble Gases' appears in the source's victory text (the cargo value sentence) without a definition. Read as the cargo of the liquid-gas container ships. Confirm.",
+   "The Imperial ships 'enter from the same short table edge as the renegade force that is nearest (60cm)', while the renegade force sits 60cm from one short edge. The edge is read as the one the renegade force is nearest to. Confirm.",
+   "Victory: whether a renegade cargo ship that leaves by the opposite short edge (zero VP to the opponent) still scores for its own side is not stated."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "Third scenario of the raid series; it is on page 24 of Warp Rift 28. Tactica Voidis: 'Imperial Counter-Strike' is a duplicate of Warp Rift 28 (row 262; text not compared). Index lists the series at pages 23-24."
+ },
+ {
+  "id": "wr-death-and-glory",
+  "title": "Death and Glory!",
+  "source": "Warp Rift 28 (The Spreading War pt.1, fleet battles)",
+  "pages": "PDF p. 26",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial Navy vs renegades (Chaos and Rebel)",
+  "forces": "Imperial: 2 light cruisers; 2 cruisers; 2 battle cruisers; 2 battleships; 14 escort class (any combination). Renegade: 4 cruisers; 2 battle cruisers; 1 battleship; 12 escort class (any combination). Specific ship classes are not named, so each player fills in the above from its own or borrowed collections.",
+  "special_rules": [
+   "Leadership: all Imperial Navy ships are at a -1 Leadership situation for this scenario only. The Leadership of each ship and squadron is rolled at random (flagship and any lone escorts, and escort squadrons), then one Leadership point is subtracted. Renegade ship Leadership is rolled as normal before the game.",
+   "Limits: the renegade force may have two launch-bay-equipped ships, and the Imperial player may have two launch-bay-equipped ships. If only battleships or only light cruisers have launch bays on one side, that is kept classified until the game starts. The Imperial Nova Cannon is limited to two ships in total, or fewer. (The balance was not a criterion.)",
+   "Table set-up: this is a fleet battle in the Outer Reaches. The Imperial player sets up 20cm in from one long table edge, in a box 40cm wide and 20cm deep, centred on that edge. Ships may be placed anywhere within that fleet box, not all in a line 20cm out.",
+   "The renegade player sets up all ships in one or both of two 20cm by 20cm boxes on the corners of the opposite long table edge, each defined by measuring 20cm down each corner edge and drawing a chalk line into the table to intersect and form the box. Any number of ships may be placed in either box; the force need not be divided equally.",
+   "First turn: the Imperial player has the first turn. Play continues until all ships from one side are destroyed, captured, or have escaped from any table edge.",
+   "Victory points: awarded as normal."
+  ],
+  "xr_dependencies": [
+   "Outer Reaches (booklet core rules, not checked)",
+   "Nova cannon limits (booklet Imperial Navy file, 01_imperial-navy.md, not checked)",
+   "Launch bays and light cruisers (booklet core rules, not checked)",
+   "Leadership tests and renegade Leadership (booklet core rules and 07_chaos.md, not checked)"
+  ],
+  "xr_conflicts": [
+   "The -1 Leadership situation for the Imperial Navy is a scenario rule, set against the booklet's normal Leadership. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Nova cannon limit 'two ships total, or less' may conflict with the Imperial launch-bay limit. Read as written.",
+   "The Imperial 'fleet box' and renegade corner boxes are read from the source text; no diagram is printed on the pages read.",
+   "The victory points tally kept across the series (the raid series note) is not stated in this scenario. Shelved."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "First scenario of the fleet battles. The introduction (page 26) says the battles follow the storyline and players need not track damage between them. Tactica Voidis: 'Death and Glory!' is a duplicate (row 264, WR 28). Index lists the series at pages 26-27."
+ },
+ {
+  "id": "wr-death-and-glory-2-rear-guard",
+  "title": "Death and Glory 2: Rear Guard Action",
+  "source": "Warp Rift 28 (The Spreading War pt.1, fleet battles)",
+  "pages": "PDF p. 27",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial Navy vs renegades",
+  "forces": "Imperial: 3 light cruisers; 2 cruisers; 6 escorts (any combination). Renegade: 2 cruisers (no heavy or battle cruisers); 1 battleship (may have launch capacity); 5 escorts (any combination). Only one Imperial cruiser may have launch capacity; only one renegade may have launch capacity, either a cruiser or the battleship.",
+  "special_rules": [
+   "Leadership: all Imperial ships have normal Leadership, as rolled at the start of the game. The Imperial Leadership situation from the first fleet battle does not apply.",
+   "One-time attack: any Imperial ship with torpedo launch capacity has one special attack for the game. In the Imperial player's turn, torpedoes are fired in the combat phase and finish movement in the Imperial Ordnance Phase. In a desperate second attempt in the following opponent's turn, the ships ready and launch torpedoes again. A command check for reloading torpedoes is still needed and must succeed. If the desperate attempt rolls a 12 on the command check (a six on each of the two dice), the source treats it as an accident: roll on the Critical Hit Table as if an 11 (six and five on the dice) were rolled, giving the Imperial fleet a second 'swarm' of torpedoes for the opponent to deal with.",
+   "If the command check is passed, the second set of torpedoes is placed on the proper ship's base(s) and moved, all within the opponent's combat and ordnance phase.",
+   "The one-time attack is not a replacement for the normal torpedo rules in other games.",
+   "Missions: the renegade player must force all Imperial ships to retreat from the game, off any table edge. The Imperial player must force all renegade ships to retreat from the game, off any table edge.",
+   "Victory points: normal victory points are awarded for destroyed vessels. Any ship that retreats off the table with less than 50% damage awards full victory points to the opponent. Ships that escape off the table with 50% or more damage award no victory points to the opponent.",
+   "Notes to players: the source warns of a possible 'unbalanced' result."
+  ],
+  "xr_dependencies": [
+   "Critical Hit Table (booklet core rules, not checked)",
+   "Command checks and torpedo reloads (booklet core rules, not checked)",
+   "Ordnance phase and torpedo launch capacity (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "The one-time double torpedo attack is a scenario rule that departs from the booklet's torpedo use. The source says it is not a replacement in other games. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "No table set-up is given on the page read (page 27). The 'Rear Guard' set-up and first turn are not stated.",
+   "The 'Second Scenario' header in the source reads 'Death and Glory 2' and 'Rear Guard action'. The title is taken as 'Death and Glory 2: Rear Guard Action' (contents title per duplicates row 265: 'Rear Guard Action').",
+   "The 50% damage rule for retreat: 'less than 50% damage' and 'with 50% or more damage' is read as written.",
+   "The 'accident' on a command-check roll of 12 is treated as an 11 on the Critical Hit Table. Read as written.",
+   "The game length and the victory conditions beyond retreat are not stated."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "Second scenario of the fleet battles (The Spreading War pt.1). Tactica Voidis: 'Rear Guard Action' is a duplicate (row 265, WR 28). Index lists it at pages 27."
  }
 ]

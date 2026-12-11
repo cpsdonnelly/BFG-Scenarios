@@ -178,4 +178,98 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR71. Falling Down.** What: The shadowfield on the Dark Eldar light cruiser is written 'Shadofield' in the source (typo, obvious fix allowed). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 71.
+## Darkening Technology Raid (Warp Rift 25 (Encyclopaedia Gothica, Darkening Technology), PDF p. 11-12)
+
+**WR72. Darkening Technology Raid.** What: The placement sentence is split across columns in the text layer and reads unclearly on the image. The 'battle edge' that the light cruiser is within 7cm of is not defined; the source also uses 'the short edge used to enter the battle' for the exit. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR73. Darkening Technology Raid.** What: Scoring: the source says the attacker 'must exit the battle' along the opposite short edge, but does not say whether a force that does not exit scores nothing, or loses points, or only the exit bonus is lost. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR74. Darkening Technology Raid.** What: The 'raid victory' sentence ('Being a raid, any number of destroyed enemy ships is a victory') is not a defined win condition; the source calls it 'a larger, or smaller, victory'. The result when the attacker is destroyed is not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR75. Darkening Technology Raid.** What: The planet's Leadership is 8, 'modified by the Darkening rules'. The modifiers are in the Darkening rules, not read in full here. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR76. Darkening Technology Raid.** What: The source's 'Light Cruiser' for the defender is 'if unavailable, a unit of 3 Destroyer class escorts', and the attacker uses 'a light cruiser, or 4 frigate class escorts' as the alternatives. The layout is read from the image. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR77. Darkening Technology Raid.** What: The source does not say which faction the defenders belong to (the cargo ships and airfields are generic). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Looting the Hulk: Race for the Hulk (Option A) (Warp Rift 28 (Drifting Hulks article), PDF p. 18)
+
+**WR78. Looting the Hulk: Race for the Hulk (Option A).** What: The first salvage roll: the source gives a 5+ on the first turn after boarding, but the sequence for 'after finding a second piece' (1 = none) and 'after finding a third piece' (1 or 2 = none) is unclear as to whether the roll is made each end phase after a find. Read as: each find is followed by a roll against the table; the source does not state it in one line. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR79. Looting the Hulk: Race for the Hulk (Option A).** What: The 'hulk' is 'a cruiser with eight hits'. Its 'shields equal to those of the ship boarding or towing it' are unclear when two ships are in contact. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR80. Looting the Hulk: Race for the Hulk (Option A).** What: Towing: 'the hulk stops only if boarded or towed again, or if it moves off the edge of the table' is read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR81. Looting the Hulk: Race for the Hulk (Option A).** What: The 'tech' items are not described; the source calls them 'tech (or something else useful)'. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR82. Looting the Hulk: Race for the Hulk (Option A).** What: The boarding crews 'cannot roll to find tech in turns they fight the boarding actions' is read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Looting the Hulk: The Perimeter (Option B) (Warp Rift 28 (Drifting Hulks article), PDF p. 18)
+
+**WR83. Looting the Hulk: The Perimeter (Option B).** What: The sentence on the defender's fleet reads 'up to a quarter of its stationed within 20cms of the space hulk'. The word 'points' is missing from the source. Read as 'up to a quarter of its points'. Shelved for confirmation. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR84. Looting the Hulk: The Perimeter (Option B).** What: The map labels areas 1-5 are read from the source's image. Confirm the area sizes before use. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR85. Looting the Hulk: The Perimeter (Option B).** What: 'The hulk, boarding, towing and tech rules are as in Option A, with the perimeter's modifiers' is a cross-reference the source does not state; the source refers to 'the first scenario' for those rules. Read as the first scenario's rules. The 'perimeter's modifiers' are not defined. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR86. Looting the Hulk: The Perimeter (Option B).** What: Victory: the defender's 2 points if the hulk is not destroyed or taken off the board also applies when the hulk has no tech left. The source is clear, but the owner may wish to confirm this is not double counting. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Pirate Hulks (Scenario 2, untitled in the text) (Warp Rift 28 (Drifting Hulks article), PDF p. 19)
+
+**WR87. Pirate Hulks (Scenario 2, untitled in the text).** What: The text has no scenario title. The duplicates list calls it 'Pirate Hulks' (row 259); that title is not printed on the pages read. Shelved for the title. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR88. Pirate Hulks (Scenario 2, untitled in the text).** What: The fighter to-hit text is hard to read on the image; the rendering above is read from the page. The source does not say whether the elite squadrons' 2+ against bombers replaces the 3+ or applies on top of it. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR89. Pirate Hulks (Scenario 2, untitled in the text).** What: The source says this is a mini scenario 'which can be played using my rules in warp rift issue 27', so it cannot be played from this issue alone. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR90. Pirate Hulks (Scenario 2, untitled in the text).** What: The source's victory is 'destroy the opposing hulk'. Scoring is not given. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Raid First Scenario: Ork raiders vs Imperial convoy (Warp Rift 28 (The Spreading War pt.1, raid series), PDF p. 23)
+
+**WR91. Raid First Scenario: Ork raiders vs Imperial convoy.** What: Victory conditions for the Imperial side and the Ork win/loss are not stated beyond the cargo mission and VP. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR92. Raid First Scenario: Ork raiders vs Imperial convoy.** What: 'Assault Ship' is said to be described in the scenario where used, but the text does not define it in this scenario. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR93. Raid First Scenario: Ork raiders vs Imperial convoy.** What: The 'Convoy' set-up page is in a rulebook not in the library, so the table set-up cannot be checked against the source. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR94. Raid First Scenario: Ork raiders vs Imperial convoy.** What: The source's 'Combining the Convoy scenario with a raid is fairly straightforward' is an introduction, not a rule. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Raid Second Scenario: Ork raiders vs Imperial orbital installation (Warp Rift 28 (The Spreading War pt.1, raid series), PDF p. 23-24)
+
+**WR95. Raid Second Scenario: Ork raiders vs Imperial orbital installation.** What: The Imperial groups' 'stay or leave' decision is for a separate player for each group. The source says the Imperial player's 'Should we stay and fight??' choice is made by the group players; the rule for how the groups decide is not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR96. Raid Second Scenario: Ork raiders vs Imperial orbital installation.** What: The station is described as a 'way station' with 'gate' and 'jump path' terms; the source does not define a gate in this scenario beyond the jump-away removal. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR97. Raid Second Scenario: Ork raiders vs Imperial orbital installation.** What: The Ork Ramship escorts are named but this scenario says 'No Ram shots' only in the first raid; whether ramming is allowed here is not stated in this scenario. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR98. Raid Second Scenario: Ork raiders vs Imperial orbital installation.** What: Victory conditions beyond 'destroy the station' and normal victory points are not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Imperial Counter-Strike (Warp Rift 28 (The Spreading War pt.1, raid series), PDF p. 24)
+
+**WR99. Imperial Counter-Strike.** What: 'Noble Gases' appears in the source's victory text (the cargo value sentence) without a definition. Read as the cargo of the liquid-gas container ships. Confirm. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR100. Imperial Counter-Strike.** What: The Imperial ships 'enter from the same short table edge as the renegade force that is nearest (60cm)', while the renegade force sits 60cm from one short edge. The edge is read as the one the renegade force is nearest to. Confirm. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR101. Imperial Counter-Strike.** What: Victory: whether a renegade cargo ship that leaves by the opposite short edge (zero VP to the opponent) still scores for its own side is not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Death and Glory! (Warp Rift 28 (The Spreading War pt.1, fleet battles), PDF p. 26)
+
+**WR102. Death and Glory!.** What: The Nova cannon limit 'two ships total, or less' may conflict with the Imperial launch-bay limit. Read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR103. Death and Glory!.** What: The Imperial 'fleet box' and renegade corner boxes are read from the source text; no diagram is printed on the pages read. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR104. Death and Glory!.** What: The victory points tally kept across the series (the raid series note) is not stated in this scenario. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Death and Glory 2: Rear Guard Action (Warp Rift 28 (The Spreading War pt.1, fleet battles), PDF p. 27)
+
+**WR105. Death and Glory 2: Rear Guard Action.** What: No table set-up is given on the page read (page 27). The 'Rear Guard' set-up and first turn are not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR106. Death and Glory 2: Rear Guard Action.** What: The 'Second Scenario' header in the source reads 'Death and Glory 2' and 'Rear Guard action'. The title is taken as 'Death and Glory 2: Rear Guard Action' (contents title per duplicates row 265: 'Rear Guard Action'). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR107. Death and Glory 2: Rear Guard Action.** What: The 50% damage rule for retreat: 'less than 50% damage' and 'with 50% or more damage' is read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR108. Death and Glory 2: Rear Guard Action.** What: The 'accident' on a command-check roll of 12 is treated as an 11 on the Critical Hit Table. Read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR109. Death and Glory 2: Rear Guard Action.** What: The game length and the victory conditions beyond retreat are not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 109.
