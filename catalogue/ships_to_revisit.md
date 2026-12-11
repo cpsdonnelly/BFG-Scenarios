@@ -216,3 +216,7 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 - Ork: Kill Kroozer (named "WAAAAAAGGGGHHH Of doom"); Terror ship "'ERE WE GO!"; 3 Brutes SMASH!, KILL!, What? and Where? (names as printed); 5 Ravagers Squeee!.
 - Ork Ripper Class Escort: a full profile is printed on the page, with a Prow Big Boarder (not in the Ork forces list).
 - Named Ork warbosses (Dagooztuffs; Movitmagots) are characters, not ships.
+
+## L. Warp Rift 34: The Diasporex Gambit (deferred; profiles not transcribed)
+- Hammer Needs an Anvil: Damnation's Fear (Inquisitorial Cruiser with dorsal lance upgrade); Rogue Trader Cruiser Sunstar; 2 Armed Freighters; 4 Cargo Transports.
+- Diversions: 3 Inquisitorial Operations Vessels; 1 Metis class light combat cruiser (Diasporex target).

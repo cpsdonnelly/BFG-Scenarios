@@ -8007,7 +8007,7 @@
   ],
   "xr_dependencies": [
    "Planetary assault scenario (catalogue entry wr-planetary-assault-spreading-war, Warp Rift 21-22); victory and game length come from it",
-   "Dark Eldar Impaler Module (booklet 08_dark-eldar.md; not checked)",
+   "Dark Eldar Impaler Module: not found in the booklet's rules text (searched reference/booklet_rules); the source gives no other definition. Shelved.",
    "Brace for Impact, defences, blast markers, boarding and attack craft (booklet core rules; not checked)",
    "Gas cloud and solar flare terms (booklet core rules; the solar flare's effect is not stated in the source)"
   ],
@@ -8029,6 +8029,86 @@
   "ocr": "no",
   "length": "about 1 page of rules text, with a ship profile printed on the same page",
   "notes": "Printed as a Planetary Assault variant ('the first recorded action against the Ork menace'). Index row: Contact! (WR32, p.20). Tactica Voidis: Warp Rift row 276 lists 'Contact!' as a duplicate (title found in issue; text not compared). The page is three columns; the text layer was checked against the page image. No map is printed on this page. Ship and character names are listed in catalogue/ships_to_revisit.md section K, and profiles are not transcribed."
+ },
+ {
+  "id": "wr-hammer-needs-anvil",
+  "title": "The Hammer Needs an Anvil",
+  "source": "Warp Rift 34 (Tales from the Book of the Void, The Diasporex Gambit, by Jeremiah Crowe); printed as issue 34 in the file name",
+  "pages": "PDF p. 45 (printed not checked)",
+  "author": "Jeremiah Crowe",
+  "in_booklet": "no",
+  "type": "narrative",
+  "generic": "no",
+  "factions_required": "Imperial (Ordo Hereticus) vs Rogue Trader",
+  "forces": "Jeremiah Crowe's Damnation's Fear (Inquisitorial Cruiser with dorsal lance upgrade; Inquisitor Lord with leadership 10 and one additional re-roll, Ordo Hereticus boarding and hit and run rules). Premar Lart's fleet (leadership 9): Rogue Trader Cruiser 'Sunstar' with advanced shielding, 2 Armed Freighters, 4 Cargo Transports. No points values are printed.",
+  "special_rules": [
+   "Set-up: 180cm x 120cm table. Both fleets are deployed on one of the short table edges. The player commanding Premar Lart's fleet must write down in secret on which ship Premar Lart is hiding. Jeremiah Crowe has the first turn.",
+   "Capture: to find and capture Premar Lart, Jeremiah Crowe must successfully board the correct enemy vessel. With a successful hit and run attack, Premar Lart's location can be revealed but not captured.",
+   "Escape pod: if the ship on which Premar Lart is hiding would explode due to the hit and run attack, place an ordnance marker in place. This represents Premar Lart's escape pod. It has a speed of 15cm and can dock again with a friendly ship. The escape can be intercepted by the Damnation's Fear by moving over it. Attack craft from the Damnation's Fear can lock the escape pod into place.",
+   "Battlezone: this battle may take place in any battlezone. Generate as per rulebook."
+  ],
+  "xr_dependencies": [
+   "Ordo Hereticus boarding and hit and run rules (booklet 04_inquisition-grey-knights.md; the rules were not checked against the source's description)",
+   "Hit and run attacks, boarding, ordnance markers, docking (booklet core rules; not checked)",
+   "Battlezone generation (booklet core rules)"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Victory conditions are printed as: Jeremiah Crowe wins if he captures Premar Lart; Premar Lart wins if he escapes from the opposing table edge or destroys the Damnation's Fear. No draw result is printed.",
+   "Game length: 'until Premar Lart is captured, escapes or the Damnation's Fear is destroyed'. The source does not say which turn limit applies, if any.",
+   "Hit and run on the hidden ship: the source does not say what happens when a hit and run attack targets a ship other than the one Premar Lart hides on, or whether the reveal requires a successful hit and run to be 'successful' in the booklet sense. Shelved.",
+   "Escape pod: 'It has a speed of 15cm' does not say whether it turns or how it is moved off the board edge. Shelved.",
+   "Forces: no points values are printed. The Sunstar's advanced shielding is not defined. Shelved.",
+   "Set-up: 'plotted its course so it will intercept the Premar Lart head-on' is a set-up instruction in flavour wording. Recorded as printed; no rule added. Shelved for the owner's decision."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 1 page of rules text, inside a fiction article",
+  "notes": "Printed inside 'Tales from the Book of the Void: The Diasporex Gambit', a fiction article. Only the scenario rules are catalogued; the story text is not transcribed. Scenario Two (Diversions) is a separate entry. Tactica Voidis: not checked for this title (see duplicates table, Warp Rift rows)."
+ },
+ {
+  "id": "wr-diversions",
+  "title": "Diversions",
+  "source": "Warp Rift 34 (Tales from the Book of the Void, The Diasporex Gambit, by Jeremiah Crowe); printed as issue 34 in the file name",
+  "pages": "PDF p. 46 (printed not checked)",
+  "author": "Jeremiah Crowe",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial (Ordo Hereticus) vs Diasporex",
+  "forces": "Jeremiah Crowe's Secret Operations Squadron (3 Inquisitorial Operations Vessels; Inquisitor Lord with leadership 10 and one additional re-roll, Ordo Hereticus boarding and hit and run rules). Diasporex target: 1 Metis class light combat cruiser with leadership 8. No points values are printed.",
+  "special_rules": [
+   "Set-up: the Metis class light combat cruiser is placed in the centre of the table. Jeremiah Crowe enters from one of the long table edges on a perpendicular line with the Metis.",
+   "Mighty explosion templates: each player gets one of each of the three templates, 5 x 10cm, 10 x 10cm and 10 x 15cm.",
+   "Placing mighty explosions: at the beginning of the game each player places them in alternating order, starting with the Jeremiah Crowe player. Mighty explosions must be at least 5cm from other mighty explosions, and may not be closer than 10cm to a spaceship.",
+   "Re-placing: after the end phase, both players each remove 2 mighty explosion templates and place them in another location as desired, following the same guidelines as during set-up.",
+   "Effect: a ship moving through a mighty explosion rolls a D6. 1-2: a strength 6 weapon battery attack (roll 6 attacks versus armour/shields). 3-4: a strength 3 lance attack. 5: a strength 8 weapon battery attack (roll 8 attacks versus armour/shields). 6: a strength 4 lance attack.",
+   "Mighty explosions block the line of fire.",
+   "Battlezone: this battle may take place in any battlezone. Generate as per rulebook."
+  ],
+  "xr_dependencies": [
+   "Ordo Hereticus boarding and hit and run rules (booklet 04_inquisition-grey-knights.md; not checked against the source's description)",
+   "Weapon battery and lance attacks, line of fire, boarding (booklet core rules; not checked)",
+   "Battlezone generation (booklet core rules)"
+  ],
+  "xr_conflicts": [
+   "Source gives the mighty explosion effects as 'strength 3 lance attack' and 'strength 4 lance attack'. The project convention for lances is FP (firepower), with S used only for ordnance. The source wording is kept here; the terminology is a review item. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Template sizes: '5 x 10 centimetres', '10 x 10 centimetres', '10 x 15 centimetres' are read as width by length. The source does not say, so the dimension reading is an assumption. Shelved.",
+   "Lance wording: the source says 'strength 3 lance attack' and 'strength 4 lance attack', which conflicts with the project's FP convention for lances. The source's wording is kept as printed. Shelved.",
+   "Victory conditions: Jeremiah Crowe wins if he boards the Metis; if it is destroyed he salvages it and the result is a draw; if he does not succeed, he loses. The printed text does not say what happens if the Metis escapes, or if Jeremiah Crowe's ships are all destroyed without a boarding. Shelved.",
+   "Game length: 'until Jeremiah Crowe has successfully boarded the Metis or either one of the vessels has been destroyed'. The 'either one of the vessels' reading is taken as the Metis or Jeremiah Crowe's vessel. Shelved.",
+   "Re-placing mighty explosions: 'remove 2 mighty explosion templates' is per player, after the end phase. The source does not say which templates a player may choose, or whether a template that is already in play can be moved again. Shelved.",
+   "Diasporex target: 'capture an intact Diasporex vessel' is the stated aim. The rules do not define intact. Shelved.",
+   "Typos fixed in this entry (noted for the closing list, not as separate items): 'pendicular' to 'perpendicular'; 'Meris Light Combat Cruiser' to 'Metis Light Combat Cruiser'."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 1 page of rules text",
+  "notes": "Second scenario in the same fiction article as The Hammer Needs an Anvil. Story text not transcribed. Ship names: 3 Inquisitorial Operations Vessels and the Metis are listed in catalogue/ships_to_revisit.md section L."
  },
  {
   "id": "ws-callavell",

@@ -378,4 +378,34 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR154. Contact!.** What: Historical summary: the Ork ships 'entered from the planet's edge and from behind the asteroids'. The scenario does not say where either side's ships enter, apart from the transports and the docked start. Not used. Noted only. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 154.
+## The Hammer Needs an Anvil (Warp Rift 34 (Tales from the Book of the Void, The Diasporex Gambit, by Jeremiah Crowe); printed as issue 34 in the file name, PDF p. 45 (printed not checked))
+
+**WR155. The Hammer Needs an Anvil.** What: Victory conditions are printed as: Jeremiah Crowe wins if he captures Premar Lart; Premar Lart wins if he escapes from the opposing table edge or destroys the Damnation's Fear. No draw result is printed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR156. The Hammer Needs an Anvil.** What: Game length: 'until Premar Lart is captured, escapes or the Damnation's Fear is destroyed'. The source does not say which turn limit applies, if any. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR157. The Hammer Needs an Anvil.** What: Hit and run on the hidden ship: the source does not say what happens when a hit and run attack targets a ship other than the one Premar Lart hides on, or whether the reveal requires a successful hit and run to be 'successful' in the booklet sense. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR158. The Hammer Needs an Anvil.** What: Escape pod: 'It has a speed of 15cm' does not say whether it turns or how it is moved off the board edge. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR159. The Hammer Needs an Anvil.** What: Forces: no points values are printed. The Sunstar's advanced shielding is not defined. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR160. The Hammer Needs an Anvil.** What: Set-up: 'plotted its course so it will intercept the Premar Lart head-on' is a set-up instruction in flavour wording. Recorded as printed; no rule added. Shelved for the owner's decision. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Diversions (Warp Rift 34 (Tales from the Book of the Void, The Diasporex Gambit, by Jeremiah Crowe); printed as issue 34 in the file name, PDF p. 46 (printed not checked))
+
+**WR161. Diversions.** What: Template sizes: '5 x 10 centimetres', '10 x 10 centimetres', '10 x 15 centimetres' are read as width by length. The source does not say, so the dimension reading is an assumption. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR162. Diversions.** What: Lance wording: the source says 'strength 3 lance attack' and 'strength 4 lance attack', which conflicts with the project's FP convention for lances. The source's wording is kept as printed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR163. Diversions.** What: Victory conditions: Jeremiah Crowe wins if he boards the Metis; if it is destroyed he salvages it and the result is a draw; if he does not succeed, he loses. The printed text does not say what happens if the Metis escapes, or if Jeremiah Crowe's ships are all destroyed without a boarding. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR164. Diversions.** What: Game length: 'until Jeremiah Crowe has successfully boarded the Metis or either one of the vessels has been destroyed'. The 'either one of the vessels' reading is taken as the Metis or Jeremiah Crowe's vessel. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR165. Diversions.** What: Re-placing mighty explosions: 'remove 2 mighty explosion templates' is per player, after the end phase. The source does not say which templates a player may choose, or whether a template that is already in play can be moved again. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR166. Diversions.** What: Diasporex target: 'capture an intact Diasporex vessel' is the stated aim. The rules do not define intact. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR167. Diversions.** What: Typos fixed in this entry (noted for the closing list, not as separate items): 'pendicular' to 'perpendicular'; 'Meris Light Combat Cruiser' to 'Metis Light Combat Cruiser'. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 167.
