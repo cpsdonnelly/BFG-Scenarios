@@ -230,3 +230,9 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 
 ## O. Warp Rift 43: The Eisner Incident (deferred; profiles not transcribed)
 - The Event Horizon (daemonship; profile on PDF p.58; costs 300 points and a heavy cruiser slot, as printed).
+
+## P. Warp Rift 44: The Engagement at Norduun (deferred; profiles not transcribed)
+- Imperial: Vengeance class Grand Cruiser (flagship); Vanquisher class Battleship (alternative); 4 Cobra class destroyers.
+- Chaos Force A: Desolator class Battleship (flagship); Endurance class light cruiser; 3 Infidel class escorts.
+- Chaos Force B: Inferno class cruiser; 2 Dauntless class light cruisers; 3 Iconoclast class escorts.
+- Convoy: 12 transports.

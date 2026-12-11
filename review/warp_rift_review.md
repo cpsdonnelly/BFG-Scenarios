@@ -562,4 +562,28 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR233. The Eisner Incident (Event Horizon).** What: Special rules text the source describes as 'in regular games' (the Event Horizon may be taken in any Chaos fleet, once) is a rules variant for regular play, and is not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 233.
+## The Engagement at Norduun (Warp Rift 44, June 2024 (file warprift44.pdf; the printed issue number matches), PDF p. 15-17 (printed 15-17))
+
+**WR234. The Engagement at Norduun.** What: Table size: the map gives the zone sizes but the size of the table is not printed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR235. The Engagement at Norduun.** What: Convoy zone depth: the map shows 30cm for the width of the convoy zone but no depth. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR236. The Engagement at Norduun.** What: Warp Gate: the gate sits on the right edge in the top corner, next to Chaos Force B. Its size and exact position beyond the map are not printed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR237. The Engagement at Norduun.** What: Chaos transports: 'cannot disengage' and 'must move in the general direction of the table edge' do not say how a transport gains victory points if it cannot leave the table, or what 'general direction' means. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR238. The Engagement at Norduun.** What: Chaos transports count as 50 points each: the source does not say whether this applies only to transports destroyed, or also to transports that leave the table. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR239. The Engagement at Norduun.** What: Torpedoes: 'torpedoes cannot be shot at targets above 30cm' is printed; the source does not say whether 'above' means 'beyond' (the likely reading) or 'more than'. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR240. The Engagement at Norduun.** What: Volatile nebulas: the bullet list under this rule is printed as the effect of the nebula, but the source does not say whether any other effects apply. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR241. The Engagement at Norduun.** What: Vanquisher alternative: the source says 'use 300 points and the Vanquisher for the Victory Conditions' but does not say whether the Vanquisher's 300 points replace the Vengeance's cost in the Imperial fleet. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR242. The Engagement at Norduun.** What: Keep track: 'the enemy unit cannot be shot at by this unit. It may, however, try to target another enemy unit following the same rules.' The source does not say whether a unit may try more than once in a turn. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR243. The Engagement at Norduun.** What: Imperial victory thresholds: '230' is not defined as a Victory point total for the fleet, or as a total of Imperial victory points including the transports. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR244. The Engagement at Norduun.** What: Ship list note: 'the following selection of ships is not what you would usually expect' is printed. The fleet lists are kept as printed. Ship stats are not transcribed (ships_to_revisit section P). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 244.
