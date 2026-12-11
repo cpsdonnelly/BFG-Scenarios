@@ -46,7 +46,7 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 | BFG Magazine 1-10 | 19 | done |
 | BFG Magazine 11-19 | 21 (`data/bfg_mag_c.json`) | done 2026-12-10: all 13 checklist rows mapped; Magazine 11 and 15 have no scenarios; shelved items in `review/bfg_magazine_11-19_review.md` |
 | Fanatic Magazine and Fanatic Online | 11 (`data/fanatic_batch.json`; Battle Over Kotol counted once) | done 2026-12-10 (Fanatic Magazine 1, 2, 7 and Online 26, 27, 28, 34, 53, 69); Magazines 3-6, 8-10 hold no scenarios by the index |
-| Project Distant Darkness | | |
+| Project Distant Darkness | 28 (`data/distant_darkness.json`: Main 9, Chapter I 12, Chapter II 7) | done 2026-12-11; all 16 Tactica Voidis rows are title duplicates (text not compared; no text layer), Chapter I not in Tactica Voidis; shelved items in `review/distant_darkness_review.md` (DD1-DD33) |
 | Warp Storm and Planet Killer | | |
 | Warp Rift | | |
 | Tactica Voidis (3 new scenarios) | 3 | done (tv-points-of-interest, tv-star-fort-assault, tv-patrol-war); rest of the book is reprints, see `duplicates_tactica_voidis.md` |
@@ -56,5 +56,5 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 
 - Pages with no text layer are not blank: OCR is in `ocr_pages/<publication>/<file>.pNNN.txt` (399 pages). Check it and the rendered page. Audited against the content index: only Tournament Pack A6/B1/B2 (pp.9-11) hold scenario rules among them; Warp Rift 18 p.38 is the Divine Intervention ship sheet; Warp Rift 46 pp.39-78 are Imperial Navy fleet rules and profiles; the rest are covers, art, poems, templates and showcase pages.
 - Page text for the PDFs with a text layer was extracted with `pdftotext -layout` into the scratchpad (regenerate if lost).
-- Project Distant Darkness opponents in the index were inferred from faction mentions on each mission page; confirm when cataloguing.
+- Project Distant Darkness opponents in the index were inferred from faction mentions on each mission page; confirmed when catalogued (2026-12-11).
 - Scenario entries were built from page images at 95-150 dpi where the source is OCR; the entry's `ocr_note` says so.

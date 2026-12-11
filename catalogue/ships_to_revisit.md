@@ -161,3 +161,19 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 - The Fate of the Abhorrence (Online 34): Abhorrence (Desolator), Undeniable (Vengeance), Crown of Steel (Tyrant), Shrouded (Shadow), Eclipse, Hellbore, Acconite, Nightshade and Hemlock profiles.
 - Battle Over Kotol (Online 53): Avenger and White Pride (Cobra escorts), Defiance (Mars heavy cruiser), Indomitable; battle stations, orbital weapons platforms, planetary battery emplacements and airbase profiles.
 - Planet Fall (Online 69): Tezench's Gift (Desolator), Medusa V orbital defences (up to 250 points).
+
+## E. Project Distant Darkness (deferred; profiles not transcribed)
+
+- Lar'shi'vre (Kor'O Ry'zon's flagship) in phases I, II and III, from the Revival supplement; Chapter I and II note the phase used for each mission.
+- Ill'Porrui and Mantis Emissary (Kor'vre L'ikei), and the Marauder Emissary (Kor'vre Nua'ta, with its special missiles); Emissary variants in Main p. 6-11.
+- Explorer 'Ly'tan' Class Battleship and its two Wardens 'Xi's'or Shi'ntai' (Another Day, Another Plan; Ch. I Mission Ten).
+- Eldar: Solaris Class Light Cruiser (Prince Makaviel), Hellebore, Nightshade and Aconite escorts (Another Day); Void Dragon Class Grand Cruiser (Nightmares, Ever Dream).
+- Protector Class Cruiser, phase I and phase II and phase III variants, with Tigershark fighter-bombers (Ry'zon's Protector).
+- Orbital City (Stolen Goods; 130 points, upgrades text missing) and Tau Custodian, Hero and Orca profiles as used.
+- Orbital Dockyard, Remora drones and Security Orbitals (Ch. I Mission Three; the Dockyard in Mission Six has no profile in the source).
+- Reliquary Structure on the planet (Barrage: 4 hitpoints, 6+ armour).
+- Silent Strike depots (4 hitpoints, 5+ armour, 2 shields, 3 turrets, strength 4 battery at 30cm) and the Kor'vattra fleet.
+- Ch. II asteroid build space station (Spirit Within; no profile given).
+- Necron ships in Ch. I Missions Two, Four and Seven: Dirges, Jackals, Scythes and Shrouds.
+- Tyranid ships in Chapter II (Hive ships, Cruisers, Kraken, Vanguard drone ships and escorts), with bracketed options whose meanings are not checked.
+- Pirate and Imperial ships in Hunter Cadre and Light and Darkness (Murder, Endeavour, Escort Carrier, Iconoclast; Dauntless, Sword and other light cruisers).
