@@ -48,7 +48,7 @@
    "Table size ('a square 120-140cm long table').",
    "Whether the low orbit table is used for the hit-and-run (the source asks for one)."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.5 page",
   "notes": "Gehenna campaign special scenario. Needs the Book of Nemesis campaign (tree campaign, pp.36-39) and its defence profiles (pp.24-27). Effect on campaign: D3 random units gain or lose 1 Ld."
  },
@@ -91,7 +91,7 @@
    "Whether the attacker deploying a defender ship counts against either fleet's points.",
    "Table size and which edges."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.4 page",
   "notes": "Gehenna campaign special scenario. Needs the Book of Nemesis campaign (tree campaign, pp.36-39) and its defence profiles (pp.24-27)."
  },
@@ -142,7 +142,7 @@
    "Orbital Command Center troop rating.",
    "'Disengage at least one of his ships': any disengage route."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.5 page",
   "notes": "Gehenna campaign special scenario. Needs the Book of Nemesis campaign (tree campaign, pp.36-39) and its defence profiles (pp.24-27). Effect on campaign: D3 refits for each fleet of the winning side."
  },
@@ -199,7 +199,7 @@
    "Hulk's movement and speed.",
    "Whether the planet's low orbit table is used or the Hulk need only be in the gravity well (the text says 'enters low orbit')."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.5 page",
   "notes": "Gehenna campaign special scenario. Needs the Book of Nemesis campaign (tree campaign, pp.36-39) and its defence profiles (pp.24-27)."
  },
@@ -268,7 +268,7 @@
    "Orbital station LCV-67 profile.",
    "Heading of the reinforcements."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Two-ship duel with reinforcements; a small-game. Re-fight forces on the following page."
  },
@@ -326,7 +326,7 @@
    "Who is the attacker (Chaos moves first).",
    "Admiral rules ('profile and points cost of an Imperial Admiral' in the booklet is a Vice Admiral or Fleet Admiral)."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Needs the Warhost Nemesis fleet list for the re-fight but runs with any Chaos fleet."
  },
@@ -377,7 +377,7 @@
    "Whether a deployed attacker is placed facing any way.",
    "Whether human pirate escorts for the Eldar are legal under the booklet's Eldar list."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Convoy Run variant with a single VIP ship."
  },
@@ -426,7 +426,7 @@
    "Terrain method ('mutually agreed fashion or use tables prepared by organisers').",
    "Table size."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.4 page",
   "notes": "Equal points, any factions."
  },

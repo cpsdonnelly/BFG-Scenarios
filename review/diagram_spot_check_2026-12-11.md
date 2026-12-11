@@ -14,7 +14,7 @@ If a page shows a map, note the scenario and tell me. I will crop it, add a Diag
 
 PDF page numbers match printed page numbers for the four Warp Rift files.
 
-## Result of your check
+## Result of your check (owner checked all five on 2026-12-11: no maps; the 77 are shelved)
 
 1. Fannon's Patrol:
 2. Special Surprise Attack, Limante:

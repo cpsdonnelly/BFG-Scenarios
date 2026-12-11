@@ -85,3 +85,5 @@ Titles that the index or duplicates table list differently from the catalogue en
 - Every file without a diagram was re-viewed page by page in a second pass; none has a map. The `diagram` field in `catalogue/data/*.json` was not updated and can disagree.
 - Readings that differ from the rules text or earlier notes are in each file's Unclear text (for example m14-cerberus-3 "30cm" vs "50cm", the-eisner-incident horizon position, inv-chart asteroid row).
 - Campaign sector maps (m18-elaysion-*) are not tabletop diagrams and say so.
+- Shelved (owner, 2026-12-11): the 77 extracted scenarios with no printed diagram. Five were checked by the owner and have no map. They describe deployment by table edges only, so they probably rely on the base rules' standard deployment layout. Return to them later to decide how to handle the missing layout. `review/diagram_spot_check_2026-12-11.md` holds the checked five.
+- Catalogue `diagram` field updated from "none" to "simple" for 25 entries whose extraction file has a Diagram section; catalogue rebuilt (233 entries).
