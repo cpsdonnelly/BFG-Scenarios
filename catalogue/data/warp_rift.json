@@ -1457,5 +1457,81 @@
   "ocr": "no",
   "length": "about 1 page of rules text",
   "notes": "Second scenario in the same fiction article as The Hammer Needs an Anvil. Story text not transcribed. Ship names: 3 Inquisitorial Operations Vessels and the Metis are listed in catalogue/ships_to_revisit.md section L."
+ },
+ {
+  "id": "wr-haven-asteroids",
+  "title": "The Asteroids (Eldar Haven, scenario one)",
+  "source": "Warp Rift 16, 'A Linked Pair of Scenarios to Introduce the Haven' (file warprift16.pdf)",
+  "pages": "PDF p. 48 (printed 48); Haven Spire rules PDF p. 47",
+  "author": "not printed on the scenario page (the Haven Spire rules are credited to Fafrin)",
+  "in_booklet": "no",
+  "type": "campaign-linked",
+  "generic": "no",
+  "factions_required": "any searcher vs Eldar (Experimental Eldar MMS rules)",
+  "forces": "The searcher has 1500 points, the Eldar 1000 points, as printed.",
+  "special_rules": [
+   "Searching a field: to successfully search a field, the searcher must have unopposed ships or craft in the field. So each player should take plenty of ordnance.",
+   "Battlezone: a cluster of asteroid fields in the outer reaches of any suitable system. The fields are of random shape and size, and positioning is roughly one field to each sixth of the table.",
+   "Deployment: each player starts on a short table edge, a long edge is sunward."
+  ],
+  "xr_dependencies": [
+   "Experimental Eldar MMS rules (the article says they are for use with MMS 1.6; the booklet uses the Eldar MMS v2.0 rules, see CLAUDE.md)",
+   "Asteroid fields (booklet core rules; not checked)",
+   "Ordnance and craft (booklet core rules; not checked)"
+  ],
+  "xr_conflicts": [
+   "The source's Eldar rules are MMS 1.6. The booklet uses the fan Eldar MMS v2.0 rules, which take priority over XR's Eldar. The article's editor's note says MMS 1.7 had just been released. Shelved; the scenario is not checked against MMS v2.0 here.",
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Objective and victory: the objective says 'The Eldar player wins big time if he can prevent this!', but the victory text says 'The game ends when the Eldar withdraw conceding a minor victory to the searcher'. The Eldar's result for preventing the search is not defined in one place. Shelved.",
+   "'Unopposed' is not defined. It is not stated whether an enemy ship in a field blocks a search, or whether an enemy craft counts as opposing. Shelved.",
+   "Game end: the game ends when the Eldar withdraw. The source does not say what happens if the searcher has searched all six fields, or if the Eldar withdraw before any search. Shelved.",
+   "Carry-over: 'all UNCRIPPLED ships move on to the next scenario' is printed, but the source does not say whether the points values, damage or ordnance carry over. Shelved.",
+   "Forces: 'The searcher has 1500 points the Eldar 1000'. The printed sentence has no 'and' and no ship or fleet limits. Shelved."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 1 page of rules text, in a linked pair",
+  "notes": "Scenario one of a linked pair; scenario two is The Haven. Uncrippled ships carry over. The Haven Spire is printed on PDF p.47 with a profile and rules (ship stats not transcribed). Tactica Voidis: the duplicates table lists 'Eldar Hunt: Asteroids' against WR 36; the title is in WR 16 pp.48-49, so that row's issue number is wrong. Corrected in duplicates_tactica_voidis.md."
+ },
+ {
+  "id": "wr-haven",
+  "title": "The Haven (Eldar Haven, scenario two)",
+  "source": "Warp Rift 16, 'A Linked Pair of Scenarios to Introduce the Haven' (file warprift16.pdf)",
+  "pages": "PDF p. 49 (printed 49); Haven Spire rules PDF p. 47",
+  "author": "not printed on the scenario page (the Haven Spire rules are credited to Fafrin)",
+  "in_booklet": "no",
+  "type": "campaign-linked",
+  "generic": "no",
+  "factions_required": "any searcher vs Eldar (Experimental Eldar MMS rules)",
+  "forces": "Both fleets use the uncrippled ships from scenario one. The Eldar additionally have the Haven Spire (500 points, as printed on PDF p.47).",
+  "special_rules": [
+   "Battlezone: the Haven is at the centre, with the nearest asteroids 30cm away. The rest of the field forms a ring 15cm thick.",
+   "Deployment: the uncrippled searcher ships can be placed at any point outside the ring on any facing. Their first move is the move into the field, starting with leadership tests for collision damage.",
+   "Eldar: any surviving Eldar ships from scenario one may be set up anywhere in the inner clearing. They and the Haven may have any CAP deployed.",
+   "Haven Spire, from PDF p.47: leadership 10; speed never reduces by blast markers or damage; turns may move in any direction; 'Damage is taken as a whole and every four points of damage reduces the Havens stats by one fifth. critical hits cause an additional point of damage but have no other effect'."
+  ],
+  "xr_dependencies": [
+   "Asteroid field rules (booklet core rules; the article says 'all asteroid field rules apply'; not checked)",
+   "Leadership tests for collision damage (booklet core rules; not checked)",
+   "Experimental Eldar MMS rules (MMS 1.6 as printed; see scenario one)"
+  ],
+  "xr_conflicts": [
+   "Haven Spire 'speed never reduces by blast markers or damage' and 'turns may move in any direction' are special rules that differ from the booklet's usual speed and turn rules for capital ships. Not checked against XR. XR check deferred (owner instruction).",
+   "The source uses MMS 1.6 (see scenario one; the booklet uses MMS v2.0). Shelved."
+  ],
+  "missing_or_unclear": [
+   "Re-deployment: the note says the Haven 'will always re-deploy after discovery' and that the searchers 'will have ONE chance to destroy the Haven before it redeploys via the webway'. The source does not say where it re-deploys, when, or what happens to its damage. Shelved.",
+   "Damage example: 'for example after 12 points of damage the Haven would be Shields. 2. Turrets 2. Pulsars 2. WB 8. Launch bays 2. Torps. 2.' The printed example does not match the rule text (it is a list of stats, not clearly a worked example). Shelved.",
+   "Victory: 'The searchers win if they destroy the haven or force it to disengage. The Eldar have a minor victory if they prevent this.' 'Disengage' is not defined for the Haven, and the Eldar's 'minor victory' is not scored against the searcher's points. Shelved.",
+   "Collision: the first move is 'into the field starting with leadership tests for collision damage'. The source does not say which ships take the test, or how many. Shelved.",
+   "Surviving Eldar: 'may be set up anywhere in the inner clearing' is printed, but the source does not say whether this is a choice or a requirement. Shelved.",
+   "Haven Spire profile and weapon statistics are printed on PDF p.47 and are not transcribed. The spire's '500 pts' value is the only points value printed."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 1 page of rules text, in a linked pair",
+  "notes": "Scenario two of a linked pair. The article's author note: the Haven 'is always found at the centre of an asteroid field' and 'the Eldar the maximum advantage' is the stated reason. The Haven Spire is a Corsair Eldar base. Ship names: catalogue/ships_to_revisit.md section M."
  }
 ]

@@ -408,4 +408,30 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR167. Diversions.** What: Typos fixed in this entry (noted for the closing list, not as separate items): 'pendicular' to 'perpendicular'; 'Meris Light Combat Cruiser' to 'Metis Light Combat Cruiser'. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 167.
+## The Asteroids (Eldar Haven, scenario one) (Warp Rift 16, 'A Linked Pair of Scenarios to Introduce the Haven' (file warprift16.pdf), PDF p. 48 (printed 48); Haven Spire rules PDF p. 47)
+
+**WR168. The Asteroids (Eldar Haven, scenario one).** What: Objective and victory: the objective says 'The Eldar player wins big time if he can prevent this!', but the victory text says 'The game ends when the Eldar withdraw conceding a minor victory to the searcher'. The Eldar's result for preventing the search is not defined in one place. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR169. The Asteroids (Eldar Haven, scenario one).** What: 'Unopposed' is not defined. It is not stated whether an enemy ship in a field blocks a search, or whether an enemy craft counts as opposing. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR170. The Asteroids (Eldar Haven, scenario one).** What: Game end: the game ends when the Eldar withdraw. The source does not say what happens if the searcher has searched all six fields, or if the Eldar withdraw before any search. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR171. The Asteroids (Eldar Haven, scenario one).** What: Carry-over: 'all UNCRIPPLED ships move on to the next scenario' is printed, but the source does not say whether the points values, damage or ordnance carry over. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR172. The Asteroids (Eldar Haven, scenario one).** What: Forces: 'The searcher has 1500 points the Eldar 1000'. The printed sentence has no 'and' and no ship or fleet limits. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## The Haven (Eldar Haven, scenario two) (Warp Rift 16, 'A Linked Pair of Scenarios to Introduce the Haven' (file warprift16.pdf), PDF p. 49 (printed 49); Haven Spire rules PDF p. 47)
+
+**WR173. The Haven (Eldar Haven, scenario two).** What: Re-deployment: the note says the Haven 'will always re-deploy after discovery' and that the searchers 'will have ONE chance to destroy the Haven before it redeploys via the webway'. The source does not say where it re-deploys, when, or what happens to its damage. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR174. The Haven (Eldar Haven, scenario two).** What: Damage example: 'for example after 12 points of damage the Haven would be Shields. 2. Turrets 2. Pulsars 2. WB 8. Launch bays 2. Torps. 2.' The printed example does not match the rule text (it is a list of stats, not clearly a worked example). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR175. The Haven (Eldar Haven, scenario two).** What: Victory: 'The searchers win if they destroy the haven or force it to disengage. The Eldar have a minor victory if they prevent this.' 'Disengage' is not defined for the Haven, and the Eldar's 'minor victory' is not scored against the searcher's points. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR176. The Haven (Eldar Haven, scenario two).** What: Collision: the first move is 'into the field starting with leadership tests for collision damage'. The source does not say which ships take the test, or how many. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR177. The Haven (Eldar Haven, scenario two).** What: Surviving Eldar: 'may be set up anywhere in the inner clearing' is printed, but the source does not say whether this is a choice or a requirement. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR178. The Haven (Eldar Haven, scenario two).** What: Haven Spire profile and weapon statistics are printed on PDF p.47 and are not transcribed. The spire's '500 pts' value is the only points value printed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 178.

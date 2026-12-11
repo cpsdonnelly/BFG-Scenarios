@@ -220,3 +220,6 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 ## L. Warp Rift 34: The Diasporex Gambit (deferred; profiles not transcribed)
 - Hammer Needs an Anvil: Damnation's Fear (Inquisitorial Cruiser with dorsal lance upgrade); Rogue Trader Cruiser Sunstar; 2 Armed Freighters; 4 Cargo Transports.
 - Diversions: 3 Inquisitorial Operations Vessels; 1 Metis class light combat cruiser (Diasporex target).
+
+## M. Warp Rift 16: The Haven (deferred; profiles not transcribed)
+- The Eldar Haven Spire (500 points; a Defence-class base with pulsar lances, weapon batteries, launch bays and torpedoes). Its profile is printed on PDF p.47 of warprift16.pdf.

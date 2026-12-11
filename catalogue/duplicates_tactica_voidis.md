@@ -181,8 +181,8 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | Warp Rift | 240 | Who Goes There? | Duplicate (title found in issue; text not compared) | WR 14 |
 | Warp Rift | 241 | Cat and Mouse | Duplicate (title found in issue; text not compared) | WR 15 |
 | Warp Rift | 242 | The Solar Collectors | Duplicate (title found in issue; text not compared) | WR 15 |
-| Warp Rift | 243 | Eldar Hunt: Asteroids | Duplicate (title found in issue; text not compared) | WR 36 |
-| Warp Rift | 244 | Eldar Hunt: The Haven | Duplicate (title found in issue; text not compared) | WR 36 |
+| Warp Rift | 243 | Eldar Hunt: Asteroids | Duplicate (title found in issue; text not compared) | WR 16 (corrected from WR 36; pp.48-49) |
+| Warp Rift | 244 | Eldar Hunt: The Haven | Duplicate (title found in issue; text not compared) | WR 16 (corrected from WR 36; pp.48-49) |
 | Warp Rift | 245 | Convoy Battle | Duplicate (title found in issue; text not compared) | WR 19 |
 | Warp Rift | 247 | Fall of Ar’cianr | Duplicate (title found in issue; text not compared) | WR 20 |
 | Warp Rift | 249 | Unknown Weapons | Duplicate (title found in issue; text not compared) | WR 20 |
