@@ -3465,7 +3465,7 @@ Five divisions each, one on the table at the start and the rest arriving one mar
 - Two printed words are missing in the OCR on 'divisions' (the sentence breaks after 'represent their divis'); read the page image.
 - Starting forces map not checked.
 
-**Notes.** Printed page note: there is no BBGM scenario 52 between Star Fort Assault and this one; the sequence is 50, 51, 52 Exterminatus.
+**Notes.** Printed as scenario 51 (the OCR of its heading is damaged); Exterminatus follows as scenario 52.
 
 #### Exterminatus (BBGM version) (`tv-bbgm-exterminatus`)
 
