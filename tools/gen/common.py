@@ -1,5 +1,5 @@
 import json, os
-OUT = "/home/user/bfg-scenarios/catalogue/data"
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "catalogue", "data")
 def save(name, entries):
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
         json.dump(entries, f, indent=1, ensure_ascii=False)

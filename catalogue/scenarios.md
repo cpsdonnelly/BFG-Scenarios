@@ -2079,7 +2079,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Main (Revival), pdf p. 18-19. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: small-game. Generic: no. Factions: Tau vs Novamarines (Space Marines). In booklet: no. OCR: no. Diagram: complex. Rules text: about 2 pages of text, including the story.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: 1x Mantis Class Emissary, commanded by Kor'vre L'ikei. Novamarines: 1x Strike Cruiser (Daedalus), commanded by Captain Veliaz, Leadership 9, 1 re-roll. No points values.
 
@@ -2102,7 +2102,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Main (Revival), pdf p. 20. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: raid. Generic: no. Factions: Tau vs Imperial Navy. In booklet: no. OCR: no. Diagram: complex. Rules text: about 1.5 pages of text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: 1x Phase II Protector Class Cruiser, commanded by Kor'O Ry'zon; 4x Castellan Class Escorts. Imperial Navy convoy: 1x Endeavour Class Light Cruiser, commanded by Captain Murinsk (Leadership 8, 1 re-roll); 1x Endurance Class Light Cruiser; 1x Defiant Class Light Cruiser; 1x Firestorm Class Escort; 3x Sword Class Escorts; 6x Cargo Freighters (transports). No points values.
 
@@ -2126,7 +2126,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Main (Revival), pdf p. 21. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: raid. Generic: no. Factions: Tau vs Rogue Traders. In booklet: no. OCR: no. Diagram: complex. Rules text: about 1 page of text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: 3x Castellan Class Escorts, commanded by Kor'vre Sheva's; 2x Warden Class Escorts; 1x Tau Orbital City (130 points, no stats given here). Rogue Trader (rules from Warp Rift 17): 1x Trade Galleon Archis Noca Pattern with an extra turret upgrade, commanded by Captain Lunerton (Leadership 8, 1 re-roll); 2x Recommissioned Escorts; 1x Pinnace; 1x Brigantine; 6x Armed Cargo Vessels.
 
@@ -2150,7 +2150,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Main (Revival), pdf p. 22-23. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: raid. Generic: no. Factions: Tau vs Chaos. In booklet: no. OCR: no. Diagram: complex. Rules text: about 2 pages of text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Strike fleet: 1x Custodian Class Battleship; 3x Warden Class Escorts; 2x Emissary Class Light Cruisers; 1x Marauder Class Emissary, commanded by Kor'vre Nua'ta; 6x Castellan Class Escorts. Chaos fleet: 1x Hades Class Heavy Cruiser, Lord Gha'har'hagnish (Leadership 9, 1 re-roll); 1x Devastation Class Cruiser; 2x Murder Class Cruisers; 3x Iconoclast Class Escorts; 2x Idolator Class Escorts. Orbital defences: 2x Weapon Battery platforms; 1x Lance Platform; 1x Minefield. Planetary defences: 1x Torpedo Platform; 1x Weapon Battery. The Reliquary Structure is on the planet: 4 hitpoints, 6+ armour, no weaponry.
 
@@ -2174,7 +2174,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Main (Revival), pdf p. 24. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: battle. Generic: no. Factions: Tau (Distant Darkness and Tau ECF) vs Orks. In booklet: no. OCR: no. Diagram: complex. Rules text: about 1.5 pages of text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Strike fleet: 1x Protector Class Cruiser, commanded by Kor'el Tas'ka; 2x Castellan Class Escorts. Ork fleet: 1x Terror Kroozer, commanded by Warlord Raghaxhor; 1x Kill Kroozer with 6 hits left and port armament damaged; 1x Kill Kroozer; 2x Brute Ram Ships; 4x Ravager Class Escorts; 3x Onslaught Class Escorts. Tau ECF: 1x Hero Class Cruiser; 2x Merchant Class Light Cruisers with Grav Hooks; 4x Orka Class Escorts; 3x Defender Class Escorts. No points values.
 
@@ -2198,7 +2198,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Main (Revival), pdf p. 25. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: raid. Generic: no. Factions: Tau vs Imperial Navy. In booklet: no. OCR: no. Diagram: complex. Rules text: about 1.5 pages of text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Strike fleet: up to 1000 points, which may include one or more Distant Darkness commanders. Imperial Navy: up to 1500 points, led by Fleet Admiral Starking (Leadership 8, 2 re-rolls; his cost is included in the 1500). It may take 150 points of orbital defences, except Space Stations or Orbital Dockyards. 500 points are deployed in the patrol zone. Four depots (each: 4 hitpoints, 5+ armour, 2 shields, 3 turrets, strength 4 weapon battery at 30cm all round). Kor'vattra fleet: 1000 points, arriving after turn 8.
 
@@ -2223,7 +2223,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Main (Revival), pdf p. 26. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: battle. Generic: no. Factions: Tau vs Pirates. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Strike fleet: 1x Phase 2 Protector Class Cruiser, commanded by Kor'O Ry'zon, with Tigershark fighter-bombers; 1x Phase 3 Protector Class Cruiser, commanded by Kor'el Tas'ka; 3x Castellan Class Escorts. Pirate fleet: 1x Murder Class Cruiser, commanded by Master DuPouzin (Leadership 8, 2 re-rolls); 1x Endeavour Class Light Cruiser; 2x Escort Carriers; 3x Iconoclast Class Destroyers; 2x Sword Class Frigates; 2x Firestorm Class Frigates. No points values.
 
@@ -2247,7 +2247,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Main (Revival), pdf p. 27-28. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: battle. Generic: no. Factions: Tau vs Corsair Eldar. In booklet: no. OCR: no. Diagram: complex. Rules text: about 2 pages of text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau 'Ly'tan' fleet: 1x Explorer 'Ly'tan' Class Battleship (Leadership 9, 1 re-roll); 2x Warden Class 'Xi's'or Shi'ntai' Escorts. Corsair Eldar: 1x Solaris Class Light Cruiser, commanded by Prince Makaviel (Leadership 9, 2 re-rolls); 2x Hellebore Class Escorts; 2x Nightshade Class Escorts; 1x Aconite Class Escort, squadroned with the Nightshades. Tau Sheva's rescue fleet: 1x Protector Class Cruiser, commanded by Sheva's; 1x Protector Class Cruiser with Tigershark fighter-bombers; 3x Castellan Class Escorts. No points values.
 
@@ -2272,7 +2272,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Main (Revival), pdf p. 29. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: narrative. Generic: no. Factions: Tau vs Dark Eldar. In booklet: no. OCR: no. Diagram: complex. Rules text: about 2 pages of text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: Kor'vre Nua'ta, Marauder Class Emissary; Kor'vre L'ikei, Mantis Class Emissary. Dark Eldar: 1x Corsair Class Escort with weapon batteries; 1x Corsair Class Escort with torpedoes. No points values.
 
@@ -2297,7 +2297,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 6-7. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: battle. Generic: no. Factions: Tau (Distant Darkness) vs Tau (two Lar'shi class vessels; side not stated in the set-up). In booklet: no. OCR: no. Diagram: none. Rules text: about 1.5 pages (story plus set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Distant Darkness: Lar'shi'vre Ry'zon (Kor'O Ry'zon) with one Castellan, two Barracudas launched from Ry'zon, and the Ill'Porrui Mantis (Kor'vre L'ikei) placed on Lock On special orders. Two Lar'shi class vessels: the first has lost 4 hitpoints and an engine critical hit, the second has lost 1 hitpoint and has one blast marker in contact.
 
@@ -2321,7 +2321,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 8-11. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: battle. Generic: no. Factions: Tau vs Necrons. In booklet: no. OCR: no. Diagram: none. Rules text: about 3 pages (story plus set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: three Castellan Class Escorts (Kor'el Tas'ka's group), one of which must escape. Necrons: three Jackals and two Dirges.
 
@@ -2344,7 +2344,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 12-16. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: raid. Generic: no. Factions: Tau (Mantis infiltrating) vs Tau (Orbital Dockyard and Security Orbitals). In booklet: no. OCR: no. Diagram: none. Rules text: about 4 pages (story plus set-up and rules).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Distant Darkness: Ill'Porrui Mantis Emissary (Kor'vre L'ikei). Defender: Orbital Dockyard launching Remora drone fighters; two Security Orbitals. No points values.
 
@@ -2368,7 +2368,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 17-18. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: raid. Generic: no. Factions: Tau vs Necrons. In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: five Tau transports and two Defender Class escorts. Necrons: three Dirges and two Jackals.
 
@@ -2391,7 +2391,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 19-21. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: raid. Generic: no. Factions: Tau vs Imperial Navy. In booklet: no. OCR: no. Diagram: none. Rules text: about 3 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: Marauder Emissary commanded by Kor'vre Nua'ta, and a hidden Merchant class light cruiser (Dal'yth configuration with hull upgrade) represented by a contact marker. Imperial flotilla: one Dauntless class light cruiser and four Sword class rapid strike vessels.
 
@@ -2414,7 +2414,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 22-25. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: raid. Generic: no. Factions: Tau (Distant Darkness) vs Tau drones and a Dockyard. In booklet: no. OCR: no. Diagram: none. Rules text: about 4 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Distant Darkness: five Protector Class Cruisers (phase II), each commanded by one of the heroes. Opposing: an orbital dockyard on a large flying base, releasing drones each turn (D6 + 2 per turn).
 
@@ -2439,7 +2439,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 26-28. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: small-game. Generic: no. Factions: Tau (Ly'tan's shuttle) vs Tau (Merchant, Ion Cannon variant). In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of set-up plus story.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Ly'tan's shuttle (a marker, speed 15cm). One Merchant class vessel (Ion Cannon variant).
 
@@ -2463,7 +2463,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 29. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: battle. Generic: no. Factions: Tau vs Necrons. In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: five Protector Class Cruisers (phase II), in wing formation, each commanded by one of the heroes. Necrons: two Scythes, two Shrouds, three Jackals and three Dirges.
 
@@ -2487,7 +2487,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 30-33. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: battle. Generic: no. Factions: Tau (Empire) vs Novamarines. In booklet: no. OCR: no. Diagram: none. Rules text: about 4 pages (story plus fleet lists).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Novamarines (random leadership): Horizon's Edge (Master of the Fleet Lonan Dunhir, Leadership 10, 2 re-rolls); four Strike Cruisers; two groups of two Nova frigates; three Gladius frigates; three Hunter destroyers. Tau (random leadership): one Explorer (launch bay variant) commanded by Kor'el Or'nri (Leadership 8, 1 re-roll); two Heroes (ion cannon variant); two Emissaries (standard Forgeworld variant); two Merchants (ion cannon variant); three Castellan frigates (standard Forgeworld variant); three Defender frigates; two Messengers.
 
@@ -2511,7 +2511,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 38-39. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: small-game. Generic: no. Factions: Tau (Garit's shuttle) vs Tau (Barracudas). In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of set-up plus story.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Garit's shuttle (a marker, speed 20cm, small railgun 15cm). The Tau Empire player rolls D3 at the start of each movement phase; the result is the number of Barracudas that appear chasing the shuttle (speed 25cm, fire 15cm, hit on 5+).
 
@@ -2535,7 +2535,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 34-37. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: battle. Generic: no. Factions: Tau (Distant Darkness) vs Tau Empire. In booklet: no. OCR: no. Diagram: none. Rules text: about 4 pages (story plus fleet lists).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Distant Darkness fleet (random leadership): one Custodian (Leadership 9, 1 re-roll); three Protectors; two Emissaries; three Wardens; six Castellans. Tau Empire fleet (random leadership): one Custodian commanded by Kor'O A'zju (Leadership 9, 2 re-rolls); one Explorer (launch bay variant); two Protectors; two Heroes; three Castellans; three Orcas; three Wardens.
 
@@ -2559,7 +2559,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter I: The Art of Command, pdf p. 40-43. Author: Roy 'Horizon' Amkreutz (signed the foreword). Type: battle. Generic: no. Factions: Tau (Distant Darkness Heroes) vs Tau Empire. In booklet: no. OCR: no. Diagram: none. Rules text: about 4 pages (story plus set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Distant Darkness: Fio'O Ly'tan's Explorer (reduced to 7 hitpoints, thrusters critical hit, starboard weaponry damaged) with two Wardens; five Protectors (the heroes). Tau Empire fleet (random leadership): two Heroes (Leadership 8, 1 re-roll each; one with shield collapse and 6 hitpoints, the other with 7 hitpoints; both unreloaded and on Brace for Impact); two Protectors (one with 3 hits remaining, the other with a fire critical hit); three Castellans.
 
@@ -2583,7 +2583,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter II: Distant Sun, pdf p. 6-9. Author: Not stated in the file (Project Distant Darkness series; see the Main entry). Type: battle. Generic: no. Factions: Tau vs Tyranids. In booklet: no. OCR: no. Diagram: none. Rules text: about 3 pages (story plus set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Hunter fleet: three Protector Class Cruisers, commanded by Kor'O Ry'zon, Kor'el L'ikei and Kor'el Nua'ta. Tyranid Vanguard fleet: 8x Vanguard Drone Ships [4x Pyro-acid battery + 4x Feeder tentacles]; 6x Kraken [3x Massive Claws + 3x Torpedoes]; 4x Kraken [2x Pyro-acid battery + 2x Feeder Tentacles]. No points values.
 
@@ -2608,7 +2608,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter II: Distant Sun, pdf p. 10-14. Author: Not stated in the file (Project Distant Darkness series; see the Main entry). Type: raid. Generic: no. Factions: Tau vs Tau Empire convoy. In booklet: no. OCR: no. Diagram: none. Rules text: about 4 pages (story plus set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Hunter fleet: Protector Class Cruiser commanded by Kor'el Tas'ka; Protector Class Cruiser commanded by Kor'el Sheva's. Tau Empire convoy: Hero Class Cruiser (Leadership 7); Emissary Class Light Cruiser (Leadership 8); Emissary Class Light Cruiser (Leadership 6); 2x Defender Class escorts (Leadership 7); 10x Tau Cargo Transports (Leadership 6).
 
@@ -2632,7 +2632,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter II: Distant Sun, pdf p. 15-21. Author: Not stated in the file (Project Distant Darkness series; see the Main entry). Type: battle. Generic: no. Factions: Tau with Eldar vs Tyranids. In booklet: no. OCR: no. Diagram: none. Rules text: about 7 pages (story plus set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Hunter fleet: Protector Class Cruisers commanded by Kor'O Ry'zon, Kor'el Tas'ka and Kor'el Sheva's; Void Dragon Class Grand Cruiser (Leadership 10, 3 re-rolls; '= Flame of Asuryan, MMS rules'). Tyranid fleet: Hive ship (Leadership 8) [prow Feeder tentacles and Massive Claws, Thorax Pyro-acid battery, port and starboard launch bays x2, bio-plasma discharge] + [Adrenaline Sacs]; Tyranid Cruiser [prow Torpedoes, Thorax Feeder tentacles, port/starboard Pyro-acid battery, bio-plasma discharge]; Tyranid Cruiser [prow Massive Claws, Thorax Torpedoes, port/starboard Pyro-acid battery x2] + [Solar Vanes]; 6x Escort Drones; 8x Vanguard Drone Ships; 6x Kraken; 4x fighters and 4x assault boats.
 
@@ -2657,7 +2657,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter II: Distant Sun, pdf p. 22-27. Author: Not stated in the file (Project Distant Darkness series; see the Main entry). Type: battle. Generic: no. Factions: Tau vs Orks. In booklet: no. OCR: no. Diagram: none. Rules text: about 5 pages (story plus set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Hunter fleet: one Protector Class Cruiser commanded by Kor'el Nua'ta. Ork fleet: Kill Kroozer (Leadership 7); two Onslaught Escort Class entries (Leadership 5); two Onslaught Escort Class entries (Leadership 6). No points values.
 
@@ -2682,7 +2682,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter II: Distant Sun, pdf p. 28-32. Author: Not stated in the file (Project Distant Darkness series; see the Main entry). Type: battle. Generic: no. Factions: Tau vs Tyranids. In booklet: no. OCR: no. Diagram: none. Rules text: about 4 pages (story plus set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Hunter fleet: three Protector Class Cruisers, commanded by Kor'O Ry'zon, Kor'el Tas'ka and Kor'el Sheva's. Tyranid fleet: Hive ship (Leadership 8) [prow bio-plasma spines, Thorax Pyro-acid battery, port/starboard launch bay x1, bio-plasma discharge x2] + [More Discharge Vents]; Tyranid Cruiser [prow Massive Claws, Thorax Feeder tentacles, port/starboard Pyro-acid battery, bio-plasma discharge] + [Reinforced Carapace]; Tyranid Cruiser [prow Pyro-acid battery, Thorax Torpedoes, port/starboard Pyro-acid battery x2] + [Extra Spore Cysts]; 6x Escort Drones; 2x fighters; 3x assault boats.
 
@@ -2706,7 +2706,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter II: Distant Sun, pdf p. 33-41. Author: Not stated in the file (Project Distant Darkness series; see the Main entry). Type: raid. Generic: no. Factions: Tau vs Tyranids. In booklet: no. OCR: no. Diagram: none. Rules text: about 9 pages (story plus set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Hunter fleet: five Protector Class Cruisers, commanded by Kor'O Ry'zon, Kor'el L'ikei, Kor'el Nua'ta (with orbital mines), Kor'el Sheva's and Kor'el Tas'ka. Tyranid fleet: Hive ship (Leadership 9) [prow Feeder tentacles and Massive Claws, Thorax Pyro-acid battery, port/starboard launch bay x2, bio-plasma discharge] + [Solar Vanes and Extra Spore Cysts]; Hive ship (Leadership 8) [prow Pyro-acid battery, Thorax bio-plasma discharge, port/starboard launch bay x1, bio-plasma discharge, Pyro-acid battery] + [Reinforced Carapace and Mucous Membrane]; Tyranid Cruiser [prow Pyro-acid battery, Thorax Torpedoes, port/starboard bio-plasma x2] + [More Discharge Vents and Reinforced Carapace]; Tyranid Cruiser [prow Massive Claws, Thorax Feeder tentacles, port/starboard Pyro-acid battery and bio-plasma discharge] + [Solar Vanes]; 6x Escort Drones; 6x Escort Drones; 4x Vanguard Drone Ships; 4x Vanguard Drone Ships; 3x fighters, 4x assault boats and 3x boarding torpedoes; Kraken Group: 10x Kraken [5x Massive Claws + 5x Torpedoes] and 10x Kraken [5x Pyro-acid battery + 5x Feeder Tentacles].
 
@@ -2731,7 +2731,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 *Project Distant Darkness Chapter II: Distant Sun, pdf p. 42-51. Author: Not stated in the file (Project Distant Darkness series; see the Main entry). Type: battle. Generic: no. Factions: Tau and Eldar vs Tyranids. In booklet: no. OCR: no. Diagram: none. Rules text: about 10 pages (story plus set-up and epilogue).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau Hunter fleet: Protector commanded by Kor'O Ry'zon (5 hitpoints left; port ion cannon damaged; no attack craft, non-repairable); Protector commanded by Kor'el L'ikei (5 hitpoints left; starts with 2 blast markers in contact); Protector commanded by Kor'el Sheva's (1 hitpoint left; shields collapsed; port weaponry offline; starts on Brace for Impact; no attack craft, non-repairable). Eldar: Void Dragon Class Grand Cruiser (Leadership 10, 3 re-rolls; '= Flame of Asuryan, MMS rules advised'). Tyranid fleet: Hive ship (Leadership 9) [with Solar Vanes and Extra Spore Cysts]; Hive ship (Leadership 8, down to 9 hits); Tyranid Cruiser (down to 5 hits); Tyranid Cruiser (down to 3 hits, crippled); 4x Escort Drones; 5x Escort Drones; 2x Vanguard Drone Ships; 4x Vanguard Drone Ships; 1x fighters, 5x assault boats and 5x boarding torpedoes.
 
@@ -3835,7 +3835,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 5 (Nov/Dec 2004), PDF p. 26-30 (printed 25-29). Author: Gaunts Ghost. Type: battle. Generic: no. Factions: Imperial vs Chaos. In booklet: no. OCR: no. Diagram: complex. Rules text: about 4 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Chaos defence: a Chaos Lord (Tzeentch mark, Leadership +1, 1 re-roll) aboard a Desolator battleship with Vortex Torpedoes and Thousand Sons and Terminators crew (Leadership +1); 4 Infidel raiders with Vortex Torpedoes (fight as a squadron); 2 space stations (Fort Morgan and Fort Gaines); 1 orbital torpedo launcher with Vortex Torpedoes; 3 minefields. Imperial 'Port Breaking' force: an Admiral (Leadership 9, 2 re-rolls), 2 Dominator and 2 Gothic class cruisers, 4 Dauntless light cruisers, 4 Sword frigates and 6 Cobra destroyers. No points values are given.
 
@@ -3860,7 +3860,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 5 (Nov/Dec 2004), PDF p. 33-35 (printed 32-34). Author: Ray Bell. Type: battle. Generic: no. Factions: suited to Chaos vs Imperial; other races may replace Imperial. In booklet: no. OCR: no. Diagram: none. Rules text: about 3 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Defender 1500pts; attacker 1500pts plus two free activated Blackstones (3000pts). The defender may spend an extra 3D6x10pts on High Orbit Defences and must buy at least one Orbital Defence Platform (laser, torpedo or weapons). Defender sets up up to 2/3 of its fleet (1000pts) defending the planet and the rest (up to 750pts) on patrol.
 
@@ -3886,7 +3886,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 9, PDF p. 31-33 (printed 30-32). Author: CyberShadow. Type: raid. Generic: no. Factions: Imperial vs Chaos. In booklet: no. OCR: no. Diagram: none. Rules text: about 3 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: one Inquisition Black Ship (single super heavy transporter, the source's Imperial Super Heavy Troop Transporter, not stated in full here), plus two cruisers and one squadron of five escorts of the Imperial player's choice. At most one cruiser may carry attack craft launch bays; only fighters may be launched (no bombers). Chaos: four cruisers, at most one with attack craft launch bays. No points values given.
 
@@ -3911,7 +3911,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 10, PDF p. 36-40 (printed 35-39). Author: Ray Bell. Type: battle. Generic: no. Factions: Imperial (attacker) vs Ork (defender). In booklet: no. OCR: no. Diagram: none. Rules text: about 5 pages (including the re-enactment).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Points limit to be agreed. Attacker spends up to the limit on its fleet. Defender spends up to the limit, but must choose capital ships or squadrons as targets, and the targets' total cannot exceed one third of the defender's fleet value. Defences may be bought from the points limit; no planet is needed. Re-enactment option: the fleet lists given in the source (Imperial and Ork), with the source's special rules and the Outer Reaches Generator for terrain.
 
@@ -3937,7 +3937,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 11, PDF p. 30-32. Author: Roy 'Horizon' Amkreutz. Type: battle. Generic: no. Factions: Imperial Navy vs Orks, with an Eldar vessel controlled by the Ork player or a third player. In booklet: no. OCR: no. Diagram: none. Rules text: about 3 pages of rules.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial Navy: up to 1000pts, at least 50% escorts; Captain Durhan commands a Lunar class cruiser (Daecis III), leadership 8 and 1 re-roll. Orks: up to 1250pts, at least 50% escorts. Eliarenath's Gift: a Corsair Eldar Eclipse class cruiser, leadership 10 and 1 re-roll (usable only on this ship), commanded by the Ork player or a third player.
 
@@ -3962,7 +3962,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 13 (Void Stalker), PDF p. 36-37. Author: Dex 'Admiral D'Artagnan' Sy. Type: raid. Generic: no. Factions: Space Wolves vs Imperial Navy. In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Space Wolves: up to 1250pts. Imperial task force: a fleet of up to 750pts escorting 500pts worth of transports, with a pair of cruisers of the same class. The Imperial task force commander must be in one of the two ships of that class. The source says 'Each ship must not be worth more than 185 points', which is printed in the Forces paragraph and is not clear whether it covers the Imperial ships only.
 
@@ -3987,7 +3987,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 13 (Void Stalker), PDF p. 38-39. Author: Dex 'Admiral D'Artagnan' Sy. Type: raid. Generic: no. Factions: Imperial Navy vs Space Wolves. In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Space Wolves: up to 1000pts, excluding the captured vessel. They may purchase up to 3 minefields. Imperial Navy: up to 1500pts, choosing only escorts, cruisers, battlecruisers and battleships from its fleet list. Captured vessel: a Lunar class cruiser (suggested by the source), leadership 6, starts with half its hit points, and cannot take All Ahead Full.
 
@@ -4012,7 +4012,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 14 (Void Stalker), PDF p. 29-30. Author: Alun 'Fafrin' Lucas. Type: battle. Generic: no. Factions: Imperial vs Orks (hulks and roks; the source is written for an Ork player). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Suggested 1000pts for each force. The Imperial fleet is set up on the opposite base line. The Ork force is hidden as asteroids until activated; its ships are the hulk and roks described in the source's article on hulks and roks (not in this issue).
 
@@ -4038,7 +4038,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 15 (Void Stalker, Diasporex), PDF p. 31. Author: Mitch. Type: raid. Generic: no. Factions: Diasporex (the mouse) vs any patrol (the cat). In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Agree a points limit. The patrol ('cat') may spend up to the limit; the Diasporex ('mouse') may spend up to 25% of it. The source calls 1000:250 ideal.
 
@@ -4062,7 +4062,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 15 (Void Stalker, Diasporex), PDF p. 32. Author: Mitch. Type: raid. Generic: no. Factions: Diasporex (defending) vs any attacker. In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Agree a points limit; both sides may spend up to it in total. The Diasporex have one solar collector per 250pts their fleet is worth.
 
@@ -4087,7 +4087,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 19 (Void Stalker), PDF p. 29-30. Author: CELS (Anargo Sector Project). Type: raid. Generic: no. Factions: Imperial convoy (defender) vs any attacker. In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Defender: an Imperial convoy with any number of transports, each with a transport capacity, totalling 30 transport capacity points for every 2000 points of military vessels (the source's rule: 1.5 transport capacity points per 100 points of military vessels). Transports may be fifteen freighters, three heavy barges, or any mix. Military vessels from the Imperial Navy, Adeptus Astartes, Rogue Trader or Adeptus Mechanicus lists. Attacker: the same points value as the defending convoy's military vessels.
 
@@ -4112,7 +4112,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 20 (Void Stalker), PDF p. 25-26. Author: Ehlijen. Type: battle. Generic: no. Factions: Tau vs Tyranids. In booklet: no. OCR: no. Diagram: complex. Rules text: about 3 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tyranids (default): Force 1 up to 100pts (hive ship with weapons and escorts); Force 2 cruisers and escorts up to 500pts; Force 3 up to 400pts, arriving later. Tau fleet up to 1750pts using both ECF and CPF ships, up to 3 planetary ground defences, and 5 transports. Alternative Tyranid forces: Force 1 hive ships and escorts up to 750pts; Force 2 cruisers and escorts up to 500pts; Force 3 up to 400pts. Forces 1 and 2 may be treated as one force for composition restrictions; Force 3 must meet any restrictions on its own. The defenders are set up on the low orbit table. The default set-up uses the named ships in the source (in ships_to_revisit).
 
@@ -4137,7 +4137,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 20 (Void Stalker), PDF p. 27. Author: Volandum. Type: battle. Generic: no. Factions: Tau vs Tyranids (splinter fleet). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: any standard Tau fleet; each ship may gain twice the number of gravity hooks, if the Tau player wishes. Tyranids: a Tyranid hive fleet with restrictions: Vanguard Drones and Kraken are not allowed, and no evolutionary mutations may be taken. The source recommends a Tau fleet 1.5 times the size of the Tyranid fleet.
 
@@ -4162,7 +4162,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 21 (Void Stalker), PDF p. 24. Author: Reg Steiner. Type: battle. Generic: no. Factions: Imperial vs Orks (attacker and defender roles may be swapped, see special rules). In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 2 cruisers (only one may be a battlecruiser), 3 Swords (Squadron 1), 3 Swords (Squadron 2). Ork: choose 3 types of escort and roll 1D6 for each type: a 1 or 6 is a miss, 2-5 gives that number of that type. Roll this twice; the two resultant forces are hidden in two of the three asteroid fields. For a tougher game, a third randomly generated force is placed in the third field. No points values are given.
 
@@ -4188,7 +4188,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 22 (Void Stalker), PDF p. 29. Author: Andy 'Ruckdog' Rucker. Type: small-game. Generic: yes. Factions: any vs any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Both fleets picked to an equal points value of 1500pts or less. No further restrictions on types or costs of ships.
 
@@ -4212,7 +4212,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 23 (Battlefleet Limante), PDF p. 13. Author: not named on the page (Battlefleet Limante fanzine, Warp Rift 23). Type: raid. Generic: no. Factions: Imperial vs Orks. In booklet: variant. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Ork forces (historical): Kill Kroozer 'WAAAAAGGGGHHH Of doom' with Warboss Dagooztuffs (Mega armoured Boarding Nobz, Ld 7); Terror ship with Warboss Movitmagots (Ld 8); Brute squadrons (3 vessels Ld 7; 3 vessels Ld 6; 2 vessels Ld 8; 2 vessels Ld 7); Ravager squadron (5 vessels, Ld 7). Imperial forces (historical): no overall commander; Lunar cruiser Divine Judgement (Ld 10, nova cannon); Dauntless cruiser Aarwa's Bane (Ld 8, torpedo variant); 4 heavy transports (Red 5, Ld 6); 2 Cobra destroyers (Tac Patrol, Ld 8); 3 Cobra destroyers (Scrubbers, Ld 9, sensor array upgrade 'Widowmaker'); 3 escort carriers (Detio, Ld 8). The source gives these as the historical battle; no points values are given.
 
@@ -4238,7 +4238,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 24 (Void Stalker, Distant Darkness), PDF p. 32-33. Author: Zhai Morenn. Type: raid. Generic: no. Factions: Tau raiders vs an Imperial convoy, which is revealed to be a Dark Eldar trap. In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Tau: 1 Emissary class light cruiser (Taros pattern), commanded by Nua'ta (Ld 8); 3 Castellans class escorts (Taros pattern). Imperial: 1 heavy transport; 3 transports; 2 Swords class escorts. When the convoy is revealed to be a Dark Eldar trap, the 2 Swords and 1 transport are replaced by Corsair class escorts, and the heavy transport is replaced by a Dark Eldar light cruiser with the profile given on the page (not transcribed; ships_to_revisit section I). No points values are given.
 
@@ -4264,7 +4264,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 25 (Encyclopaedia Gothica, Darkening Technology), PDF p. 11-12. Author: Reg Steiner. Type: raid. Generic: yes. Factions: any (no faction named; the source suggests any attacker). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Defender: 1 light cruiser (or, if unavailable, a unit of 3 Destroyer class escorts); 4 Frigate class escorts parked 20cm from the planet, 15cm from the 'parked' cargo ships; 4 cargo ships in orbit, spaced fairly evenly 10cm from the planet; 4 cargo ships in station keeping 20cm from the planet, midway between the planet and the moon, in a 'box' formation 5cm apart; 2 airfields on the planet, for a total of 4 units maximum per turn (bombers or fighters, or a mix). All cargo ships and the frigates have Ld 6. Attacker: 1 battle cruiser, or equivalent, with fighter and bomber launch ability (no assault boats); or 1 light cruiser, or 4 frigate class escorts if a light cruiser is unavailable.
 
@@ -4291,7 +4291,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 28 (Drifting Hulks article), PDF p. 18. Author: S.A.N.G.. Type: battle. Generic: yes. Factions: any (the source names Imperial, Chaos and Ork as the main races for realism). In booklet: no. OCR: no. Diagram: none. Rules text: about 3 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Both fleets of equal points. Any size fleet.
 
@@ -4317,7 +4317,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 28 (Drifting Hulks article), PDF p. 18. Author: S.A.N.G.. Type: raid. Generic: yes. Factions: any (the source says any fleet fighting anyone). In booklet: no. OCR: no. Diagram: complex. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Defender: a fleet of any size, with up to a quarter of its points stationed within 20cm of the space hulk (area 4), with at least one ship in base contact with the hulk. Attacker: up to half the defending fleet's points.
 
@@ -4342,7 +4342,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 28 (Drifting Hulks article), PDF p. 19. Author: S.A.N.G.. Type: battle. Generic: no. Factions: any; the source plays it with fighters and bombers, and a pirate base on each hulk. In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Each hulk is a pirate base with the pirates' fleet; a maximum of six escorts (few pirates have a large fleet). The source's example: 9 fighters, 9 bombers and 3 Firestorms on each side, with the elite fighter squadrons marked out in the fighter rules of Warp Rift 27. No points values are given.
 
@@ -4367,7 +4367,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 28 (The Spreading War pt.1, raid series), PDF p. 23. Author: Reg Steiner. Type: raid. Generic: no. Factions: Imperial vs Orks. In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 12 cargo supply/fuel ships (no more than 2 of them troop carriers); 2 squadrons of 2 Sword escorts; 1 squadron of 3 destroyers (Cobra or equivalent); 1 Dauntless (or equivalent) light cruiser. Ork raider force: 2 squadrons of 3 Ork escorts (Savages and Ravagers); 2 squadrons of 2 Onslaughts each; 1 Ork Kill Kroozer. Ork escorts may be substituted to fit a player's collection; no ram attacks.
 
@@ -4392,7 +4392,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 28 (The Spreading War pt.1, raid series), PDF p. 23-24. Author: Reg Steiner. Type: raid. Generic: no. Factions: Imperial vs Orks. In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 6 cargo supply/fuel ships; 4 Sword class escorts; 2 Dominator cruisers; 2 Firestorm escorts; 1 orbital terminal station (single weapons battery of strength 8 in a 360-degree fire arc, and 3 bombers and 3 fighters in total, from the text on page 24). Ork raider force: 2 Terror Kroozers; 4 Ravager escorts; 4 Onslaught escorts; 1 Kill Kroozer escorted by 4 Savages; 6 Ramship escorts. Ork escorts may be substituted to fit a player's collection; a ship without attack craft launch capacity must not be substituted with one that has it.
 
@@ -4417,7 +4417,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 28 (The Spreading War pt.1, raid series), PDF p. 24. Author: Reg Steiner. Type: raid. Generic: no. Factions: Imperial vs Renegade/Chaos. In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 4 cruisers; 10 escort class. Renegade/Chaos: 2 cruisers; 6 escort class; 4 liquid-gas container ships (fuel cargo ships will do). Notes: one Imperial cruiser may be a battle cruiser; one Imperial cruiser must have launch bays, and is also equipped with assault boats, bombers and fighters. One renegade cruiser may be a battle cruiser; only one renegade cruiser may have launch bays (choosing none is permitted).
 
@@ -4441,7 +4441,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 28 (The Spreading War pt.1, fleet battles), PDF p. 26. Author: Reg Steiner. Type: battle. Generic: no. Factions: Imperial Navy vs renegades (Chaos and Rebel). In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 2 light cruisers; 2 cruisers; 2 battle cruisers; 2 battleships; 14 escort class (any combination). Renegade: 4 cruisers; 2 battle cruisers; 1 battleship; 12 escort class (any combination). Specific ship classes are not named, so each player fills in the above from its own or borrowed collections.
 
@@ -4465,7 +4465,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 28 (The Spreading War pt.1, fleet battles), PDF p. 27. Author: Reg Steiner. Type: battle. Generic: no. Factions: Imperial Navy vs renegades. In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 3 light cruisers; 2 cruisers; 6 escorts (any combination). Renegade: 2 cruisers (no heavy or battle cruisers); 1 battleship (may have launch capacity); 5 escorts (any combination). Only one Imperial cruiser may have launch capacity; only one renegade may have launch capacity, either a cruiser or the battleship.
 
@@ -4491,7 +4491,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 29 (The Spreading War pt.2, third entry), PDF p. 19-20. Author: Reg Steiner. Type: raid. Generic: no. Factions: Imperial vs Renegade/Rebel. In booklet: no. OCR: no. Diagram: none. Rules text: about 3 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 12 Bombers, 4 Torpedo Bombers, 4 Fighters (all as ordinance markers); 1 Sword class escort as the Special communications vessel. Renegade: 1 light cruiser (not launch capable); 5 Iconoclast escorts (one squadron). No points values are given.
 
@@ -4516,7 +4516,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 29 (The Spreading War pt.2, third entry), PDF p. 20-21. Author: Reg Steiner. Type: raid. Generic: no. Factions: Imperial vs Renegade/Rebel. In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 12 Bombers, 8 Torpedo Bombers, 8 Fighters (all as ordinance markers); 1 Sword class escort (communications ship); assault boats (unlimited, see special rules). Renegade: 1 heavy cruiser (may be launch capable, or not); 1 cruiser (not launch capable); 6 Iconoclast escorts.
 
@@ -4541,7 +4541,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 29 (The Spreading War pt.2, third entry), PDF p. 21-22. Author: Reg Steiner. Type: battle. Generic: no. Factions: Imperial vs Renegade/Rebel (planet with airfields). In booklet: no. OCR: no. Diagram: none. Rules text: about 3 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 2,000 points of warships; 5 transports (cargo or troop) at no points cost. Up to four ships may be launch capable, to a maximum of 16 markers of launch bay capacity; a specialised carrier cruiser is permitted but may not exceed the launch capacity limit. An assault ship may be used, but it counts against the 16-marker limit while providing assault boats. Renegade: 1,200 points of warships; 2 airfields on the planet. One warship may be launch capable. 12 ordinance markers are available from the planet's airfields, starting on turn three (bombers, fighters and assault boats are available every other turn).
 
@@ -4566,7 +4566,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 29 (The Spreading War pt.2, fourth entry: Rebellion), PDF p. 23-24. Author: Reg Steiner. Type: battle. Generic: no. Factions: Imperial (Navy and Marines) vs renegades and rebels, with stations, airbase and asteroid defence platform. In booklet: no. OCR: no. Diagram: simple. Rules text: about 3 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial 1st force (Marines): 1 Marine battle barge, 4 Marine strike cruisers, 8 Marine escorts. Imperial 2nd force (Navy): 1 battle-cruiser (may have launch bays), 1 cruiser, 1 light cruiser, 6 escorts. Renegade and Rebel: 1 battleship (may have launch bays), 3 cruisers (one may have launch bays), 1 orbital factory or battle-station above the planet, 1 orbital mining or battle-station near the asteroids, 1 airbase on the planet, 1 asteroid defence platform. The source says the Renegade and Rebel forces may be built from the Imperial fleet lists, and Chaos fleet lists may be used, but not Chaos Marines.
 
@@ -4593,7 +4593,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion), PDF p. 26-27. Author: Reg Steiner. Type: raid. Generic: no. Factions: Imperial vs Orks (the rebels and their allies may also appear, per the source's note). In booklet: no. OCR: no. Diagram: none. Rules text: about 4 pages (both twin raids and the set-up).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Both players write two fleet rosters, one at 1,200 points and one at 1,500 points, and put each roster in its own envelope. Each player adds two envelopes with the same number of blank sheets, so each has four envelopes. The envelopes are shaken up in a shallow box, and each player picks envelopes until one holds a fleet roster; that roster is the force for the first battle. The Ork force may have 3 ships with launch bays in the larger force and 2 in the smaller. The Imperial player may have 2 ships with launch bays in both forces. Captain Fitch's capital ships may each have one special crew skill from the Crew Skills list (Campaign section of the Blue Rulebook), and escorts may have one only if they are in squadrons of three or more. Only the Ork flagship in each force may have one crew skill. If the first battle is unbalanced, the reverse holds in the second scenario.
 
@@ -4619,7 +4619,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion), PDF p. 27. Author: Reg Steiner. Type: raid. Generic: no. Factions: Imperial vs Orks. In booklet: no. OCR: no. Diagram: none. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Uses the same two-roster envelope process as Ork Twin Raids One. The second scenario's Ork and Imperial forces are the reverse of scenario one. Captain Fitch's crew-skill and launch-bay limits are as in scenario one.
 
@@ -4644,7 +4644,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 32 (Encyclopaedia Gothica), PDF p. 10-11 (printed 10-11). Author: Dan Lee. Type: battle. Generic: yes. Factions: any. In booklet: variant. OCR: no. Diagram: complex. Rules text: about 3 pages of rules text, plus the picket diagram.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Both fleets are picked to an equal points value. The article gives no fleet size or ship limits.
 
@@ -4674,7 +4674,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 32, PDF p. 20 (printed 20). Author: not printed on the page (check the issue contents). Type: battle. Generic: no. Factions: Imperial vs Ork. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of rules text, with a ship profile printed on the same page.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Ork and Imperial lists are printed with named ships, characters and leadership values. No points values are printed for either side, and the Imperial side has no fleet commander. Ship stats are not transcribed.
 
@@ -4704,7 +4704,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 34 (Tales from the Book of the Void), PDF p. 45 (printed not checked). Author: Jeremiah Crowe. Type: narrative. Generic: no. Factions: Imperial (Ordo Hereticus) vs Rogue Trader. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of rules text, inside a fiction article.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Jeremiah Crowe's Damnation's Fear (Inquisitorial Cruiser with dorsal lance upgrade; Inquisitor Lord with leadership 10 and one additional re-roll, Ordo Hereticus boarding and hit and run rules). Premar Lart's fleet (leadership 9): Rogue Trader Cruiser 'Sunstar' with advanced shielding, 2 Armed Freighters, 4 Cargo Transports. No points values are printed.
 
@@ -4731,7 +4731,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 34 (Tales from the Book of the Void), PDF p. 46 (printed not checked). Author: Jeremiah Crowe. Type: battle. Generic: no. Factions: Imperial (Ordo Hereticus) vs Diasporex. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Jeremiah Crowe's Secret Operations Squadron (3 Inquisitorial Operations Vessels; Inquisitor Lord with leadership 10 and one additional re-roll, Ordo Hereticus boarding and hit and run rules). Diasporex target: 1 Metis class light combat cruiser with leadership 8. No points values are printed.
 
@@ -4759,7 +4759,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven), PDF p. 48 (printed 48); Haven Spire rules PDF p. 47. Author: not printed on the scenario page (the Haven Spire rules are credited to Fafrin). Type: campaign-linked. Generic: no. Factions: any searcher vs Eldar (Experimental Eldar MMS rules). In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of rules text, in a linked pair.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** The searcher has 1500 points, the Eldar 1000 points, as printed.
 
@@ -4786,7 +4786,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven), PDF p. 49 (printed 49); Haven Spire rules PDF p. 47. Author: not printed on the scenario page (the Haven Spire rules are credited to Fafrin). Type: campaign-linked. Generic: no. Factions: any searcher vs Eldar (Experimental Eldar MMS rules). In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of rules text, in a linked pair.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Both fleets use the uncrippled ships from scenario one. The Eldar additionally have the Haven Spire (500 points, as printed on PDF p.47).
 
@@ -4814,7 +4814,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 38, PDF p. 29-31 (printed not checked); the deployment diagram is on PDF p. 31. Author: Italianmoose. Type: campaign-linked. Generic: yes. Factions: any. In booklet: variant. OCR: no. Diagram: simple. Rules text: about 2 pages of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Both players decide on a points total for the game. Attacker: up to the chosen points total. Defender: up to the chosen points total, and receives the points total divided by 100 (rounding up) number of transports, which are the standard transports for that fleet. Example: a 750 point game requires 8 transports; a 1500 point game requires 15.
 
@@ -4841,7 +4841,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 40 (Solblades), PDF p. 15 (printed 15). Author: not printed on the scenario page (check the article's byline). Type: battle. Generic: no. Factions: Solblades vs Tyranids. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Solblade player: up to 250 points. Tyranid player: a fleet of 1500 points.
 
@@ -4867,7 +4867,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 40 (Solblades), PDF p. 16 (printed 16). Author: not printed on the scenario page (check the article's byline). Type: battle. Generic: no. Factions: Solblades vs Tyranids. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Solblade player: up to 250 points. Tyranid player: a fleet of 1500 points.
 
@@ -4894,7 +4894,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 41 (Solblades), PDF p. 17 (printed 17). Author: not printed on the scenario page (check the article's byline). Type: battle. Generic: no. Factions: Solblades vs Tyranids. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Solblade player: up to 175 points. Tyranid player: a fleet of 1000 points. Only one Hiveship may be taken, costing a maximum of 300 points.
 
@@ -4920,7 +4920,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 41 (Solblades), PDF p. 18 (printed 18). Author: not printed on the scenario page (check the article's byline). Type: battle. Generic: no. Factions: Solblades (with Imperial defences) vs Tyranids. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Solblade player: up to 250 points, plus 250 points of stationary High Orbit Defences. Tyranid player: a fleet of 1500 points, with at least one (preferably more) Hiveships.
 
@@ -4948,7 +4948,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 42 (Solblades), PDF p. 10 (printed 10). Author: not printed on the scenario page (check the article's byline). Type: battle. Generic: no. Factions: Solblades vs Tyranids. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Solblade player: up to 250 points (the article suggests the Solblade Agemman list from PDF p.9, and says it may be changed). Tyranid player: a fleet of 1500 points, with a maximum of two Hiveships.
 
@@ -4975,7 +4975,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 42 (Solblades), PDF p. 11 (printed 11). Author: not printed on the scenario page (check the article's byline). Type: battle. Generic: no. Factions: Solblades vs Tyranids. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Solblade player: up to three Solblade forces of 250 points each, 750 points in total. Tyranid player: a fleet of 2000 points, with at least one Hiveship. The fleet arrives in three waves.
 
@@ -5002,7 +5002,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 42, PDF p. 38 (contents: page 37; printed page 38). Author: Francis (from the contents page). Type: battle. Generic: yes. Factions: any (Eldar, Tau, Tyranid and Necron rules are given). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** This is a raid, worth up to 750 points. Attacker: up to 500 points. Defender: high orbit defences worth up to 250 points initially, with up to 500 points of ships as reinforcements. The standard space station is 150 points, plus up to 100 points of other high orbit defences, except mines, which may not be taken in this scenario.
 
@@ -5029,7 +5029,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 43, PDF p. 57-58 (printed 57-58); the Event Horizon's special rules are on PDF p. 58. Author: not printed on the scenario page (check the article's byline). Type: battle. Generic: no. Factions: Adeptus Mechanicus vs Inquisition (or Rogue Trader fleets as an alternative), with the Event Horizon. In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages of rules text, plus the Event Horizon's special rules.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Adeptus Mechanicus player: a fleet of up to 750 points, with a maximum of two normal cruisers. Inquisition player: a fleet of up to 750 points, led by an Inquisitor Lord of the Ordo Xenos or Ordo Malleus. No Grey Knights, Blackship or Adeptus Mechanicus reserves may be taken. Alternatively, one or two Rogue Trader fleets of 750 points could be chosen. The Event Horizon is placed by the scenario and costs 300 points, taking up a heavy cruiser slot.
 
@@ -5058,7 +5058,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 44 (June 2024), PDF p. 15-17 (printed 15-17). Author: Bleachhawk. Type: battle. Generic: no. Factions: Imperial vs Chaos. In booklet: no. OCR: no. Diagram: simple. Rules text: about 3 pages of rules text, with a dimensioned deployment map.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial fleet: an Admiral (Leadership 9 and one re-roll); Vengeance class Grand Cruiser flagship with the Expert Gunnery crew skill; 4 Cobra class destroyers (squadroned). Alternative: a Vanquisher class Battleship with Auxiliary Power Relays refit and Expert Gunnery, for 300 points, with the Vanquisher used for the victory conditions and 4 Chaos Infidels and 4 Iconoclasts instead of 3 each. Chaos Force A: Chaos Warmaster (Leadership 9 and one re-roll); Desolator class Battleship flagship with the Improved Sensor Array refit; 1 Endurance class light cruiser (cannot take the 6+ prow option); 3 Infidel class escorts (squadroned). Chaos Force B: Inferno class cruiser; 2 Dauntless class light cruisers with Torpedoes (squadroned); 3 Iconoclast class escorts (squadroned). Convoy: 12 transports in a single squadron (radar blips or other tokens may stand in for transports).
 
@@ -5091,7 +5091,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 45 (October), PDF p. 40-41 (scenario); pre-made fleet lists PDF p. 38; the event article PDF p. 33-36. Author: not printed on the scenario page; the event article's author is not checked. Type: battle. Generic: no. Factions: Loyalists vs Secessionists (Badab War). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages of rules text, plus the fleet lists.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Both sides have 3 players each. Each player chooses one of the pre-made fleet lists (PDF p.38): Loyalists fleets of about 730-750 points, with 3 re-rolls; Secessionists fleets of about 735-750 points, with 2 re-rolls. The three players on each side act as one player for turn order and the use of command re-rolls. Fleet lists are not transcribed.
 
@@ -5120,7 +5120,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 47 (October 2025), PDF p. 27-28 (printed 27-28). Author: Turbidious Tom. Type: battle. Generic: yes. Factions: any (an Eldar player, if present, takes the Protectors role). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Each player brings a fleet of between 750 and 1250 points, as agreed beforehand. If Eldar are present, the Eldar player must take the role of the Gate's Protectors (defenders).
 
@@ -5148,7 +5148,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 48 (February 2026), PDF p. 27 (printed 27); the Campaign article on PDF p.28 is a separate entry (not catalogued here). Author: Gagassi. Type: narrative. Generic: no. Factions: Imperial Navy (Defender) vs Chaos Word Bearers (Attacker). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Both fleets are 2000 points. Defender (Imperial Navy): must contain the Saint Aster as flagship and the Group Mistress Athagey as Fleet Commander, and must contain the Cantatum Bellum. Attacker (Chaos Word Bearers): must contain the Dominant Will and the Black Cardinal Kor Phaeron as Fleet Commander.
 
@@ -5178,7 +5178,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 49 (June 2026), PDF p. 37 (printed 37). Author: Si (Grotesque Misalignment). Type: small-game. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Can be played at any point level, but 500-1250 points are recommended.
 
@@ -5204,7 +5204,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 49 (June 2026), PDF p. 38 (printed 38). Author: Si (Grotesque Misalignment). Type: battle. Generic: yes. Factions: any (Eldar and Orks have madness modifiers). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Can be played at any point level, but 500-1250 points are recommended.
 
@@ -5231,7 +5231,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 49 (June 2026), PDF p. 39 (printed 39). Author: Si (Grotesque Misalignment). Type: small-game. Generic: yes. Factions: any (Orks have a bonus to extraction rolls). In booklet: no. OCR: no. Diagram: simple. Rules text: about 2 pages of rules text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Can be played at any point level, but 500-1250 points are recommended. Can be played as a multiplayer scenario with more than the usual two fleets.
 
@@ -5258,7 +5258,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Rift 50 (November 2026), PDF p. 38 (printed 38). Author: Benitzcvf. Type: battle. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page of rules text, with a dimensioned deployment diagram.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Agree to a point limit. Both players may spend to the full limit.
 
@@ -5288,7 +5288,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Storm (White Dwarf Presents), part 1 p. 12-14 (PDF 14-16). Author: Gav Thorpe. Type: battle. Generic: no. Factions: Imperial vs renegade Imperial (Age of Apostasy); mixed Imperial and Chaos designs allowed. In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. The terrain map on page 15 (printed 13) was checked.). Diagram: complex. Rules text: about 3 pages (rules and historical text).*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** No points set; both fleets have no restrictions. The source recommends 2,000 points as the minimum to get the right scale. Each player divides the fleet into divisions: all battleships in one division; all heavy cruisers, battlecruisers and grand cruisers in one division; all cruisers in one division; up to two divisions of escorts (light cruisers may join them).
 
@@ -5313,7 +5313,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Storm (White Dwarf Presents) (battle report with scenario, part 2), part 2 p. 24-31 (scenario PDF 31). Author: Battle report by John Carter, Che Webster and Andy Chambers. Type: raid. Generic: no. Factions: Imperial (hunter) vs Eldar (raider), or any fleets with a list. In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. The scenario text was read from the layout text; no map was seen in it and the page image was not checked.). Diagram: none. Rules text: about 2 pages of scenario text within a longer battle report.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Hunters choose a points value; raiders choose up to 50% of it. Hunters: at least half of points on escorts, and at most one battleship. Raiders: at least half on escorts, no battleships. The raider splits its force into groups 1 and 2, one docked at the base and one guarding it. Extra D6x10 points for raider orbital defences, deployed separately.
 
@@ -5338,7 +5338,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Storm (White Dwarf Presents) (part 2), part 2 p. 58-59 (PDF 58-59). Author: David Camburn. Type: battle. Generic: no. Factions: Chaos (Bloodwake) vs Imperial Navy; the smaller version is torpedo destroyers vs an enemy cruiser. In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. The deployment map on page 58 and victory text on page 59 were checked against the image.). Diagram: simple. Rules text: about 2 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Chaos: a single warship (cruiser, battlecruiser or battleship, chosen to suit the size of game). Imperial: a single cruiser plus escorts equal to the Chaos points value, the escorts mostly torpedo-armed ships. The source says the forces can be reversed.
 
@@ -5363,7 +5363,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Warp Storm (White Dwarf Presents) (To Cleanse the Stars, sidebar), part 1 p. 61 (PDF 61). Author: Gav Thorpe and Andy Chambers (To Cleanse the Stars). Type: battle. Generic: no. Factions: Space Marines vs any enemy with troops; the enemy also has troop transports. In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. The sidebar was read from the page image.). Diagram: none. Rules text: about 1 page.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Not given as a list. The variant says the enemy has troop transports as in Planetary Assault, and the Space Marines have their natural expertise (no points). The sidebar also has three other ideas: a rebelled strategic planet (Planetary Assault with a punitive task force), a small Space Marine patrol (a surprise attack scenario), and a reverse Planetary Assault with the Space Marines in low orbit.
 
@@ -5387,7 +5387,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Planet Killer 1 (Fanatic Press), pdf p. 42 (printed 40). Author: Matt Sprange (Corribra Sector article). Type: battle. Generic: no. Factions: Imperial vs Chaos (Slaaneshi). In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. Forces and victory were checked against the page 42 image.). Diagram: none. Rules text: about 1 page of scenario text.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 400 points, cruisers only, no fleet commander. Chaos: 800 points, cruisers only; Warmaster Janobeg the Vile (Leadership 8, Mark of Slaanesh) must be included for 75 points.
 
@@ -5412,7 +5412,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Planet Killer 1 (Fanatic Press), pdf p. 42 (printed 40). Author: Matt Sprange (Corribra Sector article). Type: battle. Generic: no. Factions: Imperial vs Chaos (Slaaneshi). In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. The Chaos numbers are not fully confirmed; see missing_or_unclear.). Diagram: none. Rules text: about 1 page.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 500 points, cruisers only, no fleet commander. Chaos: one cruiser up to 250 points of reinforcements; Gunther Rhea (Leadership 8, Mark of Slaanesh) must be included for 75 points.
 
@@ -5436,7 +5436,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Planet Killer 1 (Fanatic Press), pdf p. 43 (printed 41). Author: Matt Sprange (Corribra Sector article). Type: battle. Generic: no. Factions: Eldar vs Chaos (Slaaneshi). In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. Forces and victory checked against the page 43 image.). Diagram: none. Rules text: about 0.5 page.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Eldar: 700 points, no restrictions. Chaos: 700 points, cruisers only. Scenario: Cruiser Clash (booklet 14_scenarios.md).
 
@@ -5458,7 +5458,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Planet Killer 1 (Fanatic Press), pdf p. 43-44 (printed 41-42). Author: Matt Sprange (Corribra Sector article). Type: battle. Generic: no. Factions: Imperial vs Chaos (Slaaneshi). In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. Forces and victory checked against the page 43 image.). Diagram: none. Rules text: about 0.5 page.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 1000 points, no restrictions; Admiral Ramirez (Leadership 9) must be included. Chaos: 1000 points, no restrictions; Warmaster Janobeg the Vile (Leadership 8, Mark of Slaanesh) must be included. Scenario: Cruiser Clash (booklet 14_scenarios.md).
 
@@ -5481,7 +5481,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Planet Killer 1 (Fanatic Press), pdf p. 43-46 (printed 41-44). Author: Matt Sprange (Corribra Sector article). Type: battle. Generic: no. Factions: Imperial (with Eldar support) vs Chaos (Slaaneshi). In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. Forces and victory were checked against the page 43 image.). Diagram: none. Rules text: about 1 page of scenario text, with historical refight text on pages 44-46.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial: 2000 points, no restrictions; Admiral Ramirez (Leadership 9) must be included. Up to 500 of these points may be taken from the Eldar of the Altsain Craftworld, if the Imperials accept their support. Chaos: 2000 points, no restrictions; Warmaster Janobeg the Vile (Leadership 8) and Warmaster Overfiend Drusil Spittletongue (Leadership 9, Mark of Slaanesh) must both be included. Scenario: Fleet Engagement (booklet 14_scenarios.md).
 
@@ -5505,7 +5505,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 *Planet Killer 1 (Fanatic Press), pdf p. 50-52 (printed 48-50). Author: Uwe Wegner. Type: raid. Generic: no. Factions: Imperial (Space Marines) vs any enemy with 2000 points (not an Ork fleet with a Space Hulk). In booklet: no. OCR: yes (OCR text layer; the numbers were checked against the page image where noted. The deployment schematic and the victory text were checked against the page 50 image.). Diagram: simple. Rules text: about 2.5 pages.*
 
-
+(No summary written; see the entry fields below.)
 
 **Forces.** Imperial fleet: 1500 points, plus a Space Hulk (20 damage points remaining). At least two Space Marine Strike Cruisers with Leadership reduced to 6 (skeleton crew). Enemy: 2000 points, any fleet, but an Ork fleet cannot contain another Space Hulk.
 

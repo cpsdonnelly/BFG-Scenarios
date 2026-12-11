@@ -51,6 +51,8 @@ def validate(entries):
         blob = json.dumps(e, ensure_ascii=False)
         if "—" in blob:
             errs.append(f"{tag}: em dash")
+        if "Clarification:" in blob:
+            errs.append(f"{tag}: 'Clarification:' label")
     return errs
 
 
@@ -105,7 +107,7 @@ def render(entries, shortlist):
                    f"OCR: {e['ocr']}{' (' + e['ocr_note'] + ')' if e.get('ocr_note') else ''}. "
                    f"Diagram: {e['diagram']}. Rules text: {e['length']}.*")
         out.append("")
-        out.append(e["summary"] if e.get("summary") else "")
+        out.append(e["summary"] if e.get("summary") else "(No summary written; see the entry fields below.)")
         out.append("")
         out.append(f"**Forces.** {e['forces']}")
         out.append("")
