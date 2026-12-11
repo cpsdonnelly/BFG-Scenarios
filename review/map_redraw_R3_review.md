@@ -34,3 +34,25 @@ Redraws are in `extracted/redrawn/R3/` (`dd-*.png`), with check sheets (source c
 - Green zones drawn as white rectangles with black outlines.
 - Dimension lines drawn as plain lines, as the source prints them; arrowheads kept only where the source has them (Another Day).
 - Label text adjusted in position only, to avoid overlapping lines.
+
+# R3b: Invasion, Planet Killer, Warp Storm and Tactica Voidis maps
+
+Redraws are in `extracted/redrawn/R3/`: `pk-space-hulk-convoy`, `tv-bbgm-defensive-ring`, `tv-bbgm-retrieval`, `tv-pirate-hulks-revised`, `tv-points-of-interest`, `tv-star-fort-assault-deployment-a`, `-b` and `ws-torpedo-run`. Script `tools/redraw/r3_b.py`. Source crops are in `extracted/invasion_storm_tv/diagrams/`. Every redraw was compared with its crop by eye.
+
+**P1. Not redrawn: the Tactica Voidis maps for scenarios the booklet already has.** What: ten crops belong to catalogue entries marked `in_booklet: variant` (Blockade Run, Chance Encounter, Convoy, Escalating Engagement, Exterminatus, Fleet Engagement, Planetary Assault A and B, Raiders, The Bait). I did not redraw them, because the booklet already has its own diagrams for the parent scenarios. Why: whether the Tactica Voidis versions deploy differently from the booklet's is a question for the scenario text, not the picture. Proposed: redraw only any variant you choose to include. Decision:
+
+**P2. Not redrawn: `inv-chart`.** What: a chart picture (360 x 250), not a deployment map. Why: it belongs with the Invasion campaign text. Proposed: leave out unless the Invasion chart is chosen. Decision:
+
+**P3. Not redrawn yet: Callavell (`ws-callavell`).** What: a large complex map (900 x 640). Why: it needs a longer separate pass. Proposed: do it next if Callavell is chosen. Decision:
+
+**P4. Star Fort Assault: the fort.** What: the source draws the star fort as an ornate picture. I drew a plain diamond with a small circle at the same place. Why: the artwork cannot be copied and its size is not given. Proposed: keep, or replace with a labelled box. Decision:
+
+**P5. Star Fort Assault: where the 60cm arrow ends.** What: both maps show a 60cm arrow along the edge of deployment zone 1 (A) or the zones' edge (B). I drew each across the full width of the zone. Why: the printed arrow spans the zone in the crop, and the text may name a different distance. Proposed: as printed. Decision:
+
+**P6. Points of Interest: the dotted lines and 20cm arrows.** What: two dotted lines run from the upper and lower middle nodes to the far-right node, where two 20cm arrows meet. I drew dashed lines and the same arrows. Why: whether the dotted line is a distance, a line of sight or a path is not stated in the crop. Proposed: check the scenario text. Decision:
+
+**P7. Defensive Ring: node numbering.** What: six nodes numbered 1 to 6 around a hexagon with a centre node and 60cm spokes and edges. I drew the same shapes with the same numbers. Why: none; listed so you know the central node is unnumbered in the source. Proposed: as printed. Decision:
+
+**P8. Space Hulk Convoy: the Imperial zones overlap the enemy zones.** What: the two Imperial zones (1-3 and 4-6) are drawn taller than the 30cm middle band, so they overlap the enemy zones by a small amount at top and bottom. I drew them the same way. Why: the overlap may be a drawing slip. Proposed: as printed; check the text for which zone wins. Decision:
+
+**P9. Torpedo Run: the lone ship arrows.** What: two arrows labelled "Lone ship must exit here" (left) and "Lone ship starts here" (right). Why: this is the same map as E8 in the owner review pack. Proposed: as printed. Decision:
