@@ -904,24 +904,33 @@ Each is a place where the source looks wrong on its face and a plain reading fix
 
 **E1. The Siege (BFG Magazine 9, PDF p.24-25): battlezone table. Approved by the owner, 2026-12-11.** Source: "1: Mercurial Region / 2-3: Inner Biosphere / 3-5: Primary Biosphere / 6: Outer Reaches". A 3 appears twice. Reading: 1, 2-3, 4-5, 6, which covers every D6 result once. Decision: approved.
 
-**E2. Treasure Fleet (BFG Magazine 4, PDF p.8-9): map label.** Source: the top edge label on the map reads "+5". Same pattern as E1: the labels read 1, 2-3, 4-5, 6 only if this is "4-5". Proposed: 4-5. Decision:
+**E2. Treasure Fleet (BFG Magazine 4, PDF p.8-9): map label.** Source: the top edge label on the map reads "+5". Same pattern as E1: the labels read 1, 2-3, 4-5, 6 only if this is "4-5". Proposed: 4-5.
+Decision: Owner could not find the label in the text. It appears only on the diagram image (`extracted/bfg_magazine_a/diagrams/m04-treasure-fleet.png`), not in the forces text, so it is not in the typed scenario. Reading 4-5 stands unless the owner says otherwise.
 
-**E3. Silent Strike (Distant Darkness Main, PDF p.25): turn numbers.** Source: "The battle last eight turns." / "After turn 8 (at the start of turn 9) a 1000 point strong Kor'vattra fleet arrives." / "Imagine surviving ships at the end of turn 6 to leave just before the Kor'vattra arrives in turn 9." Turn 9 is named three times as the arrival, so the game length of eight is the likelier slip. Proposed: a nine-turn game, and "Imagine" read as "Ensure". Confidence: low. I would check the page image before using it. Decision:
+**E3. Silent Strike (Distant Darkness Main, PDF p.25): turn numbers.** Source: "The battle last eight turns." / "After turn 8 (at the start of turn 9) a 1000 point strong Kor'vattra fleet arrives." / "Imagine surviving ships at the end of turn 6 to leave just before the Kor'vattra arrives in turn 9." Turn 9 is named three times as the arrival, so the game length of eight is the likelier slip. Proposed: a nine-turn game, and "Imagine" read as "Ensure". Confidence: low. I would check the page image before using it.
+Decision: Rejected by the owner, 2026-12-11. The game lasts eight turns as printed; the Kor'vattra arrival is flavour from the background story, not a rule. No change to the text.
 
-**E4. Barrage (Distant Darkness Main, PDF p.22): "cruiser".** Source: "at least one capital ship survived ... If no cruiser remains it only counts as a draw." Proposed: "cruiser" is a slip for "capital ship", so the Tau win needs a surviving capital ship and no such ship means a draw. The "salvage destroyed Tau vessels" wording has no rule and stays as flavour. Decision:
+**E4. Barrage (Distant Darkness Main, PDF p.22): "cruiser".** Source: "at least one capital ship survived ... If no cruiser remains it only counts as a draw." Proposed: "cruiser" is a slip for "capital ship", so the Tau win needs a surviving capital ship and no such ship means a draw. The "salvage destroyed Tau vessels" wording has no rule and stays as flavour.
+Decision: Resolved by the owner, 2026-12-11. The text is clear; the only slip is "cruiser", which should read "cruiser(s)". Applied as "cruiser(s)". "Capital ship" for the Tau win stays as printed.
 
-**E5. Siege of Fularis (Warp Rift 5, PDF p.33-35): patrol fleet.** Source: "Both fleets are worth 1500pts each", with up to 2/3 of the defender's fleet (1000 points) defending the planet and the rest "on patrol, worth up to 1/2 of the fleet (750 points)". 1000 + 750 exceeds 1500. Proposed: "1/3 (500 points)", which makes the total 1500. Confidence: medium. Decision:
+**E5. Siege of Fularis (Warp Rift 5, PDF p.33-35): patrol fleet.** Source: "Both fleets are worth 1500pts each", with up to 2/3 of the defender's fleet (1000 points) defending the planet and the rest "on patrol, worth up to 1/2 of the fleet (750 points)". 1000 + 750 exceeds 1500. Proposed: "1/3 (500 points)", which makes the total 1500. Confidence: medium.
+Decision: Withdrawn, 2026-12-11. Not a contradiction: the defender also receives 3D6 x 10 extra points to spend on defences (up to 180), and a 1500 point fleet may not split cleanly into 1000 and 500. The 750 point figure is room for the defender to allocate ships. Text stays as printed.
 
-**E6. Mission Three (Distant Darkness Chapter I): "Burn Retro".** Source: "Add 1 to the detection roll if the Mantis is on All Ahead Full Special Orders. ... Subtract 1 if the Mantis is no Burn Retro Special Orders." The sentence is the mirror of the All Ahead Full line, so "no" is a slip for "on". Proposed: "is on Burn Retro Special Orders". (My first draft of this item said "not on"; that reading breaks the parallel and was wrong.) Decision:
+**E6. Mission Three (Distant Darkness Chapter I): "Burn Retro".** Source: "Add 1 to the detection roll if the Mantis is on All Ahead Full Special Orders. ... Subtract 1 if the Mantis is no Burn Retro Special Orders." The sentence is the mirror of the All Ahead Full line, so "no" is a slip for "on". Proposed: "is on Burn Retro Special Orders". (My first draft of this item said "not on"; that reading breaks the parallel and was wrong.)
+Decision: Confirmed as a typo ("no" for "on"); applied without needing the owner's check.
 
-**E7. Cadian Line (BFG Magazine 5, PDF p.16-18): escort detection.** Source: "moves with 15 cms". Proposed: "within 15cm". Decision:
+**E7. Cadian Line (BFG Magazine 5, PDF p.16-18): escort detection.** Source: "moves with 15 cms". Proposed: "within 15cm".
+Decision: Applied as "within 15cm" (obvious typo); owner need not check.
 
-**E8. Torpedo Run (Warp Storm, WSPK1): "the attacker".** Source: "if the attacker has lost more than half of his original force it is only a Marginal victory." Proposed: the attacker is the lone warship's player, the only side with a single force to lose half of. Decision:
+**E8. Torpedo Run (Warp Storm, WSPK1): "the attacker".** Source: "if the attacker has lost more than half of his original force it is only a Marginal victory." Proposed: the attacker is the lone warship's player, the only side with a single force to lose half of.
+Decision: Applied: the attacker is the lone warship's player. Owner may override; no check needed otherwise.
 
-**E9. Hunter, Prey (Warp Storm, WSPK2).** "the attacking player may voluntarily activate up to two counters" and "the raider player". Proposed: both mean the raider. Decision:
+**E9. Hunter, Prey (Warp Storm, WSPK2).** "the attacking player may voluntarily activate up to two counters" and "the raider player". Proposed: both mean the raider.
+Decision: Applied: both phrases mean the raider. Owner may override; no check needed otherwise.
 
 **E10. Abandon All Hope (Distant Darkness Chapter II, PDF p.41): mine range.** "within 10cm of both squadrons" for the launch and "within 15cm of the Kraken Group" for the win. Proposed: read as written, 10cm to launch and 15cm to win, since the two sentences are about different things. Decision:
 
 **Not a typo, no proposal.** The Cerberus 1 Venturer cost: the page image reads 255 points, and 245 + 75 is 320, but no reading of the digits gives a sensible fix. It stays open.
 
 **Closing list, allowed without asking.** Kill the Hive "resistance" read as "resistant" (Warp Rift 41, PDF p.17), under the obvious-typo rule.
+Decision: Applied as written (10cm to launch, 15cm to win). Owner may override; no check needed otherwise.
