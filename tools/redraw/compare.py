@@ -2,7 +2,7 @@
 import os
 from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.join(os.path.dirname(__file__), "..", "..", "extracted")
-PAIRS = {
+_OLD = {
  "wr-the-trap": "warp_rift_shortlist/diagrams/the-trap.png",
  "m09-siege": "bfg_magazine_a/diagrams/m09-siege.png",
  "wr-commerce-raiders": "warp_rift_shortlist/diagrams/commerce-raiders.png",
@@ -15,12 +15,15 @@ PAIRS = {
  "tv-patrol-war-b": "invasion_storm_tv/diagrams/tv-patrol-war-b.png",
  "tv-patrol-war-a": "invasion_storm_tv/diagrams/tv-patrol-war-a.png",
 }
-out = os.path.join(ROOT, "redrawn", "R1", "compare")
+import json, sys
+BATCH = sys.argv[1] if len(sys.argv) > 1 else "R1"
+PAIRS = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else _OLD
+out = os.path.join(ROOT, "redrawn", BATCH, "compare")
 os.makedirs(out, exist_ok=True)
 f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 26)
 for k, src in PAIRS.items():
     a = Image.open(os.path.join(ROOT, src)).convert("RGB")
-    b = Image.open(os.path.join(ROOT, "redrawn", "R1", k + ".png")).convert("RGB")
+    b = Image.open(os.path.join(ROOT, "redrawn", BATCH, k + ".png")).convert("RGB")
     H = 700
     a = a.resize((int(a.width * H / a.height), H), Image.LANCZOS)
     b = b.resize((int(b.width * H / b.height), H), Image.LANCZOS)

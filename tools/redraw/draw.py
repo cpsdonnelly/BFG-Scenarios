@@ -68,8 +68,10 @@ class Diagram:
     def circle(self, cx, cy, r, dash=False, width=LW, fill=None):
         c = self.P(cx, cy)
         R = self.L(r)
+        if fill is not None:
+            self.d.ellipse([c[0] - R, c[1] - R, c[0] + R, c[1] + R], fill=fill)
         if not dash:
-            self.d.ellipse([c[0] - R, c[1] - R, c[0] + R, c[1] + R], outline="black", width=width * SS, fill=fill)
+            self.d.ellipse([c[0] - R, c[1] - R, c[0] + R, c[1] + R], outline="black", width=width * SS)
             return
         seg = 2 * math.pi * R
         n = max(8, int(seg / ((22 + 16) * SS)))
@@ -133,6 +135,14 @@ class Diagram:
         from PIL import ImageChops
         self.img.paste("black", (0, 0), ImageChops.multiply(mask, lines))
         self.circle(cx, cy, r)
+
+    def poly(self, pts, fill="black", outline=None):
+        self.d.polygon([self.P(x, y) for x, y in pts], fill=fill, outline=outline)
+
+    def arc(self, cx, cy, r, a0, a1, width=LW):
+        """Arc of a circle, angles in degrees clockwise from 3 o'clock (y down)."""
+        c = self.P(cx, cy); R = self.L(r)
+        self.d.arc([c[0] - R, c[1] - R, c[0] + R, c[1] + R], a0, a1, fill="black", width=width * SS)
 
     def disc(self, x, y, r):
         self.circle(x, y, r, fill="black")
