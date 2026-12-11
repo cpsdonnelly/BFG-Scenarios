@@ -185,3 +185,28 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 - The Battle of Callavell: historical fleets in the set-up table; the Retribution class Saint Augusta (and the historical battleships and battlecruisers in the aftermath).
 - Space Hulk Convoy: the Space Hulk itself (damage track and weapons table; full profile missing from the source) and the Space Marine Strike Cruisers.
 - Corribra campaign: Janobeg's, Overfiend's and Gunther Rhea's ships in the historical re-fights (Tyrant, Hammer of Light, Furies, Annihilator, Raptor, Tormentor, Violator, Executor, Cruel Fist, Hades and others), Retribution-class His Will, the Divine Retribution, and Ramirez's ships (pages 44-46).
+
+## G. Warp Rift 10: Assassination (deferred; profiles not transcribed)
+
+- Imperial re-enactment list: Lord Solar Macharius (Dictator), Drachenfels (Gothic), Graf Orlok (Lunar, torpedo variant), Fearsome (Dominator), Triton and Mannan (Dauntless, lance variant), Vanguard and Praetorian squadrons (Cobra), Vengeance of Belatis and Memory of Briniga (Escort Carriers).
+- Ork list: Sabretooth (Kill Kroozer), Wolverine (Kill Kroozer), Tiddla Skwadron (escorts), War-Roks, Terroks and Roks (the source's subplot ships).
+
+## H. Warp Rift 20: Fall of Ar'Cianr and Unknown Weapons (deferred; profiles not transcribed)
+
+- Fall of Ar'Cianr, Tau: Custodian Aspiration (Commander Shadowsun's ship), Protector Starsong, Protector Destiny, Hero Long Reach, Explorer Progress (cruisers and escorts named in the default list), Orcas, Defenders, Castellans, Wardens, Mantas and Barracudas (planetary airfield ships).
+- Fall of Ar'Cianr, Tyranids: the hive ships, escort drones, Vanguard drones and Kraken drones in Forces 1 to 3.
+- Unknown Weapons: the Tau carrier (no named ship); Tyranid hive fleet (no named ship).
+
+## I. Warp Rift 24: Falling Down (deferred; profiles not transcribed)
+
+- Emissary class light cruiser (Taros pattern), Castellans class escorts (Taros pattern), Swords class escorts, Corsair class escorts, and the Dark Eldar light cruiser profile on page 33 (not transcribed; the owner has not asked for the stats).
+
+## J. Warp Rift 5, 9, 11, 13, 14: smaller entries (deferred; profiles not transcribed)
+
+- Forcing the Mobeel Narrows: Desolator battleship, Infidel raiders, Iconoclast frigates, Styx heavy cruiser, Firestorm rapid strike vessels, escort carriers, defence monitors, Dominator and Gothic cruisers, Dauntless light cruisers, Sword frigates, Cobra destroyers, and the Mobeel forts and orbital platform.
+- Choir of a Thousand Voices: the Inquisition Black Ship (a super heavy transporter; the 'Merchantmen' article's Imperial Super Heavy Troop Transporter is not in the library).
+- Eliarenath's Gift: the Eldar Eclipse class cruiser; Captain Durhan's Lunar class cruiser, the Daecis III.
+- Space Wolf Wolf Hunt: the Imperial task-force transports and the traitor's class of ship (not named).
+- Space Wolf Hunter Hunted: Lunar class cruiser (captured vessel; the source suggests a Lunar).
+- Who Goes There?: the Ork hulk and roks (described in an article in the same issue, not catalogued here).
+- Siege of Fularis: the two Blackstone Fortresses (Blackstone rules in Warp Rift 5, not checked).

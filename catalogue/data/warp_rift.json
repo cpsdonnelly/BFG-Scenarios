@@ -1,0 +1,688 @@
+[
+ {
+  "id": "wr-mobeel-narrows",
+  "title": "Forcing the Mobeel Narrows",
+  "source": "Warp Rift 5 (Nov/Dec 2004)",
+  "pages": "PDF p. 26-30 (printed 25-29)",
+  "author": "Gaunts Ghost",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial vs Chaos",
+  "forces": "Chaos defence: a Chaos Lord (Tzeentch mark, Leadership +1, 1 re-roll) aboard a Desolator battleship with Vortex Torpedoes and Thousand Sons and Terminators crew (Leadership +1); 4 Infidel raiders with Vortex Torpedoes (fight as a squadron); 2 space stations (Fort Morgan and Fort Gaines); 1 orbital torpedo launcher with Vortex Torpedoes; 3 minefields. Imperial 'Port Breaking' force: an Admiral (Leadership 9, 2 re-rolls), 2 Dominator and 2 Gothic class cruisers, 4 Dauntless light cruisers, 4 Sword frigates and 6 Cobra destroyers. No points values are given.",
+  "special_rules": [
+   "Chaos reinforcements enter from the Chaos set-up zone on a D20 roll each turn from turn 3: 7 = 4 Infidel raiders (vortex torpedoes, fight as squadron); 14 = 6 Iconoclast frigates (fight as squadron); 20 = 1 Styx class heavy cruiser. A type that has arrived cannot arrive again.",
+   "Imperial reinforcements enter from the Imperial set-up zone on a D20 roll each turn from turn 3: 7 = 4 Firestorm class rapid strike vessels of the White Consuls Space Marines (Leadership 9); 14 = 2 escort carriers; 20 = 4 defence monitors. A type that has arrived cannot arrive again.",
+   "Asteroid fields are impassable. The forts butt up against the fields, and ships pass between them through the 60cm gap.",
+   "Minefields are placed in the 60cm gap, no closer than 20cm to the Imperial start line. The orbital platform is placed behind the minefield on the Chaos side.",
+   "Imperial objective: destroy both forts, or destroy a Chaos capital ship and one fort and trace an unbroken line between three Imperial capital ships (light cruiser or above) with no Chaos vessel within 10cm of that line from either end of the board through the Mobeel narrows.",
+   "Chaos objective: destroy all 4 Imperial cruisers.",
+   "The first player to reach their objectives wins. All other BFG rules apply."
+  ],
+  "xr_dependencies": [
+   "Core rules for mines, reinforcements and ordnance (booklet core rules, not checked)",
+   "Vortex Torpedoes (torpedo types, not checked against RULINGS)"
+  ],
+  "xr_conflicts": [
+   "Source names Vortex Torpedoes, Iconoclast and Styx ships and Firestorm rapid strike vessels, which are not checked against the booklet. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "No points values for either force, so the forces cannot be set against the booklet's fleet builder.",
+   "Mine type and mine rules are not stated (see the mines ruling in the booklet, update 63).",
+   "Ship and squadron stats are not in the scenario; they rely on the source's named ships.",
+   "Chaos objective: 'The destruction of as much or the Imperial fleet as possible is essential' is not a measurable condition, and the source does not say how it scores. Shelved for the owner."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "length": "about 4 pages",
+  "notes": "Based on the Battle of Mobile Bay (1864), stated in the source. Map attached in source (asteroid field, forts, gap). Tactica Voidis reprints the title (row 228); text not compared. Index lists pages 27-32."
+ },
+ {
+  "id": "wr-siege-fularis",
+  "title": "Siege of Fularis",
+  "source": "Warp Rift 5 (Nov/Dec 2004)",
+  "pages": "PDF p. 33-35 (printed 32-34)",
+  "author": "Ray Bell",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "suited to Chaos vs Imperial; other races may replace Imperial",
+  "forces": "Defender 1500pts; attacker 1500pts plus two free activated Blackstones (3000pts). The defender may spend an extra 3D6x10pts on High Orbit Defences and must buy at least one Orbital Defence Platform (laser, torpedo or weapons). Defender sets up up to 2/3 of its fleet (1000pts) defending the planet and the rest (up to 750pts) on patrol.",
+  "special_rules": [
+   "Battlezone: a medium sized planet no more than 100cm from one short table edge.",
+   "Set-up: defending ships deploy within 60cm of the planet's template. Planetary defences are deployed within the gravity well with line of sight to some or all of the attacker's deployment zone. The attacker sets up its entire fleet within 15cm of the table edge furthest from the planet.",
+   "No low orbit table is needed.",
+   "Blackstones fire their super-mega-death shot at the planet (up to 75cm). Exterminatus on a D6, by range: 60-75cm 6+; 45-60cm 5+; 30-45cm 4+; 15-30cm 3+; contact to 15cm 2+ (see missing_or_unclear on the column layout).",
+   "A crippled Blackstone cannot fire the super-mega-death shot.",
+   "Patrol arrival: from the start of each defender turn the defender may roll for each patrolling escort squadron or capital ship not yet in play. Speed up to 20cm needs 5+; up to 25cm 4+; 30cm or more 3+. On a success, 1-2 = top long edge, 3-4 = bottom long edge, 5-6 = short table edge furthest from the planet (Chaos edge)."
+  ],
+  "xr_dependencies": [
+   "Exterminatus! scenario in the Rulebook (referred to by the source, not in the library)",
+   "Blackstone Fortress rules (Warp Rift 5, not checked)",
+   "Low orbit tables (booklet, not checked)"
+  ],
+  "xr_conflicts": [
+   "The source refers to 'the Exterminatus! scenario in the Rulebook'. The booklet's Exterminatus scenario is not checked. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Exterminatus table header is laid out as '<60cm - <45cm - <30cm - <15cm - <Contact Contact' over five scores (6+ to 2+). The text layer does not show which range each score belongs to. Read the column layout from the page image before use. Assumed: 60-75cm 6+, 45-60cm 5+, 30-45cm 4+, 15-30cm 3+, contact to 15cm 2+.",
+   "Victory: 'If one fleet disengages or is destroyed it looses' (typo for 'loses'; obvious typo fix allowed under the standing rules).",
+   "The source says the Exterminatus scenario in the Rulebook takes 14 turns to reach low orbit; the booklet's version is not checked.",
+   "Campaign result for a destroyed planet (D6 table) depends on a subsector map not in the source.",
+   "The source's Designers' notes recommend ignoring victory points and changing renown for campaign use. Not a rule, but a suggestion."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 3 pages",
+  "notes": "Gives an alternative to the Exterminatus scenario. Index lists pages 32-35. Tactica Voidis reprints the title (row 230); text not compared. Relies on Blackstone rules in the same issue."
+ },
+ {
+  "id": "wr-thousand-voices",
+  "title": "Choir of a Thousand Voices",
+  "source": "Warp Rift 9",
+  "pages": "PDF p. 31-33 (printed 30-32)",
+  "author": "CyberShadow",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial vs Chaos",
+  "forces": "Imperial: one Inquisition Black Ship (single super heavy transporter, the source's Imperial Super Heavy Troop Transporter, not stated in full here), plus two cruisers and one squadron of five escorts of the Imperial player's choice. At most one cruiser may carry attack craft launch bays; only fighters may be launched (no bombers). Chaos: four cruisers, at most one with attack craft launch bays. No points values given.",
+  "special_rules": [
+   "Set-up: the Imperial player sets the Black Ship on one short table edge and the rest of the fleet within 15cm of it (at least one escort must be within that distance). The Chaos player takes four hidden set-up markers and assigns one vessel to each; markers are placed on either long table edge, not within 45cm of any Imperial vessel.",
+   "The Imperial player takes the first turn.",
+   "Hidden markers: in the Chaos turn, a marker may be converted to its vessel (before actions, so the vessel can move, special order, etc. that turn) or moved up to 15cm, with no other action.",
+   "The Chaos player boards the Black Ship with a hit and run attack within 15cm. Only a hit and run attack counts; boarding torpedoes or assault craft cannot do it. Each Chaos vessel may make one such attack per turn.",
+   "Desecration: when declaring a hit and run attack on the Black Ship, the Chaos player may declare a desecration attempt. The hit and run is rolled as normal but causes no damage. If it succeeds, the Chaos player rolls one D6: 4+ corrupts the Black Ship; 1-3 interrupts the attempt with no effect, and the attempt may be repeated with another successful hit and run.",
+   "A corrupted Black Ship becomes a Daemon Vessel under Chaos control and may make a normal move, special order, etc. that turn.",
+   "Exit: an Imperial-controlled Black Ship may leave only by the short table edge opposite its starting edge. A Chaos-controlled Black Ship may leave only by the edge it started from. Other vessels may exit by any edge, but may not return once they have left."
+  ],
+  "xr_dependencies": [
+   "Hit and run attacks (booklet core rules, not checked)",
+   "Boarding torpedoes and assault craft (booklet core rules, not checked)",
+   "Super Heavy Troop Transporter (Merchantmen article, not in the library)"
+  ],
+  "xr_conflicts": [
+   "The source says the normal Black Ship rules (on the Specialist Games website and in BFG publications) are the Inquisitorial flagship, and this scenario uses a much lighter transporter instead. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Imperial Super Heavy Troop Transporter's stats are in the 'Merchantmen' article on the Specialist Games website, not in this source. The scenario cannot be played from this issue alone.",
+   "The source's Battlezone line gives 'the outer reaches of a system, or in deep space' but no table size.",
+   "Game length: the game ends when the Black Ship exits by a short edge or is destroyed. The source does not say what happens if the Black Ship is still on the table when a Chaos desecration is repeated. Likely not an issue, but not stated.",
+   "Minor victory for the Imperial player: the source gives 'the Chaos player successfully manages to defile the Black Ship, but the Imperial player subsequently destroys the vessel'. Read as written; the owner may wish to confirm the defile-and-destroy wording."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 3 pages",
+  "notes": "The source asks for hit and run and desecration rules, both needing the booklet's hit and run text. Tactica Voidis reprints this title (row 232); text not compared. Index lists pages 31-33."
+ },
+ {
+  "id": "wr-assassination",
+  "title": "Assassination",
+  "source": "Warp Rift 10",
+  "pages": "PDF p. 36-40 (printed 35-39)",
+  "author": "Ray Bell",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial (attacker) vs Ork (defender)",
+  "forces": "Points limit to be agreed. Attacker spends up to the limit on its fleet. Defender spends up to the limit, but must choose capital ships or squadrons as targets, and the targets' total cannot exceed one third of the defender's fleet value. Defences may be bought from the points limit; no planet is needed. Re-enactment option: the fleet lists given in the source (Imperial and Ork), with the source's special rules and the Outer Reaches Generator for terrain.",
+  "special_rules": [
+   "Seismic Torpedoes: fired at two points of strength for every three points of standard torpedo salvo strength (strength 6 becomes 4). Against an asteroid target they cause D6 damage instead of one, and place a blast marker anywhere on the target's base chosen by the owner. A hit on an asteroid field places a blast marker at the point of impact.",
+   "Seismic torpedoes against ordinary ships always cause a Bulkhead Collapse when they cause a critical hit (in addition to, not instead of, the normal critical hit).",
+   "Leadership test: the attacker tests each squadron at the start of the game. A squadron that fails starts on Reload Ordnance special orders. That gives the defenders +1 Leadership for being on special orders, and the squadron cannot take any other special order in the first turn except Brace For Impact.",
+   "Subplot 'Blood Bond': if an Imperial capital ship is destroyed, all other Imperial ships gain +1 Leadership for one turn.",
+   "Subplot 'You're not actually going into an asteroid field!?': when a Rok, War-Rok or Terrok is destroyed, roll a D6; on a 2+ place a Rok on the Ork deployment edge.",
+   "Set-up: randomly determine the long edges. The defender deploys its fleet except the targets within 15cm of its edge; the attacker deploys within 15cm of its edge; the defender then deploys the targets within 15cm. The attacker may redeploy any ships that pass a leadership check. The attacker takes the first turn.",
+   "Game length: until all targets are destroyed or disengaged, or the attacking fleet is destroyed or disengages.",
+   "Victory: the attacker must destroy or force the disengagement of all targets. If it succeeds it wins; if it fails it loses."
+  ],
+  "xr_dependencies": [
+   "Armada, page 156 ('Special Torpedoes'), not in the library",
+   "Outer Reaches Generator (terrain, not checked)",
+   "Blast markers and critical hits (booklet core rules, not checked)",
+   "Ork Roks and asteroid fields (booklet core rules and Ork faction file, not checked)",
+   "Leadership and special orders (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Seismic torpedoes rely on Armada's 'Special Torpedoes', an older rules set. The booklet's torpedo types are not checked. XR check deferred (owner instruction).",
+   "Ork ship types in the re-enactment list use ship rules not checked here. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The re-enactment fleet lists name Imperial and Ork ships whose stats are in the source. Ship stats are not transcribed here (owner instruction); the names are in catalogue/ships_to_revisit.md, section G.",
+   "The Outer Reaches Generator is named for terrain but is not described in this source.",
+   "Defender victory: the source gives only the attacker's win and loss. If the attacker fails, the source says it loses, which is read as the defender winning. Confirm.",
+   "The Rok and Terrok subplot draws new ships onto the Ork edge; the source does not say whether drawn Roks count toward the targets' one-third cap."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 5 pages (including the re-enactment)",
+  "notes": "Based on the novel 'Shadow Point' (the excerpt at the start is fluff and is not catalogued). Tactica Voidis reprints the title (row 234); text not compared. Index lists pages 36-40. The source has the spelling 'loosing' for 'losing' (typo)."
+ },
+ {
+  "id": "wr-eliarenaths-gift",
+  "title": "Eliarenath's Gift",
+  "source": "Warp Rift 11",
+  "pages": "PDF p. 30-32",
+  "author": "Roy 'Horizon' Amkreutz",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial Navy vs Orks, with an Eldar vessel controlled by the Ork player or a third player",
+  "forces": "Imperial Navy: up to 1000pts, at least 50% escorts; Captain Durhan commands a Lunar class cruiser (Daecis III), leadership 8 and 1 re-roll. Orks: up to 1250pts, at least 50% escorts. Eliarenath's Gift: a Corsair Eldar Eclipse class cruiser, leadership 10 and 1 re-roll (usable only on this ship), commanded by the Ork player or a third player.",
+  "special_rules": [
+   "Battlefield: 180cm x 120cm, in the outer reaches. One short edge is sunward. Divide the table lengthways into three 60cm parts. Place D3+3 asteroid fields in the middle part and D6+4 in the part opposing the sunward edge.",
+   "Deployment: Eliarenath's Gift is placed 60cm from the sunward edge, exactly in the middle of the long edges. The Imperial Navy deploys up to 30cm from the sunward edge, no closer than 30cm to the long edges. The Ork fleet is split into four parts, each assigned to a contact marker, deployed in the two table parts opposing the sunward edge. Markers may not be within 40cm of Eliarenath's Gift, and no two markers may be within 50cm of each other.",
+   "First turn: Eliarenath's Gift takes the first turn. Then the Ork player may move its contact markers.",
+   "The Ork player may move each contact marker up to 15cm. From turn 2 the Ork player may voluntarily activate a contact marker.",
+   "Activation: when an Imperial Navy vessel comes within 30cm of a contact marker, the marker is activated. At the end of the Imperial Navy's movement turn, the Ork part assigned to that marker is deployed.",
+   "Trap: Eliarenath's Gift makes no use of its second move until the Ork forces have sprung their trap. Once the trap is sprung, the Eldar vessel may attack and move as normal, and the Imperial Navy may attack it as normal from then on.",
+   "Victory: standard victory conditions apply. Imperial Navy gains 200 victory points for the first ship or escort squadron that moves off the short table edge opposing the sunward edge. Sub-plot: the Ork player gains 100 victory points if Eliarenath's Gift escapes off the short table edge opposing the sunward edge."
+  ],
+  "xr_dependencies": [
+   "Standard victory conditions (booklet core rules, not checked)",
+   "Contact markers and deployment of forces (scenario rules, not checked)",
+   "Outer reaches and asteroid fields (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "None found on the pages read, apart from the internal contradiction below. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Contradiction: the Deployment box says no marker may be closer than 50cm together, but the Special Scenario Rules say 'There is no need to keep the distance of 50cm apart'. The owner needs to decide whether the 50cm limit applies once the Ork player moves markers. Shelved.",
+   "The Eldar vessel's controller is 'the Ork player or by a third player'. The source does not say how a third player's victory points are scored, and does not say whether the 200 VP applies to Eliarenath's Gift itself (it reads as Imperial ships and escort squadrons only).",
+   "Victory points for an Imperial ship or squadron leaving by the same edge as the Eldar vessel's escape: the source gives 200 VP to the Imperial Navy and 100 VP to the Orks. Both are read as written.",
+   "The source spells the Eldar vessel's name as 'Eleneriath's Gift' once in the Deployment box. The name is taken as 'Eliarenath's Gift' (obvious typo fix)."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 3 pages of rules",
+  "notes": "Text PDF with a three-column layout; the text layer scrambles the boxes, so the rules were read from the page images. Historical introduction is flavour and is not catalogued. Ship names (Daecis III, Eclipse class) are in catalogue/ships_to_revisit.md. Tactica Voidis reprints the title (row 236); text not compared. Index title 'Elerianath's Gift' is a misspelling of this title."
+ },
+ {
+  "id": "wr-space-wolf-wolf-hunt",
+  "title": "Space Wolf Scenario I: Wolf Hunt",
+  "source": "Warp Rift 13 (Void Stalker)",
+  "pages": "PDF p. 36-37",
+  "author": "Dex 'Admiral D'Artagnan' Sy",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Space Wolves vs Imperial Navy",
+  "forces": "Space Wolves: up to 1250pts. Imperial task force: a fleet of up to 750pts escorting 500pts worth of transports, with a pair of cruisers of the same class. The Imperial task force commander must be in one of the two ships of that class. The source says 'Each ship must not be worth more than 185 points', which is printed in the Forces paragraph and is not clear whether it covers the Imperial ships only.",
+  "special_rules": [
+   "Based on Cruiser Clash, with the Space Wolves objective of capturing the traitor's Imperial Navy vessel.",
+   "Secret traitor: both players must not know which ship is the traitor. The source suggests writing the ship names on scrap paper, rolling each up, and putting them in a container. The Imperial player draws one and keeps it until the third turn, when the signal is activated.",
+   "Signal: the traitor only activates its signal on turn 3, using a frequency it got from the raid on the space station.",
+   "Convoy: the convoy moves onto the table from the point indicated. Ships that do not move on in the first turn must move on the second Imperial Navy turn. An Imperial ship that fails to move on by the second turn is deemed lost and cannot take part.",
+   "The two ships of the same class must move onto the table by the second turn. If either does not, the Space Wolves win.",
+   "Set-up: the Space Wolves set up first in the shaded areas outside the Convoy Zone, either side of the asteroids (within 45cm of the table edge). The Space Wolf player rolls a D6 for each ship or squadron to see which deployment zone it starts in. The Imperial player sets up at the short table edge opposite the jump point edge, and places one ship on the edge where the convoy enters. The Imperial player may not enter within 45cm of either long edge.",
+   "Battlezone: deep space near a jump point. An asteroid field D6x5cm blocks the way to the jump point, placed 45cm from the table edge holding the jump point. Movement through asteroids follows the rules on page 44 of the main rulebook.",
+   "First turn: the Imperial Navy player takes the first turn.",
+   "Game length: eight turns.",
+   "Victory: the Space Wolves win if they capture the traitor ship, or if either or both ships of the same class carrying the traitor do not move onto the table by the second turn. The Imperial Navy wins if it moves off the jump point table edge opposite its deployment zone or destroys the Space Wolves."
+  ],
+  "xr_dependencies": [
+   "Cruiser Clash (booklet 14_scenarios.md, 'Cruiser Clash')",
+   "Movement through asteroids (main rulebook, page 44, not in the library; booklet core rules not checked)",
+   "Capture of a ship (booklet, not checked)"
+  ],
+  "xr_conflicts": [
+   "Refers to 'page 44 of the main rulebook', which is an Armada-era page reference. The booklet's movement rules should be checked. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The 185-point limit: the source says 'Each ship must not be worth more than 185 points' inside the Forces paragraph, but it is not stated whether this limits the Imperial ships, the transports, or both. Shelved.",
+   "Traitor's convoy: the source says 'Any Imperial ship that fails to move onto the table on the second [turn] is deemed lost'. It does not say whether a lost ship scores victory points for either side.",
+   "The source says the traitor's signal is activated on turn 3, but the Imperial player 'then gets one and keeps it until the third turn'. Read as: the Imperial player holds the paper with the traitor's name until turn 3. The source does not say how the Imperial player learns the traitor's identity if the signal never fires.",
+   "The Imperial task force's ship types are not named in the source; the ships are left to the players within the limits above."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "The map on page 37 is a shaded strip with jump point, asteroid field and convoy zone, with '45 cm' dimensions. Tactica Voidis reprints the title (row 238); text not compared. Index lists pages 36-37."
+ },
+ {
+  "id": "wr-space-wolf-hunter-hunted",
+  "title": "Space Wolf Scenario II: Hunter Hunted",
+  "source": "Warp Rift 13 (Void Stalker)",
+  "pages": "PDF p. 38-39",
+  "author": "Dex 'Admiral D'Artagnan' Sy",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial Navy vs Space Wolves",
+  "forces": "Space Wolves: up to 1000pts, excluding the captured vessel. They may purchase up to 3 minefields. Imperial Navy: up to 1500pts, choosing only escorts, cruisers, battlecruisers and battleships from its fleet list. Captured vessel: a Lunar class cruiser (suggested by the source), leadership 6, starts with half its hit points, and cannot take All Ahead Full.",
+  "special_rules": [
+   "Based on Scenario 5: Blockade Run, heavily modified. The Space Wolves hold a captured Imperial vessel and must get it off the table.",
+   "Captured vessel: it cannot take All Ahead Full special orders, because the previous crew deliberately damaged its engines. Weapons, shields, turrets and ordnance all function normally.",
+   "Ships with Nova Cannons follow the rules under the Captured Cruiser entry. Ships with torpedoes have access to boarding torpedoes for free.",
+   "Battlezone: the blockading force is stationed at the edges of the system; the engagement happens in the Outer Reaches.",
+   "Set-up: the Imperial player deploys within 20cm of one short table edge. It rolls a D6 for each blockading ship or squadron: 1-3 = top half of its zone, 4-6 = bottom half. Imperial ships may face any direction. The Space Wolves set up within 10cm of the opposite short edge, with the captured vessel in that zone. An asteroid field D3x5cm by D3x5cm is placed in the middle of the table.",
+   "First turn: both players roll a D6. The higher score chooses to go first or second.",
+   "Game length: eight turns.",
+   "Victory: the Space Wolves win automatically if they move the captured cruiser off the table edge opposite their deployment zone. Otherwise the side with the most victory points wins. Both sides score victory points for destroying or crippling enemy ships as normal. The captured cruiser must not be destroyed. If it is destroyed, the player whose fleet did not destroy it scores victory points equal to double its value."
+  ],
+  "xr_dependencies": [
+   "Blockade Run (booklet 14_scenarios.md, 'Blockade Run')",
+   "Captured Cruiser entry (source refers to it; not found in this scenario)",
+   "Nova Cannons, boarding torpedoes (booklet core rules, not checked)",
+   "Minefields and All Ahead Full (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Blockade Run is the booklet's raid scenario with its own rules. This source says it is 'heavily modified', and the modifications are the rules here. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "'Ships with Nova Cannons follow the rules under the Captured Cruiser entry': the source does not contain a Captured Cruiser entry. Shelved.",
+   "The captured vessel is named as a Lunar class cruiser ('It is suggested to use a Lunar as the captured ship'). Stats are not transcribed (ships_to_revisit).",
+   "The source says the Space Wolves win 'automatically' if they move the captured cruiser off the opposite edge. The Imperial Navy's win condition, beyond victory points, is not stated.",
+   "Victory points: 'the player whose fleet did not destroy it' gets double its value; if the Imperial ship was destroyed by its own fleet, the source does not say."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "The map on page 39 shows the Imperial deployment strip (1-3 and 4-6 zones, 20cm), the Space Wolf deployment strip (10cm) and the captured ship's direction. Tactica Voidis reprints the title (row 239); text not compared. Index lists pages 38-39."
+ },
+ {
+  "id": "wr-who-goes-there",
+  "title": "Who Goes There?",
+  "source": "Warp Rift 14 (Void Stalker)",
+  "pages": "PDF p. 29-30",
+  "author": "Alun 'Fafrin' Lucas",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial vs Orks (hulks and roks; the source is written for an Ork player)",
+  "forces": "Suggested 1000pts for each force. The Imperial fleet is set up on the opposite base line. The Ork force is hidden as asteroids until activated; its ships are the hulk and roks described in the source's article on hulks and roks (not in this issue).",
+  "special_rules": [
+   "Table: 180cm x 120cm, played lengthways, with terrain as in the source's figure 1.",
+   "Search: each capital ship of the Imperial fleet rolls a D6 each turn. A 6 gives a 'ping'. The first ping for each ship reports something in one of the rearmost asteroid clusters, chosen by a D6 (1-2, 3-4, 5-6). A second 6 from the same ship confirms enemy ships in that cluster, but not their type.",
+   "Imperial movement: the Imperial players start on the opposite base line and move their minimum move until enemy ships are discovered, when standard rules apply.",
+   "Activation: when the Imperial fleet reaches the orbit of the smaller planet, which is 60cm from the rear asteroid clusters, the Ork ships are activated and can move and fight normally. Until then the Ork ships are represented by asteroids.",
+   "Victory: the Imperials win by destroying the hulk. The source gives no other victory condition.",
+   "Imperial briefing: the Imperial players are told that they have lost contact with a colonised world in a region to be filled in, and must investigate with caution, but that the destruction of any foes is of paramount importance."
+  ],
+  "xr_dependencies": [
+   "Hulks and roks (the author's article in the source, not in this issue)",
+   "Standard movement and contact rules (booklet core rules, not checked)",
+   "Asteroid fields (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "None found on the pages read. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The hulk and roks are not described in this issue; the scenario cannot be played from it alone.",
+   "The figure shows a large planet which the text does not mention. Its role is not stated.",
+   "The figure's 80cm dimension is read from the image as the distance from the Imperial baseline to the small planet. Confirm against the image before use.",
+   "Victory is for the Imperials only. The source does not say what the Ork player wins by, or how a draw is decided.",
+   "The author writes that the scenario 'makes no claims for balance'. This is a statement, not a rule, and is kept only as context."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "The source says a warning for Ork players ahead of the scenario. Index lists pages 29-30. Tactica Voidis reprints the title (row 240); text not compared. Figure 1 is the only map (see missing_or_unclear)."
+ },
+ {
+  "id": "wr-cat-and-mouse",
+  "title": "Cat and Mouse",
+  "source": "Warp Rift 15 (Void Stalker, Diasporex)",
+  "pages": "PDF p. 31",
+  "author": "Mitch",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Diasporex (the mouse) vs any patrol (the cat)",
+  "forces": "Agree a points limit. The patrol ('cat') may spend up to the limit; the Diasporex ('mouse') may spend up to 25% of it. The source calls 1000:250 ideal.",
+  "special_rules": [
+   "Battlezone: a region of the system dense with celestial phenomena, in any battlezone except the mercurial zone. Phenomena are set up in a mutually agreed fashion, with enough features for a chase.",
+   "Set-up: the Diasporex ships deploy first in the centre of the table, all within 10cm of each other and more than 60cm from the edge of the patrol's deployment zone, on a short table edge. The pursuing patrol then sets up anywhere along its table edge in its deployment zone, more than 60cm from any Diasporex ship.",
+   "First turn: the Diasporex take the first turn.",
+   "The Diasporex must stay in the area as long as possible to distract the patrol, and must remain on the table until the end of turn 10 at least. They may not disengage until the start of turn 11 onwards."
+  ],
+  "xr_dependencies": [
+   "Mercurial zone (booklet core rules, 00_core-rules.md; not checked)",
+   "Celestial phenomena (booklet, not checked)",
+   "Diasporex race rules (not in the booklet or in this issue)"
+  ],
+  "xr_conflicts": [
+   "The Diasporex race is not in the booklet's faction list; its rules are not checked. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Diasporex are not a booklet faction. Their ship rules are not in this issue, and the source names them without giving a rules reference for this scenario.",
+   "The source does not say whether a Diasporex ship that is still on the table at the end of turn 10 but is then destroyed before turn 11 counts for victory points. The victory text says the patrol wins if the Diasporex are wiped out before the start of turn 11.",
+   "No victory points are set; the win is by survival only."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 1 page",
+  "notes": "The source's 'Game Lenght' heading is a typo. Index lists it as 'Cat and Mouse' in Warp Rift 15 (duplicate row 241 to Warp Rift 15). Tactica Voidis reprints the title (row 241); text not compared."
+ },
+ {
+  "id": "wr-solar-collectors",
+  "title": "The Solar Collectors",
+  "source": "Warp Rift 15 (Void Stalker, Diasporex)",
+  "pages": "PDF p. 32",
+  "author": "Mitch",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Diasporex (defending) vs any attacker",
+  "forces": "Agree a points limit; both sides may spend up to it in total. The Diasporex have one solar collector per 250pts their fleet is worth.",
+  "special_rules": [
+   "Battlezone: the Flare region of a star system; generate celestial phenomena appropriate to it under the BFG rulebook.",
+   "Set-up: the sunward edge is determined first. The Diasporex set up their fleet and all their solar collectors in a 20cm wide deployment zone along the sunward edge. Collectors must be no more than 10cm onto the table, and may be spaced as widely as the Diasporex player wishes. The attacker then sets up its entire fleet in a 20cm deployment zone along the opposite edge.",
+   "First turn: roll a D6 to determine who has the first turn.",
+   "Charging: the collectors need at least 6 turns to charge fully, after which the Diasporex may try to disengage and get them off the table. Charged collectors betray their position in the energy signatures.",
+   "Removing collectors: a capital ship moving over a collector takes it aboard its hold (as if boarding, but without needing to be on AAF). An escort moving over a collector captures it with its tractor beam and drags it with it every time it moves, keeping the collector in base contact.",
+   "Dragged collectors are still viable targets. Any ship passing a Ld test may target the collector instead of the escort. If the collector explodes, both the escort and the collector may be destroyed.",
+   "Ships towing or carrying charged collectors can only disengage by leaving a table edge.",
+   "Victory: the outcome is determined by victory points. The Diasporex gain 100 bonus victory points for every fully charged collector rescued by being transported or towed off any table edge. If all the solar collectors are destroyed, the attacker wins automatically.",
+   "Game length: until either fleet is destroyed or disengages."
+  ],
+  "xr_dependencies": [
+   "Solar collectors (Diasporex race rules, not in the booklet; the booklet's Dark Eldar and Eldar files mention solar collectors, not checked)",
+   "Tractor beams and capital ship hold (booklet core rules, not checked)",
+   "Ld test and ramming (booklet core rules, not checked)",
+   "Celestial phenomena for flare regions (BFG rulebook, not checked)"
+  ],
+  "xr_conflicts": [
+   "Solar collectors are defined in 'the rules section of the Diasporex Race', which is not in the booklet. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Diasporex race rules (including solar collectors) are not in this issue. The scenario cannot be played in full from this source.",
+   "The source says the Diasporex may 'try to disengage' with charged collectors, but does not say how many collectors must be off the table to disengage, or whether the bonus applies to a collector taken aboard a capital ship and then lost.",
+   "'Charging' is said to take at least 6 turns. The source does not say whether a collector can be lost during charging.",
+   "The 'flare region' in the battlezone is not defined in this issue (see the BFG rulebook)."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "The Diasporex are not a booklet faction; this scenario depends on their race rules, which are outside this issue. Index lists pages 32-33 for the campaign, and 32 for the scenario. Tactica Voidis reprints the title (row 242); text not compared."
+ },
+ {
+  "id": "wr-convoy-battle",
+  "title": "Convoy Battle",
+  "source": "Warp Rift 19 (Void Stalker)",
+  "pages": "PDF p. 29-30",
+  "author": "CELS (Anargo Sector Project)",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial convoy (defender) vs any attacker",
+  "forces": "Defender: an Imperial convoy with any number of transports, each with a transport capacity, totalling 30 transport capacity points for every 2000 points of military vessels (the source's rule: 1.5 transport capacity points per 100 points of military vessels). Transports may be fifteen freighters, three heavy barges, or any mix. Military vessels from the Imperial Navy, Adeptus Astartes, Rogue Trader or Adeptus Mechanicus lists. Attacker: the same points value as the defending convoy's military vessels.",
+  "special_rules": [
+   "Attacker split: 25% to 50% of the attacker's fleet (by points cost, not number of ships) belongs to attack group A; the rest belongs to attack group B.",
+   "Set-up: the attacker deploys attack group B first, then the Imperial convoy, then attack group A. Attack groups may deploy up to 30cm from their short table edge. The convoy may be anywhere on the tabletop but not within 30cm of an enemy. All ships in a deployment zone face the same direction, as shown on the map.",
+   "First turn: each player rolls a D6; the higher score chooses to go first or second.",
+   "Reserve: some attacking ships are kept in reserve at a distance to hunt down fleeing transports that have disengaged and split away.",
+   "Disengaging: the convoy's transports may disengage only if they have been crippled. If a transport disengages successfully, it is assumed to have reached safety (see victory conditions). All other ships on either side may disengage as normal.",
+   "Victory: the outcome depends on the percentage of surviving transports by transport capacity points. Crippled transports count as having lost half their transport capacity points, rounding down.",
+   "Victory bands: 0% survival: the entire convoy is annihilated. 30%: most of the convoy is destroyed, but the attackers are victorious, though perhaps not to the extent they had hoped. 60%: some ships lost or damaged, the convoy reaches its destination with most of its supplies. 90%: the convoy is virtually unscathed, and the attackers have suffered a critical defeat.",
+   "Game length: until either fleet has disengaged or been destroyed."
+  ],
+  "xr_dependencies": [
+   "Imperial Navy, Adeptus Astartes, Rogue Trader and Adeptus Mechanicus fleet lists (booklet fleet lists, not checked)",
+   "Crippled ships and disengagement (booklet core rules, not checked)",
+   "Deployment and facing (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "None found on the pages read. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Victory is given at four points (0%, 30%, 60%, 90%). The source does not say how a result between the bands is read (for example 45% survival). Shelved.",
+   "The source's 1.5 transport capacity points per 100 points is written with a comma ('1,5') in the source. Read as 1.5.",
+   "Attacker's points value: the source says 'an equal amount of points as the defender, the Imperial convoy'. The source does not say whether that is the convoy's military vessels or its whole cost, which matters when transports carry no military value.",
+   "Some words in the Battlezone and Forces boxes are split by the page layout in the text layer; the wording was read from the page image."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "Anargo Sector Project (Kage2020) setting; the Anargo sector article is in the index separately. Tactica Voidis reprints the title (row 245); text not compared. Also related: Warp Rift 19 index for Convoy Battle 29-30; the convoy page has a deployment map (complex map on page 29)."
+ },
+ {
+  "id": "wr-fall-of-arcianr",
+  "title": "Fall of Ar'Cianr",
+  "source": "Warp Rift 20 (Void Stalker)",
+  "pages": "PDF p. 25-26",
+  "author": "Ehlijen",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Tau vs Tyranids",
+  "forces": "Tyranids (default): Force 1 up to 100pts (hive ship with weapons and escorts); Force 2 cruisers and escorts up to 500pts; Force 3 up to 400pts, arriving later. Tau fleet up to 1750pts using both ECF and CPF ships, up to 3 planetary ground defences, and 5 transports. Alternative Tyranid forces: Force 1 hive ships and escorts up to 750pts; Force 2 cruisers and escorts up to 500pts; Force 3 up to 400pts. Forces 1 and 2 may be treated as one force for composition restrictions; Force 3 must meet any restrictions on its own. The defenders are set up on the low orbit table. The default set-up uses the named ships in the source (in ships_to_revisit).",
+  "special_rules": [
+   "Battle zone: a medium planet in the centre of one short table edge, 150cm from the other short edge. Generate other celestial phenomena as for a Primary Biosphere battle zone.",
+   "Tyranid set-up: Force 1 is deployed no more than 20cm from the planet, facing away from the far short edge by at least 135 degrees. Force 2 is deployed on the low orbit table, facing no more than 45 degrees away from the planet. Force 3 moves on from a random long edge later.",
+   "Tau set-up: the Tau fleet and convoy are set up within 30cm of the far short edge, at least 120cm from the planet.",
+   "First turn: the Tau fleet takes the first turn if its fleet commander passes a Ld test; otherwise the Tyranids do.",
+   "Ground defences: at the start of each Tyranid turn, roll a D6 for every planetary ground installation. On a 4+ it is overrun by Tyranid ground forces and removed. The Tau player may stop this by landing troops. For every assault point the Tau player has scored, it passes one such roll per turn. Any ground defence still present at the end of the game contributes one assault point to the Tau player.",
+   "Synapse: for as long as a hive ship remains stationary in high orbit, it is assumed to be in synapse range of all ships on the low orbit table.",
+   "Instinctive behaviour: a ship on the low orbit table that reverts to instinctive behaviour and has to approach the planet does not have to approach it any further, but may hold station. It always considers enemies on the low orbit table closer than those that are not, and all enemies not on the low orbit table, to be in its side arc.",
+   "Force 3 arrival: if the Tyranid player starts a turn with at least one ship crippled, it may call in Force 3. It places one contact marker on each long board edge and rolls a D6 at the start of its next turn and any subsequent turns until successful. On a 4+ it randomly picks one of the contact markers, and Force 3 moves on from within 15cm of that point.",
+   "The Tyranid player has landed all troops and is setting up digestion pools, so it may not gain further assault points. Tyranid ships may only disengage off the far board edge.",
+   "Withdrawal: the Tau player may not withdraw any ship unless the Aspiration has been crippled.",
+   "First turn and game length: the game lasts until the Tau player has achieved two objectives or cannot achieve any more for any reason.",
+   "Objectives (Tau, must achieve two): (1) do not lose a single Tau capital ship until all Tyranid ships are destroyed or disengaged; if Forces 1 and 2 are destroyed before Force 3 arrives, this objective counts as complete until Force 3 arrives; (2) deliver at least 10 assault points to the planet (ground bases only count once the game has ended through other means); (3) do not let a single Tyranid capital ship from Forces 1 and 2 escape.",
+   "Victory: if the Tau player achieves both objectives it wins. One objective is a draw. None is a loss for the Tau player."
+  ],
+  "xr_dependencies": [
+   "Tau (booklet 12_tau-allies.md, not checked)",
+   "Tyranids (booklet 13_tyranids.md, not checked)",
+   "Synapse range and instinctive behaviour (booklet 13_tyranids.md and core rules, not checked)",
+   "Ground defences and assault points (not a booklet rule that this source cites by name; the source's own rule is used)",
+   "Primary Biosphere battle zone (booklet core rules and 14_scenarios.md, not checked)",
+   "Ld tests and first turn (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Assault points, ground defences and planetary overrun are defined only in this source. The booklet's assault and planetary rules are not checked. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The source's objectives say 'do not loose', 'he looses' (typo for 'loses'; obvious typo fix allowed).",
+   "The Tau 'Custodian Aspiration' and character names are part of the default fleet. Their stats are not transcribed here (ships_to_revisit section H).",
+   "The alternative Tyranid force table says Force 1 and 2 may be treated as one force for composition restrictions, but the default table has no restrictions. The source does not say which applies in a default game.",
+   "The map labels 20cm and 120cm, which match the text. No further map point is open."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "length": "about 3 pages",
+  "notes": "Background is flavour. Tactica Voidis reprints the title (row 247); text not compared. Index lists pages 25-26. A tricky text layer; the rules were read from the page images. Some text runs under the diagram."
+ },
+ {
+  "id": "wr-unknown-weapons",
+  "title": "Unknown Weapons",
+  "source": "Warp Rift 20 (Void Stalker)",
+  "pages": "PDF p. 27",
+  "author": "Volandum",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Tau vs Tyranids (splinter fleet)",
+  "forces": "Tau: any standard Tau fleet; each ship may gain twice the number of gravity hooks, if the Tau player wishes. Tyranids: a Tyranid hive fleet with restrictions: Vanguard Drones and Kraken are not allowed, and no evolutionary mutations may be taken. The source recommends a Tau fleet 1.5 times the size of the Tyranid fleet.",
+  "special_rules": [
+   "Deployment: the Tyranids deploy in the centre of the table. Tau ships are deployed pointing inward at any point on the table edge, in contact with the edge. The Tau player takes the first turn.",
+   "Terrain: the outer reaches are recommended as the zone.",
+   "Table: a 200cm x 200cm table is ideal. In that case the Tyranids deploy in the central 100cm x 100cm (the source's diagram shows 50cm margins).",
+   "Tau objective: the enemy must be swiftly destroyed and must not be permitted to escape. Destroy the Tyranid fleet within ten turns.",
+   "Tyranid objective: destroy a Tau carrier. The ship or squadron dealing the final blow to the carrier must disengage. Only units disengaging for this objective may attempt to disengage; ships which leave the table are considered destroyed.",
+   "Outcome: if the Tyranids achieve their objective, they win. If not, and the Tau achieve theirs, it is a Tau victory. Otherwise it is a draw."
+  ],
+  "xr_dependencies": [
+   "Tau (booklet 12_tau-allies.md, not checked)",
+   "Tyranids (booklet 13_tyranids.md, not checked)",
+   "Gravity hooks (booklet 12_tau-allies.md, not checked)",
+   "Evolutionary mutations (booklet 13_tyranids.md, not checked)",
+   "Disengagement and carriers (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Gravity hooks and Tyranid evolutions are described by the booklet's Tau and Tyranid files, not checked against this scenario's wording. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Tau objective says the enemy must not be permitted to escape, but the source does not say how a Tyranid ship that disengages before ten turns is treated for the Tau objective.",
+   "The source says 'twice the number of gravity hooks' without stating the base number. The base is the number on the ship's entry in the booklet (not checked).",
+   "The source's table size and central deployment (100cm central, 200cm table) are given as 'ideal' and not as a rule.",
+   "The Tyranid restrictions are written as a Tyranid fleet with no Vanguard Drones or Kraken. The source does not say whether a Tyranid fleet is built to a points value."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "Background is flavour. Tau 'gravity hooks' and Tyranid evolutionary mutations are booklet terms. Index lists pages 27. Tactica Voidis reprints the title (row 249); text not compared."
+ },
+ {
+  "id": "wr-fannons-patrol",
+  "title": "Fannon's Patrol",
+  "source": "Warp Rift 21 (Void Stalker)",
+  "pages": "PDF p. 24",
+  "author": "Reg Steiner",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Imperial vs Orks (attacker and defender roles may be swapped, see special rules)",
+  "forces": "Imperial: 2 cruisers (only one may be a battlecruiser), 3 Swords (Squadron 1), 3 Swords (Squadron 2). Ork: choose 3 types of escort and roll 1D6 for each type: a 1 or 6 is a miss, 2-5 gives that number of that type. Roll this twice; the two resultant forces are hidden in two of the three asteroid fields. For a tougher game, a third randomly generated force is placed in the third field. No points values are given.",
+  "special_rules": [
+   "Table: 4 x 6 (180cm x 120cm). A gas planet is placed in one corner, 5cm from either edge. That edge is the Imperial starting edge.",
+   "Asteroid fields: on the long edge opposite the planet, measure 30cm from the Imperial starting edge and place the first field, no more than 15cm into the table and 25cm long. Place a second field 25cm further along the same edge, also 15cm by 25cm and not extending more than 15cm into the table. Lay out a third field 25cm along from the second. The three fields are 15cm by 25cm, each right to the table edge and spaced 25cm apart.",
+   "The opposite table edge is one great asteroid field. Any ship exiting that edge is destroyed. Both short table edges are open; a vessel leaving by either is considered to have escaped.",
+   "Ork set-up: the two randomly generated Ork forces are written out on paper, with strength and location, and set aside. All Ork ships are considered 'running silent' near the edge of their asteroid field. The Ork forces can attack at any time. When they do, all ships in that asteroid field are revealed, but not necessarily the second group, unless it also attacks in the same turn.",
+   "First turn: Imperial ships move first, entering on turn one from the short table edge nearest the gas planet.",
+   "Victory: standard victory points. Only destroyed and crippled vessels count. Escaped vessels do not count for either side.",
+   "Game length: until one side is totally destroyed or has exited the table.",
+   "Substitutions: the source says the forces may be swapped for Eldar pirates, Chaos Legions or Imperial ships as the attacker. The source gives this as a variation, not a rule."
+  ],
+  "xr_dependencies": [
+   "Ork escort types (booklet 11_orks.md, not checked)",
+   "Imperial cruisers and Swords (booklet 01_imperial-navy.md, not checked)",
+   "Standard victory points and crippled ships (booklet core rules, not checked)",
+   "Asteroid field movement and entering the table (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "None found on the pages read. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The Ork escort types are chosen by the Ork player, but the source does not say which escort types are permitted, or whether any restriction applies to the random roll (for example if all three types are the same).",
+   "The rule 'escaped vessels do not count for either side' applies to the Imperial exit edges. The source says 'any vessel leaving the table that way are added to the considered to have escaped', which is clear, but the source does not say whether a Swords squadron that escapes can return.",
+   "'Measure 30cm from the Imperial starting edge' is read as measured along the long edge; the source does not say which end. Read from the image.",
+   "The Imperial side is 2 cruisers and 6 Swords; the source gives no points total for this list, so the Imperial and Ork forces cannot be balanced by points.",
+   "The source says 'Ork forces can attack at any time'; it does not say whether an Ork force that has been revealed may move before the first turn."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "The source is part of a narrative campaign (Reg Steiner) to re-settle Ork-held stars. Index lists pages 24. Tactica Voidis reprints the title (row 250); text not compared. The layout was read from the page image; the 4x6 table is 180 x 120cm."
+ },
+ {
+  "id": "wr-minor-engagement",
+  "title": "Minor Engagement",
+  "source": "Warp Rift 22 (Void Stalker)",
+  "pages": "PDF p. 29",
+  "author": "Andy 'Ruckdog' Rucker",
+  "in_booklet": "no",
+  "type": "small-game",
+  "generic": "yes",
+  "factions_required": "any vs any",
+  "forces": "Both fleets picked to an equal points value of 1500pts or less. No further restrictions on types or costs of ships.",
+  "special_rules": [
+   "Battlezone: tables from 4' x 4' (120cm x 120cm) to 4' x 6' (120cm x 180cm). Phenomena can be generated in any mutually agreed fashion. The recommended method: divide the table into 2' x 2' squares (60cm), and for each square roll a D6: 1 = none; 2-3 = gas/dust cloud; 4-5 = asteroid field; 6 = planet (only one allowed). The terrain within each square is placed at the players' discretion.",
+   "Deployment: two deployment zones are shown on the page, A and B, in opposite corners. The first player picks one zone and places its entire fleet in it. The second player then places its fleet in the other zone.",
+   "Set-up and first turn: both players roll a D6 for initiative. The higher roll chooses to set up first and take the first turn, or to set up second and take the second turn. The player who sets up first deploys its whole fleet in its zone and the second player then does the same.",
+   "Game length: until one fleet disengages or is destroyed.",
+   "Victory: both fleets score victory points as normal. The fleet with the highest total wins."
+  ],
+  "xr_dependencies": [
+   "Cruiser Clash (booklet 14_scenarios.md, 'Cruiser Clash'; this scenario is described as an outgrowth of it)",
+   "Gas/dust clouds, asteroid fields and planets (booklet core rules, not checked)",
+   "Victory points (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "None found on the page read. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The deployment zone diagrams show dimensions (30cm and 45cm by 15cm) that the text does not restate. The two zones are read from the image; confirm the zone sizes against the table size before use.",
+   "The source says the terrain method 'is recommended', and the phenomenon table gives only one planet per table. Whether the terrain is fixed before the set-up roll is not stated.",
+   "The source does not say whether a fleet that is placed entirely on the table counts as set up once it has used both deployment zones."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 1 page",
+  "notes": "Index lists pages 29. Tactica Voidis reprints the title (row 251); text not compared. Scenario notes are the author's own (not catalogued as rules)."
+ },
+ {
+  "id": "wr-special-surprise-attack-limante",
+  "title": "Special Surprise Attack Scenario (Limante)",
+  "source": "Warp Rift 23 (Battlefleet Limante)",
+  "pages": "PDF p. 13",
+  "author": "not named on the page (Battlefleet Limante fanzine, Warp Rift 23)",
+  "in_booklet": "variant",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Imperial vs Orks",
+  "forces": "Ork forces (historical): Kill Kroozer 'WAAAAAGGGGHHH Of doom' with Warboss Dagooztuffs (Mega armoured Boarding Nobz, Ld 7); Terror ship with Warboss Movitmagots (Ld 8); Brute squadrons (3 vessels Ld 7; 3 vessels Ld 6; 2 vessels Ld 8; 2 vessels Ld 7); Ravager squadron (5 vessels, Ld 7). Imperial forces (historical): no overall commander; Lunar cruiser Divine Judgement (Ld 10, nova cannon); Dauntless cruiser Aarwa's Bane (Ld 8, torpedo variant); 4 heavy transports (Red 5, Ld 6); 2 Cobra destroyers (Tac Patrol, Ld 8); 3 Cobra destroyers (Scrubbers, Ld 9, sensor array upgrade 'Widowmaker'); 3 escort carriers (Detio, Ld 8). The source gives these as the historical battle; no points values are given.",
+  "special_rules": [
+   "Battlefield: a 6 x 4 board divided into six parts. Top left: a 6x3 asteroid field. Top right: no obstacles. Middle left: the abandoned planet Imego V. Middle right: the planet's only satellite and the dock from which all of the transports start. Bottom left: a 5x4 gas cloud. Bottom right: no obstacles. A random solar flare is possible; the Orks use it to mask their approach, as possible echoes returning from the flare inbound.",
+   "Dock: for the transports to leave the dock, they must pass an Ld 6 test, as the skeleton crew attempts to control the massive vessels with only half the required minimum work force.",
+   "Stand down: all defending ships start on stand down except the transports, which can make rolls right away. The rest of the fleet must pass an Ld test to come to battle stations and load weapons. While on stand down, a ship may Brace and make a single 45-degree turn. It counts as a defence while on stand down and does not move.",
+   "Reactor leak: the Divine Judgement suffered a reactor leak before the engagement. Every time it moves more than 10cm in a turn, it places a blast marker every 5cm of that move, and one on its base at the end of the move. Successful repair ends the effect.",
+   "Ordnance: discount 1 from your Ld every turn you reload ordnance, on both sides. Torpedoes and attack craft are hard to come by in this sector.",
+   "Resilient: the Imperial weapons are not effective against the Orks, so a normal killing blow fails to find purchase. All Ork ships receive a 5+ saving throw against all non-boarding damage, including attack craft and torpedoes.",
+   "Ork entry: Ork ships enter from the planet's edge and from the top right corner, from behind the asteroids. The Terror ship leads the attack and flanks the defenders, and the Ravager squadron moves to cut off the escape point in the lower right corner, trapping the defenders in the killing zone."
+  ],
+  "xr_dependencies": [
+   "Surprise Attack (booklet 14_scenarios.md, 'Surprise Attack'): this scenario is a variant of it",
+   "Ld tests, stand down and Brace (booklet core rules and appendix 6 special orders, not checked)",
+   "Nova cannon and torpedo variant (booklet core rules, not checked)",
+   "Reactor leak and blast markers (booklet core rules, not checked)",
+   "Boarding, saves and ordnance (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "The 5+ save for all Ork ships and the Ld reduction for reloading ordnance are scenario-specific and differ from the booklet's standard rules. XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Set-up, first turn, game length and victory conditions are not given in the scenario. The text is a historical account with rules, and the owner must decide how it is played.",
+   "The battlefield sizes use the double quote mark (6\"x3\", 5\"x4\"). The page does not say whether these are inches or feet. The board is 6x4, which suggests feet, but this is not stated. Shelved.",
+   "The reactor leak says 'successful repair ends effect' but no repair test is given. Shelved.",
+   "The Resilient rule text is hard to read on the page image in one clause: 'the Imperial weapons fail to find purchase when all rights it should be a killing blow on a normal vessel'. Read as the Imperial weapons failing to get a killing blow on a normal vessel. Confirm the wording.",
+   "The Ork ships' 'Ravager squadron' and 'Brute squadron' names are not described beyond their Ld values in this issue."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 1 page",
+  "notes": "The Battlefleet Limante article runs across this issue (pages 4-14). The scenario is listed as 'Special Surprise Attack Scenario' on the contents page (page 13). Tactica Voidis reprints the title as 'Surprise Attack (Limante)' (row 252); text not compared. Near-duplicate of the booklet's Surprise Attack; the booklet's rules are the base."
+ },
+ {
+  "id": "wr-falling-down",
+  "title": "Falling Down",
+  "source": "Warp Rift 24 (Void Stalker, Distant Darkness)",
+  "pages": "PDF p. 32-33",
+  "author": "Zhai Morenn",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Tau raiders vs an Imperial convoy, which is revealed to be a Dark Eldar trap",
+  "forces": "Tau: 1 Emissary class light cruiser (Taros pattern), commanded by Nua'ta (Ld 8); 3 Castellans class escorts (Taros pattern). Imperial: 1 heavy transport; 3 transports; 2 Swords class escorts. When the convoy is revealed to be a Dark Eldar trap, the 2 Swords and 1 transport are replaced by Corsair class escorts, and the heavy transport is replaced by a Dark Eldar light cruiser with the profile given on the page (not transcribed; ships_to_revisit section I). No points values are given.",
+  "special_rules": [
+   "Set-up battlefield: a large gas giant, with a 30cm long asteroid field in its gravity well. The convoy must pass between the asteroid field and the planet. Nua'ta deploys from the opposite side of the table to the convoy and must be in position by the time the convoy arrives at the field. The three Castellans attack from the asteroid field after the convoy has passed.",
+   "The Imperial escorts may not break formation or take offensive action until the convoy reaches the asteroid field.",
+   "Reveal: upon reaching the asteroid field, the Imperial convoy is revealed to be a Dark Eldar trap. The 2 Swords and a single transport are replaced with Corsair class escorts. The heavy transport is replaced by a Dark Eldar light cruiser.",
+   "The two transports which are not Corsairs have no victory point value and are not an objective of any form once the Dark Eldar are revealed. They are described as plundered of crew and cargo and on autopilot.",
+   "Victory conditions: conduct the battle as a skirmish. Victory points as normal, except that Nua'ta's Emissary counts for double victory points if it is hulked in a boarding action. No ships are allowed to disengage except by moving off a table edge."
+  ],
+  "xr_dependencies": [
+   "Skirmish (booklet core rules, not checked)",
+   "Gas giants and asteroid fields in gravity wells (booklet core rules, not checked)",
+   "Tau faction, Taros pattern (booklet 12_tau-allies.md, not checked)",
+   "Dark Eldar faction, shadowfield, Corsair class (booklet 08_dark-eldar.md, not checked)",
+   "Boarding and hulking (booklet core rules, not checked)",
+   "Distant Darkness Revival project (see the Distant Darkness batch, dd-* entries)"
+  ],
+  "xr_conflicts": [
+   "The Dark Eldar light cruiser's shadowfield is subject to the owner's Dark Eldar shadowfield switches (standing owner instructions: tracking marks off by default; Remastered versus XR switches). XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "The number of Corsair class escorts that replace the 2 Swords and the single transport is not stated. Shelved.",
+   "The first turn and the game length are not stated.",
+   "The Tau convoy's deployment zone is not stated. The source gives only the convoy's route and the gas giant's position.",
+   "The text layer for page 33 includes labels ('120cm', '20cm', 'Planet', 'Tyranid Escape Edge') that are not visible on the rendered page. They appear to belong to another map and are not used here.",
+   "The shadowfield on the Dark Eldar light cruiser is written 'Shadofield' in the source (typo, obvious fix allowed)."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "length": "about 2 pages",
+  "notes": "The page opens with a story (flavour, not catalogued). The scenario is set around Nua'ta, a character in the Distant Darkness background. Tactica Voidis reprints the title (row 254); text not compared. Index lists pages 32-35."
+ }
+]

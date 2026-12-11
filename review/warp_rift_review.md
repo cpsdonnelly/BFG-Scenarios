@@ -1,0 +1,181 @@
+# Warp Rift: review items (phase 1, catalogue)
+
+Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Each is a question the source does not settle, or a source contradiction. Nothing here is used in the supplement until Ciarán decides. Format as in the review-file rules: What, Why, Proposed, Decision.
+
+## Forcing the Mobeel Narrows (Warp Rift 5 (Nov/Dec 2004), PDF p. 26-30 (printed 25-29))
+
+**WR1. Forcing the Mobeel Narrows.** What: No points values for either force, so the forces cannot be set against the booklet's fleet builder. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR2. Forcing the Mobeel Narrows.** What: Mine type and mine rules are not stated (see the mines ruling in the booklet, update 63). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR3. Forcing the Mobeel Narrows.** What: Ship and squadron stats are not in the scenario; they rely on the source's named ships. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR4. Forcing the Mobeel Narrows.** What: Chaos objective: 'The destruction of as much or the Imperial fleet as possible is essential' is not a measurable condition, and the source does not say how it scores. Shelved for the owner. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Siege of Fularis (Warp Rift 5 (Nov/Dec 2004), PDF p. 33-35 (printed 32-34))
+
+**WR5. Siege of Fularis.** What: The Exterminatus table header is laid out as '<60cm - <45cm - <30cm - <15cm - <Contact Contact' over five scores (6+ to 2+). The text layer does not show which range each score belongs to. Read the column layout from the page image before use. Assumed: 60-75cm 6+, 45-60cm 5+, 30-45cm 4+, 15-30cm 3+, contact to 15cm 2+. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR6. Siege of Fularis.** What: Victory: 'If one fleet disengages or is destroyed it looses' (typo for 'loses'; obvious typo fix allowed under the standing rules). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR7. Siege of Fularis.** What: The source says the Exterminatus scenario in the Rulebook takes 14 turns to reach low orbit; the booklet's version is not checked. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR8. Siege of Fularis.** What: Campaign result for a destroyed planet (D6 table) depends on a subsector map not in the source. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR9. Siege of Fularis.** What: The source's Designers' notes recommend ignoring victory points and changing renown for campaign use. Not a rule, but a suggestion. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Choir of a Thousand Voices (Warp Rift 9, PDF p. 31-33 (printed 30-32))
+
+**WR10. Choir of a Thousand Voices.** What: The Imperial Super Heavy Troop Transporter's stats are in the 'Merchantmen' article on the Specialist Games website, not in this source. The scenario cannot be played from this issue alone. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR11. Choir of a Thousand Voices.** What: The source's Battlezone line gives 'the outer reaches of a system, or in deep space' but no table size. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR12. Choir of a Thousand Voices.** What: Game length: the game ends when the Black Ship exits by a short edge or is destroyed. The source does not say what happens if the Black Ship is still on the table when a Chaos desecration is repeated. Likely not an issue, but not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR13. Choir of a Thousand Voices.** What: Minor victory for the Imperial player: the source gives 'the Chaos player successfully manages to defile the Black Ship, but the Imperial player subsequently destroys the vessel'. Read as written; the owner may wish to confirm the defile-and-destroy wording. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Assassination (Warp Rift 10, PDF p. 36-40 (printed 35-39))
+
+**WR14. Assassination.** What: The re-enactment fleet lists name Imperial and Ork ships whose stats are in the source. Ship stats are not transcribed here (owner instruction); the names are in catalogue/ships_to_revisit.md, section G. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR15. Assassination.** What: The Outer Reaches Generator is named for terrain but is not described in this source. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR16. Assassination.** What: Defender victory: the source gives only the attacker's win and loss. If the attacker fails, the source says it loses, which is read as the defender winning. Confirm. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR17. Assassination.** What: The Rok and Terrok subplot draws new ships onto the Ork edge; the source does not say whether drawn Roks count toward the targets' one-third cap. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Eliarenath's Gift (Warp Rift 11, PDF p. 30-32)
+
+**WR18. Eliarenath's Gift.** What: Contradiction: the Deployment box says no marker may be closer than 50cm together, but the Special Scenario Rules say 'There is no need to keep the distance of 50cm apart'. The owner needs to decide whether the 50cm limit applies once the Ork player moves markers. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR19. Eliarenath's Gift.** What: The Eldar vessel's controller is 'the Ork player or by a third player'. The source does not say how a third player's victory points are scored, and does not say whether the 200 VP applies to Eliarenath's Gift itself (it reads as Imperial ships and escort squadrons only). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR20. Eliarenath's Gift.** What: Victory points for an Imperial ship or squadron leaving by the same edge as the Eldar vessel's escape: the source gives 200 VP to the Imperial Navy and 100 VP to the Orks. Both are read as written. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR21. Eliarenath's Gift.** What: The source spells the Eldar vessel's name as 'Eleneriath's Gift' once in the Deployment box. The name is taken as 'Eliarenath's Gift' (obvious typo fix). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Space Wolf Scenario I: Wolf Hunt (Warp Rift 13 (Void Stalker), PDF p. 36-37)
+
+**WR22. Space Wolf Scenario I: Wolf Hunt.** What: The 185-point limit: the source says 'Each ship must not be worth more than 185 points' inside the Forces paragraph, but it is not stated whether this limits the Imperial ships, the transports, or both. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR23. Space Wolf Scenario I: Wolf Hunt.** What: Traitor's convoy: the source says 'Any Imperial ship that fails to move onto the table on the second [turn] is deemed lost'. It does not say whether a lost ship scores victory points for either side. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR24. Space Wolf Scenario I: Wolf Hunt.** What: The source says the traitor's signal is activated on turn 3, but the Imperial player 'then gets one and keeps it until the third turn'. Read as: the Imperial player holds the paper with the traitor's name until turn 3. The source does not say how the Imperial player learns the traitor's identity if the signal never fires. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR25. Space Wolf Scenario I: Wolf Hunt.** What: The Imperial task force's ship types are not named in the source; the ships are left to the players within the limits above. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Space Wolf Scenario II: Hunter Hunted (Warp Rift 13 (Void Stalker), PDF p. 38-39)
+
+**WR26. Space Wolf Scenario II: Hunter Hunted.** What: 'Ships with Nova Cannons follow the rules under the Captured Cruiser entry': the source does not contain a Captured Cruiser entry. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR27. Space Wolf Scenario II: Hunter Hunted.** What: The captured vessel is named as a Lunar class cruiser ('It is suggested to use a Lunar as the captured ship'). Stats are not transcribed (ships_to_revisit). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR28. Space Wolf Scenario II: Hunter Hunted.** What: The source says the Space Wolves win 'automatically' if they move the captured cruiser off the opposite edge. The Imperial Navy's win condition, beyond victory points, is not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR29. Space Wolf Scenario II: Hunter Hunted.** What: Victory points: 'the player whose fleet did not destroy it' gets double its value; if the Imperial ship was destroyed by its own fleet, the source does not say. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Who Goes There? (Warp Rift 14 (Void Stalker), PDF p. 29-30)
+
+**WR30. Who Goes There?.** What: The hulk and roks are not described in this issue; the scenario cannot be played from it alone. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR31. Who Goes There?.** What: The figure shows a large planet which the text does not mention. Its role is not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR32. Who Goes There?.** What: The figure's 80cm dimension is read from the image as the distance from the Imperial baseline to the small planet. Confirm against the image before use. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR33. Who Goes There?.** What: Victory is for the Imperials only. The source does not say what the Ork player wins by, or how a draw is decided. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR34. Who Goes There?.** What: The author writes that the scenario 'makes no claims for balance'. This is a statement, not a rule, and is kept only as context. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Cat and Mouse (Warp Rift 15 (Void Stalker, Diasporex), PDF p. 31)
+
+**WR35. Cat and Mouse.** What: The Diasporex are not a booklet faction. Their ship rules are not in this issue, and the source names them without giving a rules reference for this scenario. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR36. Cat and Mouse.** What: The source does not say whether a Diasporex ship that is still on the table at the end of turn 10 but is then destroyed before turn 11 counts for victory points. The victory text says the patrol wins if the Diasporex are wiped out before the start of turn 11. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR37. Cat and Mouse.** What: No victory points are set; the win is by survival only. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## The Solar Collectors (Warp Rift 15 (Void Stalker, Diasporex), PDF p. 32)
+
+**WR38. The Solar Collectors.** What: The Diasporex race rules (including solar collectors) are not in this issue. The scenario cannot be played in full from this source. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR39. The Solar Collectors.** What: The source says the Diasporex may 'try to disengage' with charged collectors, but does not say how many collectors must be off the table to disengage, or whether the bonus applies to a collector taken aboard a capital ship and then lost. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR40. The Solar Collectors.** What: 'Charging' is said to take at least 6 turns. The source does not say whether a collector can be lost during charging. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR41. The Solar Collectors.** What: The 'flare region' in the battlezone is not defined in this issue (see the BFG rulebook). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Convoy Battle (Warp Rift 19 (Void Stalker), PDF p. 29-30)
+
+**WR42. Convoy Battle.** What: Victory is given at four points (0%, 30%, 60%, 90%). The source does not say how a result between the bands is read (for example 45% survival). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR43. Convoy Battle.** What: The source's 1.5 transport capacity points per 100 points is written with a comma ('1,5') in the source. Read as 1.5. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR44. Convoy Battle.** What: Attacker's points value: the source says 'an equal amount of points as the defender, the Imperial convoy'. The source does not say whether that is the convoy's military vessels or its whole cost, which matters when transports carry no military value. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR45. Convoy Battle.** What: Some words in the Battlezone and Forces boxes are split by the page layout in the text layer; the wording was read from the page image. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Fall of Ar'Cianr (Warp Rift 20 (Void Stalker), PDF p. 25-26)
+
+**WR46. Fall of Ar'Cianr.** What: The source's objectives say 'do not loose', 'he looses' (typo for 'loses'; obvious typo fix allowed). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR47. Fall of Ar'Cianr.** What: The Tau 'Custodian Aspiration' and character names are part of the default fleet. Their stats are not transcribed here (ships_to_revisit section H). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR48. Fall of Ar'Cianr.** What: The alternative Tyranid force table says Force 1 and 2 may be treated as one force for composition restrictions, but the default table has no restrictions. The source does not say which applies in a default game. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR49. Fall of Ar'Cianr.** What: The map labels 20cm and 120cm, which match the text. No further map point is open. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Unknown Weapons (Warp Rift 20 (Void Stalker), PDF p. 27)
+
+**WR50. Unknown Weapons.** What: The Tau objective says the enemy must not be permitted to escape, but the source does not say how a Tyranid ship that disengages before ten turns is treated for the Tau objective. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR51. Unknown Weapons.** What: The source says 'twice the number of gravity hooks' without stating the base number. The base is the number on the ship's entry in the booklet (not checked). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR52. Unknown Weapons.** What: The source's table size and central deployment (100cm central, 200cm table) are given as 'ideal' and not as a rule. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR53. Unknown Weapons.** What: The Tyranid restrictions are written as a Tyranid fleet with no Vanguard Drones or Kraken. The source does not say whether a Tyranid fleet is built to a points value. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Fannon's Patrol (Warp Rift 21 (Void Stalker), PDF p. 24)
+
+**WR54. Fannon's Patrol.** What: The Ork escort types are chosen by the Ork player, but the source does not say which escort types are permitted, or whether any restriction applies to the random roll (for example if all three types are the same). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR55. Fannon's Patrol.** What: The rule 'escaped vessels do not count for either side' applies to the Imperial exit edges. The source says 'any vessel leaving the table that way are added to the considered to have escaped', which is clear, but the source does not say whether a Swords squadron that escapes can return. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR56. Fannon's Patrol.** What: 'Measure 30cm from the Imperial starting edge' is read as measured along the long edge; the source does not say which end. Read from the image. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR57. Fannon's Patrol.** What: The Imperial side is 2 cruisers and 6 Swords; the source gives no points total for this list, so the Imperial and Ork forces cannot be balanced by points. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR58. Fannon's Patrol.** What: The source says 'Ork forces can attack at any time'; it does not say whether an Ork force that has been revealed may move before the first turn. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Minor Engagement (Warp Rift 22 (Void Stalker), PDF p. 29)
+
+**WR59. Minor Engagement.** What: The deployment zone diagrams show dimensions (30cm and 45cm by 15cm) that the text does not restate. The two zones are read from the image; confirm the zone sizes against the table size before use. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR60. Minor Engagement.** What: The source says the terrain method 'is recommended', and the phenomenon table gives only one planet per table. Whether the terrain is fixed before the set-up roll is not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR61. Minor Engagement.** What: The source does not say whether a fleet that is placed entirely on the table counts as set up once it has used both deployment zones. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Special Surprise Attack Scenario (Limante) (Warp Rift 23 (Battlefleet Limante), PDF p. 13)
+
+**WR62. Special Surprise Attack Scenario (Limante).** What: Set-up, first turn, game length and victory conditions are not given in the scenario. The text is a historical account with rules, and the owner must decide how it is played. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR63. Special Surprise Attack Scenario (Limante).** What: The battlefield sizes use the double quote mark (6"x3", 5"x4"). The page does not say whether these are inches or feet. The board is 6x4, which suggests feet, but this is not stated. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR64. Special Surprise Attack Scenario (Limante).** What: The reactor leak says 'successful repair ends effect' but no repair test is given. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR65. Special Surprise Attack Scenario (Limante).** What: The Resilient rule text is hard to read on the page image in one clause: 'the Imperial weapons fail to find purchase when all rights it should be a killing blow on a normal vessel'. Read as the Imperial weapons failing to get a killing blow on a normal vessel. Confirm the wording. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR66. Special Surprise Attack Scenario (Limante).** What: The Ork ships' 'Ravager squadron' and 'Brute squadron' names are not described beyond their Ld values in this issue. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Falling Down (Warp Rift 24 (Void Stalker, Distant Darkness), PDF p. 32-33)
+
+**WR67. Falling Down.** What: The number of Corsair class escorts that replace the 2 Swords and the single transport is not stated. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR68. Falling Down.** What: The first turn and the game length are not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR69. Falling Down.** What: The Tau convoy's deployment zone is not stated. The source gives only the convoy's route and the gas giant's position. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR70. Falling Down.** What: The text layer for page 33 includes labels ('120cm', '20cm', 'Planet', 'Tyranid Escape Edge') that are not visible on the rendered page. They appear to belong to another map and are not used here. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR71. Falling Down.** What: The shadowfield on the Dark Eldar light cruiser is written 'Shadofield' in the source (typo, obvious fix allowed). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 71.
