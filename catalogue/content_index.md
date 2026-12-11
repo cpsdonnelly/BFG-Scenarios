@@ -671,6 +671,7 @@ One publication split in two files. Page references are "part 1 p.N" or "part 2 
 | War over Calydon (Andy Chambers, Dave Andrews, Gav Thorpe and others) | 2: 32-48 | 96-112 | battle report | Imperial vs Chaos battle report with fleet organisation and conclusions. |
 | Mail order | 2: 49-54 | 113-118 | other | |
 | Planet Killer preview: editorial | 2: 55-57 | 119-121 | other | |
+| Hunter, Prey (battle report with scenario) | 2: 24-31 | 88-95 | scenario | Imperial hunters against an Eldar raider base in asteroid fields; the scenario is printed at the end of the battle report. Row added 2026-12-11; it was missing from this index. |
 | Torpedo Run (David Camburn) | 2: 58-59 | 122-123 | scenario | Historical refight in two sizes: torpedo destroyers attack an enemy cruiser, or the pursuit of the Chaos battleship Bloodwake ("Sink the Bismarck"). |
 | Eldar refits | 2: 59-60 | 123-124 | campaign | Eldar refit tables. |
 | Warp Beasts | 2: 62-63 | 126-127 | rules variant | Warp beast rules. |

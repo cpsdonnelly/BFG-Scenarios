@@ -177,3 +177,11 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 - Necron ships in Ch. I Missions Two, Four and Seven: Dirges, Jackals, Scythes and Shrouds.
 - Tyranid ships in Chapter II (Hive ships, Cruisers, Kraken, Vanguard drone ships and escorts), with bracketed options whose meanings are not checked.
 - Pirate and Imperial ships in Hunter Cadre and Light and Darkness (Murder, Endeavour, Escort Carrier, Iconoclast; Dauntless, Sword and other light cruisers).
+
+## F. Warp Storm and Planet Killer (deferred; profiles not transcribed)
+
+- Hunter, Prey (Warp Storm battle report): Dominator, Dictator and Overlord (Imperial); the Eldar raider base and its planetoid defences.
+- Torpedo Run: Bloodwake (Chaos battleship), Narfel and Tsarfel (Imperial), Admiral Holz (cadian flagship), Renown, Prince Erlimm, Arque Imperialis (Emperor class), Cobra destroyers.
+- The Battle of Callavell: historical fleets in the set-up table; the Retribution class Saint Augusta (and the historical battleships and battlecruisers in the aftermath).
+- Space Hulk Convoy: the Space Hulk itself (damage track and weapons table; full profile missing from the source) and the Space Marine Strike Cruisers.
+- Corribra campaign: Janobeg's, Overfiend's and Gunther Rhea's ships in the historical re-fights (Tyrant, Hammer of Light, Furies, Annihilator, Raptor, Tormentor, Violator, Executor, Cruel Fist, Hades and others), Retribution-class His Will, the Divine Retribution, and Ramirez's ships (pages 44-46).
