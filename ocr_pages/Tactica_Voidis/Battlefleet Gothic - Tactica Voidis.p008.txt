@@ -1,0 +1,34 @@
+INTRODUCTION
+
+Welcome to the Battlefleet Gothic ‘Tactica Voidis”, a collection
+of over 180 scenarios from 12 different sources. From official to
+AdeptiCon and all the fan made in-between, this is to bea
+formalised reference of scenarios to enjoy as part of naval
+battles of Battlefleet Gothic.
+
+The Tactica Voidis scenarios have 6 key elements to them:
+
+The Source: Where did the scenario first get released. Think original rule book,
+fan supplement, tournament release.
+
+The Author: It’s important to share who spent time creating the scenario. All
+Authors are credited based on the initial release of the scenario.
+
+The Scenario: The detail you need to be able to play through the scenario. The
+scenario content will be presented exactly as it was in the release from the
+Author. The key changes in the Tactica Voidis is a consistent approach to the
+formatting, layout and presentation of the scenarios.
+
+ieee
+
+Official Marker: The Battlefleet Gothic, Armada and Invasion books
+are considered to be official.
+
+WIdlddo
+
+GW Marker: Published by GW but not part of any of the books
+mentioned above.
+
+Generic Marker: Some scenarios are intended to be played with
+specific fleets in mind, others, not so much. This icon depicts that the
+scenario is a generic encounter has no suggested adversaries.

@@ -1,0 +1,88 @@
+SGENARIO FOUR
+
+ABOVE BELIS CORONA
+
+SOURCE | ARMADA AUTHOR | GAMES WORKSHOP
+
+A massive influx of Imperial reinforcements are making their way to the Belis
+Corona System from Cypra Mundi. Although this regrouping effort can’t be
+stopped, it can be hindered. A raid on the orbital docks around the planet Belis
+Corona could stall the current Imperial momentum if the attack
+
+goes well. The docks will need to be repaired by the Imperials before they can
+move on. A small fleet has been dispatched to raid the planet and cause as much
+havoc as possible before further Imperial reinforcements arrive.
+
+FORGES
+
+Forces of Disorder: This player will be the attacker.
+Choose a 1500pts fleet and then split it into 2 forces
+with a points value as equal as possible.
+
+Forces of Order: The defender chooses a 750pts fleet
+with no battleships and an extra Re-roll for free. In
+addition to this the player receives 2 space stations, 1
+orbital dock, 8 orbital mines, 2 system ships, and 1
+defence monitor.
+
+ATTACKERS. DEPLOYMENT
+JAWADTAAO SHBNVLIY
+
+ncM:
+<>
+
+Also, choose a mix of eight platforms from the
+following list: orbital defence laser platform, orbital SPECIAL RULES
+torpedo launcher, orbital weapons platform. Then split
+the chosen eight platforms into two groups of four.
+Nominate one group as outer platforms and one group
+as inner platforms.
+
+Reinforcements: A small patrol fleet has been called in
+to aid in the defence of Belis Corona. To see if help
+arrives, the defending player rolls a D6 at the start of
+his turn for each ship or squadron in reserve. Check the
+chart below for the result. If roll is failed for a
+particular ship or squadron twice, add +1 to the roll
+
+BATTLEZONE next turn. This effect is cumulative.
+Set up a 180cm x 120cm table. Place the planet Belis
+Corona in the dead centre of the table. This planet’s When attempting to see if a mixed squadron arrives,
+gravity well extends 30cm. Each player places an use the slowest ship speed in the squadron. Defending
+asteroid field anywhere on the table that is at least ships enter play from the designated long table edge as
+30cm from the planet. per the map above
+SET-UP SHIP'S SPEED REINFORCEMENTS ARRIVE ON
+1. The defending player places the orbital dock and two Up to 20cm 5+
+
+space stations anywhere within the planet’s gravity 25cm A+
+
+well. Next, the defender places the four outer
+
+platforms anywhere on the table (these platforms are 30cm or more Si
+special and do not need to be placed within a planet’s
+gravity well).
+2. The attacker places one half of his fleet up to 10cm in GAME LENGTH
+from a short table edge and then does the same on The game lasts for eight turns.
+
+the opposite table edge with the other half of his fleet.
+3. The defender now places his four inner platforms,
+two system ships, defence monitor, and eight orbital VIETORY CONDITIONS
+mines anywhere within 30cm of the planet.
+4. The defender’s remaining ships are held in reserve
+and the defender needs to roll on the reinforcement
+chart (found below) to see when they enter play.
+
+The attacker is attempting to cripple Belis Corona’s
+defensive capabilities. Victory can only be claimed with
+the complete destruction of the two space stations,
+
+the orbital docks, the four inner platforms, and 25%
+(points wise) of the defender’s reinforcement fleet.
+
+a
+FIRST TURN ALL criteria must be met for the attackers to win! Any }
+The attacking player rolls 2D6 and the defender rolls other result is a win for the defenders. F
+1D6. The player who rolls the highest chooses whether us
+
+to go first or second.
+

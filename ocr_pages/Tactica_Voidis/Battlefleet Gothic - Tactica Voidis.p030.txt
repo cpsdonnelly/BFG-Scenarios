@@ -1,0 +1,111 @@
+SGENARIO THIRTEEN
+
+SOURGE | BATTLEFLEET GOTHIC
+
+SPEGIAL RULES
+
+The attacker’s face down counters are activated by a
+convoy vessel moving within 30cm of them. Turn the
+activated counter face up as soon as the vessel moves
+
+within range and then complete the vessel’s movement.
+
+Once the convoy player’s Movement Phase is finished,
+deploy the attacking forces for any activated counters
+as follows.
+
+The attacking player may voluntarily activate one
+counter at the start of his own Movement Phase to
+represent his forces detecting the approaching convoy.
+If any of the convoy player’s ships are using special
+orders the attacking player may voluntarily activate up
+to two counters.
+
+Deadfall torpedoes
+
+Replace the Contact marker with a D6+2 Strength
+torpedo salvo. The attacking player may orientate the
+torpedo salvo to fire in whichever direction he wishes.
+The torpedoes have a speed of 30cm and start moving
+in the next Ordnance Phase.
+
+Attack Craft
+
+Replace the Contact marker with D3+1 squadrons of
+attack craft. The attacking player can select any mix of
+fighters, bombers or assault boats and may place them
+together into a wave if he wants. The attack craft start
+moving in the next Ordnance Phase.
+
+Squadron
+
+Place one ship from the squadron on top of the
+Contact marker. The rest of the squadron is placed in
+formation with the first ship, no closer to the enemy
+than the first ship placed. The squadron may be
+deployed facing in any direction, but all the ships in it
+must be pointing in the same direction.
+
+Capital Ship
+Place the capital ship on top of the Contact marker,
+facing in any direction the attacking player chooses.
+
+AUTHOR | GAMES WORKSHOP
+
+GAME LENGTH
+
+The game lasts until the players have had eight
+complete turns each or until one fleet has all its ships
+destroyed.
+
+VICTORY CONDITIONS
+
+The success or failure of the convoy depends on the
+number of transports which get through. Only
+transports which cross the board and move off the
+opposite short table edge count for victory purposes.
+
+TRANSPORTS
+
+EXISTING RESULT
+
+Attackers Win
+
+|The defending forces have
+performed miserably. The
+fattackers will feast well on
+their captured booty.
+
+None
+
+|Attackers Marginal Win
+
+|A single transport getting through
+was barely worth the risk of
+sending forces into hostile space.
+One If the attackers can maintain
+
+this kind of stranglehold,
+
+ithe system is doomed.
+
+Convoy Marginal Win
+
+[The convoy has been defended
+
+adequately — two of the valuable
+
+transports made it. More would
+ave been better though.
+
+Two
+
+Convoy Win
+
+(The convoy has made it through
+
+Three or _ [with enough transports to stave
+more off the current crisis. Medals
+
+land promotions all round!
+

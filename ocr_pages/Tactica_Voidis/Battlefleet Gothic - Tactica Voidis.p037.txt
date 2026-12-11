@@ -1,0 +1,75 @@
+SGENARIO SEVENTEEN
+
+SOURGE | BATTLEFLEET GOTHIC
+
+FORGES
+
+Both fleets are picked to an equal points value.
+
+BATTLEZONE
+
+Fleet actions are normally fought in the primary or
+inner biospheres to keep a particular world outside
+bombardment range, but they could take place
+anywhere. Celestial phenomena can be set up in
+any mutually agreeable manner.
+
+SET-UP
+
+Remember to roll for the Leadership values of your
+ships before setting them up, using the Leadership
+table
+
+on pg. 45 (also on the playsheet).
+
+One player rolls a dice. On a 1, 2 or 3 they set up in the
+area marked Fleet A on the map. On a 4, 5 or 6 their
+ships must be set up jgistladeels
+
+AUTHOR | GAMES WORKSHOP
+
+Although many space battles are fought between relatively small forces with very
+specific objectives - raiding convoys, making surprise strikes and so on- larger fleets
+will sometimes bring each other to battle to protect a system, hold the line or simply
+to destroy each other.
+
+Each player must choose one of the following fleet
+formations. Compare the two formations chosen on
+the table below and use the set-up indicated.
+
+Sphere: This formation attempts to spread the fleet
+broadly so that it envelops the enemy fleet,
+surrounding it as the ships close in. The sphere is
+vulnerable to a wedge formation which will break
+through the closing net.
+
+Wedge: A wedge is easily surrounded by more
+complex formations such as the sphere and cross.
+However a wedge keeps the fleet closely packed
+together for mutual support and allows it to storm
+through thinly-spread opponents.
+
+Cross: A formation which spreads ships out to run
+parallel with the enemy fleet, keeping them on the
+broadside for an extended engagement.
+
+OPPONENT'S GHOIGE
+
+YOUR GHOIGE Sphere Wedge Cross
+Sphere B A(d.grey)/C(d.grey) A(d.grey)/D(d.grey
+Wedge A(white)/C(white) D(d.grey)/D(white) B
+
+Cross A (white)/D(white) B B
+
+Notes: In a split result (ie. A(d.grey)/D(d.grey)) both players roll a D6 to see which set-up is used. The player
+whose fastest ship has a higher speed than any enemy ship adds +1 to his dice roll. The fleet with the best Admiral
+(ie. highest Leadership) adds +1 to its roll. The fleet with the most escort class ships adds +1. The winner of the
+
+dice roll may choose which set-up to use.
+
+Once the set-up has been determined, both players roll a D6 and the player who rolls the lowest has to deploy a
+squadron or lone ship in their set-up area first. The players then alternate deploying ships or squadrons in their
+
+set-up areas until all forces have been deployed.
+
+CONTINUED ON NEXT PAGE >

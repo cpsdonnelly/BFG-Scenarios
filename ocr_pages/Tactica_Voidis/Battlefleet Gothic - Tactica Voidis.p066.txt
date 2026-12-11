@@ -1,0 +1,97 @@
+SGENARIO THIRTY-EIGHT
+
+WREGKS O° PLENTY
+
+SOURGE | BFG TOURNAMENT PACK
+
+A long range scan of a nearby system has revealed the presence of a large debris field
+containing wrecks orbiting a super gas giant, augers cannot detect age or origins,
+
+but sensors show unstable power signatures originating from the drive cores. Sensors
+are also picking up enemy fleet activity. Will you risk your fleet in salvage or prevent
+the enemy from taking a closer look? Set your courses and engage!
+
+FORGES
+
+Fleets can’t exceed 1250 or 1500 points (excluding
+Planetary Defences assigned by missions). The fleet
+must contain at least one Cruiser or Battleship.
+
+BATTLEZONE
+
+Terrain will be set up by the tournament organizer
+prior to each game. Each table will have 1 large ringed
+gas giant (centered on the middle of the map; a ringed
+template/field will surround it), 5 asteroid fields, 4 gas
+clouds, 1 small planetoid and 7 wrecks placed 10cm
+from the edge of the ringed gas giant in a circle with
+even spacing.
+
+SET-UP
+
+Fleets deploy within 20cm of the long board edge. The
+left side of the table will have 11 markers marked 2-12
+to designate the origin point of the asteroids.
+
+FIRST TURN
+
+Once all ships have been deployed both players roll a
+D6 and the player with the higher score has the choice
+of whether to take the first or second action.
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours
+(1250 points) or two and a half hours (1500 points). If,
+within
+
+2 "B, eae
+
+AUTHOR | ADEPTICON 2014
+
+the allotted time, a full round can’t be successfully
+started and completed, the game shall end and points
+be counted.
+
+Simulated rounds (for the sake of brevity) are NOT
+allowed. Sub-plots are not active, no matter the reason.
+
+SPEGIAL RULES
+
+Wrecks: There are 7 wrecks. Each one of these wrecks
+is worth 200 VP. To salvage a wreck, simply move to its
+base and declare that you will attempt to salvage it.
+After salvaging a vessel, leave it in place and make a
+note that you salvaged the ship. Each wreck will have a
+number under it. Once you have salvaged a vessel, take
+the corresponding numbered token.
+
+Unstable drive cores: Each wreck has a drive core that
+is damaged in some way. To represent these effects,
+each time you attempt to salvage a wreck roll a D6: On
+a2 to 6 the wreck is salvaged as normal, it is left as is.
+However, on a roll of 1 the wreck’s power system
+overloads. Roll 2D6 and consult the Standard
+Catastrophic Damage Table. After the result is rolled,
+the wreck will be treated exactly as is shown on the
+Catastrophic Damage Table result and may take
+subsequent damage until destroyed, ignored or
+successfully salvaged. When a wreck blows up, it is
+completely removed from play and cannot be claimed
+as salvage afterward. Lance hits from the plasma
+overload may damage nearby wrecks if they are close
+enough to the blast radius.
+
+Note: Wrecks are treated as drifting hulks for the
+purposes of shooting or ordnance attacks until claimed
+or destroyed. Salvaged wrecks are left in place and may
+subsequently be damaged!
+
+VICTORY CONDITIONS
+
+Primary objective: Standard Victory Conditions.
+Secondary objective: Wrecks
+
+Each Wreck (to a maximum of +3 points) - 1 point
+Your Auxiliary Fleet claimed a Wreck - 1 point
+

@@ -1,0 +1,100 @@
+SCENARIO ONE HUNDRED AND ONE
+
+SOURGE | BFG PRIVATEER
+
+The Wolf Packs are an ever-present menace the galaxy across. From time to time
+merchantmen might find themselves the target of vast enemy fleets, though for the
+most part have little indeed to fear from such forces. Instead, it is the constant
+struggle to avoid the predations of the Wolf Packs which ever remains the foremost
+concern of those poor, beleaguered souls of the Merchant Fleet. Privateer scenarios
+are small games using unusual, raider type forces.
+
+FORGES
+
+This is a Privateer scenario, so it is played with very
+small forces. Both players should agree a points total
+for the game, which should not exceed 400 points. In
+this particular scenario, forces are chosen with the
+following restrictions:
+
+Defender: The defenders are escorting a small, but
+nonetheless valuable, merchant convoy when they
+come under attack. The merchants travel with only a
+small escort, so must do much of the fighting
+themselves. The defenders can be chosen from any fleet
+list, but may include no more than one capital ship in
+their fleet - the remainder must be escorts.
+
+Amongst these escorts, the defender may freely pick
+any number of transports, but must pick at least 2.
+Transports do not have a fixed points cost, but instead
+each should be given a cost chosen by the defender,
+representing the value of their cargo. Make a note of
+each transport’s value on your fleet roster, but don’t
+reveal it to your opponent. You can give the transports
+varying points costs, thus representing some transports
+having a more valuable cargo than others. No transport
+may be given a points value of less than 10 points (ie,
+no free transports) but there is no maximum limit on
+the points that may be assigned to an individual
+transport.
+
+If you want to use any of the optional transport types
+outlined in Appendix II of Armada, you can, but you
+must pay the additional points cost listed in addition to
+any points given over to their cargo.
+
+Make sure you note the costs separately on your fleet
+roster since the points spent to upgrade a transport do
+not count for purposes of its cargo or for victory
+conditions. Heavy transports are also permitted subject
+to their normal restrictions (up to a third of the
+transports may be heavy). Each heavy transport must
+have at least 60 points worth of cargo assigned to it.
+
+Attackers: The attackers are the Wolf Packs
+themselves. They may be chosen from any one fleet list,
+but may consist only of escort vessels.
+
+AUTHOR | MATT KEEFE
+
+BATTLEZONE
+
+The defending fleet could be attacked near a planet, or
+out in deep space (as they make their way to or from
+the nearest jump point), so set up celestial
+phenomenon in any mutually agreeable fashion.
+
+SET-UP
+
+The attacking player sets up first. Place a face down
+Contact marker on the table for each escort, squadron
+or attack craft marker. Markers must be placed at least
+30cm apart and may not be placed within 30cm of a
+table edge. If all of the counters cannot fit onto the
+table, start to double them up by placing an extra
+counter on top of the one already placed.
+
+The defending player then rolls a dice to determine
+which short edge his fleet enters from. Place one ship
+from the defending fleet at the edge of the table to
+mark the point where the fleet will enter. The convoy
+may not enter the table within 45cm of either of the
+long table edges.
+
+tas wn
+
+{2
+
+FIRST TURN
+
+The defending player takes the first turn. The
+defending fleet moves onto the table from the point
+indicated by the ship already on the table. Ships may
+move onto the table during either the first or second
+turn, but the entire defending fleet must be on the table
+by the end of the defending player’s second Movement
+phase.
+
+:
+

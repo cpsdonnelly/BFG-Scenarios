@@ -1,0 +1,95 @@
+-~
+
+SCENARIO THIRTEEN
+
+SOURGE | BATTLEFLEET GOTHIC
+
+AUTHOR | GAMES WORKSHOP
+
+In this scenario, the defender must escort a convoy of vital transport vessels into a
+star system threatened by enemy forces. In order to catch the convoy, the attacking
+forces have seeded a wide area of space with ships lurking on minimal power to
+avoid detection and clusters of ‘deadfall’ torpedoes which will activate and launch
+as soon as an enemy ship registers on their sensors. But this convoy is desperately
+needed and must run the gauntlet of ships and missiles to deliver the supplies it
+
+carries.
+
+FORGES
+
+The convoy must include at least two transport ships.
+For every two transports the defender may choose up
+to 100 points of ships to protect the convoy, which may
+be deployed in a maximum of one squadron per pair of
+transports in the convoy. The transports may be
+formed into a single squadron if you want.
+
+The attackers are generated randomly. Make D3 rolls
+on the table below plus one extra roll for each pair of
+transport ships in the convoy.
+
+OG ROLL RESULT
+
+1 [One deadfall torpedo or
+fattack craft cluster
+
+2 [T'wo deadfall torpedo or
+attack craft clusters
+
+3 (Three deadfall torpedo or
+attack craft clusters
+
+4 |A squadron of escort ships
+[worth up to 100 points
+
+5 A squadron of escort ships
+worth up to 150 points
+
+6 (One capital ship worth up to 200 points
+
+Escort squadrons and capital ships are chosen from the
+attacker’s fleet list.
+
+BATTLEZONE
+
+The convoy could be attacked near a planet, or out in
+deep space, so set up celestial phenomena in any
+mutually agreed fashion. If you wish, you can use
+battlezone generators for the Convoy scenario. Roll to
+see which region of space the convoy is moving
+through
+
+and then generate celestial phenomena on the
+appropriate battlezone generator.
+
+SET-UP
+
+The attacking player sets up first. Place a face down
+Contact marker on the table for each capital ship,
+squadron, deadfall missile or attack craft cluster.
+Markers must be placed at least 30cm apart and may
+not be placed within 30cm of a table edge. If all of the
+counters cannot fit onto the table, start to double them
+up by placing an extra counter on top of each one
+already placed.
+
+The convoy player then rolls a D6 to determine which
+short table edge the convoy enters from. Place one ship
+from the convoy at the edge of the table to mark the
+point where the convoy will move on from. The convoy
+may not enter the table within 45cm of either of the
+long table edges.
+
+‘CONVOY ZONE
+
+FIRST TURN
+
+The convoy player takes the first turn. The convoy
+moves onto the table from the point indicated. Any
+ships which do not enter the table on the first turn
+must move on in the second convoy player’s turn. Any
+convoy ships which fail to enter play on the second
+turn are considered to be lost in the warp and do not
+take part in the game.
+
+CONTINUED ON NEXT PAGE >

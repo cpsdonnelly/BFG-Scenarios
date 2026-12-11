@@ -1,0 +1,112 @@
+SGENARIO SEVENTY-NINE
+
+BAIRSTEN PRIME
+
+SOURGE | BFG MAGAZINE #16
+
+AUTHOR | NATE MONTES
+
+A sizable invasion fleet sets itself upon the duralium mining world of Bairsten
+Prime, but Admiral Benadorn’s flotilla is stretched out over hundreds of thousands
+of kilometres and only a small covering force is in position to repel the invaders until
+
+reinforcements arrive.
+
+FORGES
+
+Agree on a points limit for this battle. The attacker may
+spend up to this points limit in total, while the defender
+may spend up to 50% more than this total. Neither fleet
+may use any ships that were used in Battle #1, though
+ships earned through Appeal as reinforcements (and
+NOT those simply gained as free Ld6 replacements for
+destroyed ships) may be used. The defender may spend
+an extra D6 x 10 points on planetary defenses for every
+500 points (or part) in the attacker’s fleet.
+
+The attacker may take two free transports or one free
+heavy transport for every 500 points on their fleet list,
+but for every heavy transport taken, two transports
+must be taken before taking another heavy transport.
+Convoy transport variants may be taken if desired, but
+their cost is taken against the attacker’s point
+allowance.
+
+BATTLEZONE
+
+Bairsten Prime is set far in the outer reaches of the
+Belis Corona system. Set a medium planet on the table,
+as it would be for the Planetary Assault scenario on
+p.76 of the rulebook (roll for a moon if desired). Roll
+for Outer Reaches celestial phenomena normally,
+ignoring any result that produces another planet.
+
+SET-UP
+
+The defender sets up first, with the 1/3 of the defending
+fleet set up using the normal planetary assault rules.
+The attacker sets up their fleet normally, within 15cm
+of the table edge farthest from the planet. The rest of
+the defending fleet is divided into divisions represented
+by at least four numeric Contact markers. Any mix of
+vessels can be in a division, but escort squadrons
+cannot be divided between divisions. The Contact
+markers must be placed along either of the long table
+edges no more than 15cm from the short table edge
+closest to the planet. A separate low-orbit table will be
+required.
+
+FIRST TURN
+
+Both players roll a D6. Whoever scores the highest may
+take either the first or second turn.
+
+ATTAGKER'S TABLE EDGE 8 4
+
+DEES rf
+: DEPLOYMENT AREA
+—_—— >
+
+4
+
+GAME LENGTH
+
+The game lasts until one fleet is destroyed or
+disengages, or the attacker has ten or more assault
+points.
+
+SPEGIAL RULES
+
+In the defender’s turn (after the movement phase but
+before the shooting phase) they may move their
+Contact markers along the long table edge toward the
+attacking fleet up to the maximum move distance of
+the slowest ship in the division. After the movement
+phase of the defender’s second turn, roll a D6 for each
+Contact marker in play. On a roll of 6, the Contact
+marker is replaced by the division it represents, with
+those ships appearing along the table edge within 10cm
+of the marker. The amount needed to activate a marker
+(signifying their arrival in defence of the planet) is
+reduced by 1 in each of the defender’s subsequent
+turns, with a +2 modifier for any enemy ships or
+ordnance markers within 30cm and a -1 modifier for
+any celestial phenomena within 15cm. Ships that arrive
+in this manner can start facing any direction the
+defending player chooses but cannot make any special
+orders in the same turn they are revealed except Brace
+For Impact. Enemy ships cannot shoot at Contact
+markers that have not yet been revealed. At any time in
+the defending player’s movement phase, they can elect
+to withdraw any unrevealed Contact markers not
+within 30cm of enemy vessels or ordnance simply by
+removing the Contact marker from the table.
+
+All rules for planetary assaults as listed on p.76 apply to
+this scenario as well.
+
+VICTORY CONDITIONS
+
+These are determined normally for planetary assaults
+as described on p.76 of the rulebook.
+

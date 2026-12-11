@@ -1,0 +1,106 @@
+-~
+
+SGENARIO THIRTY-ONE
+
+SOURGE | BFG TOURNAMENT PACK
+
+Massive battles rage both on planet and in space. Supplies are desperately needed by
+your forces on planet however you don't have space superiority. High Command has
+ordered you to make quick supply runs with as many of your ships as possible while
+
+fending off the enemy.
+
+FORGES
+
+Fleets can’t exceed 1250 or 1500 points (excluding
+Planetary Defences assigned by missions). The fleet
+must contain at least one Cruiser or Battleship.
+
+BATTLEZONE
+
+The Celestial Phenomena locations are fixed. If any
+features are moved, return them to their original
+location at the end of the game. There is a medium
+planet in the center of the battlefield.
+
+SET-UP
+
+Prior to deployment, each player should roll a D6 to
+determine their Secondary Objective (see Objectives).
+
+Both Players roll their attack rating, the player with the
+highest roll chooses whether to deploy first or second.
+Deployment zones will be 30cm in from the long board
+edge. Alternate deploying ships/squadrons until both
+fleets are placed.
+
+DEPLOYMENT ZONE * |
+
+‘DEPLOVIMENT ZONE
+
+FIRST TURN
+
+Each player rolls a die, the player that rolls the highest
+chooses to go first or second.
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours
+(1250 points) or two and a half hours (1500 points). If,
+within the allotted time, a full round can’t be
+successfully
+
+AUTHOR | ADEPTICON 2010
+
+started and completed, the game shall end and points
+be counted.
+
+Simulated rounds (for the sake of brevity) are NOT
+allowed. Sub-plots are not active, no matter the reason.
+
+VICTORY CONDITIONS
+
+Primary objective (victory points): Calculate victory
+points as normal with one exception - each non-
+crippled ship that spends one full game turn in the
+gravity well of the planet will get the ship's cost in
+bonus VP at the end of the game. These ships may not
+be on any special orders except for Burn Retros during
+any point of the full turn. Each ship only gets this VP
+bonus once.
+
+Secondary objective: Each player rolls a D6 at the start
+of the game before deployment and consults the table
+below:
+
+1-2: Revenge!!!
+
+Randomly Select an enemy Capital Ship. This ship
+must be sunk at all cost.
+
+Full - Targeted ship is destroyed.
+
+Partial - Targeted ship is crippled.
+
+3-4: Pyrrhic Avoidance
+
+Your fleet must remain Operational.
+
+Full - Have at least 50% of your capital ships not be
+crippled by the end of the game. These ships may have
+disengaged.
+
+Partial - Have more capital ships remaining on the
+battlefield than your opponent at the end of the game.
+
+5-6: Disgraced Ship
+
+Your Admiral is vital to the running of the battle in this
+sector. Keep him alive at all costs.
+
+You automatically fail this objective if your flagship is
+destroyed or suffers a Bridge Smashed critical.
+
+Full - Your flagship survives the battle uncrippled.
+Partial - Your flagship was crippled or forced to
+disengage.

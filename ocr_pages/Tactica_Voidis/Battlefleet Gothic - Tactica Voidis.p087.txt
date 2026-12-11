@@ -1,0 +1,38 @@
+86
+ART - NIGTANOVA
+
+SGENARIO FIFTY-TWO
+
+EXTERMINATUS
+
+SOURGE | GEG GEGM
+
+If the roll equals or beats the number shown, the Ship
+arrives as a reinforcement on a randomly determined
+table edge (roll a D6 as for determining the sunward
+edge). Ships may arrive from the table edges
+neighbouring the Low Orbit area, treat them as
+arriving from around the planet, all of the usual rules
+for Low Orbit are still applied. If the planet surface side
+was rolled then the Defender may choose which of the
+other 3 table edges is used.
+
+All of the Defender’s Units except Ground ones may
+ys target an Exterminator, even inside a Squadron.
+it is not the closest target then no Leadership
+Test is required to do so.
+
+GAME LENGTH
+
+The Game ends when one Fleet Disengages, all the
+Attacker’s Exterminators are Destroyed, or an
+Exterminator destroys the planet.
+
+VICTORY CONDITIONS
+
+If one Fleet Disengages then it loses. If all the attacking
+Exterminators are Destroyed, the Defender wins. If the
+planet is destroyed then the Attacker wins!
+
+AUTHOR | BEG TEAM
+

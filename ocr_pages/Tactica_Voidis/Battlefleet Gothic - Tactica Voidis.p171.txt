@@ -1,0 +1,110 @@
+SCENARIO ONE HUNDRED AND ONE
+
+SOURGE | BFG PRIVATEER
+
+GAME LENGTH
+
+The game continues until the last member of the
+defending fleet leaves the table or is destroyed.
+
+The game can also end once the attackers disengage,
+representing the raiders having had their fill of stolen
+cargo and fleeing with the spoils.
+
+SPEGIAL RULES
+
+Damaged Escorts
+
+In Privateer scenarios, escort vessels are able to go on
+fighting past the point at which in larger battles they
+would be considered entirely out of action. When an
+escort vessel suffers a hit which would destroy it, roll a
+dice and consult the chart below:
+
+1-3 Out of Action! The vessel is destroyed, or if not
+suffers such great damage that its crew cannot possibly
+hope to continue the fight and must turn all their
+attentions to saving their own lives. Remove the model
+from the game and replace it with a Blast marker.
+
+4-5 Damage Control. The valiant crew struggle to
+bring raging fires under control, hastily repairing
+damaged systems. Leave the ship model on the table.
+At the start of its next Movement phase, move the ship
+directly forwards by a distance equal to half its speed.
+After moving the ship, roll again on this chart adding
++1. This bonus is not cumulative, so only a single +1
+bonus applies, no matter how many damage control
+results an escort may roll during a game.
+
+6 Battles On! A heroic effort by the ship’s crew allows
+it to fight on through the damage. Place an additional
+Blast marker on the ship’s base to represent the
+difficulty of operating such a damaged vessel, but
+otherwise the escort remains in the game and can be
+used as normal.
+
+Capital ships, with the potential to become crippled
+and with the ability to carry out damage control and
+contain any criticals, do not benefit from this increased
+endurance.
+
+Escorts & Squadrons
+
+Escorts may operate alone, but suffer a -1 Leadership
+reduction when doing so. If deployed alone, an escort
+must remain lone for the entire game - you cannot
+combine or breakdown squadrons during the game.
+
+AUTHOR | MATT KEEFE
+
+Fleet Commanders
+
+Ina Privateer scenario, any fleet which has no
+individual ship worth more than 50 points receives a
+free Fleet Commander. The Fleet Commander gives no
+Leadership bonus (you'll have to purchase one if you
+want that) but must be assigned to a ship. The Fleet
+Commander does however provide a single re-roll for
+your fleet at no points cost. You are, of course, free to
+purchase a Fleet Commander in the normal manner if
+you so wish.
+
+The attacker’s face down counters are activated by a
+defending vessel moving within 30cm of them. Turn
+the activated counter face up as soon as the vessel
+moves within range, then complete the original vessel’s
+movement. Once the defending player finishes
+movement for his entire fleet, deploy models for any
+attacking counters revealed during the turn.
+
+The attacking player may voluntarily activate any
+number of counters at the start of his own Movement
+phase to represent particularly cunning members of
+the pack swooping out to descend upon the
+approaching merchantmen. However, for each counter
+revealed in this manner by the attacker, roll a dice. On
+ascore ofa 5 or 6 the trap is sprung prematurely and
+the defending player receives a free bonus re-roll for
+this game only to represent their increased awareness
+of the approaching danger.
+
+VICTORY CONDITIONS
+
+Victory Points are used to determine victory, but are
+not determined in the normal manner in this scenario.
+Instead, the following system is used:
+
+Destroyed Transports - for each transport destroyed,
+the attacker earns a number of Victory Points equal to
+the total cost of the ship (ie, the cost allotted as its
+cargo before the game).
+
+Like all predators, they prey upon
+the weak, the infirm and the
+
+unprotected.
+— Inquisitor Absolvus
+
+CONTINUED ON NEXT PAGE >
+

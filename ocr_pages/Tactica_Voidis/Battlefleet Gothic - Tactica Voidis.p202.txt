@@ -1,0 +1,91 @@
+SCENARIO ONE HUNDRED AND TWENTY-TWO
+
+SOURGE | PROJEGT DISTANT DARKNESS
+
+“..and in the time since the Kor’Vattra’s scout ship identified the threat, the enemy’s
+numbers have nearly doubled. In order to protect our comrades without revealing
+ourselves, we will not be sending them a warning.’
+
+AUTHOR | ROY AMKREUTZ
+
+Kor’O R’yzon raised his hand to forestall protest from his various Captains. ‘We will
+be launching a raid to disrupt our enemy’s operations and soften them up for the
+Kor’Vattra force which was deployed two days ago. We will arrive before them but
+only with a small window of opportunity. Our primary target, will be the depots of
+this installation.’ He continued to explain, highlighting an asteroid build space
+dock. ‘Because this installation was quickly constructed, they do not have standard
+measures in place to protect such a vulnerable area. If we can detonate their
+munitions and fuel cache, the entire hangar array will explode with enough force to
+cripple the entire installation, thus denying our enemy a means to resupply so near
+our space.’ R’yzon looked at each of his captains individually. ‘This is of the utmost
+importance and failure is not an option. Our secondary objective is to cause as
+much damage to the enemy fleet as is possible while minimizing any damage to our
+
+own.’
+
+FORGES
+
+Tau strike fleet: Pick a fleet up to 1000 points, it may
+include one or more of the available commanders
+available in the Distant Darkness fleet (eg: so it is for
+example possible to take both Kor’vre Sheva’s and
+Kor’el Taska).
+
+Imperial Navy: Pick a fleet up to 1500 points, it is led
+by Fleet Admiral Starking (Leadership 8 & 2 re-rolls),
+who’s point cost is included in those 1500 points. The
+Imperial Navy may take 150 points of orbital defences
+except Space Stations or Orbital Dockyards.
+
+500 points of the fleet is deployed in the patrol zone.
+In addition the Imperial Navy has the following four
+depot which must be defended at all cost, below are the
+profiles for the connected depots:
+
+Defence / 4 hitpoints / 5+ armour / 2 shields / 3 turrets
+strength 4 weapon battery @ 30cm all round
+
+BATTLEZONE
+
+This battle takes place in the Outer Reaches, 180cm x
+120cm, place one large asteroid field along side one
+long table edge, reaching 30cm onto the table. The
+Imperial depots are deployed in their zone within
+30cm of the asteroid field.
+
+SET-UP
+
+See Map
+
+IMPERIAL NAVY
+
+ATH
+S0cM ;
+
+=
+E}
+=
+=
+
+FIRST TURN
+
+The Tau fleet take the first turn.
+
+GAME LENGTH
+
+The battle last eight turns.
+
+SPEGIAL RULES
+
+« In this battle the Tau may shoot at own hulked vessels
+to destroy them, this to prevent being discovered by
+the Kor’vattra.
+
++ The Imperial Navy suffers -2 leadership for the first
+D3 turns.
+
+« After turn 8 (at the start of turn 9) a 1000 point
+strong Kor’vattra fleet arrives.
+
+TAU STRIKE FLEET
+

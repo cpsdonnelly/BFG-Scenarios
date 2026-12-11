@@ -1,0 +1,125 @@
+SGENARIO TWENTY-NINE
+
+THE GLAGK HOLE
+
+SOURGE | BFG TOURNAMENT PACK
+
+You have encountered the enemy in one of the most dangerous of locations, at the
+very edge of the gravity well of a black hole. Your mission is to destroy as much of
+the enemy fleet as possible without being sucked into the gravity well whose pull gets
+stronger the longer you stay near it...
+
+FORGES
+
+Fleets can’t exceed 1250 or 1500 points (excluding
+Planetary Defences assigned by missions). The fleet
+must contain at least one Cruiser or Battleship.
+
+BATTLEZONE
+
+The Celestial Phenomena locations are fixed. If any
+features are moved, return them to their original
+location at the end of the game. There will be a Warp
+Rift in the center of the battlefield.
+
+SET-UP
+
+Prior to deployment, each player should roll a D6 to
+determine their Secondary Objective (see Objectives).
+
+Both Players roll their attack rating, the player with the
+highest roll chooses whether to deploy first or second.
+Deployment zones will be 30cm in from the long board
+edge. Alternate deploying ships/squadrons until both
+fleets are placed.
+
+=
+
+DEPLOYMENT ZONE * |
+
+iz
+FIRST TURN
+
+Each player rolls a die, the player that rolls the highest
+chooses to go first or second.
+
+‘DEPLOVIMENT ZONE
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours
+(1250 points) or two and a half hours (1500 points). If,
+within the allotted time, a full round can’t be
+successfully started and completed, the game shall end
+and points be counted.
+
+Simulated rounds (for the sake of brevity) are NOT
+allowed. Sub-plots are not active, no matter the reason.
+
+2 "B, eae
+
+AUTHOR | ADEPTICON 2010
+
+SPEGIAL RULES
+
+The black hole: At the beginning of the First Player's
+turn roll 1D6 for each Full Turn that has happened,
+including this turn. All ships will be pulled that
+distance in cm towards the short board edge that will
+be declared by the tournament organizer at the
+beginning of the round. Any ships that go off that
+board edge for any reason are sucked into the black
+hole and are destroyed.
+
+Ships may only disengage by going off a board edge
+that is not the Black Hole edge.
+
+VICTORY CONDITIONS
+
+Primary objective (victory points): Score Victory
+Points as normal with this exception: any ships
+destroyed by being sucked into the black hole give %
+their cost in Victory Points to the opposing player.
+
+Secondary objective: Each player rolls a D6 at the start
+of the game before deployment and consults the table
+below:
+
+1-2: Headhunters
+
+Take, cripple or destroy the enemy flagship.
+
+Full - Destroy the enemy flagship.
+
+Partial - Cripple or force the enemy flagship to
+disengage.
+
+For the purposes of this sub mission, any Tyranid Hive
+Ship counts as a flagship. Necron fleets with a
+Sepulcher count the Sepulcher carrying ship as the
+flagship. Otherwise causing -4 LD worth of damage
+through critical hits is a full success and -2 LD of
+damage is a partial success.
+
+3-4: Deplete the Enemy’s Escort Screen
+
+Full - Destroy or force to disengage all the enemy's
+escorts.
+
+Partial - Destroy or force half the enemy's escorts to
+disengage.
+
+Reroll if your opponent's fleet has no escorts.
+
+5-6: Break the Line!
+Your mission is to get 4 ‘points’ of ships off the
+opponent's side of the board. These ships will not count
+
+as disengaged for the purposes of Victory Points. a8
+Battleships are worth 4 points, Cruisers are worth 2
+points, and Escorts are worth 1 point for every 3 ships a
+
+in the squadron that exits the board.
+Full - Get 4 points off.
+Partial - Get 2 points off.
+

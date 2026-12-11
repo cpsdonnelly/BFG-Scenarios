@@ -1,0 +1,72 @@
+be 7 Ss
+
+SGENARIO EIGHTY-SIX
+
+GUNNERY PRACTICE
+
+SOURGE | BOOK OF NEMESIS
+
+AUTHOR | MARGIN K. GERKOWICZ
+
+Green crews are often sent into dangerous regions for training, by shooting at
+asteroids. This kind of gunnery practice tends to be hazardous, and the Imperial
+Navy lose a few ships during such actions. But nothing motivates recruits more than
+
+real danger...
+
+FORGES
+
+One cruiser with the lowest Ld possible in your fleet,
+and plenty of asteroids (you may represent these using
+small stones or kitty litter).
+
+BATTLEZONE
+
+Do not generate any celestial phenomena.
+
+SET-UP
+
+You are playing on a table around 120cm x 120cm
+square. Nominate the asteroid’s entry edge and divide
+it into 10 equal entry zones. Place your cruiser in the
+middle of table and determine its facing by rolling a
+scatter dice.
+
+; ASTEROIDS ENTRY EDGE’ -
+
+ASTEROIDS’ MOVING DIRECTION
+
+FIRST TURN
+
+The players roll a D6. Whoever gets the highest may
+take either the first or second turn.
+
+GAME LENGTH
+
+The game lasts six complete turns or until your cruiser
+is destroyed (sic!).
+
+SPEGIAL RULES
+
+At the beginning of your turn roll 2D6. This is the
+number of Astroids that enter the table from the entry
+edge. Randomize the entry zone by rolling a D10 for
+every asteroid.
+
+Randomize the number of asteroid’s hits by rolling a
+D6 (place a small dice to note it). Then move every
+asteroid on the table 4D6 towards the opposite table
+edge. If an asteroid passes your ship, you must avoid it
+as in a normal asteroid field, but you suffer a -1 to Ld
+due to the speed of the stone! You may (or, you ought
+to) shoot at asteroids in your shooting phase as normal.
+Asteroids have an armour value of 6 and of course no
+turrets or shields. Place D3 blast markers when you
+destroy an asteroid.
+
+VICTORY CONDITIONS
+
+If you have your cruiser on the table, undamaged at the
+end of the sixth turn, and you have destroyed at least
+one asteroid you may claim yourself the winner.
+

@@ -1,0 +1,83 @@
+SCENARIO NINETY
+
+REGON IN FORGE
+
+SOURGE | GOOK OF NEMESIS
+
+High Command have ordered a recon force towards a huge, unknown area, where
+the enemy fleet is most likely to lie. The forced scattering of your fleet may be your
+path to victory, or a curse...
+
+FORGES
+
+Both fleets are picked up to an equal points value. The
+players have to split them into 3 Battlegroups (with a
+minimum of 1 capital ship or 3 escorts in each one).
+
+BATTLEZONE
+
+Set up celestial phenomena in any mutually agreed
+fashion or use tables prepared by organisators.
+
+SET-UP
+
+Both players roll a D6. The player who wins deploys
+one random Battlegroup ina selected table corner
+(90cm*60cm). The other Battlegroups are left in
+Reserve. Then the opponent deploys one of his
+Battlegroups (also randomly selected) in the opposite
+corner, and remainder are left in reserves.
+
+*EPLOYMENT DEPLOYMENT
+
+TONE 1 3 TONE 2
+
+OEFLOYMENT a DEPLOYMENT
+ZONE 4 é + TONES
+
+FIRST TURN
+
+Use an Attack Rating roll to determine who starts the
+battle.
+
+GAME LENGTH
+
+The game lasts eight turns or until there are no ships
+from one side left on the battlefield.
+
+AUTHOR | MARGIN K. GERKOWICZ
+
+SPEGIAL RULES
+
+At the beginning of each players turn roll a Dé for
+every Battlegroup for that player and compare with the
+first table. Add +1 to roll for every turn after 2nd.
+
+REINFORCEMENTS ARRIVING TABLE
+
+Speed of the slowest ship in Battlegroup — Roll to arrive
+20cm or less — 5+
+
+25cm - 4+
+
+30cm or more - 3+
+
+Reserve Battlegroups come into the table from random
+table edge - compare with second table.
+
+REINFORCEMENTS EDGE
+D6 roll - Reinforcements edge
+1 - Short enemy table edge
+
+2 - Long enemy table edge
+3-4 - Short friendly table edge
+5-6 - Long friendly table edge
+
+VICTORY CONDITIONS
+
+Both fleets score victory points as normal, and the fleet
+with the highest victory points total at the end of the
+battle wins.
+
+ART - AVANID25
+

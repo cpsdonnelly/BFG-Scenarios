@@ -1,0 +1,82 @@
+SGENARIO SIXTY-FIVE
+
+EXEGUTION HOUR
+
+SOURGE | BFG MAGAZINE #6
+
+AGHILLES ABO PEGASUS
+
+FIRST TURN
+
+The Chaos fleet takes the first turn.
+
+GAME LENGTH
+
+The game lasts until all the Imperial transports have
+left the board or have been destroyed.
+
+SPEGIAL RULES AND SUB PLOTS
+
+The Imperial transports cannot leave orbit until Turn
+B
+
+The Planet Killer must destroy Belatis before moving
+past it. To do this see the Exterminatus scenario in the
+BEG rule book.
+
+After the Planet Killer successfully destroys Belatis roll
+a D6, after this many turns replace the planet with an
+asteroid field.
+
+For the first three turns of the game Imperial ships are
+not affected by gravity.
+
+The Harbinger of Doom may not attempt to
+exterminate the planet and is immune to the ‘You have
+failed me for the last time...’ special rule.
+
+The Adeptus Arbites Strike Cruiser counts as the Space
+Marine equivalent in all respects, except it carries
+assault boats instead of Thunderhawks.
+
+AUTHOR | TIM ORISCOLE
+
+Subplot One: On turn 5 the Inviolable Retribution and
+Macharius must attempt to retrieve Captain Semper by
+sending an attack craft wave to the surface where they
+must wait for one turn and return to base contact with
+either ship. If all the attack craft are destroyed coming
+back Captain Semper is killed and you fail. During this
+the two ships count as a squadron, if you recover the
+Captain the Macharius becomes Ld 8.
+
+Subplot Two: If it is in range the Virulent must
+attempt to fire any weapons in arc at the Macharius. It
+can fire weapons not able to hit the Macharius at other
+targets, but it must fire at the Macharius if it can.
+Subplot Three: The Macharius has a Plaguebearer on
+board. At the end of turn 4 roll a D6, on a 1 or 2 the
+ship suffers an immediate engines damaged, thrusters
+damaged and shield collapse critical. None of these
+criticals cause any extra damage and may all be
+repaired, including the shields.
+
+VICTORY CONDITIONS
+
+To see who wins consult the table below.
+
+0-5 Transports escape: Belatis destroyed - Chaos
+Victory; Belatis not destroyed — Draw; Planet Killer
+destroyed - Imperial Major Victory.
+
+6-10 transports escape: Belatis destroyed - Chaos
+Minor Victory; Belatis not destroyed - Imperial Minor
+Victory; Planet Killer destroyed — Imperial Major
+Victory.
+
+11-15 transports escape: Belatis destroyed - Draw;
+Belatis not destroyed - Imperial Victory; Planet Killer
+destroyed - Imperial Major Victory.
+
+ART - AVANID25
+

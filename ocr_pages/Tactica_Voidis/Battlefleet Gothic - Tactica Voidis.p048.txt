@@ -1,0 +1,98 @@
+SGENARIO TWENTY-FIVE
+
+THE ROAQ TO HELL
+
+SOURGE | BFG TOURNAMENT PACK
+
+AUTHOR | ADEPTICON 2007
+
+A relatively stable warp rift has appeared. Controlling the rift will give a
+tremendous advantage to the side in charge. Your force must secure the rift and keep
+
+it out of enemy hands.
+
+FORGES
+
+Fleets can’t exceed 1250 or 1500 points (excluding
+Planetary Defences assigned by missions). The fleet
+must contain at least one Cruiser or Battleship.
+
+BATTLEZONE
+
+Place the warp rift in the center of the table. Both
+players roll a D6; high roll places the next celestial
+phenomena. Alternate placement until all celestial
+phenomena have been placed.
+
+SET-UP
+
+Both players roll their attack rating. High roll chooses a
+deployment zone. Deployment zones are 30cm from
+the long board edge. Low roll places a unit first. Ships
+must be deployed at least 50cm from the warp rift.
+Alternate placing units until both fleets have fully
+deployed.
+
+DEPLOYMENT ZONE
+
+‘DEPLOYMENT ZONE
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second.
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours
+(1250 points) or two and a half hours (1500 points). If
+within the allotted time, a full round can’t be
+successfully started and completed, the game shall end
+and points be counted.
+
+Simulated rounds (for the sake of brevity) are NOT
+allowed. Sub-plots are not active, no matter the reason.
+
+VICTORY CONDITIONS
+
+Primary objective: Calculate victory points as normal.
+In addition, each non-crippled ship within 20cm of the
+warp rift at the end of the game earns a VP bonus equal
+to the cost of the ship.
+
+Secondary objectives: Each player rolls a D6 at the
+beginning of the game and consults the table below:
+
+1-2: Into the Rift
+
+Have at least one ship attempt to navigate the rift.
+Full - Have one capital ship or escort squadron
+successfully enter and exit the warp rift.
+
+Partial - Have one capital ship or escort squadron
+enter the warp rift, but be destroyed.
+
+3-4: Protect the Planet
+
+Clear the space around the planet of all enemy ships.
+Full - At the end of the game, you have at least one
+non-crippled capital ship or escort squadron at 50+%
+of their starting strength within 20cm of the planet, and
+your opponent has none.
+
+Partial - You have more non-crippled capital ships
+and escort squadrons at 50+% of their starting strength
+within 20cm of the planet than your opponent does.
+
+5-6: Rally to the Flag
+
+Protect the flagship from enemy attacks.
+
+Full - Your flagship is not crippled and has not
+disengaged by the end of the game.
+
+Partial - Your flagship was crippled and/or
+disengaged.
+
+ART - AVANID25
+

@@ -1,0 +1,96 @@
+SGENARIO SIXTY-ONE
+
+REGONNAISSANGE RUN
+
+SOURGE | BFG MAGAZINE #6
+
+AUTHOR | NATE MONTES
+
+Antioc is a remote forge world on the edge of the Prath Veil Nebula and a key
+Adeptus Mechanicus facility in the Prath Veil sub-sector. When contact with it was
+lost completely, the highest likelihood was that the frequent tempests within the Veil
+were hampering communications, but a small task force was sent to investigate in
+case the foul greenskins had a hand in their sudden silence.
+
+FORGES
+
+Imperial forces are attacking, Chaos defending. The
+Imperial fleet represents Flotilla Sylvanus. It is limited
+to a force 33% the size of the defending Chaos fleet and
+cannot take any battleships. For example, if defenders
+are playing with a 2000 point fleet, the flotilla are
+limited to 660 points.
+
+Space Marines or Eldar fleets are limited to 25% of the
+enemy points total.
+
+BATTLEZONE
+
+This scenario is set in the Mercurial Zone and must
+include at least one planet on the table.
+
+SET-UP
+
+Use Scenario Four: Surprise Attack on page 72 of the
+rulebook for Set-up.
+
+03 SQUADRONS
+
+ON FULL ALERT
+
+FIRST TURN
+
+Flotilla Sylvanus takes the first turn.
+
+GAME LENGTH
+
+The game ends when all flotilla vessels disengage (by
+rolling or leaving the table edge) or are destroyed.
+
+SPEGIAL RULES
+
+The same special rules as described for Surprise Attack
+are used with the following modifications.
+
+Only one additional defending ship or squadron in
+orbit may roll against its leadership to change to Alert
+Status per defender’s turn. This is not a Command
+check, so if one ship or squadron fails, another may try
+until one succeeds. The flotilla are hopelessly
+outnumbered and are seeking only to gather as much
+information on the massing fleet’s size and
+composition before escaping.
+
+Flotilla ships score 25% Victory points for each
+defending ship on Alert Status approached within
+45cm for scanning and identification, or within 30cm
+of ships remaining on Standby Status or still in orbit of
+the planet for one full turn.
+
+Regardless of how the flotilla ships are organized, they
+must be within 15cm of each other to share
+reconnaissance information via datalink, for at least
+one turn.
+
+For example, if the flotilla force is spread out to gather
+as much information as possible, the disengaging ship
+must have been within 15cm of each ship after
+resolving a new contact to have received the
+information and have those Victory points count.
+
+If carriers are used, they may launch fighters on
+reconnaissance patrol, but at least one fighter squadron
+marker (if several are used together in a wave) must
+physically return to the carrier vessel’s base to
+successfully relay its data. Counters removed from play
+for any reason before physically returning do not
+count.
+
+Any ship that successfully scans at least one enemy
+vessel suffers a -1 modifier when attempting to roll dice
+to disengage, after all other modifiers are taken into
+account, since enemy ships will be closely tracking
+detected vessels to prevent them from escaping.
+
+:
+

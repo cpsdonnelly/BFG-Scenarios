@@ -1,0 +1,100 @@
+-~
+
+SCENARIO TWENTY
+
+GRAGE FOR IMPAGT
+
+SOURGE | ADVANCED SCENARIOS
+
+While your fleet trades broadsides with the enemy for the control of an uncharted
+system, a Mechanicus vessel suddenly bursts out of a nearby, technically deserted
+moon, scurrying away amidst general perplexity.
+
+AUTHOR | PAOLO BARBERO
+
+Moments later, a plasma eruption splits apart the celestial body, consuming the
+tech-priests’ secrets and sending hive-sized debris in all directions. As sirens blare
+and bulkheads are secured, all ships... brace for impact!
+
+FORGES
+
+Both fleets are picked to an equal points value but can
+not exceed 1250 points. The fleet must contain at least
+one Cruiser or Battleship.
+
+Tyranid Fleets are allowed to purchase Evolutions of
+the Hive Mind in line with their noted limits.
+
+BATTLEZONE
+
+Each table has 6 asteroid fields and 3 gas clouds.
+
+SET-UP
+
+Fleets deploy within 20cm of the long board edges.
+
+Both players roll a die, adding their Attack Rating: the
+winner decides who deploys first and then the players
+alternate deploying one ship or squadron at a time.
+
+DEPLOVIMENT ZONE
+
+<_—
+
+ee ee ee
+
+DEPLOYMENT ZONE
+
+FIRST TURN
+
+Each player rolls a die: the player that rolls the highest
+chooses to go first or second.
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours,
+whichever comes first.
+
+SPEGIAL RULES
+
+After deployment, before the first Game Turn,
+randomly pick a short edge of the battlefield and evenly
+distribute, alongside it (see map), 11 numbered
+Entrance Points for the Hurtling Asteroids.
+
+Hurtling asteroids: represented by small BFG Asteroid
+Field markers, they count as such for all purposes. They
+traverse Gas Clouds and other Asteroid Fields, and can
+strike ships along their Incoming special movement.
+
+Next wave: at the beginning of each Game Turn,
+generate D3 Hurtling Asteroids, rolling 2D6 for each
+one to determine their corresponding Entrance Points.
+Place the tokens in line with them, on the battlefield’s
+edge.
+
+Incoming: after the Next Wave, move all Hurtling
+Asteroids 30cm straight towards the opposite short
+edge.
+
+One goes in...: whenever a Hurtling Asteroid traverses
+an Asteroid Field, generate 3 Hurtling Asteroids, all of
+them 4Dé6cm away from the center of the Field, in
+random directions. These debris can strike ships along
+this first (and only) movement, don’t trigger additional
+One Goes In... effects and skip the Incoming special
+movement.
+
+VICTORY CONDITIONS
+
+Score Victory Points as normal. The following
+Secondary Objectives can be completed for bonus
+Battle Points.
+
++4 BP - If none of your ships suffered hull damage
+from coming in contact with a Hurtling Asteroid.
++2 BP - If your Admiral is alive and his ship has not
+disengaged.
+
++2 BP - If you have a ship or squadron in the
+opponent’s deployment zone at the end of the game.

@@ -1,0 +1,46 @@
+SCENARIO ONE HUNDRED AND FIVE
+
+SOURGE | BFG INVASION AUTHOR | GAMES WORKSHOP
+
+Two fleets are racing to the planet below, for on the planet lie treasures untold:
+technological archives from an unknown race that, if attained, could advance the
+victor’s knowledge of archeotech weaponry! Who will get to the spoils of war and
+keep them for himself?
+
+FORGES
+
+Forces are chosen to an equal points value.
+
+BATTLEZONE
+
+Place a planet in the center of the table.
+
+SET-UP
+
+Both players roll a D6. The higher scoring player
+chooses his deployment zone (within 30cm of any table
+edge) and places a ship or squadron first. The lower
+scoring player then places a ship or squadron within
+30cm of the opposite table edge. Alternate placing
+ships/squadrons until all are placed. No ships or
+squadrons may be closer than 50cm to an enemy ship.
+
+i |= DEPLOYMENT ZONE A Fs
+
+FIRST TURN
+
+Both players roll a D6. The higher scoring player may
+choose to go first or second.
+
+GAME LENGTH
+
+The game lasts for eight turns or until one fleet
+disengages or is destroyed, whichever comes first.
+
+VICTORY GONDITIONS
+
+At the end of the game, add up the total points value of
+the ships from each side that are within 20cm of the
+planet (crippled or destroyed ships do not count). The
+side with the higher sum wins.
+

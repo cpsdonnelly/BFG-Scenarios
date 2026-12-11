@@ -1,0 +1,95 @@
+SGENARIO ONE HUNDRED AND TWENTY-FIVE
+
+INTO DARKNESS
+
+SOURGE | PROJEGT DISTANT DARKNESS
+
+Nua’ta has disappeared to intercept a Dark Eldar raid and L’ikei has been sent to
+find him. However, due to other influences, Nua’ta will not only engage the enemy
+ships he has discovered, but attempt to bomb the city that the Dark Eldar have
+invaded from low orbit. Kor’vre L’ikei must stop him, by any means necessary.
+
+FORGES
+
+Kor’vre Nua’ta, Marauder Class Emissary
+Kor’vre L’ikei, Mantis Class Emissary
+
+Dark Eldar
+1x Corsair Class Escort with Weapon Batteries
+1x Corsair Class Escort with Torpedoes
+
+BATTLEZONE
+
+180cm x 120cm. This battle takes place in the Inner
+Biosphere. Place one medium planet and a moon as
+shown on the map.
+
+SET-UP
+
+See Map
+
+fen
+
+DARK
+» LOAR
+. GORSAIR
+
+KORVRE NUATA
+
+FIRST TURN
+
+Kor’vre Nua’ta has the first turn.
+
+GAME LENGTH
+
+The game lasts eight turns or until there are no ships
+from one side left on the battlefield.
+
+SPEGIAL RULES
+
+At the start of the second turn Kor’vre L’ikei in her
+Mantis may enter the battle using its special stealth
+rules.
+
+AUTHOR | ROY AMKREUTZ
+
+Once the Dark Eldar are destroyed, Nua’ta must enter
+low orbit at the earliest opportunity and use the
+Marauder’s special missiles to bomb a target that
+counts as a 4 hits, 5+ armour ground defense with no
+turrets or shields.
+
+In order to stop Nua’ta, L’ikei will use any means
+necessary. If at any point after the Dark Eldar have
+been destroyed and L’ikei’s ship is within 15cm of
+Nua’ta’s ship, she may attempt a dice roll on 2D6. Ona
+score of 9 or higher, she has successfully talked him
+down and her mission is a success.
+
+She may fire on Nua’ta in an attempt to cripple his
+ship, and he may return fire, but Nua’ta may not
+initiate a firefight between the two ships. If either Tau
+ship is crippled or takes damage when already crippled
+as a result of battling one another, Nua’ta snaps out of
+it and stands down and the mission is a success for
+Likei.
+
+VICTORY CONDITIONS
+
+If both Tau ships survive the battle and L’ikei prevents
+Nua’ta from destroying the colony: Tau Victory!
+
+If, somehow, both Tau ships are either destroyed or
+disengage and at least one Dark Eldar escort is still in
+play then: appaling Dark Eldar Victory!
+
+If one of the Tau ships is destroyed, or the city is
+destroyed: Tau Defeat!
+
+‘The feeling of power. a warrior
+gains from the mastery of his
+battlesuit canbe intoxicating.
+Remember your duty,
+
+— Commander Shadowsun
+

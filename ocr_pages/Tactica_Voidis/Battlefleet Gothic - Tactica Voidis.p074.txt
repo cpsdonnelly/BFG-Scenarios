@@ -1,0 +1,37 @@
+ART - NIGTANOVA
+
+SGENARIO FORTY-TWO
+
+RAIDERS
+
+SOURGE | FG GEGM
+
+TRANSPORT
+SHIP
+CAPAGITY
+Q-ship, Decoy 0
+Transport, Armed Freighter, Tau or 1
+Eldar Transport
+Heavy Transport, Fuel Tanker, Repair
+Tender, Ork Landa, Tau Merchant 2
+‘Transport
+High Conveyor 4
+GAME LENGTH
+
+The Game continues for eight turns, or until one Fleet
+Disengages. Transport Ships may only Disengage by
+moving off the table.
+
+VICTORY CONDITIONS
+
+The Attacker must Destroy the Transports so that the
+Real Capacity of Destroyed Transports is more than
+half of the Target Capacity. Due to the random nature
+of this Scenario it’s possible to roll Real Capacity so low
+that victory is unachievable, in that case the Attacker
+has to destroy every Transport to win.
+
+AUTHOR | BEGM TEAM
+
+con)
+

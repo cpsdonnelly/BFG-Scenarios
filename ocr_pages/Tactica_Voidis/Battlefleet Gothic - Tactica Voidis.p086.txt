@@ -1,0 +1,107 @@
+SGENARIO FIFTY-TWO
+
+EXTERMINATUS
+
+SOURGE | FG GEGM
+
+FORGES
+
+Both Fleets are picked to an equal points value.
+
+The Attacker chooses a Fleet up to this points value
+and nominates specialised Exterminator Ships. The
+Attacker may nominate a Ship to become an
+Exterminator for every 1,000 points (or part) in his
+Fleet (i.e., up to 1,000 points = one Exterminator,
+1,001-2,000 points = two Exterminators, etc.).
+Nominate any Capital Ship with a prow weapon to be
+an Exterminator: one of the Ship’s prow armament is
+replaced by an Armageddon Weapon, which can only
+be used against planetary targets (in effect this prow
+weapon is lost).
+
+The Defender chooses a Fleet to defend the planet and
+will receive additional reinforcements throughout the
+Game. The Defender may roll randomly for Planetary
+Defences or spend an extra D6 x 10 points on
+Planetary Defences for every 500 points (or part) in his
+Fleet. If he wishes, the Defender may also spend up to
+25% of the points from his Fleet on additional
+Planetary Defences.
+
+BATTLEZONE
+
+The Battle is fought in the primary or inner biosphere.
+Nominate one short table edge as the planet’s surface.
+The Low Orbit area is stretched for 60cm from that
+edge. Roll a Dé to determine the size of a planet to see
+if you need to generate rings or moons: 1 = small, 2-5 =
+medium, 6 = large. Roll for other Celestial Phenomena
+as usual but don’t generate any inside the Low Orbit
+area, thus leaving you with four 60cm x 60cm zones.
+Reroll dice resulting in planets or use special Celestial
+Phenomena tables.
+
+SET-UP
+
+The Defender has most of his Fleet stationed near to
+the planet as the Enemy approaches, but several Ships
+or Squadrons are out on patrol and arrive later in the
+engagement. The Defender must pick one Capital Ship
+or Escort Squadron to be on patrol for each 500 points
+(or part) in his Fleet. These are not deployed at the
+start of the Game. The remainder of the defending
+Fleet may be deployed anywhere on the tabletop facing
+the Enemy, but not within 30cm of a table edge and not
+in the Low Orbit. Planetary Defences may be deployed
+as usual within 15cm of any Celestial Phenomena or
+anywhere in the deployment zone if no Phenomena
+were rolled.
+
+The Attacker sets up his entire Fleet within 15cm of the
+table edge which is furthest from the planet surface.
+
+AUTHOR | BEGM TEAM
+
+IIEFENDER OEPLOYIENT
+(OW ORBIT AREA, one 3
+
+PLANET SURFACE
+
+-ATTAGKER DEPLOYMENT
+
+-|
+
+FIRST TURN
+
+Each player rolls a D6 and the player with the higher
+score may choose whether to go first or second.
+
+SPEGIAL RULES
+
+The Exterminator/s must enter Low Orbit and move to
+within 45cm of the planet table edge. At the start of
+each turn that an Exterminator is within 45cm of the
+planet table edge with the planet in its prow arc, roll a
+D6. Ona roll of 4 or more it activates its Armageddon
+Weapon and triggers a catastrophic event that will
+obliterate all life on the planet! The Armageddon
+Weapon cannot be used while the Ship has unrepaired
+Prow Critical Damage.
+
+The Defending Fleet rolls for the arrival of its patrols at
+the start of each of the Defender’s turns. Roll a Dé for
+each defending Capital Ship and Escort Squadron
+which is not in play and compare it to the table below.
+
+SHIP'S SPEED SGORE TO ARRIVE
+
+Up to 20cm 5+
+25cm 4+
+30cm or more 3+
+
+“Target eradicated. That which
+burns shall ever be blessed.
+
+~ Fusilave unit Tor-213
+

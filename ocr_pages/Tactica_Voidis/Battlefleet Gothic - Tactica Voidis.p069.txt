@@ -1,0 +1,98 @@
+-~
+
+SGENARIO FORTY
+
+OHEPARD MOON
+
+SOURGE | BFG TOURNAMENT PACK
+
+A long range scan of a nearby system has revealed the presence of a large super gas
+giant, augers detect formation of large rings, sensors show unstable power signatures
+originating from a nearby Shepard Moon. Sensors are also picking up enemy fleet
+activity. Will you risk your fleet to investigate or prevent the enemy from taking a
+closer look? Set your courses and engage!
+
+FORGES
+
+Fleets can’t exceed 1250 or 1500 points (excluding
+Planetary Defences assigned by missions). The fleet
+must contain at least one Cruiser or Battleship.
+
+BATTLEZONE
+
+Terrain will be set up by Tournament staff prior to
+each game. 2 LARGE RINGS CUT ACROSS the map
+perpendicular to each other (centered in the middle of
+the map) there are 5 asteroids fields, 4 Gas clouds, 1
+small planetoid.
+
+SET-UP
+Fleets deploy within 20cm of the long board edge.
+
+FIRST TURN
+
+Once all ships have been deployed both players roll a
+D6 and the player with the higher score has the choice
+of whether to take the first or second action.
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours
+(1250 points) or two and a half hours (1500 points). If,
+within the allotted time, a full round can’t be
+successfully started and completed, the game shall end
+and points be counted.
+
+Simulated rounds (for the sake of brevity) are NOT
+
+allowed. Sub-plots are not active, no matter the reason.
+
+AUTHOR | ADEPTICON 2015
+
+SPEGIAL RULES
+
+Shepard moon: The moon is treated as a small
+planetoid, as outlined in the BFG rules for celestial
+phenomenon. You may take control of the Shepard
+Moon by declaring a boarding action, and board the
+moon as you would a ship. Roll a D6 after successfully
+boarding the moon and consult the chart below to
+determine any potential effects.
+
+D6 - Effect
+
+1 - Tyranid infestation: D6 Tyranid boarding
+torpedoes leave the moon and move towards/board the
+nearest ship. The moon remains a moon/Planetoid and
+is treated as such.
+
+2-3 - Robotic fighters: Dé fighter markers (count as
+Eldar fighters) leave the moon. They are controlled by
+the player that currently controls the moon. The moon
+remains a moon/Planetoid and is treated as such.
+
+4-5 - Robotic bombers: D6 bombers (count as Eldar
+Bombers) leave the moon. They are controlled by the
+player that currently controls the moon. The moon
+remains a moon/Planetoid and is treated as such.
+
+6 - That’s no moon!: The Moon powers up and is
+treated as a basic Kroot Warsphere. It is no longer a
+moon and is under the control of the player that
+performed the boarding action. The moon now follows
+all the rules of a Kroot Warsphere.
+
+Important: Once boarded, and a result from the table
+is generated, the moon cannot be stolen or reclaimed
+by another player - no take backs, no retaking!
+Boarding and controlling the Moon is worth 345
+Victory Points.
+
+VICTORY CONDITIONS
+
+Primary objective: Standard Victory Conditions.
+Secondary objective: Shepard Moon
+Controlling the Moon First - 1 point
+
+Having Your Auxiliary Fleet Control the Moon - 1
+point

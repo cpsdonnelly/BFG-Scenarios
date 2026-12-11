@@ -1,0 +1,52 @@
+SGENARIO THIRTY-NINE
+
+NEUTRON STAR
+
+SOURGE | BFG TOURNAMENT PACK AUTHOR | ADEPTICON 2014
+
+Should anything touch the base of the neutron star, it is
+instantly destroyed. Ordnance is removed. All ships
+that touch the star immediately explode as per the
+result of 12 on the Catastrophic Damage Table. Escorts
+exploding in this way attack every ship in range with
+one die. Defense class ships explode for half their hit
+points in lance attacks.
+
+Mysterious wreck: There is a very large wreck caught
+in the gravity of the star. It will soon plummet into
+oblivion.
+
+It is of a very ancient design, and is badly damaged.
+This design has never been encountered before, yet
+there is still a faint signal onboard. The wreck is worth
+450 VP. Every game turn the wreck gets pulled 2D6
+closer to the neutron star. This is done before any other
+movement. Once it reaches the base of the star it will
+explode as a result 12 on the Catastrophic Damage
+Table and can no longer be recovered. To recover the
+wreck, simply make contact with its base and declare
+you will attempt to recover it. Then roll a D6: Ona 2 to
+6 the wreck is salvaged as normal, it is left as is.
+However, on a roll of 1 the wreck’s power system
+overloads. Roll 2D6 and consult the Standard
+Catastrophic Damage Table. After the result is rolled,
+the wreck will be treated exactly as is shown on the
+Catastrophic Damage Table result and may take
+subsequent damage until destroyed, ignored or
+successfully salvaged. When a wreck is destroyed, it is
+completely removed from play and cannot be claimed
+as salvage afterward.
+
+Note: Wrecks are treated as drifting hulks for the
+purposes of shooting or ordnance attacks until claimed
+or destroyed. Salvaged wrecks are left in place and may
+subsequently be damaged!
+
+VICTORY CONDITIONS
+
+Primary objective: Standard Victory Conditions.
+Secondary objective: Miscellaneous
+
+First Blood - 1 point
+Your Auxiliary Fleet claims the Wreck - 3 points
+

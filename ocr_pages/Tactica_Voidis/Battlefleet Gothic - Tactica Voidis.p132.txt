@@ -1,0 +1,118 @@
+SGENARIO SEVENTY-SIX
+
+SOURGE | BFG MAGAZINE #14
+
+FIRST TURN
+
+The attacker has the first turn.
+
+GAME LENGTH
+
+The game lasts until the defending fleet is destroyed or
+has disengaged.
+
+SPEGIAL RULES
+
+Inquisition ships: The combined Imperial fleet that
+came under attack from the time-lost forces of
+Warmaster Umbros consisted not only of vessels from
+the Imperial Navy and Adeptus Astartes, but ships of
+the Inquisition and the Deathwatch Space Marines
+Chapter, commanded by Inquisitor Marek on the Auto
+Da Fe. These may be included as part of a defending
+player’s Imperial fleet but may not be squadroned with
+non-Inquisition vessels.
+
+0-1 Inquisition Black Ship (270 pts): Rules for
+Inquisition Black Ships can be found in BFG Magazine
+issue 9. Note that the limitation that they can only be
+fielded in fleets of 2,500 points or more is waived for
+this scenario. They may be accompanied by Inquisition
+escorts as detailed in the article.
+
+Deathwatch strike cruiser (175 pts): A strike cruiser
+of the Deathwatch Space Marines Chapter costs 175
+points and is represented by a normal Space Marine
+strike cruiser model. It follows all of the standard rules
+for such a vessel and for Space Marines in Battlefleet
+Gothic in general. Due to the superior resources of the
+Inquisition and the Deathwatch compared to many
+other Marine Chapters, the Imperial player may pick
+any two refits from any of the ship refit tables in the
+BFG rulebook for a Deathwatch Strike Cruiser. No refit
+may be taken more than once on the same vessel.
+
+Inquisitor Marek, if taken, is treated as a Space Marine
+Master of the Fleet. He has Leadership 10 and costs 50
+points. Re-rolls can be bought for him as for a standard
+Master of the Fleet but these may not be used to re-roll
+dice concerning non-Inquisition vessels.
+
+Generating the attacking fleet: At the start of each of
+the attacker’s turns, the attacking player rolls on the
+relevant table below to see what vessels turn up that
+turn. At first only a few ships will be available but large
+numbers of reinforcements will gradually arrive and,
+coupled with the constantly increasing size of your set
+up area, will enable the attacker to envelop the
+defenders.
+
+AUTHOR | JAMES PARRY & FRIENDS
+
+An escort squadron result will consist of Dé escorts of
+whatever type the attacking player wishes. An attack
+craft squadron (available to Chaos) consists of 4 attack
+craft of any type normally allowed to that fleet and
+does not count towards the ordnance limits set by the
+new Experimental Rules. Please note that apart from
+the “Tombship with Sepulchre’ and “Warmaster
+Umbros’ results (see below for both) all ships must be
+fielded according to their standard entry in the BFG
+rulebook — they may not be upgraded or refitted in any
+way. The attacking fleet does not receive any re-rolls in
+this scenario, except if a Chaos player generates
+Warmaster Umbros.
+
+The Sleepers - Necron Fleet Generation Table (D6 +
+Turn Number)
+
+2-3 - 1 Dirge Squadron
+
+4-5 — 1 Escort Squadron
+
+6-7 — 1 Shroud or 2 Escort Squadrons
+8-9 — 3 Escort Squadrons
+
+10-11 - 1 Shroud or 1 Scythe
+
+12 -1 Scythe
+
+13-14 — 2 Scythes
+
+15 -1 Tombship
+
+16+ — 1 Tombship with Sepulchre*
+
+Timelost - Chaos Fleet Generation Table (D6 + Turn
+Number)
+
+2-4-1 Attack Craft Wing
+
+5-6 — 1 Escort Squadron
+
+7-9 - 2 Escort Squadrons
+
+10 — 3 Escort Squadrons or 1 Cruiser
+
+11 - 1 Cruiser
+
+12-13 - 2 Cruisers or 1 Heavy Cruiser
+
+14-1 Grand iser or 1 Heavy Cruiser
+
+15+ — 1 Battleship*
+
+Roll a D6 - on a 6, Warmaster Umbros is on board. This
+result may only be generated once. Subsequent
+Tombships have no Sepulchre
+

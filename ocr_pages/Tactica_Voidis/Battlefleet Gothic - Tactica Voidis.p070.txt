@@ -1,0 +1,95 @@
+SGENARIO FORTY-ONE
+
+SOURGE | BFG TOURNAMENT PACK
+
+Near the edge of system...in a dense Asteroid field, there is,,,something...an anomaly
+if you will, and it is effecting everything and everyone and sooner or later it will
+
+reach the breaking point. This "thing" has effected your sensors, your crew, and your
+confidence...you know the enemy is out there waiting for you, take the fight to them.
+
+FORGES
+
+Fleets can’t exceed 1250 or 1500 points (excluding
+Planetary Defences assigned by missions). The fleet
+must contain at least one Cruiser or Battleship.
+
+BATTLEZONE
+
+Terrain will be set up by the tournament organizer
+prior to each game. Each table will have 5 asteroid
+fields, 4 gas clouds, 1 small planetoid, and 1 anomaly
+placed in the center of the table.
+
+SET-UP
+
+Fleets deploy within 20cm of the long board edge.
+
+UEPLOYMENT ZONE °°
+
+LS
+
+‘DEPLOYMENT ZONE
+
+FIRST TURN
+
+Once all ships have been deployed both players roll a
+D6 and the player with the higher score has the choice
+of whether to take the first or second action.
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours
+(1250 points) or two and a half hours (1500 points). If
+within the allotted time, a full round can’t be
+successfully started and completed, the game shall end
+and points be counted.
+
+Simulated rounds (for the sake of brevity) are NOT
+
+allowed. Sub-plots are not active, no matter the reason.
+
+AUTHOR | ADEPTICON 2016
+
+SPEGIAL RULES
+
+Anomaly: The anomaly is sending out radiation spikes
+at differing intervals which are affecting the leadership
+of each ship. To represent this, at the end of each
+Player's Movement Phase before the Shooting Phase,
+make a line-of-sight check to the center of the
+“Anomaly”. If you can draw line of sight to the
+"Anomaly", then the ship receives a penalty to its
+Leadership value. When checking line of sight for
+Escort Squadrons, measure from the model nearest to
+the "Anomaly".
+
+Note: Asteroid Fields block line of sight to the
+Anomaly. Additionally, if an Escort Squadron is
+partially in cover, use a majority ruling (e.g. A squad
+consisting of 3 ships but only 2 of them are in cover).
+Consult the chart below to determine any Leadership
+
+penalty.
+
+LEADERSHIP CHART
+
+Within 10cm of the Anomaly - -3 Ld
+Within 30cm of the Anomaly - -2 Ld
+Over 30cm from the Anomaly - -1 Ld
+
+VICTORY CONDITIONS
+
+Primary objective: Standard Victory Conditions.
+Secondary objective: Auxiliary Fleet
+
+Your Auxiliary Fleet Survives the game — 1 point
+Your Auxiliary Fleet caused First Blood - 1 point
+Your Command Ship Does Not Lose Any Leadership
+During the Game - 1 point
+
+‘You may as well try to catch
+starlight as bring Eldar to battle’
+
+- Naval saying
+

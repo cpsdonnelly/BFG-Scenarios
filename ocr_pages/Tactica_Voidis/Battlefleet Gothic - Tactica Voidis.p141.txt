@@ -1,0 +1,109 @@
+Tepe
+
++
+
+SGENARIO EIGHTY-ONE
+
+ELIS GORONA
+
+SOURGE | BFG MAGAZINE #16
+
+AUTHOR | NATE MONTES
+
+The grand finale of the campaign. A Chaos host of twelve capital ships, two of them
+battleships, escorts a vast Space Hulk towards the shipyards of Belis Corona,
+defended by the Ramilies class star fort Shield of the Emperor.
+
+FORGES
+
+Agree on a points limit for this battle. As this is the
+grand finale for the campaign, ideally all of the ships on
+both players’ fleet lists should be included in this battle.
+In addition, the defending player can use a Ramilies
+class star fort if one is available. If so, the attacking
+player can use a Space Hulk using the rules listed
+below, along with up to 200 points of additional
+reinforcements for free. Roll for leadership -1 (no less
+than Ld6) for the attacker’s free reinforcements.
+
+To make up for disparities between the two fleet lists
+generated in the course of the campaign, the defender
+may spend an extra D6 x 10 points on planetary
+defenses for every 500 points (or part) in the attacker’s
+fleet list. However, as this is a heavily defended Naval
+shipyard as well as the central world of the system, the
+defending player may roll an additional 3D6 of
+planetary defenses. The attacker may take two free
+transports or one free heavy transport for every 500
+points on the defender’s fleet list (this includes the
+Ramilies class star fort if available), but for every heavy
+transport taken, two transports must be taken before
+taking another heavy transport. Convoy transport
+variants may be taken if desired, but their cost is taken
+against the attacker’s point allowance.
+
+BATTLEZONE
+
+Belis Corona is set far in the primary biosphere of the
+Belis Corona system. Set a medium planet on the table
+touching the centre of one of the long table edges (roll
+for a moon if desired). Roll for the sunward edge and
+Primary Biosphere celestial phenomena normally,
+ignoring any result that produces another planet.
+
+SET-UP
+
+The defender sets up first in a deployment area
+extending inward 30cm from the defending player’s
+long table edge. His deployment zone should be 60cm
+wide, centred on the planet. If used, the Ramilies class
+star fort must be placed anywhere desired in the
+defending player’s deployment area.
+
+All other planetary defences can be placed normally
+(and need not necessarily be in the defender’s
+deployment area). The attacker is free to spread their
+
+fleet anywhere on any heading desired within 15cm of
+the opposite long table edge, but the Space Hulk (if
+used) must not be placed within 90cm of the Star Fort.
+A separate low-orbit table will be required. The Space
+Hulk may not attempt to enter low orbit.
+
+DEFENDER'S
+30cm] DEPLOYMENT °
+‘AREA:
+
+ATTAGKER'S DEPLOYMENT AREA
+
+FIRST TURN
+
+Both players roll a Dé. Whoever gets the highest may
+take either the first or second turn.
+
+GAME LENGTH
+
+The game lasts until one fleet is destroyed or
+disengages, or the attacker has scored ten or more
+assault points.
+
+SPEGIAL RULES
+
+All rules for planetary assaults as listed on p.76 apply to
+this scenario as well.
+
+VICTORY CONDITIONS
+
+These are determined normally for planetary assaults
+as described on p.76 of the rulebook. In addition,
+victory points count normally.
+
+If a Ramilies class star fort is in play, the attacking
+player gets +1 for destroying the Star Fort or +2 if it is
+successfully boarded (note that only a Space Hulk can
+attempt to board a Ramilies class star fort). If a Chaos
+Space Hulk is in play, the defending player gets +1
+renown for destroying the Space Hulk or +2 renown
+for winning a boarding action against it, including if it
+loses in a boarding action against a Ramilies class star
+fort.

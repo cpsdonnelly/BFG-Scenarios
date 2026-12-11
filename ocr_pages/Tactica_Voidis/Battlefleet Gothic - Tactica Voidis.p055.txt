@@ -1,0 +1,114 @@
+-~
+
+SGENARIO THIRTY
+
+oINK THE BISMARK
+
+SOURGE | BFG TOURNAMENT PACK
+
+In every war there is always a famous enemy capital ship that High Command
+wants destroyed at any cost. When a fleet encounters that particular ship, the enemy
+fleet usually will attack it with no thought to the casualties. You have just
+encountered that ship. The decisive battle is about to begin!
+
+FORGES
+
+Fleets can’t exceed 1250 or 1500 points (excluding
+Planetary Defences assigned by missions). The fleet
+must contain at least one Cruiser or Battleship.
+
+BATTLEZONE
+
+The Celestial Phenomena locations are fixed. If any
+features are moved, return them to their original
+location at the end of the game. There will be a Warp
+Rift in the center of the battlefield.
+
+SET-UP
+
+Prior to deployment, each player should roll a D6 to
+determine their Secondary Objective (see Objectives).
+
+Both Players roll their attack rating, the player with the
+highest roll chooses whether to deploy first or second.
+Deployment zones will be 30cm in from the long board
+edge. Alternate deploying ships/squadrons until both
+fleets are placed. The Bismark must be the first ship
+deployed and may not be a part of a squadron.
+
+DEPLOYMENT ZONE * |
+
+‘DEPLOVIMENT ZONE
+
+FIRST TURN
+
+Each player rolls a die, the player that rolls the highest
+chooses to go first or second.
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours
+(1250 points) or two and a half hours (1500 points). If,
+within the allotted time, a full round can’t be
+successfully started and completed, the game shall end
+and points be counted.
+
+AUTHOR | ADEPTICON 2010
+
+Simulated rounds (for the sake of brevity) are NOT
+allowed. Sub-plots are not active, no matter the reason.
+
+VICTORY CONDITIONS
+
+Primary objective (the Bismark): Calculate victory
+points as normal with one exception - each fleet has a
+‘Bismark’. This ship is your most expensive capital ship
+including the cost of a character if on that ship (Cruiser
+or Battleship in profile, not a Defense so a Space Hulk
+CANNOT be chosen as the Bismark). This ship may
+not voluntarily disengage. If the ship moves off the
+board involuntarily it counts as being destroyed. This
+ship is worth double VP if destroyed by the opposing
+player.
+
+Secondary objective: Each player rolls a D6 at the start
+of the game before deployment and consults the table
+below. The Bismark may not be the targeted ship for
+any secondary objective.
+
+1-2: Pickup and Retrieval
+
+Before deployment, secretly nominate one enemy
+capital ship. On board this ship is a critical archaeotech
+technology that must be kept out of enemy hands.
+Ideally you will successfully deliver the valuable cargo,
+but denying it to the enemy takes priority.
+
+Full - Perform a hit-and-run attack or boarding action
+on the selected enemy ship.
+
+Partial - Destroy the selected enemy ship. Without
+first performing a hit and run attack or a boarding
+action.
+
+3-4: Navigate the Warp Rift
+
+Full - Successfully have a ship/squadron navigate the
+rift.
+
+Partial - Lose a ship/squadron attempting to navigate
+the rift.
+
+5-6: Disgraced Ship
+
+Randomly select one of your capital ships. The captain
+of this ship is disgraced. In order to redeem his honour,
+he must take part in the destruction of an enemy
+capital ship. This captain’s ship must contribute at least
+one weapon battery die or lance die as part of a
+squadron salvo.
+
+Full - This ship contributes at least one point of
+damage in the attack that finally destroys the ship.
+Partial - This ship contributes to the wave of damage
+that cripples the ship.

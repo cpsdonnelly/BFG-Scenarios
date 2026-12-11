@@ -1,0 +1,106 @@
+Tepe
+
++
+
+SCENARIO ONE HUNDRED AND NINETEEN
+
+STOLEN GOODS
+
+SOURGE | PROJEGT DISTANT DARKNESS
+
+Kor’vre Sheva’s commands a squadron of Castellans and must stop a Rogue Trader
+within the vicinty of the Orbital City serving as the public arm of the Project. Strike
+Teams of Fire Warriors must search transport to retrieve the stolen goods.
+
+FORGES
+
+Tau fleet: 3x Castellan Class Escorts, commanded by
+Kor’vre Sheva’s
+
+2x Warden Class Escorts
+
+1x Tau Orbital City
+
+Rogue Trader (rules from Warp Rift #17): 1x Trade
+Galleon Archis Noca Pattern, with extra turret upgrade
+commanded by Captain Lunerton, Ld 8, 1 re-roll
+
+2x Recommissioned Escorts, 1 Pinnace, 1 Brigantine
+6x Armed Cargo Vessels
+
+BATTLEZONE
+
+This battle takes place in the Inner Biosphere
+Place the celestial phenomena as shown on the map
+below.
+
+SET-UP
+See Map
+
+RSUAPE ZONE.
+
+AUUGUE TRADERS
+a
+
+TAU ORBITAL GITY
+
+KOR'VRE SHEVA'S
+ENTRY POINT.
+
+FIRST TURN
+
+The Rogue Traders take the first turn but may not use
+any Special Orders.
+
+AUTHOR | ROY AMKREUTZ
+
+GAME LENGTH
+
+The game lasts until all transports moved of the table
+edge or the Tau found the stolen goods.
+
+SPEGIAL RULES
+
+Number the Rogue Trader transports (in secrecy from
+the Tau player) from 1 - 6. Roll a D6, the result is the
+transport with the stolen goods.
+
+VICTORY CONDITIONS
+
+Tau: The Castellans must successfully board the
+transports to retrieve the stolen goods. When they find
+the correct one the Tau claim victory.
+
+Rogue Trader: must try to escape with the stolen goods.
+
+TAU ORBITAL GITY
+
+CLASS ORBITAL CITY - POINTS 130
+HITPOINTS 12 - SPEED 0 cm
+TURNS 0* - SHIELDS 3
+
+ARMOUR 5+ - TURRETS 4
+
+POINT - WEAPONRY - RANGE - STRENGHT -
+ARC
+
+N/A - RAILGUN BATTERY - 45cm - 12 - All round
+N/A - GRAVITIC MISSILE LAUNCHER - 20 - 40cm
+-6- Allround
+
+N/A - LAUNCH BAY - Barracuda: 25cm, Manta:
+20cm - 2 - All round
+
+Upgrades:
+
+« INTEGRATED TRACKING SYSTEMS
+
+« ORBITAL CITY ALLOWS THE INCLUSION OF 2
+WARDENS
+
+‘Never take a gamble you're not
+prepared to lose.
+
+~ Abdul Goldberg, Rogue
+oe Trader
+

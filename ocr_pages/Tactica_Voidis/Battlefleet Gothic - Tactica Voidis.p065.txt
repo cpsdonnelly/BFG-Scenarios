@@ -1,0 +1,99 @@
+-~
+
+SCENARIO THIRTY-SEVEN
+
+GRAGE FOR IMPAGT
+
+SOURGE | BFG TOURNAMENT PACK
+
+Rumors of an advanced weapons system has attracted the attention of your fleets, as
+you enter the system sensors detect anomalies farther out into the system,
+somewhere at the outlying edge a planet explodes sending debris everywhere,
+Warning klaxxons sound as both fleet hunker down for the duration. Secure
+bulkheads, evacuate non-essential areas and,..brace for impact!
+
+FORGES
+
+Fleets can’t exceed 1250 or 1500 points (excluding
+Planetary Defences assigned by missions). The fleet
+must contain at least one Cruiser or Battleship.
+
+BATTLEZONE
+
+Terrain will be set up by the tournament organizer
+prior to each game. Each table will have 5 asteroid
+fields, 4 gas clouds, 1 small planetoid, 1 large gas planet
+and hurtling asteroid markers.
+
+SET-UP
+
+Fleets deploy within 20cm of the long board edge. The
+left side of the table will have 11 markers marked 2-12
+to designate the origin point of the asteroids.
+
+DEPLOVIMENT ZONE
+
+S _—— = om
+
+a
+
+DEPLOYMENT ZONE
+
+FIRST TURN
+
+Once all ships have been deployed both players roll a
+D6 and the player with the higher score has the choice
+of whether to take the first or second action
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours
+(1250 points) or two and a half hours (1500 points). If,
+within the allotted time, a full round can’t be
+successfully started and completed, the game shall end
+and points be counted.
+
+Simulated rounds (for the sake of brevity) are NOT
+allowed. Sub-plots are not active, no matter the reason.
+
+AUTHOR | ADEPTICON 2014
+
+SPEGIAL RULES
+
+Hurtling asteroids: Asteroids will arrive from the
+short table edge, appearing every game turn. Roll a D3
+for number of hurtling asteroids. There are 11
+numbers on a short table edge numbered 2 to 12.
+Players alternate rolling 2D6 to determine where each
+asteroid originates from. Hurtling asteroids move
+30cm at the start of every game turn. Hurtling
+Asteroids are treated as asteroid fields for the purposes
+of hits. Roll LD on 2D6 - if passed no hits are taken, if
+failed take D6 hits. Escorts may reroll failed LD tests. If
+a hurtling asteroid moves through an asteroid field roll
+a D3 and this many new asteroids are generated, roll a
+scatter dice for each one to determine heading. These
+new asteroids are generated from where the hurtling
+asteroid exited the asteroid field. Hurtling asteroid
+markers are represented by the BFG asteroid markers.
+All ordnance hit by hurtling asteroids is removed ona
+D6 roll of 6. If an asteroid hits a planet, place a blast
+marker at the point of impact and remove the asteroid.
+Asteroids may pass through gas clouds. Hurtling
+asteroids are represented by tournament hurtling
+asteroid markers only.
+
+VICTORY CONDITIONS
+
+Primary objective: Standard Victory Conditions.
+Secondary objective: Auxiliary Fleet
+
+Your Auxiliary Fleet Survives the game - 1 point
+Your Auxiliary Fleet caused First Blood - 1 point
+
+“Take care with that! We have not
+fully ascertained its function, and
+
+the ticking is accelerating.’
+-= Technographer Adar Millez
+

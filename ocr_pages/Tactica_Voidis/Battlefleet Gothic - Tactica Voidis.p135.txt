@@ -1,0 +1,95 @@
+134
+
+SGENARIO SEVENTY-SEVEN
+
+APOTHEOSIS
+
+SOURGE | BFG MAGAZINE #14
+
+SET-UP
+
+Both fleets are placed in triangular set up zones in the
+corners of one of the long table edges (see map for
+details). The winner of scenario 3 has first choice of
+which set up zone to use. Players take it in turn to place
+a single ship or squadron in their set up zone until their
+entire fleet is on the table - each player should first roll
+a D6, with the winner having the choice of who places
+the first ship.
+
+If using more than 3000 points, the set up zones may
+be too small. In this case, both fleets should be divided
+up into two waves of equal points. The first starts on
+the table as above, with the second waves moving on at
+the beginning of each player’s second turn from the
+table edges within their set up zone.
+
+FIRST TURN
+Both players should roll a D6. Whoever rolls highest
+has the choice of taking the first or second turn.
+
+GAME LENGTH
+
+The game lasts until the victory conditions have been
+fulfilled or until one fleet disengages or is destroyed.
+
+SPEGIAL RULES
+
+No transports: as lumbering transports were
+unsuitable for use in the Shroud Nebula, the capital
+vessels of the attacking fleets were packed to the
+gunwales with troops instead. Each non-Space Marine
+capital vessel therefore counts as a transport for the
+purposes of scoring assault points on the Craftworld
+(see below).
+
+AUTHOR | JAMES PARRY & FRIENDS
+
+Space Marine capital ships gain no extra advantage
+beyond their standard special abilities. However, one
+squadron of Gladius or Sword escorts (maximum size 4
+vessels) in a Space Marine fleet may be used to
+transport troops. Their characteristics are unchanged
+but you must let your opponent know which squadron
+they are. If they enter the Low Orbit table and then
+land on the ‘planet’ (see page 48 of the BFG rulebook),
+each of these escorts may place 1 assault point on the
+Craftworld. Having landed, they are then removed
+from the table and take no further part in the game.
+
+Attacking the Craftworld: in order to land troops on
+Alurmen, invading ships must first move within 30cm
+of the ‘planet’ edge of the Low Orbit table. For each
+turn that a player’s capital ship spends within 30cm of
+the Craftworld’s surface and more than 45cm from any
+intact Eldar defence station (see below), the player
+scores 2 assault points. If the capital ship in question is
+crippled, only 1 assault point is scored. Ships do not
+score assault points if they shoot, launch ordnance or
+are on any special orders that turn, or if they are within
+45cm of an Eldar defence.
+
+Eldar Craftworld defences: One of these ground-
+based defence stations should be placed on the planet
+edge of the Low Orbit table for each 500 points that the
+attacking fleets are allowed. So in a 3000 point game,
+you would place 6 defence stations. They should be
+evenly spaced along the edge of the Low Orbit table
+and evenly split between weapons battery and pulsar
+lance armament.
+
+The Venturer must be taken by the fleet fighting
+against Ahriman if it hasn’t already been destroyed.
+Whether under Imperial control or not, it contains
+vital information about Alurmen in the data-archives
+of its cogitators and matriculators. It has the same
+profile as in scenario 1 and the side that takes it gains
+the following extra abilities: May use Captain
+Lysander’s re-rolls on their fleet.
+
+Once it is on the Low Orbit table, either the Venturer
+or one other friendly ship/squadron within 15cm of it
+may ignore the 4+ Save of a single Eldar defence
+Station within 45cm when shooting at it.
+
+CONTINUED ON NEXT PAGE >

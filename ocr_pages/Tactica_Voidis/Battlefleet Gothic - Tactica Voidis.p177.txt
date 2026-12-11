@@ -1,0 +1,73 @@
+. 176
+
+“oe ae
+f
+
+SCENARIO ONE HUNDRED AND FOUR
+
+SOURGE | BFG INVASION
+
+AUTHOR | GAMES WORKSHOP
+
+A Rogue Trader has sold the fleet commander detailed charts of an asteroid field
+near an interstellar trade route. An enemy battle force is due to pass along the route
+shortly. The charts provide an ideal opportunity for an ambush.
+
+FORGES
+
+Enemy forces are chosen to an equal points value.
+Determine before the battle who will be the Attacker
+and who will be the Defender (either agree or dice off).
+
+BATTLEZONE
+
+An enormous asteroid field runs the length of the table
+(from short edge to short edge) and should be placed
+along an imaginary centerline. The field is around
+15cm wide.
+
+SET-UP
+
+The Attacker sets up on one side of the asteroid field;
+the Defender sets up on the other side, within 20cm of
+a short table edge.
+
+Each player rolls a D6. The higher scoring player sets
+up a ship or squadron first. Alternate placing
+ships/squadrons until all have been placed. No ships
+may be closer than 50cm to an enemy ship.
+
+$i * ASTEROID FIELD
+
+cee
+
+FIRST TURN
+
+The Attackers get the first turn.
+
+GAME LENGTH
+
+The game lasts for eight turns or until a fleet
+disengages or is destroyed, whichever comes first.
+
+Q eeetisse i
+
+SPEGIAL RULES
+
+The asteroid field follows the rules for asteroid fields
+found on p. 44 of the Battlefleet Gothic rulebook.
+However, due to the accurate chart from the Rogue
+Trader, all ships in the Attacking force may reroll failed
+Leadership tests for navigating the asteroid field. The
+second roll stands whether it is successful or not. Escort
+ships, which normally may reroll these Leadership tests
+even without a chart, gain no additional advantage.
+
+VICTORY CONDITIONS
+
+Use the standard Victory Points system found on p. 66
+of the Battlefleet Gothic rulebook. In addition, the
+Defender is awarded bonus Victory Points equal to half
+the value of any of his ships that manage to exit the
+table edge opposite his deployment zone.
+

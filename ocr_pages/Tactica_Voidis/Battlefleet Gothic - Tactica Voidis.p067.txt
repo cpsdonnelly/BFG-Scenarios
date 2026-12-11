@@ -1,0 +1,104 @@
+-~
+
+SGENARIO THIRTY-NINE
+
+NEUTRON STAR
+
+SOURGE | BFG TOURNAMENT PACK
+
+AUTHOR | ADEPTICON 2014
+
+Your fleets have made an FTL jump during a long range patrol; emergency beacons
+light up as the fleet unexpectedly drops from FTL travel. The system sensors have
+detected a previously uncharted massive gravitational sinkhole, immediate direct
+observation have confirmed a neutron star present. Sensors also detect enemy fleet
+presence, and a small faint signal coming from a drifting ship. The Captain steps
+down the view screen, sure of the plan as an officer asks, "Orders sir?"
+
+FORGES
+
+Fleets can’t exceed 1250 or 1500 points (excluding
+Planetary Defences assigned by missions). The fleet
+must contain at least one Cruiser or Battleship.
+
+BATTLEZONE
+
+Terrain will be set up by the tournament organizer
+prior to each game. Each table will have 1 large ringed
+gas giant, 5 asteroid fields, 4 gas clouds, 1 small
+planetoid, 1 neutron star centered in the middle of the
+table and 1 wreck setup 36cm away from the neutron
+star parallel to the long table edge.
+
+SET-UP
+
+Fleets deploy within 20cm of the long board edge. The
+left side of the table will have 11 markers marked 2-12
+to designate the origin point of the asteroids.
+
+DEPLOVIMENT ZONE ° |
+
+¢ the
+
+‘DEPLOYMENT ZONE
+
+FIRST TURN
+
+Once all ships have been deployed both players roll a
+D6 and the player with the higher score has the choice
+of whether to take the first or second action.
+
+GAME LENGTH
+
+The game will last eight full game turns or two hours
+(1250 points) or two and a half hours (1500 points). If,
+within the allotted time, a full round can’t be
+successfully started and completed, the game shall end
+and points be counted.
+
+Simulated rounds (for the sake of brevity) are NOT
+allowed. Sub-plots are not active, no matter the reason.
+
+SPEGIAL RULES
+
+Neutron star: The neutron star's base blocks line of
+sight. In addition, the neutron stars’ gravity well affects
+all ships and ordnance in the following fashion:
+
+At the start of every player turn, after Special Orders
+are attempted, but before normal movement
+commences, roll on the chart below for every
+Battleship, Cruiser, Escort, Defense, and Ordnance
+token/wave of attack craft. After rolling on the chart,
+move your units according to the result directly
+towards the neutron star without changing your
+heading. Then commence regular movement:
+
+Battleship - 1D6
+Cruiser - 2D6
+
+Escort - 3D6
+
+Ordnance - 3D6
+Defense - 3D6
+
+“All Ahead Full” - +1D6
+“Burn Retros” - -1D6
+
+Note: There are two special orders that are also
+affected: "All Ahead Full" and "Burn Retros". If you
+successfully issue any of these orders proceed with the
+immediate effect of such orders and then consult the
+chart above.
+
+septate
+‘The stars call out to us, like the
+
+Siren’s songs of yore; they lure us to
+fortune...or calamity.
+
+— Captain Zacharias du
+Kane, Rogue Trader
+
+CONTINUED ON NEXT PAGE >
+

@@ -1,0 +1,104 @@
+SGENARIO SIXTY-SIX
+
+SOURGE | BFG MAGAZINE #9
+
+AUTHOR | ERIG KELLEY
+
+A new scenario for attacking well fortified systems. Playtesting by David Boarman,
+Hugo Perez, Edward Perez, Merlon Clemmons, Matt Mayer, James McCabe, Aaron
+Campos, Oliver Jones, Merlon the Younger and Zak Becker.
+
+FORGES
+
+Determine an acceptable point value for both fleets.
+We have found 1,500 points serves very well and
+ensures that the fortification is not instantly
+overwhelmed.
+
+Attacker: Choose your fleet up to the pre-arranged
+points value specified.
+
+Defender: The defender must field a Primary Defence.
+This is either a Blackstone Fortress (Imperial or Chaos,
+depending on the defender’s allegiance) or a Ramilies
+class Starfort. The points for the Primary Defence are
+taken from the defender’s fleet list at the appropriate
+cost. The defender also receives D6 x 10 additional
+points worth of defences for every portion of 500
+points worth of attacking ships, and may spend up to
+
+25% from his fleet list on additional planetary defences.
+
+BATTLEZONE
+
+The battle could conceivably be fought in any region,
+although such a structure would likely be protecting an
+important planet. Use the following table:
+
+1: Mercurial Region
+2-3: Inner Biosphere
+3-5: Primary Biosphere
+6: Outer Reaches
+
+Roll for terrain normally.
+
+SET-UP
+
+The Primary Defence is placed in the centre of the
+table, no closer than 45cm to any table edge. Any
+planetary defences in the defender’s fleet are placed
+anywhere within 60cm of the Primary Defence, but no
+closer than 15cm from any table edge.
+
+The defender then divides his remaining ships into five
+groups. Each group must contain at least one ship or
+squadron, and there is no maximum number of ships
+per group, but he must have at least five. Choose one
+group randomly by rolling a D6 (re-roll 6s).
+
+This group starts the battle on the table. Deploy it
+within 20cm of the Primary Defence. The other groups
+start the game off the table as reinforcements (see
+below).
+
+Once the defender has set up, the attacker deploys his
+entire force within 15cm of any table edge. This
+becomes the attacker’s board edge.
+
+PLANETARY DEFENGES
++ PRIMARY DEFENE
+
+: nee SHIPS
+
+FIRST TURN
+
+Roll a Dé for first turn, the player with the highest
+score takes the first turn.
+
+GAME LENGTH
+
+The battle continues until the Primary Defence is
+destroyed or the attacking force disengages.
+
+SPEGIAL RULES
+
+Reinforcements: The defender will bring his
+reinforcements on randomly throughout the battle. In
+the end phase of the defender’s turn, the defender
+randomly chooses one of his groups and places it on a
+random table edge. This cannot be the attacker’s table
+edge. The newly arrived ships cannot be placed within
+60cm of any enemy ship.
+
+The attacker receives no reinforcements, all of his ships
+are already present and doing their utmost to destroy
+the fortification.
+
+‘Attack is the secret of defense;
+Defense is the planning of an
+
+attack.
+~ Spire High Lord Admiral
+
+CONTINUED ON NEXT PAGE >
+

@@ -1,0 +1,99 @@
+SGENARIO SEVENTY-FIVE
+
+WARP SPAGE
+
+SOURGE | BFG MAGAZINE #14
+
+AUTHOR | JAMES PARRY & FRIENDS
+
+The Cerberus War, Part II. Once the barriers surrounding the Shroud Nebula came
+down, all the invading fleets faced a long journey through warp space to reach
+whatever secrets lay at the Nebula’s centre. Though few commanders would ever
+willingly choose to battle in the hellish environment of the Immaterium, the
+unpredictable warp currents threw several hostile forces together. The commanders
+of these fleets had no choice: fight in warp space or die!
+
+SCENARIO
+
+This scenario draws heavily from the novel Execution
+Hour by Gordon Rennie and its description of warp
+space combat. The currents of the Warp reduce the
+effectiveness of long range fire and severely limit the
+use of ordnance. Conversely, short range firepower is
+much more lethal, rewarding aggressive play and bold
+stratagems. Both sides must beware the Shields
+Collapse Critical as this may cause a vessel’s Geller
+Field — its protective warp shield — to fail, instantly
+destroying the ship. Even the ships of the Chaos powers
+must beware the daemonic horrors of the Warp.
+
+FORGES
+
+Each player may take up to 1,000 points of ships,
+subject to the standard limits of their fleet list. Please
+note that Eldar, Dark Eldar and Necron fleets are not
+really suitable for this scenario as those races do not
+normally travel through warp space. If you do play
+Eldar or Dark Eldar, the Targeting Difficulties special
+rule, below, will mean that they are all but invulnerable
+to long-range enemy fire. However, they won't be able
+to use their lethal fighters, bombers and assault boats,
+and at close range they will be easier to hit than normal
+with Firepower.
+
+Once each player has picked their forces, they must
+divide them into five divisions. There are no
+restrictions on what can be in a division but each one
+must have at least one vessel in it if at all possible. Then
+allocate a contact marker to each division.
+
+BATTLEZONE
+
+This scenario takes place in warp space itself and as
+such does not follow the normal rules for generating
+Celestial Phenomena. Divide the playing area into
+60cm squares (as per Method 2 in the BFG rulebook)
+and for each one roll once for Celestial Phenomena on
+the Deep Space table.
+
+All results are placed as normal and though they
+represent warp space, rather than real space, ‘terrain’,
+they all have standard game effects. In this scenario,
+Gas/Dust Clouds and Asteroid Fields represent areas of
+dense and super-dense warp currents, while the Small
+Planet result represents an inert and stationary Space
+Hulk.
+
+The Warp Rift is treated as a gateway to realspace but
+is otherwise unchanged from its description.
+
+Note that any special racial abilities, Refits or Crew
+Skills that affect Celestial Phenomena do not apply in
+this scenario, regardless of their source. Though it has
+standard game effects, warp space terrain is a very
+hostile environment for everyone and not even the
+Eldar, Necrons or the fleets of the Chaos gods can
+avoid its hazards.
+
+SET-UP
+
+One player rolls a dice. On a result of 1-3, they will set
+up in the area marked Fleet A on the map above. Ona
+4-6, they will set up in the area marked Fleet B.
+
+The players then take it in turns to place a face down
+contact marker anywhere within their set up area until
+all their divisions are on the table. If there was a winner
+of the previous scenario, Into The Nebula, then that
+player has the choice of starting to place the markers or
+going second. If there was no clear winner, then each
+player should roll a dice, with whoever rolls highest
+going first.
+
+‘They have come for your.souls,
+I’ve seen it. They’ve come to feed on
+your souls...
+
++ Oelle Blackwinter, Primaris
+: Psyker
+

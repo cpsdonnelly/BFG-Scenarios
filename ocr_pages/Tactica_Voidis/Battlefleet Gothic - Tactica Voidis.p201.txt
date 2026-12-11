@@ -1,0 +1,98 @@
+be 7 Ss
+
+SCENARIO ONE HUNDRED AND TWENTY-ONE
+
+SOURGE | PROJEGT DISTANT DARKNESS «= AUTHOR | ROY AMKREUTZ
+
+A Tau fleet intercepts a roving Ork Horde just at the moment Kor’el Tas’ka is
+attacking them.. Kor’el Tas’ka must get away fom the battlezone without being
+detected by the Tau ECF fleet. The Orks are just there to do what they do best: make
+
+war.
+
+FORGES
+
+Tau strike fleet: 1x Protector Class Cruiser,
+commanded by Kor’el Tas’ka
+2x Castellan Class Escorts
+
+Ork fleet: 1x Terror Kroozer, commanded by Warlord
+Raghaxhor
+
+1x Kill Kroozer with 6 hits left, port armament
+damaged
+
+1x Kill Kroozer
+
+2x Brute Ram Ship
+
+4x Ravager Class Escorts
+
+3x Onslaught Class Escorts
+
+Tau ecf: 1x Hero Class Cruiser
+
+2x Merchant Class Light Cruiser with Grav Hooks
+4x Orka Class Escorts
+
+3x Defender Class Escorts
+
+BATTLEZONE
+
+This battle takes place in the Outer Reaches. Place a
+medium planet as shown on the map, it has no rings or
+moons of any form. Place other celestial phenomena
+per usual. 180cm x 120cm.
+
+SET-UP
+See Map
+
+ORK S0GM
+DEPLOYMENT
+TONE:
+
+t 40M
+
+TAU ENTRY ZONE
+
+FIRST TURN
+The Tau fleet, Kor’el Tas’ka in this case take the first
+we turn.
+
+200...
+
+GAME LENGTH
+The battle lasts until Kor’el Tas’ka has been detected by
+the Tau ECF or when he manages to escape unnoticed.
+
+SPEGIAL RULES
+
+Kor’el Tas’ka must escape from the Tau table edge, it
+cannot escape from the other edges or through a
+disengage order because of celestial phenoma
+surrounding the battlefield.
+
+The Tau ECF player/fleet must act independent and
+concentrate on the destruction of the Ork fleet. It may
+go not hunting down Kor’el Tas’ka. (Acting in the spirit
+of the game and story).
+
+Whenever Kor’el Tas’ka moves within 30cm of a Tau
+ECF vessel they must make a Leadership test, when
+passed the Kor’el has been discovered.
+
+When Kor'el Tas’ka has shot at an Ork vessel in the
+same turn the Tau ECF gain +1 to their Leadership roll
+to detect him.
+
+The Ork may attack all Tau present. They are facing
+the Ork ECF when the battle starts.
+
+VICTORY CONDITIONS
+
+Kor’el Tas’ka wins when he manages to escape of the
+Tau entry zone.
+
+The Tau ECF win when they destroy the Ork fleet.
+The Ork win when they destroy the Tau ECF fleet.
+

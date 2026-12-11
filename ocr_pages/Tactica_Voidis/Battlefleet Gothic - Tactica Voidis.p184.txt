@@ -1,0 +1,99 @@
+SCENARIO ONE HUNDRED AND TEN
+
+PORT MAW
+
+SOURGE | BFG INVASION
+
+AUTHOR | GAMES WORKSHOP
+
+The deluded slaves devoted to a decaying corpse have hounded your fleet across the
+sector. They have virtually annihilated your forces. It seems as though the Dark
+Gods have turned against you. But the Dark Gods are fickle, and they have given
+you a chance to redeem yourself. A series of solar flares has damaged the main base
+of your enemy’s fleet. The sensors are damaged, and shields are down. A warp rift
+has opened nearby, which could allow you to bring your entire force against an
+unsuspecting foe. You will be heavily outnumbered, but the Dark Gods reward the
+
+bold.
+
+FORGES
+
+The Defenders have four times the points of the
+Attackers.
+
+BATTLEZONE
+
+The Defender places Port Maw in the center of the
+table.
+
+The Defender places any celestial phenomena.
+
+SET-UP
+
+First, the Defender places his ships in the docking bays
+around Port Maw.
+
+Next, the Attacker places his ships within 10cm of any
+one table edge.
+
+PORT MAW: DEFENDER IN THE DOGKING BAYS
+
+$ucw
+
+FIRST TURN
+
+The warp rift gives the Attacker the element of
+surprise. Thus, the Attacker goes first.
+
+GAME LENGTH
+
+The game lasts for twelve turns or until a fleet
+disengages or is destroyed, whichever comes first.
+
+SPEGIAL RULES
+
+Huge: Port Maw is huge, and as such, attacks against it
+will have no effect on the outcome of this game.
+
+Low power: Port Maw has been affected by a series of
+solar flares. The shields normally protecting the station
+and the docked fleet are down. Port Maw does not have
+full power for its weapons and targeting systems.
+
+In the Defender’s shooting phase, roll a D6 for each
+enemy ship and ordnance counter within 30cm of Port
+Maw; ships take one hit on results of 4+, and ordnance
+is destroyed on a result of 6.
+
+Docked: The Defender starts with his entire fleet
+docked at Port Maw. Docked ships attack at half
+strength. The station’s shields, which normally protect
+docked ships, are down; therefore, docked ships have
+no shields. Due to the power outages, docking linkages
+are not working properly. At the start of each Defender
+turn, roll a D6 for each docked ship or squadron; on a
+roll of a 6, the ship may back away from the station.
+Once released, each ship’s shields will power up, and all
+weapons systems will come online. Thereafter, the ship
+may fight normally. See Maneuvering Thrusters for
+special movement rules.
+
+Sitting ducks: Docked ships are easy targets for the
+attacking fleet. All shots against docked ships count as
+closing.
+
+Maneuvering thrusters: The docked ships that have
+been released must move away from Port Maw before
+engaging their main engines. Ships may only move
+5cm per turn until they are at least 10cm away from the
+station.
+
+VICTORY CONDITIONS
+
+Use the standard Victory Points system found on p. 66
+of the Battlefleet Gothic rulebook.
+
+eon
+
+a
+

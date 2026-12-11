@@ -1,0 +1,72 @@
+SGENARIO NINETY-ONE
+
+SHADOW OF THE GOMET
+
+SOURGE | BOOK OF NEMESIS
+
+AUTHOR | MARGIN K. GERKOWICZ
+
+Knowlegde accumulated by the Adeptus Mechanicus is a true treasure. A treasure
+worth dying for... On the second moon of the planet Gehenna III, there is a base
+belonging to this powerful organisation. The Attackers must attack it using one of
+the commonly seen comets in this region as cover. If everything goes smoothly, the
+attack will be over before the Defenders realise that they are under attack.
+
+FORGES
+
+Both the Attacker and Defender have a 500 point fleet.
+In high orbit around the second moon there is an
+Orbital Command Center, 2 Orbital Weapon
+Platforms, 1 Orbital Flak Platform and 2 Orbital
+Torpedo Launchers.
+
+BATTLEZONE
+
+On one table edge, there is a large planet and its two
+moons. Ata point 45cm from the second moon, there
+is the path of the comet, which starts from a random
+table edge.
+
+SET-UP
+
+Use standard deployment rules, but on 4+ the Attacker
+deploys Defender’s ship or squadron.
+
+GOMET PATH
+
+ATTACKER'S DEPLOYMENT AREA (106M T0.COMED
+
+FIRST TURN
+
+The attacker has the first turn.
+
+GAME LENGTH
+
+Six turns.
+
+SPEGIAL RULES
+
+The Attackers have to get close to the Command
+Center using the comet as cover.
+
+While all attacking ships are within 10cm of the comet
+and have not opened fire (including ordnance, H&R,
+etc) and have not been placed on special orders, they
+cannot be attacked.
+
+The Attackers may be detected on a D6 roll of a 6 (add
++1 if there are any defending ship(s) within 10cm of
+any attacking ship(s)), rolled at the beginning of each
+of the Defenders turns.
+
+Until the attack is detected, the Defenders are on
+patrol. Roll a Dé in the movement phase for each
+ship/squadron - on a 4+ the attacker may move the
+Defender’s ship or squadron.
+
+VICTORY CONDITIONS
+
+The Attacker must make a succesful boarding action
+on the Orbital Command Center, and disengage at
+least one of his ships (it is assumed that captured data
+is sent to all remaining ships on the table).

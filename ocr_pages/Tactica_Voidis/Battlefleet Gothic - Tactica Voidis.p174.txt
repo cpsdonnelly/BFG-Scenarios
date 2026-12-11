@@ -1,0 +1,82 @@
+SCENARIO ONE HUNDRED AND THREE
+
+SOURGE | MEDUSA V
+
+AUTHOR | NIGK SCHINDLER
+
+A Battlefleet Gothic Medusa V scenario. All armies need supplies and in enemy
+controlled space replenishing those is never easy. This scenario details just one such
+re-supply attempt to beleaguered forces on the planet’s surface. It can be used as
+part of an overall Battlefleet Gothic campaign or as a one off to supplement your
+games of 40k, perhaps effecting how well one army is supplied during a campaign
+turn leading to access to extra units or possibly limiting the force organisation chart
+for the next campaign turn if the run was unsuccessful.
+
+FORGES
+
+Imperial: The Imperial blockade around Medusa V is
+present to bolster the defensive capabilities of the
+planet’s orbital stations and pursue any disengaging
+enemy fleets. The player may spend up to 750 points
+ona standard Imperial fleet. In addition to this Medusa
+V itself has up to 250 points of orbital defences.
+
+Raiders: Any attacking force from Eldar to Orks could
+potentially be attempting to re-supply their forces on
+the ground. The attacker may take up to 1000 points
+from the appropriate fleet list.
+
+BATTLEZONE
+
+The game takes place on a 4’ by 4’ table with a single
+planet in the centre. Due to the rapid expansion of the
+Van Grothe Rapidity large dust clouds have been
+pushed through the system. 1D3 dust clouds roughly
+10cm in diameter will be present anywhere 30cm away
+from the planet.
+
++
+
+ATTACKER: RANDOM EDGE
+
+SET-UP
+
+Imperial forces must deploy within 25cm of Medusa V
+while attackers move on in the first turn from a
+random board edge (roll a scatter dice to determine
+which edge this will be).
+
+FIRST TURN
+
+The attackers get the first turn and must use it to move
+on to the table from their table edge.
+
+GAME LENGTH
+
+The game lasts for eight turns at which point the
+attackers automatically break off or until one of the
+fleets is totally destroyed.
+
+SPEGIAL RULES
+
+The attacking forces intend to make planet fall,
+dropping troops or supplies in reinforcement of
+ground troops. To do so a ship must spend a whole
+turn in low orbit of the planet (within 2cm). For every
+turn a ship spends in low orbit doing nothing the
+attacker gains a point (see victory conditions). A ship
+can only spend one turn in contact with the planet per
+hit point. Ships with attack craft may still deploy the
+attack craft during planet fall or may instead gain one
+extra point.
+
+VICTORY CONDITIONS
+
+Normal victory points do not apply. Instead the
+Imperial side gains one point at the end of the game for
+every ship that is at half hit points or above and 1 point
+for every enemy vessel crippled or destroyed. The
+attacking side gain points as detailed in the special
+rules section, they also gain a point for every Imperial
+vessel destroyed or crippled.
+

@@ -1,0 +1,100 @@
+SGENARIO FIFTY-SEVEN
+
+EVAGUATION
+
+SOURGE | BFG MAGAZINE #4
+
+AUTHOR | NATE MONTES
+
+Another scenario which features merchant ships and transports strongly. This time
+a threatened planet is evacuated, and the Imperial defenders must try to stave off
+the attacking fleet to protect a motley collection of vessels. See Nate’s following
+
+article for details of these merchant ships.
+
+FORGES
+
+Attacking Forces. Attacking forces are randomly
+generated. To determine the total strength of the
+attacking forces, make D3+3 rolls against the table
+below.
+
+D6 Roll / Result
+
+1 - One attack craft counter.
+
+2 - Two attack craft counters.
+
+3 - A squadron of escort ships worth up to 100 points.
+4 - A squadron of escort ships worth up to 150 points.
+5 - A squadron of escort ships worth up to 200 points.
+6 - One cruiser, heavy cruiser or battlecruiser worth up
+to 210 points.
+
+Defending Forces. The defending fleet gets up to 200
+points worth of transports. The defending convoy must
+include at least 10 transport ships, but can include
+more. It cannot include more than three ships of the
+same type, except for normal transports. The
+transports can be either normal transports (worth
+10pts each for this scenario), as listed on page 114 of
+the BFG rulebook. Any of the ships listed on page 19 of
+Warp Storm can be used for the points cost given, or
+any of those listed in the Merchant Ships of the
+Imperium after this scenario can be included.
+
+The defender may also choose up to 300 points of fleet
+ships to protect the convoy.
+
+Even if assembled in squadrons, all transports and
+civilian vessels must individually roll for leadership,
+they suffer -1 leadership, and they must roll for special
+orders and against leadership separately.
+
+BATTLEZONE
+
+This scenario is set in the inner biosphere region as the
+convoy is leaving the system, with celestial phenomena
+placed normally. Because they have already left the
+vicinity of Guidus any roll that produces a planet
+should be treated as nothing.
+
+SET-UP
+
+The convoy is already assembled in formation as it
+leaves the system, but because it is so large, it takes up a
+lot of area.
+
+Because the attacking player is still approaching in-
+system as the convoy tries to escape, it sets up on either
+side of the long edges of the table within 45cm of the
+table edge and no farther than 60cm from the short
+table edge opposite the convoy’s entry point. Both sides
+are aware of each other as they come into sensor range.
+
+CONVOY ENTRY
+
+FIRST TURN
+
+The defenders have the first turn.
+
+GAME LENGTH
+
+The game ends when the last transport leaves the table
+or is destroyed.
+
+SPEGIAL RULES
+
+All the special rules described for the Convoy scenario
+on page 74 of the BFG rulebook apply, with the
+following modifications.
+
+Transports cannot successfully disengage unless they
+travel off the opposite table edge because enemy ships
+will have sensors closely tracking them.
+
+Q-ships do not have to be identified as such, and they
+do not have to be revealed until they are fired upon. Q-
+ships have no transport value.
+
+CONTINUED ON NEXT PAGE >

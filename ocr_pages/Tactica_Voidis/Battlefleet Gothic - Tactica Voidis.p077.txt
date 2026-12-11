@@ -1,0 +1,88 @@
+O06 ROLL
+
+SGENARIO FORTY-FIVE
+
+SOURGE | GEG GEGM
+
+FORGES
+
+Defender: the convoy must include 2 Squadrons of 3
+standard Transport Ships with Leadership 6 and a Fleet
+worth up to 300 points. Eldar and Tau include 2
+Squadrons of 3 of their own Transports with
+Leadership 7.
+
+Attacker: the Attackers are generated randomly from a
+
+Fleet worth up to 750 points. Roll Dés on the table
+below D3+3 times.
+
+RESULT
+
+1 |One deadfall Torpedo or Attack Craft cluster
+
+2 |Two deadfall Torpedoes or Attack Craft clusters
+
+3 |Three deadfall Torpedoes or Attack Craft clusters
+4 __|A Squadron of Escort Ships worth up to 120 points
+5 |A Squadron of any three Escort Ships
+
+6 {One Capital Ship worth up to 200 points
+
+BATTLEZONE
+
+The convoy could be attacked near a planet, or out in
+deep space, so set up Celestial Phenomena in any
+mutually agreed fashion or do it randomly using the
+Battlezone Generator.
+
+‘CONVOY ZONE
+
+AUTHOR | BEG TEAM
+
+SET-UP
+
+The Attacker sets up first. Place a face down Contact
+Marker on the table for each Capital Ship, Squadron,
+deadfall Torpedo or Attack Craft cluster. Markers must
+be placed at least 30cm apart and may not be placed
+within 30cm ofa table edge. If all of the counters
+cannot fit onto the table, start to double them up by
+placing an extra counter on top of each one already
+placed.
+
+If you don’t have enough forces in your Fleet to fill all
+the rolled Contact Markers (e.g. you rolled three
+Capital Ships but your Fleet has only two of them) then
+for every Contact Marker you cannot back up with
+your Ships apply the result above it on the roll table
+and so on.
+
+The Defender then rolls a D6 to determine which short
+table edge the convoy enters from. Place one Ship from
+the convoy at the edge of the table to mark the point
+where the convoy will move on from. The convoy may
+not enter the table within 45cm of either of the long
+table edges.
+
+FIRST TURN
+
+The convoy player takes the first turn. The convoy
+moves onto the table from the point indicated. Any
+Ships which do not enter the table on the first turn
+must move on in the second convoy player’s turn. Any
+convoy Ships which fail to enter play on the second
+turn are considered to be lost in the warp and do not
+take part in the game. If by any circumstance no
+Transports managed to enter play then count them all
+as Destroyed.
+
+SPEGIAL RULES
+
+The Attacker’s face down Contact Markers are
+activated by a convoy Vessel moving within 30cm of
+them. Turn the activated Contact Marker face up as
+soon as the Vessel moves within range and then
+
+CONTINUED ON NEXT PAGE >
+

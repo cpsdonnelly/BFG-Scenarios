@@ -1,0 +1,96 @@
+-~
+
+SGENARIO SEVENTY-FIVE
+
+WARP SPAGE
+
+SOURGE | BFG MAGAZINE #14
+
+Once both players have placed all their contact
+markers, they are turned over and the relevant ships
+placed within 10cm of the contact marker for their
+division, with any facing desired.
+
+FIRST TURN
+
+Again, if there was a clear winner of the previous
+scenario, that player has the choice of taking the first or
+second turn. Otherwise, both players should roll a D6,
+with whoever rolls highest getting the choice of taking
+the first turn or the second.
+
+GAME LENGTH
+
+After each player has taken eight turns, the warp
+turbulence increases and both sides are forced to
+disengage, ending the game.
+
+SPEGIAL RULES
+
+The hostile nature of warp space makes it a difficult
+and deadly battleground for starship combat. There are
+a number of special rules to represent this, which affect
+all fleets equally. Nova Cannon and the Armageddon
+Gun must roll a 4+ to be able to fire, similar to firing a
+Nova Cannon when on the Low Orbit table. If the
+target is more than 30cm away, the shot is also subject
+to the Targeting Difficulties special rule, below.
+
+Targeting difficulties: the tides of the Immaterium
+often shift unpredictably, blocking the effects of long-
+range fire. If you are shooting at a target more than
+30cm away, before you roll to hit, first roll a D6 for
+each weapon system firing at the target. Unless you roll
+a 4+, the warp currents suddenly surge and block the
+effect of your fire: your shot is wasted and the target
+takes no damage whatsoever — not even their shields
+are scratched - and no Blast Markers are placed.
+
+AUTHOR | JAMES PARRY & FRIENDS
+
+So if an Emperor class battleship was firing its prow,
+dorsal and starboard batteries at a target 40cm away,
+you would roll three dice before firing, one for each
+battery. Ifa 2, a 3 anda 5 were rolled, only the
+broadside battery would be able to shoot at the target.
+This applies to all attacks, regardless of the weapon
+system used. If you are firing an area-effect weapon,
+such as a Nova Cannon, the result of the D6 roll applies
+to the entire shot: either the shot has no effect at all or
+it has its normal, full area effect.
+
+Hostile environment: due to the perilous nature of
+warp space, ships there are much more vulnerable to
+enemy fire.
+
+Therefore, if you are using the Firepower Table to
+shoot at a target at a range of 15cm or less, shift two
+columns to the left instead of the usual one.
+
+Ordnance limits: crewed ordnance (fighters, bombers,
+assault boats and boarding torpedoes) may not be used
+as their crews are totally vulnerable to warp daemons.
+Only non-boarding torpedoes and all types of Demiurg
+ordnance (which is fully automated) may be used in
+this scenario. Additionally, the currents of the Warp
+quickly destroy even these, so all ordnance is removed
+from the table at the end of the Ordnance Phase in
+which it was launched (so torpedoes effectively have
+only a 30cm range).
+
+Shields Collapsing, Captain! Due to the hostile nature
+of the Warp, any ship that suffers a Shields Collapse
+result on the Critical Hits table must roll a Dé
+immediately. On a 1, the ship is instantly destroyed
+with no chance of survival as its Geller Field generators
+implode and the daemon hordes of the Warp
+materialise and devour the souls of its crew. Roll on the
+Catastrophic Damage table at once. If using Eldar or
+Necron fleets in this scenario, a roll of 10 for Eldar or 9
+for Necrons on the relevant Critical Damage table will
+have the same effect on their ships.
+
+“re
+
+CONTINUED ON NEXT PAGE >
+
