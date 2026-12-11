@@ -8636,6 +8636,54 @@
   "notes": "Issue 44 (June 2024). The deployment map is dimensioned and checked against the page image: Convoy 30cm wide top left, depth not printed; Chaos Force B 60cm x 15cm top right; Chaos Force A 30cm x 45cm bottom left; Imperial Forces 60cm x 45cm bottom right. The Warp Gate is on the right edge. The scenario is written against the Remastered rulebook, so it is a candidate for the Remastered-to-XR review. Art not used."
  },
  {
+  "id": "wr-fall-of-hyra",
+  "title": "The Fall of Hyra (Badab Mahlstrom Komplex 2)",
+  "source": "Warp Rift 45, October (file WarpRift45.pdf); event article 'The Fall of Hyra - All about the event' (PDF p.33-36)",
+  "pages": "PDF p. 40-41 (scenario); pre-made fleet lists PDF p. 38; the event article PDF p. 33-36",
+  "author": "not printed on the scenario page; the event article's author is not checked",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Loyalists vs Secessionists (Badab War)",
+  "forces": "Both sides have 3 players each. Each player chooses one of the pre-made fleet lists (PDF p.38): Loyalists fleets of about 730-750 points, with 3 re-rolls; Secessionists fleets of about 735-750 points, with 2 re-rolls. The three players on each side act as one player for turn order and the use of command re-rolls. Fleet lists are not transcribed.",
+  "special_rules": [
+   "Battlezone: the game takes place on a 180cm x 120cm table. The planet Hyra is in the centre of the battlefield. The deployment zones are at the long edges of the battlefield. There are several debris fields around Hyra, created by the impact of the moon 'Der Rotstern'.",
+   "Set-up: the players take it in turns to place their fleets in the respective deployment zone, starting with the Secessionists. Once all players have placed their fleets, each side rolls dice to determine which of their capital ships is affected by a kill team boarding action.",
+   "Kill team boarding action: the outcome of each Kill Team game influences the fate of the respective ship. If the opposing side wins, the winner of the match rolls on the following table. The effect occurs as soon as the kill team match is decided, regardless of the phase the BFG game is in. Results: 12 = Drifting Hulk (the ship's crew reduced to a level insufficient to operate the ship); 35 = Plasma Drive Overload; 6 = Warp Drive Implosion.",
+   "Gravity well: Hyra has a 20cm gravity well. Shipwrecks within this area are pulled towards the planet. At the beginning of the movement of the wreck and after every complete 10cm movement, it automatically performs a 45° rotation towards the centre of the planet. As soon as the wreck touches the planet's template with its base, it is considered destroyed, is removed from the table and has an effect on the planet and the battle taking place there.",
+   "Orbital support: only capital ships can perform orbital support (a cruiser-sized ship can perform 1 orbital support; a battleship can perform 3). The ship must remain on the planet's template for an entire turn and may not perform any other actions (except Brace For Impact). In the end phase of this turn, the commander of the ship may decide whether to drop troops or carry out an orbital bombardment, which has an effect on the OPR battle on the surface. A single capital ship can provide orbital support only once and must move again on the following turn; if it cannot move at least 5cm, it crashes to the surface and is considered destroyed.",
+   "Orbital bombardment and drop pods: the source gives the OPR effects (a bombardment hits each unit in a selected hex; a drop pod lands a team of 5 marines in a random hex and scatters D6 inches). These effects are on the OPR game board, not in BFG.",
+   "Rain of Debris: all hexes of the OPR game board; each unit receives an (A3, AP2, Qua 4+) hit. This is an OPR effect.",
+   "Secessionists victory conditions: each successfully executed orbital support counts as one victory point. Each capital ship or escort squadron that disengages over the escape zone, or flies over the edge of the zone and disengages, counts as one victory point. If a ship tries to disengage while a kill team boarding action is still taking place on it, the result of the Kill Team match will still affect the victory point.",
+   "Loyalists victory conditions: each successfully executed orbital support counts as one victory point. Each destroyed Secessionist capital ship or escort squadron counts as one victory point.",
+   "Game length: the game lasts for 10 turns."
+  ],
+  "xr_dependencies": [
+   "Kill Team (external game; not in the booklet)",
+   "One Page Rules / OPR game board (external game; not in the booklet)",
+   "Orbital support, Brace For Impact, disengaging, escape zone, blast markers (booklet core rules and high orbit defences; not checked)",
+   "Pre-made fleet lists (PDF p.38; not transcribed)",
+   "Debris fields and battlezone generation (booklet core rules; not checked)"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Kill team table: the three entries are printed as 12, 35 and 6. The source does not say which dice are rolled for the table (for example a D66 or two D6), or what each number covers beyond the three listed. Shelved.",
+   "Secessionist victory points for disengaging: 'the escape zone' is used, but the source does not describe the escape zone's size or position on the table. Shelved.",
+   "Successful orbital support: 'each successfully executed orbital support' does not say what makes an orbital support successful, or how the 'drop troops' and 'orbital bombardment' choices are resolved on the OPR board. Shelved.",
+   "Fleet lists: the text layer of the fleet-list page is scrambled. Lists are not transcribed; the points values in the 'Forces' entry are read from the page's headings and are approximate until checked against the image. Shelved.",
+   "Forces: 'each player chooses one of the pre-made fleet lists' is printed, but the lists are printed as five fleets per side; the source does not say whether each list may be used by one player only. Shelved.",
+   "Title: the scenario page header is 'Scenario - The Fall of Hydra', and the article title is 'The Fall of Hyra'. The spelling 'Hydra' in the scenario header is taken as a typo for 'Hyra'. Recorded in the closing list if confirmed.",
+   "Game and rules outside the booklet: the scenario requires Kill Team and One Page Rules (OPR) games played alongside the BFG battle. The OPR effects are printed here but are not part of BFG. Shelved for the owner's decision on whether the event scenario is usable without them.",
+   "Drop pods: 'the drop pod ... scatters D6 inches' uses inches, while BFG uses centimetres. The OPR unit is printed as inches. Left as printed. Shelved."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages of rules text, plus the fleet lists",
+  "notes": "Event scenario from the Badab Mahlstrom Komplex 2 event (Hamburg, August 2024). The article describes the event's lore, not rules, and is not transcribed beyond the scenario. Art and photos not used. The first BFG rules entry in the article is on PDF p.40. The scenario header in the file says 'Hydra'; the article title says 'Hyra'."
+ },
+ {
   "id": "ws-callavell",
   "title": "The Battle of Callavell",
   "source": "Warp Storm (White Dwarf Presents)",

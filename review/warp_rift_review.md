@@ -586,4 +586,22 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR244. The Engagement at Norduun.** What: Ship list note: 'the following selection of ships is not what you would usually expect' is printed. The fleet lists are kept as printed. Ship stats are not transcribed (ships_to_revisit section P). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 244.
+## The Fall of Hyra (Badab Mahlstrom Komplex 2) (Warp Rift 45, October (file WarpRift45.pdf); event article 'The Fall of Hyra - All about the event' (PDF p.33-36), PDF p. 40-41 (scenario); pre-made fleet lists PDF p. 38; the event article PDF p. 33-36)
+
+**WR245. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Kill team table: the three entries are printed as 12, 35 and 6. The source does not say which dice are rolled for the table (for example a D66 or two D6), or what each number covers beyond the three listed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR246. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Secessionist victory points for disengaging: 'the escape zone' is used, but the source does not describe the escape zone's size or position on the table. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR247. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Successful orbital support: 'each successfully executed orbital support' does not say what makes an orbital support successful, or how the 'drop troops' and 'orbital bombardment' choices are resolved on the OPR board. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR248. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Fleet lists: the text layer of the fleet-list page is scrambled. Lists are not transcribed; the points values in the 'Forces' entry are read from the page's headings and are approximate until checked against the image. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR249. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Forces: 'each player chooses one of the pre-made fleet lists' is printed, but the lists are printed as five fleets per side; the source does not say whether each list may be used by one player only. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR250. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Title: the scenario page header is 'Scenario - The Fall of Hydra', and the article title is 'The Fall of Hyra'. The spelling 'Hydra' in the scenario header is taken as a typo for 'Hyra'. Recorded in the closing list if confirmed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR251. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Game and rules outside the booklet: the scenario requires Kill Team and One Page Rules (OPR) games played alongside the BFG battle. The OPR effects are printed here but are not part of BFG. Shelved for the owner's decision on whether the event scenario is usable without them. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR252. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Drop pods: 'the drop pod ... scatters D6 inches' uses inches, while BFG uses centimetres. The OPR unit is printed as inches. Left as printed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 252.

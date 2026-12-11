@@ -236,3 +236,6 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 - Chaos Force A: Desolator class Battleship (flagship); Endurance class light cruiser; 3 Infidel class escorts.
 - Chaos Force B: Inferno class cruiser; 2 Dauntless class light cruisers; 3 Iconoclast class escorts.
 - Convoy: 12 transports.
+
+## Q. Warp Rift 45: The Fall of Hyra (deferred; profiles not transcribed)
+- Pre-made fleet lists on PDF p.38 (Loyalist and Secessionist fleets: Armageddon, Overlord, Cardinal, Retribution, Lunar, Dauntless, Sword, Cobra, Gladius, Hunter, Acheron, Infidel, Vanguard and Strike Cruisers, Battlebarges and others). Ship profiles and the printed fleet points are not transcribed.
