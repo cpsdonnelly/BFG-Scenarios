@@ -1,0 +1,60 @@
+SCENARIO EIGHTY-EIGHT
+
+INGIDENT AT KRAVERTUS II
+
+SOURGE | BODK OF NEMESIS AUTHOR | MARGIN K. GERKOWIGZ
+
+Disengaging. Imperial ships may only disengage by
+moving into the low orbit of Kravertus II (there is no
+separate low orbit table - ships just disengage by hiding
+in the higher atmosphere), The Chaos vessel may only
+disengage by moving off the assigned table edge. In ar
+other case, ships are counted as being destroyed.
+
+VIETORY GONDIMONS
+
+To determine the winner, add the following points and
+compare it with the table.
+
++3 Event Horizon escapes
+
++1 Arbitrum crippled
+
++3 Arbitrum destroyed (not cumulative with crippling)
++1 Orbital station crippled
+
++3 Orbital station destoyed (not cumulative with
+crippling)
+
++1 Patrol Group Thames destroyed
+
++1 Patrol Group Rhein destroyed
+
+-1 Event Horizon crippled
+
+-3 Event Horizon destroyed (not cumulative with
+crippling)
+
+POINTS - RESULT
+0 OR LESS- IMPERIAL MAJOR VICTORY We Ly
+1- IMPERIAL MINOR VICTORY
+
+2-DRAW
+
+3- CHAOS MINOR VICTORY
+
+4 OR MORE- CHAOS MAJOR VICTORY
+
+* ‘What grand jest is it; that the very means of Mankind’s journey
+
+‘to the stars should be the very stuff of his worst nightmares? The
+
+. Warp! Always there. Always struggling to get out. Only a.
+thought away!. The Daemon populace ever ready to liberate
+themselves from the netherworld and take possession of ours.
+
+_ Measured by the years of a man’s'life, the. Imperium iseternal.
+‘And so, therefore, must be our vigil. If we slip.in aur duty, the’
+end will surely dawn and an eternity af darkness shall reign!’ ~ y
+: 2 ; z : ‘> = Inquisitor Silas Hand, Ordo Malleus
+

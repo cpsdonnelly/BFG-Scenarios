@@ -1,0 +1,84 @@
+SCENARIO EIGHTY-EIGHT
+
+INGIDENT AT KRAVERTUS II
+
+SOURGE | BOOK OF NEMESIS
+
+AUTHOR | MARGIN K. GERKOWIGZ
+
+Kravertus II is an arid, unfriendly and grim world, located in the southern part of
+Segmentum Pacificus. Being very rich in rare minerals, it was colonized long before
+the Great Crusade, but it can hardly support life. Due to this fact, Kravertus II had
+always depended on food, water and machinery being supplied from out-system. In
+the 34th millenium, because of high pirate and Chaos forces activity in the region,
+regular convoys were replaced by old Imperial Navy warships, which could easily
+defend themselves from raiders, But one day, loyal servants of Emperor had to face
+a more terrible enemy than outlaw scum - an internal one... In 895.M34 two grand
+cruisers - Arbitrum (Vengance class) and Event Horizon (an Venerable Repulsive
+class) - were sent with essential supplies for the mining colony and local Imperial
+Navy garrison. Suddenly, when close to the planet, the Event Horizon opened fire at
+
+the Arbitrum from close range...
+
+FORGES
+
+Chaos forces: Event Horizon - Repulsive class grand
+cruiser; Ld8; special torpedoes (roll D6 as normal);
+overload shield capacitors
+
+Imperial forces: Arbitrum - Vengance class grand
+cruiser; Ld8; adept trimsman; navigational shield;
+
+LCV-67- orbital station;
+Patrol group Thames - 2 Firestorms; 1 Sword;
+
+Patrol group Rhein - 1 Firestorm; 2 Swords
+
+BATTLEZONE
+
+The battle took place in the outer reaches near
+Kravertus II (medium planet, no moons, one asteroid
+belt). Roll on the outer reaches generator to determine
+celestial phenomena on the table (re-roll if a planet is
+generated).
+
+SET-UP
+
+Place an Imperial ship (Arbitrum) 60cm from the
+planet and the Imperial orbital station in orbit. The
+Chaos player determines one point within 20cm of the
+Arbitrumand moves it by rolling the scatter dice and
+D6 - this is the Event Horizon’s deployment point
+(reroll if it scatters outside the table). Note: both ships
+face towards the planet.
+
+FIRST TURN
+
+Chaos player has the first turn. In the first turn no ship
+may use special orders other than BEI.
+
+GAME LENGTH
+
+Battle ends after twelve turns or when the Event
+Horizonis destroyed or disengages.
+
+SPEGIAL RULES
+
+Reinforcements. From the beginning of the third turn,
+the Imperial player rolls a D6 for Patrol group Thames
+and Patrol Group Rhein separately. On 4+ the
+appropriate group arrives from any point on a random
+long table edge.
+
+Low supplies. The orbital station cannot launch an
+ordnance except Fury interceptors and has its launch
+capability limited to 2 squadrons.
+
+‘Let the stench of corruption be
+vept aside by the sweet winds of
+faith?
+
+- Archmagos Veneratus
+Hieraticus
+
+CONTINUED ON NEXT PAGE->

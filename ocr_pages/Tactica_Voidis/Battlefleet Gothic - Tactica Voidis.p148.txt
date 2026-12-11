@@ -1,0 +1,62 @@
+SCENARIO EIGHTY-FIVE
+
+DEATH OF THE GOVERNOR
+
+SOURGE | BODK OF NEMESIS
+
+AUTHOR | MARGIN K. GERKOWIGZ
+
+Gehenna’s Governor does not formally have any important military power, but his
+death would be a crushing blow to Imperial morale. The Planet Gehenna Il is ready
+to resist any attack - normally in orbit there is a full battlegroup. The only hope of
+killing the Governor is sending a small group of fast ships, which have to drop strike
+squads. These suicidal troops must eliminate the Governor, who is hiding in a
+
+shelter deep beneath his palace...
+
+FORGES
+
+‘The Defender has a full 1000 points of forces. On the
+planet surface, there is the governors palace, an airfield,
+a laser battery and a missle battery. The Attacker has
+500 points of forces at their disposal.
+
+BATTLEZONE
+
+The game is played on a square 120cm x 140cm long
+table, In the center there is small planet (Gehenna II)
+Randomise Celestial phenomena using the standard
+generator. You will also need a small table, which
+represents low orbit.
+
+SET-UP
+
+D3 Defending ships/squadrons are on full alert, and
+placed anythere on the table no closer than 20cm to
+table edge. The rest of the Defending forces are on
+standby in orbit.
+
+The Attackers enter the table from any table
+edge/edges in the first turn.
+
+‘DEFENDER'S DEPLOYOMENT AREA,
+
+FIRST TURN
+
+Attackers have the first turn.
+
+GAME LENGTH
+
+The game continues until one fleet disengages or is
+destroyed.
+
+VIGTORY CONDITIONS
+
+The Attaker must make a hit-and-run attack on the
+Governor's palace (0 hits, no shields, 2 turrets, cannot
+be destroyed) to win. This attack is succesfull on a D6
+roll ofa 4+ (the Governor is well guarded). If the
+
+Governor is alive at the end of turn 6, or the attacking
+fleet is destoyed or has disengaged, the Defender wins.
+
