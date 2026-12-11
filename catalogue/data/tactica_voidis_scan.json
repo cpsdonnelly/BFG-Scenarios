@@ -1,0 +1,40 @@
+[
+  {
+    "id": "tv-pirate-hulks-revised",
+    "title": "Pirate Hulks (Tactica Voidis version, untitled in Tactica)",
+    "source": "Tactica Voidis (printed p.259, PDF p.260, scenario 164; the source line says Warp Rift 26)",
+    "pages": "Tactica Voidis, printed p.259 (PDF p.260)",
+    "author": "S.A.N.G.",
+    "in_booklet": "no",
+    "type": "battle",
+    "generic": "no",
+    "factions_required": "any; the source plays it with fighters and bombers, and a pirate base on each hulk",
+    "forces": "Each hulk is a pirate base with the pirates' fleet; a maximum of six escorts (few pirates have a large fleet). The source's example: 9 fighters, 9 bombers and 3 Firestorms on each side, with the elite fighter squadrons marked out in the fighter rules of Warp Rift 27. No points values are given.",
+    "special_rules": [
+      "Set-up: place the hulks 60cm apart. Each hulk is a pirate base. More than two hulks may be used, and several players may play at once.",
+      "Each hulk has 5+ armour and 8 hits, no turrets or shields, and criticals do nothing.",
+      "Fighter combat (from the source, using its Warp Rift 27 fighter and bomber rules): ordinary fighter squadrons hit each other on a 4+. Two of the nine fighter squadrons per side are elite. When an ordinary squadron faces an elite squadron, it hits on a 5+, and the elite squadron hits on a 3+ (on a 2+ against bombers). When an elite squadron faces an ordinary squadron, they hit each other on a 4+.",
+      "Victory: the main aim for both sides is to destroy the opposing hulk. The source does not give other victory conditions in the text."
+    ],
+    "xr_dependencies": [
+      "Fighter and bomber rules (Warp Rift 27, not checked)",
+      "Elite squadrons (Warp Rift 27, not checked)",
+      "Booklet's attack craft rules (booklet core rules, not checked)"
+    ],
+    "xr_conflicts": [
+      "The fighter to-hit rules are the source's own (Warp Rift 27) and differ from the booklet's attack craft rules. XR check deferred (owner instruction)."
+    ],
+    "missing_or_unclear": [
+      "The source line says Warp Rift 26, but the Warp Rift 26 text does not contain this scenario. Warp Rift 28 is the matching text. Shelved for the attribution (review/tactica_voidis_scan_2026-12-11.md, item T1).",
+      "The Tactica introduction and the worked example are not in the Warp Rift 28 text. Whether the rules differ between the two copies is not compared. Shelved (T2).",
+      "The text is read from OCR and has not been checked against the page image. Shelved (T3).",
+      "No title is printed in Tactica. \"Pirate Hulks\" comes from the duplicates list, as in the Warp Rift 28 entry. Shelved with the title question."
+    ],
+    "diagram": "none",
+    "ocr": "partly",
+    "length": "about 2 pages",
+    "notes": "Revised copy of wr-pirate-hulks-scenario-2 (Warp Rift 28, Drifting Hulks). The set-up, the 5+ armour and 8 hits, and the elite-squadron fighter rules match. Tactica adds an introduction (\"A short mini-scenario to be played while waiting for, or between, games\") and a worked example, and gives the source as Warp Rift 26. The Warp Rift 26 text layer, its pages 30-36 included, does not contain this scenario, so the attribution is unconfirmed. Duplicates table row 259 called this \"Pirate Hulks\".",
+    "group": "Warp Rift (issues 5-50)",
+    "ocr_note": "Read from OCR of a page with no text layer. Numbers and rules text are not yet checked against the image."
+  }
+]

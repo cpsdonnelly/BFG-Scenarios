@@ -156,6 +156,7 @@ Ranked. Reasons are one line each; the full entries follow.
 | tv‑points‑of‑interest | Points of Interest | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
 | tv‑star‑fort‑assault | Star Fort Assault | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
 | tv‑patrol‑war | Patrol War | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
+| tv‑pirate‑hulks‑revised | Pirate Hulks (Tactica Voidis version, untitled in Tactica) | Tactica Voidis (printed p.259, PDF p.260, scenario 164; the source line says Warp Rift 26) | battle | no | no | partly |
 | tp‑a1‑manna | A1 Manna from the Heaven | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
 | tp‑a2‑road‑to‑hell | A2 The Road to Hell | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
 | tp‑a3‑space‑power | A3 The Influence of Space Power | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
@@ -3614,6 +3615,33 @@ Each player has only the main division on the table at the start. Four deploymen
 
 **Notes.** Reserves scenario for larger games. Only in Tactica Voidis (version 1.1).
 
+### Warp Rift (issues 5-50)
+
+#### Pirate Hulks (Tactica Voidis version, untitled in Tactica) (`tv-pirate-hulks-revised`)
+
+*Tactica Voidis (printed p.259, PDF p.260, scenario 164; the source line says Warp Rift 26), Tactica Voidis, printed p.259 (PDF p.260). Author: S.A.N.G.. Type: battle. Generic: no. Factions: any; the source plays it with fighters and bombers, and a pirate base on each hulk. In booklet: no. OCR: partly (Read from OCR of a page with no text layer. Numbers and rules text are not yet checked against the image.). Diagram: none. Rules text: about 2 pages.*
+
+(No summary written; see the entry fields below.)
+
+**Forces.** Each hulk is a pirate base with the pirates' fleet; a maximum of six escorts (few pirates have a large fleet). The source's example: 9 fighters, 9 bombers and 3 Firestorms on each side, with the elite fighter squadrons marked out in the fighter rules of Warp Rift 27. No points values are given.
+
+**Special rules.** Set-up: place the hulks 60cm apart. Each hulk is a pirate base. More than two hulks may be used, and several players may play at once.; Each hulk has 5+ armour and 8 hits, no turrets or shields, and criticals do nothing.; Fighter combat (from the source, using its Warp Rift 27 fighter and bomber rules): ordinary fighter squadrons hit each other on a 4+. Two of the nine fighter squadrons per side are elite. When an ordinary squadron faces an elite squadron, it hits on a 5+, and the elite squadron hits on a 3+ (on a 2+ against bombers). When an elite squadron faces an ordinary squadron, they hit each other on a 4+.; Victory: the main aim for both sides is to destroy the opposing hulk. The source does not give other victory conditions in the text..
+
+**XR and booklet rules relied on.** Fighter and bomber rules (Warp Rift 27, not checked); Elite squadrons (Warp Rift 27, not checked); Booklet's attack craft rules (booklet core rules, not checked).
+
+**Conflicts with XR.**
+
+- The fighter to-hit rules are the source's own (Warp Rift 27) and differ from the booklet's attack craft rules. XR check deferred (owner instruction).
+
+**Missing or unclear.**
+
+- The source line says Warp Rift 26, but the Warp Rift 26 text does not contain this scenario. Warp Rift 28 is the matching text. Shelved for the attribution (review/tactica_voidis_scan_2026-12-11.md, item T1).
+- The Tactica introduction and the worked example are not in the Warp Rift 28 text. Whether the rules differ between the two copies is not compared. Shelved (T2).
+- The text is read from OCR and has not been checked against the page image. Shelved (T3).
+- No title is printed in Tactica. "Pirate Hulks" comes from the duplicates list, as in the Warp Rift 28 entry. Shelved with the title question.
+
+**Notes.** Revised copy of wr-pirate-hulks-scenario-2 (Warp Rift 28, Drifting Hulks). The set-up, the 5+ armour and 8 hits, and the elite-squadron fighter rules match. Tactica adds an introduction ("A short mini-scenario to be played while waiting for, or between, games") and a worked example, and gives the source as Warp Rift 26. The Warp Rift 26 text layer, its pages 30-36 included, does not contain this scenario, so the attribution is unconfirmed. Duplicates table row 259 called this "Pirate Hulks".
+
 ### BFG Tournament Mission Pack (AdeptiCon 2007-2010; booklet by Paolo Barbero)
 
 #### A1 Manna from the Heaven (`tp-a1-manna`)
@@ -4621,7 +4649,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 - The source says this is a mini scenario 'which can be played using my rules in warp rift issue 27', so it cannot be played from this issue alone.
 - The source's victory is 'destroy the opposing hulk'. Scoring is not given.
 
-**Notes.** The author calls this scenario 'short', for fighters and bombers only. Tactica Voidis lists 'Pirate Hulks' as a probable duplicate (row 259), not confirmed by title. Index lists Warp Rift 28 for the Drifting Hulks article.
+**Notes.** The author calls this scenario 'short', for fighters and bombers only. Tactica Voidis lists 'Pirate Hulks' as a probable duplicate (row 259), not confirmed by title. Index lists Warp Rift 28 for the Drifting Hulks article. Tactica Voidis prints a revised copy (tv-pirate-hulks-revised, scenario 164).
 
 #### Raid First Scenario: Ork raiders vs Imperial convoy (`wr-spreading-war-raid-1-convoy`)
 

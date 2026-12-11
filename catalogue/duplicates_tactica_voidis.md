@@ -132,7 +132,7 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | Fanatic Online | 167 | Reunion at Daemon Run | Duplicate (text not compared) | Fanatic Online 26radr |
 | Fanatic Online | 169 | The Wolf Packs | Duplicate (text not compared) | Fanatic Magazine 7 Privateer / Fanatic Online 04 (Scenario I) |
 | Fanatic Online | 172 | Tau Space, Tau Trade | Duplicate (text not compared) | Fanatic Magazine 7 Privateer / Fanatic Online 04 |
-| Fanatic Online | 173 | Planet Fall | Duplicate (text not compared) | Fanatic Online 69pf |
+| Fanatic Online | 173 | Planet Fall | Duplicate (battlezone text checked; rest not compared) | Fanatic Online 69pf |
 | Invasion | 176 | The Chart | Duplicate (text not compared) | Invasion: inv-chart |
 | Invasion | 177 | Conquest | Duplicate (text not compared) | Invasion: inv-conquest |
 | Invasion | 178 | Breakthrough | Duplicate (text not compared) | Invasion: inv-breakthrough |
@@ -193,7 +193,7 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | Warp Rift | 255 | Darkening Technology Raid | Duplicate (title found in issue; text not compared) | WR 25 |
 | Warp Rift | 257 | Looting the Hulk: Race for the Hulk | Duplicate (title found in issue; text not compared) | WR 28 |
 | Warp Rift | 258 | Looting the Hulk: The Perimeter | Duplicate (title found in issue; text not compared) | WR 28 |
-| Warp Rift | 259 | Pirate Hulks | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
+| Warp Rift | 259 | Pirate Hulks | Revised copy (text read from OCR; see tv-pirate-hulks-revised) | Warp Rift 28 (Drifting Hulks), Scenario 2; Tactica gives the source as Warp Rift 26, which does not contain it |
 | Warp Rift | 260 | Ork Convoy Raid | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
 | Warp Rift | 261 | Ork Station Raid | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
 | Warp Rift | 262 | Imperial Counter-Strike | Duplicate (title found in issue; text not compared) | WR 28 |
