@@ -73,4 +73,4 @@ Titles that the index or duplicates table list differently from the catalogue en
 | "Space Wolf Scenario I/II", "Looting the Hulk", "Down the Slot", "Ork Twin Raids" (Warp Rift 28-29 articles) | Catalogued as scenarios within those articles | Warp Rift 13, 28, 29 |
 
 ## Tactica Voidis BBGM section (Copilot, OCR pass)
-- PDF p.72-93 OCRed to `ocr_pages/Tactica_Voidis/`. 11 BBGM entries in `catalogue/data/tactica_voidis_bbgm.json`, written from OCR only; tables, maps and numbers are not yet checked against page images (see each entry's `ocr_note`). Scenario 44's printed page has no title; "Defensive Ring" comes from the duplicates table. BBGM = an unofficial fan compilation (Bear, Binexis, DarthGoogle, Mazilka). Still to do: Star Fort Assault and Patrol War already catalogued; image check of all 11.
+- PDF p.72-93 OCRed to `ocr_pages/Tactica_Voidis/`. 11 BBGM entries in `catalogue/data/tactica_voidis_bbgm.json`, checked against the page images (PDF p.73-91) and corrected. BBGM = an unofficial fan compilation (Bear, Binexis, DarthGoogle, Mazilka). 

@@ -71,19 +71,19 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | BFG Advanced Scenarios | 66 | Neutron Star | Duplicate | Tournament Mission Pack: tp-c4-neutron-star |
 | BFG Advanced Scenarios | 68 | Shepard Moon | Duplicate | Tournament Mission Pack: tp-c5-shepard-moon |
 | BFG Advanced Scenarios | 69 | Hide N’ Seek | Duplicate | Tournament Mission Pack: tp-c6-hide-seek |
-| BFG BBGM | 72 | Raiders | Edited variant (OCR read, images not checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
+| BFG BBGM | 72 | Raiders | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
 | BFG BBGM | 74 | Points of Interest | NEW | In no other file in the library (page checked by eye) |
-| BFG BBGM | 75 | Defensive Ring | Different text from the Invasion scenario (OCR read, images not checked) | Own entry tv-bbgm-defensive-ring (printed page has no title) |
-| BFG BBGM | 76 | Convoy | Edited variant (OCR read, images not checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
-| BFG BBGM | 78 | Chance Encounter | Edited variant (OCR read, images not checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
-| BFG BBGM | 80 | Blockade Run | Edited variant (OCR read, images not checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
-| BFG BBGM | 81 | Retrieval | Different text from the Invasion scenario (OCR read, images not checked) | Own entry tv-bbgm-retrieval; near twin of inv-retrieval |
-| BFG BBGM | 82 | The Bait | Edited variant (OCR read, images not checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
+| BFG BBGM | 75 | Defensive Ring | Different text from the Invasion scenario (page images checked) | Own entry tv-bbgm-defensive-ring (printed page has no title) |
+| BFG BBGM | 76 | Convoy | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
+| BFG BBGM | 78 | Chance Encounter | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
+| BFG BBGM | 80 | Blockade Run | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
+| BFG BBGM | 81 | Retrieval | Different text from the Invasion scenario (page images checked) | Own entry tv-bbgm-retrieval; near twin of inv-retrieval |
+| BFG BBGM | 82 | The Bait | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
 | BFG BBGM | 83 | Star Fort Assault | NEW | In no other file in the library (page checked by eye) |
-| BFG BBGM | 84 | Escalating Engagement | Edited variant (OCR read, images not checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
-| BFG BBGM | 85 | Exterminatus | Edited variant (OCR read, images not checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
-| BFG BBGM | 87 | Fleet Engagement | Edited variant (OCR read, images not checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
-| BFG BBGM | 89 | Planetary Assault | Edited variant (OCR read, images not checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
+| BFG BBGM | 84 | Escalating Engagement | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
+| BFG BBGM | 85 | Exterminatus | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
+| BFG BBGM | 87 | Fleet Engagement | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
+| BFG BBGM | 89 | Planetary Assault | Edited variant (page images checked) | BBGM text differs from the booklet; see tv-bbgm-* entry |
 | BFG BBGM | 91 | Patrol War | NEW | In no other file in the library (page checked by eye) |
 | BFG Magazine | 94 | Treasure Fleet | Duplicate (text not compared) | BFG Magazine 4: m04-treasure-fleet |
 | BFG Magazine | 96 | Evacuation | Duplicate (text not compared) | BFG Magazine 4: m04-evacuation |
