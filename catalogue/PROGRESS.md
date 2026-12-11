@@ -12,7 +12,7 @@
 | Project_Distant_Darkness | 3 | done |
 | Warp_Rift | 50 | done |
 | Warp_Storm_Planet_Killer | 3 (Warp Storm in two parts) | done |
-| Tactica_Voidis | 1 (317 pages, image only, no OCR) | contents page checked; pages not indexed yet (not done page by page; reprints matched by title) (see `duplicates_tactica_voidis.md`) |
+| Tactica_Voidis | 1 (317 pages, image only; OCR of every page now in `ocr_pages/Tactica_Voidis/`) | contents page checked; pages not indexed yet (not done page by page; reprints matched by title) (see `duplicates_tactica_voidis.md`) |
 
 ## Step 0: duplicate check (see CLAUDE.md)
 
@@ -20,7 +20,7 @@ Contents-page check against the rest of the library, publication by publication.
 
 | Publication | Duplicate check |
 |---|---|
-| Tactica Voidis | done: `catalogue/duplicates_tactica_voidis.md` (202 listed; 3 new, none else outside the library; text of reprints not compared) |
+| Tactica Voidis | done: `catalogue/duplicates_tactica_voidis.md` (202 listed; 3 new, none else outside the library; text of reprints compared 2026-12-11 by OCR word, trigram and number overlap: every compared row is a reprint except the revised Pirate Hulks and the BBGM edits) |
 | BFG Advanced Scenarios vs Tournament Pack | done in the catalogue (each Advanced scenario cross-references its Tournament Pack original) |
 | 2002 Annual vs Warp Storm | done in the catalogue (Convoy Variants, Space Marine scenarios) |
 | Fanatic Online 04 vs Fanatic Magazine 7 (Privateer) | noted in the content index |
