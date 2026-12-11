@@ -1,0 +1,116 @@
+&
+‘4
+
+~ Dee
+
+SCENARIO ONE HUNDRED AND SEVENTY-SEVEN
+
+ENGAGEMENT VARIANT
+
+SOURGE | WARP RIFT #32
+
+Alternate rules for the Fleet Engagement scenario. Rather than picking a formation
+and being forced to deploy separated across the board, you choose how you are
+approaching the enemy and deploy accordingly: stealth, a picket, or a convoy.
+
+FORGES
+
+Both fleets are picked to an equal points value.
+
+BATTLEZONE
+
+Fleet engagements could happen anywhere: set up
+celestial phenomena in any mutually agreeable
+manner.
+
+SET-UP
+
+After determining attacker and defender, each player
+selects stealth, picket or convoy. If both pick stealth the
+attacker uses stealth and the defender uses guard down
+(taken by surprise by swifter opponents). If both pick
+picket the defender uses picket and the attacker must
+use guard down. In any case, players take turns to
+deploy ships or squadrons, starting with whoever rolls
+lowest on a D6.
+
+Stealth: Your ships power down and drift towards the
+enemy. Instead of deploying ships, deploy numbered
+tokens (secretly noting on your roster which number is
+which) anywhere along your table edge, plus a decoy
+token for every three ship/squadron tokens. Tokens
+have speed 15cm, turn 45 degrees, move as a cruiser,
+have no weapons and cannot be attacked. You cannot
+squadron anything other than escorts.
+
+At the start of your turn you may replace a token with
+its ship or squadron (squadron vessels within 10cm of
+the marker, same facing); they then act normally. A
+token is also revealed if an enemy ship, after moving, is
+within sensor range of it and passes a leadership test
+(with any applicable re-rolls) for each token in range.
+Sensor range: strike craft base contact; escorts, cruisers
+and battleships 30cm; space stations 50cm.
+
+When revealed by the enemy, a ship/squadron must
+pass a leadership test (only its own re-rolls). If it fails, it
+has no shields or turrets until the start of its next turn.
+A token with mimic engines automatically passes.
+
+Picket: Your fleet sends escorts and strike craft ahead,
+which foils stealth approaches but spreads the fleet out.
+Deploy your ships in the zones shown on the diagram:
+escorts and strike craft ina 15cm-deep band at the
+front of your table half, and cruisers and battleships in
+a zone behind it (15cm back from the escort band and
+30cm in from each side table edge).
+
+AUTHOR | DAN LEE
+
+Ships may face any direction. As a single deployment
+you may also place as many strike craft as you are
+normally allowed to launch; if you do, all your carriers
+start empty and must reload ordnance before
+launching more.
+
+Convoy: Your fleet stays together so each ship can
+support the rest, which leaves you vulnerable to stealth.
+Deploy ships up to 30cm from your board edge. All
+ships must face the same direction (your choice), and
+each must deploy within 10cm of a previously deployed
+ship.
+
+Guard down: You have been taken completely by
+surprise before you could deploy properly.
+
+Deploy on your table half at least 30cm from any table
+edges, all facing the same short table edge chosen by
+you, and wherever possible at least 15cm from any of
+your other ships (not counting members of the same
+squadron).
+
+YOUR OPPONENT'S TABLE HALE ft
+
+AT AN STE GRAFT OEPLOVIET ZONE
+
+¢ 150M
+
+| a 300M
+CRUISER AND BATTLESHIP = SRM
+
+DEPLOYMENT ZONE
+
+FIRST TURN
+
+After deployment both players roll a D6. The player
+with the highest-leadership admiral gets +1, the player
+with the most escorts +1, and the player with the fastest
+ship +1. The winner may choose to go first or second.
+Re-roll ties.
+
+GAME LENGTH
+
+The game lasts until one fleet is fully disengaged or
+totally destroyed.
+
+CONTINUED ON NEXT PAGE >

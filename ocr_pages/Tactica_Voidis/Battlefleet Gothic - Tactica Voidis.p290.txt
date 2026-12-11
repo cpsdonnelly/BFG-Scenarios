@@ -1,0 +1,109 @@
+a DEPLOYMENT
+
+SCENARIO ONE HUNDRED AND EIGHTY-NINE
+
+SOURGE | WARP RIFT #43
+
+FORGES
+
+The Adeptus Mechanicus player may pick a fleet of up
+to 750 points, with a maximum of two normal cruisers.
+The Inquisition player may pick a fleet of up to 750
+points, led by an Inquisitor Lord of the Ordo Xenos or
+Ordo Malleus. No Grey Knights, Blackship or Adeptus
+Mechanicus reserves may be taken. (Alternatively one
+or two Rogue Trader fleets of 750 points could be
+chosen.)
+
+BATTLEZONE
+
+This battle takes place in Deep Space. Place a large
+planet as shown on the map. The planet has two
+gas/dust rings: one 15cm from the planet’s edge and
+5cm wide, the second 25cm from the edge and 7cm
+wide. Both players may also set up two asteroid fields,
+D3 x 5cm wide and D3 x 5cm long.
+
+SET-UP
+
+Both players roll a dice. The higher roll chooses which
+corner the fleet is deployed in. Place the Event Horizon
+between the planet and the closest dust/gas ring in the
+centre of the table.
+
+DEPLOYMENT tr
+
+7 He onan
+
+FIRST TURN
+
+The attacker takes the first turn.
+
+GAME LENGTH
+
+When one fleet is destroyed or has completely
+disengaged, the other gets D3 turns to try to score
+Event Horizon points. At the end of those turns the
+Event Horizon falls back into the warp. The game
+continues until it is removed.
+
+AUTHOR | HORIZON
+
+Anderson trade station, Fishnell system, M42.017. A distress call comes from Eisner,
+the outermost planet, and the Adeptus Mechanicus vessel of Magos Ja Vala sets
+course there: the elusive Event Horizon is sending the call. What should have been a
+salvage mission turns upside down when sensors reveal a second fleet closing fast:
+the Inquisition.
+
+SPEGIAL RULES
+
+Both fleets must try to board the Event Horizon and
+learn of long-lost knowledge. Ifa ship comes into base
+contact with it, make a leadership test on 3D6 and
+discard the lowest die. If multiple ships of the same
+fleet take part in the same boarding action, lower the
+highest die by 1 per extra ship. Ifa ship is boarding and
+the opponent moves into the boarding action, the
+highest die is increased by 1 per opposing ship. Each
+success earns an Event Horizon point. Players may
+shoot at the Event Horizon to deny the opponent
+precious knowledge and victory points. In this scenario
+it stays in place and makes no movement.
+
+VICTORY CONDITIONS
+
+The player with the most Event Horizon points wins. If
+tied, use the usual victory points.
+
+THE EVENT HORIZON
+
+Cruiser/10, speed 20cm, turns 45°, shields special,
+armour 6+, turrets 0.
+
+Mirrors: each time it takes a hit roll a D6: on a 3+ the
+shot is deflected towards the ship firing, resolved as an
+attack versus the shooting ship. If ordnance makes a
+successful attack and a 3+ is rolled, the attack is
+negated (roll once per wave).
+
+Warp bound: when reduced to 2 hit points it begins to
+slip into the warp. Roll a D6 in each end phase: on a 4+
+it is removed from the table.
+
+Horrors of the Warp: roll a die in each end phase. 1-2
+Warp full of Horrors: every enemy ship within 15cm
+takes D3+1 hits (shields have no effect). 3-4 Dreams of
+Doom: every enemy within 15cm cannot take special
+orders or make leadership checks of any type,
+including Brace for Impact, in its next turn. 5-6 Herald
+of dread: roll a Dé for each enemy ship within 15cm;
+ona 4+ it is under daemon command for the next turn
+and must turn towards the closest celestial
+phenomenon and move at full speed.
+
+In regular games: it may be included once in any
+Chaos fleet at 300 points, taking a heavy cruiser slot, as
+a daemon ship; the Horrors rules apply only when
+materialised. While spectral it reduces the Leadership
+of every ship within 15cm by 1.
+

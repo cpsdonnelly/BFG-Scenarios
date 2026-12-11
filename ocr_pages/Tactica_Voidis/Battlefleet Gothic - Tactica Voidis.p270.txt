@@ -1,0 +1,114 @@
+SCENARIO ONE HUNDRED AND SEVENTY-THREE
+
+TAKE THE STATIONS!
+
+SOURGE | WARP RIFT #29
+
+AUTHOR | REG STEINER
+
+Fourth entry of The Spreading War. Space Marines and the Imperial Navy attack a
+remote rebel star system whose orbital factory station is about to become
+operational. It must be captured as nearly intact as possible. The Rebels and
+Renegades are not Traitor Marines: the Imperial fleet lists can be used to build
+them, as well as the Chaos fleet lists (but not Chaos Marines).
+
+FORGES
+
+Imperial 1st force (Marines): 1 Marine Battle Barge; 4
+Marine Strike Cruisers; 8 Marine Escorts.
+
+Imperial 2nd force (Navy): 1 Battle-Cruiser (may have
+launch bays); 1 Cruiser; 1 Light Cruiser; 6 Escorts.
+
+Renegade and Rebel: 1 Battleship (may have launch
+bays); 3 Cruisers (1 may have launch bays); 1 airbase
+on the planet; 1 orbital factory/battle-station above the
+planet; 1 orbital mining/battle-station near the
+asteroids; 1 asteroid defence platform.
+
+BATTLEZONE
+
+Ona standard 4x6 table, place a medium planet 60cm
+from one short table edge and 60cm from one long
+table edge. 30cm further along that same long edge,
+start an asteroid field 10-12cm wide, curving 25cm
+long away from the planet and toward the table centre.
+Along the opposite long table edge, measure in 40cm
+from the centre of the edge and start a mirrored
+asteroid field 35cm long by 12-15cm wide.
+
+Place a station model 15cm from the planet’s edge to
+represent the larger battle/factory station. Treat it as a
+warship with armour 5+, one shield, 10 hit points, 8
+weapons batteries (all around), three lances (all
+around) and 2 turrets. Critical hits against port or
+starboard weapons reduce its weapon power by half; a
+dorsal critical hit eliminates lances until repaired. Hits
+on manoeuvre and engines have no effect except where
+additional hull points are lost. It is treated as a warship
+for plasma engine explosions.
+
+The second, smaller station is a warship with 6 hits, one
+shield, 2 turrets, armour 5+ and 8 weapons batteries
+(all around); dorsal critical hits are ignored.
+
+Place it in the larger asteroid field (furthest from the
+planet), centred on the field edge closest to the planet.
+
+The planetary airbase has 2 turrets, one shield, 4
+weapons batteries and 4 hits at armour 6+, with 4
+ordnance markers able to launch every other turn. All
+station and planet weapons have range 30cm.
+
+Renegade ships enter the short table edge nearest the
+planet on turn one. Imperial forces enter the opposite
+table edge on turn one.
+
+LARGER FIELD, 350M LONG,
+WITH THE SMALLER STATION
+
+LARGE STATION: 150M
+FROM THE PLANET EDGE
+
+ASTEROID FIELO
+250M LONG
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second.
+
+GAME LENGTH
+
+The game continues for eight turns, or until one fleet
+disengages.
+
+SPEGIAL RULES
+
+Capture procedure: Capture uses the Boarding Action
+rules. The number of crew points equals the remaining
+hit points of a ship (3 hits remaining = 3 crew points).
+Each assault boat carries one crew point for the
+attacker. Captured ships are without weapons and can
+only escape off the new owner's entry points; crippled
+ships remain crippled for movement. If the game ends
+before captured ships leave the table, there is no
+
+penalty.
+
+The airbase can be attacked from low orbit and
+Thunderhawks can land marines there too: remaining
+base hits are its crew points. Each Thunderhawk from a
+Marine ship carries one attacker but counts as 2 crew
+points; the +2 listed in the formula for marines still
+applies only once. These assaults can be combined with
+ship-to-ship and teleporter attacks for one big
+boarding action.
+
+=
+zg
+2
+|
+g
+it
+

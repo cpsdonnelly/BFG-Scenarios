@@ -1,0 +1,109 @@
+-~
+
+SCENARIO ONE HUNDRED AND SEVENTY
+
+SOURGE | WARP RIFT #29
+
+FORGES
+
+Imperial: 12 Bombers, 4 Torpedo Bombers and 4
+Fighters (ordnance markers); 1 Sword class Escort
+(special communications vessel).
+
+Renegade: 1 Light Cruiser (not launch capable); 5
+Iconoclast Escorts (one squadron).
+
+BATTLEZONE
+
+Generate celestial phenomena on the Primary
+Biosphere table. Ignore any rolls that produce a planet.
+
+SET-UP
+
+The Renegade force must traverse the length of the
+table, from the short-edge entry point to the exit point
+20cm from the far short table edge (the jump point),
+with attacks from all sides.
+
+One special Imperial Sword class escort must be on the
+table somewhere. It can start anywhere and must drift
+10cm if not otherwise moved. It is not meant to be a
+combat ship, although it has its guns: it carries
+multiwavelength telescopes and new communications
+gear that allow ordnance attacks without carrier ships
+needing to stay near on the table. If the
+communications ship is destroyed or forced to retreat
+from the table, all new Imperial ordnance stops.
+Ordnance still on the table may complete its attacks;
+only replacements from off the table cease.
+
+IMPERIAL ENTRY POINT -
+
+I
+RENEGADE ]
+
+EXIT: THE
+UMP POINT I
+
+|
+IMPERIAL RY OWT I
+
+AUTHOR | REG STEINER
+
+Captain Fitch develops a new raiding tactic using the new Communications Ship
+technology: carrier task forces that stand off at extreme range while attack craft
+
+deploy and return, striking enemy way stations and convoys. A Renegade convoy
+carrying urgently needed wargear must run the gauntlet of Imperial attack craft.
+Best played twice, with opponents changing sides and adding the scores together.
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second.
+
+GAME LENGTH
+
+The game continues for eight turns, or until one fleet
+disengages.
+
+SPEGIAL RULES
+
+Imperial ordnance: Imperial ordnance is placed near
+the Renegade entry point as “contact markers”. Four
+numbered markers are used, with a written note to
+show which numbers are actual ordnance. They can be
+placed within attack range of the Renegade force and
+are replaced with the correct ordnance markers after
+the first move of the Renegade force. If a marker is
+visible (not behind a planet or other feature) it can be
+fired on by any Renegade ship in range.
+
+Imperial ordnance markers are replaced once removed
+from play (as losses, or having completed attack
+missions), but only in groups of 4 markers of the same
+ordnance type (bombers only or fighters only) on the
+next Imperial turn. For example, if 2 torpedo bombers
+attack a transport and 2 attack the light cruiser, and
+only the cruiser attack is completed, the replacement 4
+torpedo bombers cannot enter for another turn.
+Groups of 4 markers can enter along any long table
+edge, from either side. There is no limit to the number
+of attack craft available.
+
+VIGTORY GONDITIONS
+
+Each ship is worth normal victory points, plus the
+Iconoclasts are worth an extra 25 points each on top of
+the normal 30.
+
+If both players agree, special torpedoes may be used; it
+is recommended that only one torpedo bomber attack
+be allowed per special torpedo type.
+
+Mission: the Iconoclast escorts are transporting
+urgently needed wargear and soldiers to the Renegade
+warfront on a nearby planet. If these supplies get
+through, the Imperial ground forces will likely be
+ground under the heels of the battle hardware aboard.
+For both sides, these are “mission critical” supplies.

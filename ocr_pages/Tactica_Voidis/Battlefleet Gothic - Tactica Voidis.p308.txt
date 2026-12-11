@@ -1,0 +1,85 @@
+SCENARIO TWO HUNDRED
+
+SOURGE | WARP STORM
+
+AUTHOR | ANDY CHAMBERS
+
+The enemy has established a secret base in a strategically important star system.
+Enemy raiders have been traced back to an area of asteroid fields at the fringes of
+the system and a battle group has been formed to hunt them down and destroy the
+base. The strength and composition of the raiding forces is unknown, so the hunters
+must be cautious in case they become prey. Note that this scenario is eminently
+
+suitable for use in campaigns.
+
+FORGES
+
+Choose a points value for the hunting fleet, the raiders
+choose a fleet with a value of up to 50% of the hunters’
+fleet.
+
+The hunting force is chosen from the fleet list with
+some extra restrictions because forces have to be widely
+spread to find the raiders, and convoys still have to be
+protected while the hunt goes on. This means at least
+half of the hunters’ points must be spent on escort
+ships and a maximum of one battleship may be chosen.
+
+The raiders’ forces are chosen from the appropriate
+fleet list, again at least half of the raiders’ points must
+be spent on escort ships, and no battleships may be
+included. Once the raider has chosen his forces, he
+splits them into two groups and numbers them 1 and 2.
+One of these groups is in dock at the base and the other
+is out guarding the base or quietly slipping back to it
+after a raid. In addition the raiders may spend an extra
+D6 x 10 points (on top of their basic 50% of the
+hunters’ points total) on orbital defences. These do not
+have to be placed in either of the two raider forces, but
+are deployed separately as noted below.
+
+BATTLEZONE
+
+Establish the direction of the sun and place D3 asteroid
+fields in each quarter of the table. Place two small
+planets, one in each of the table quarters furthest from
+the sunward edge. The planets must be placed more
+than 30cm from any table edge.
+
+SET-UP
+
+The raiding player sets up first. Roll a D6 to determine
+which force is on guard; 1-3 = force 1, 4-6 = force 2.
+Place a counter face-down on the table for each cruiser
+and escort squadron in this guarding force.
+
+The raiders’ orbital defences may be placed anywhere
+on the table which is not within 45cm of the sunward
+table edge. Place a face-down counter to represent each
+of the raiders’ defences.
+
+The hunting forces are deployed within 15cm of the
+sunward table edge.
+
+NO COUNTERS OF DEFENCES WITHIN 456M
+_ OF THE SUNWARD EDGE
+
+FIRST TURN
+
+The hunting player gets the first turn.
+
+GAME LENGTH
+
+The battle continues for ten turns or until one side is
+destroyed and/or disengages.
+
+SPEGIAL RULES
+
+The raiders’ face-down counters are activated by a
+hunting vessel moving within 30cm of them. Turn the
+activated counter face up as soon as the vessel moves
+within range and then complete its movement. Once
+the hunting player’s movement phase is finished,
+deploy the raider forces for any activated counters as
+noted below.
+

@@ -1,0 +1,64 @@
+SGENARIO ONE HUNDRED AND FORTY-FIVE
+
+ASSASSINATION
+
+SOURGE | WARP RIFT #10 AUTHOR | RAY BELL
+
+Memory of Briniga (Escort Carrier), random Imperial
+leadership -1
+
+SEISMIC TORPEDOES
+
+For all intents and purposes Seismic Torpedoes
+(“Rock-busters”) are Special Torpedoes as described on
+page 156 in Armada. They are designed to destroy
+asteroids and the artificial structures in or on them,
+such as Ork Roks and Space Hulks.
+
+Seismic torpedoes are fired at a weaker strength than
+normal salvoes: for every three points of standard
+torpedo salvo strength, the salvo has only two points of
+strength (e.g. strength 6 torpedoes on a cruiser would
+become strength 4). When a Seismic Torpedo causes
+damage against an “asteroid target” (e.g. Ork Roks,
+Space Hulks) it causes D6 damage instead of the
+normal one, and causes a blast marker which is placed
+anywhere on the target’s base (chosen by the owner of
+the torpedo). In addition when a Seismic Torpedo hits
+an asteroid field a blast marker is placed on the point of
+impact. Against normal ships it always causes a
+Bulkhead collapse when a critical hit is caused (this is
+not in addition to a normal critical hit).
+
+Subplot - blood bond: If an Imperial capital ship is
+destroyed, all other Imperial ships gain +1 leadership
+for one turn.
+
+RE-ENAGTMENT: ORK FLEET
+All have standard Ork leadership. Targets are marked
+(*).
+
+Sabretooth (Kill Kroozer), Ork Warlord (2 re-rolls, Ram
+Prow, Traktorfield
+
+Wolverine (Kill Kroozer
+
+Tiddla Skwadron: 3-10 Ork Escorts, worth up to 200
+point
+
+War-Rok x2 (each comes with a Warlord with 1 re-roll
+and NO refits)
+
+Terrok x3
+
+Rok xD6 (all have Ld 6, being planetary defences)
+
+Subplot - “you’re not actually going into an asteroid
+field!?”: Whenever a Rok, War-Rok or Terrok is
+destroyed roll a D6; on a 2+ place a Rok on the Ork
+player's deployment edge.
+
+Movement of Roks, War-Roks and Terroks is always
+10cm ina straight line and they suffer no critical hits
+(see the source article for their full profiles).
+

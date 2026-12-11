@@ -1,0 +1,90 @@
+=
+=
+S
+=
+Eh
+=
+=
+=
+
+SCENARIO ONE HUNDRED AND EIGHTY-FIVE
+
+ASTEROIDS?
+
+SOURGE | WARP RIFT #41
+
+AUTHOR | HORIZON
+
+Solblades: scenario four. An Imperial planet under Tyranid attack has held out with
+well-fortified defences, but new Xenos bioships appear and hurl large asteroids at
+the defences, overwhelming their gunnery. A request for help is issued, and a
+
+Solblade is nearby.
+FORGES
+
+The Solblade player may choose up to 250 points, plus
+250 points of stationary High Orbit Defences. The
+Tyranid player must choose a fleet of 1500 points,
+including at least one (preferably more) Hiveships.
+
+BATTLEZONE
+
+This battle takes place in the Primary Biosphere. Set up
+celestial phenomena per the rulebook or by mutual
+agreement.
+
+SET-UP
+
+The Solblade player chooses one short table edge as the
+defensive line. The defences are placed up to 15cm
+from this edge, and the Solblade vessel(s) start in the
+centre of this short table edge. The Tyranid fleet starts
+up to 30cm from the opposite short table edge.
+
+398 10v1105
+
+FIRST TURN
+
+The Tyranid fleet takes the first turn.
+
+GAME LENGTH
+
+The game continues until the Tyranid fleet has been
+destroyed or the Solblade plus defences have been
+destroyed. The maximum number of turns is eight.
+
+SPEGIAL RULES
+
+Any Hiveship or Tyranid cruiser may elect not to use
+its prow weaponry and throw asteroids instead (an
+asteroid field is not required). Thrown in the shooting
+phase, asteroids move each turn 25cm directly forward
+ina straight line, halting when they encounter planets,
+moons or asteroid fields.
+
+When dropping into a warp rift, roll a Dé: on a 4+ they
+scatter 4D6 + 30cm from the centre of the rift.
+
+When an asteroid contacts an enemy spaceship (or,
+watch out, another Tyranid vessel) it rolls 4 dice
+against the armour value it faces. Each success inflicts
+one point of damage. Shields block these (place blast
+markers as for a shooting attack).
+
+Solblades or any other ship may shoot at the asteroids:
+treat them as escorts on the gunnery table with an
+“armour” of 4+. An asteroid must be hit twice before it
+is removed, placing a blast marker. Ordnance ignores
+and cannot attack asteroids.
+
+VICTORY CONDITIONS
+
+The Tyranid goal is to hurl as many asteroids as
+possible past the Imperial defences in eight turns.
+Score: +10 major Tyranid victory; 7-10 minor Tyranid
+victory; 3-7 draw; 3 or less Solblade victory.
+
+When using this scenario in a campaign, the final result
+can become bonus factors in a planetary assault.
+
+a

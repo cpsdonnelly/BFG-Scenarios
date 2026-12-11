@@ -1,0 +1,96 @@
+wv
+|
+
++
+
+DEFENDER ENTRY
+
+SCENARIO ONE HUNDRED AND EIGHTY-EIGHT
+
+SOURGE | WARP RIFT #42
+
+FORGES
+
+This is a raid, so it plays well with forces worth up to
+750 points. Attacking forces: up to 500 points.
+Defending forces: high orbit defences worth up to 250
+points initially, with up to 500 points of ships as
+reinforcements. The high orbit defences consist of a
+standard space station (150 pts) and up to 100 pts of
+other high orbit defences, except for mines, which may
+not be taken at all (a minefield is a dead giveaway that
+the defender expects an attack).
+
+Eldar players always exchange the standard space
+station for a Haven space station and cannot take any
+other defences (they lose 50 pts of defences, as the
+Haven is 200 pts). Tau players always take a Kor Caste
+Orbital City instead of the station and choose from
+their own High Orbit Defences. Tyranid and Necron
+players are always the attacker if this scenario is rolled,
+even if they previously rolled defender.
+
+BATTLEZONE
+
+This battle most likely takes place in the outer reaches
+at the edge of a system, though outposts are sometimes
+hidden in the Primary Biosphere. If using a random
+generator, roll a D6: 1-2 Primary Biosphere, 3-6 Outer
+Reaches.
+
+SET-UP
+
+Assumes a 6 x 4 foot / 180cm x 120cm table. The
+defending space station and its defences are placed in
+the centre of the table first (90cm to each short table
+edge). The attacker enters from one of the short table
+edges on turn 1 and may choose which.
+Reinforcements for the defender enter from the
+opposite table edge to the attacker.
+
+79H WHOLLY
+
+FIRST TURN
+
+The attacker takes the first turn.
+
+AUTHOR | FRANGIS
+
+An isolated and seemingly vulnerable outpost has been identified, and a small
+raiding fleet has been dispatched to destroy it. Little do the attackers know that a
+defending fleet is patiently waiting for them to strike.
+
+GAME LENGTH
+
+The game continues until one fleet disengages or is
+destroyed.
+
+SPEGIAL RULES
+
+Any defender reinforcements may enter on any turn,
+starting on turn 1. If they enter after turn 1, they may
+enter up to 30cm along the long table edges for each
+turn after the first. For example, a Slaughter class
+cruiser entering on turn 4 may be placed on the
+defender’s short table edge or up to 90cm along one of
+the long edges, measured from the defender’s table
+edge.
+
+VICTORY CONDITIONS
+
+Standard victory points are earned for ships and orbital
+defences crippled or destroyed.
+
+SMALLER TABLES AND HOMEBREW
+
+Ona table at least 30cm shorter than 180cm, the
+station stays 90cm from the attacker’s table edge, but
+the defender may not enter before turn 2 or deploy
+further up the table until turn 3; add 1 turn for each
+further 30cm lost. Not suitable for tables under 120cm.
+
+With agreed homebrew rules other defences may be
+taken, but at least one space station equivalent (150-
+250 pts) is required, so Eldar may take the full 250
+points. Mines are still banned.
+

@@ -1,0 +1,19 @@
+~ GHANGE LOG
+
+Tactica Voidis is a living document. This log records
+what changed in each draft, newest first. Page and
+scenario numbers are those in force at the time of that
+draft.
+
+03.12.26 - VERSION 1.1
+
+BEG BBGM section added after BEG Advanced
+Scenarios: an art spread and 14 scenarios (42-55) with
+their deployment maps, on pages 70-91.
+
+Contents, page numbers and links updated.
+
+03.12.26 - VERSION 1.01
+
+Minor edits to wording.
+

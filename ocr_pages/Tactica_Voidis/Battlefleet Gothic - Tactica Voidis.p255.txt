@@ -1,0 +1,85 @@
+SCENARIO ONE HUNDRED AND SIXTY
+
+SOURGE | WARP RIFT #24
+
+AUTHOR | ZHAI MORENN
+
+The hidden scenario from the Project Distant Darkness Revival ruleset. Prior to
+being a member of the Distant Darkness Revival project, Kor’vre Nua’ta served as
+the commander of a Tau light cruiser. His final mission before his disappearance
+was a strike against an Imperial convoy as part of a series of raids by the Commerce
+Protection Fleet aimed at unbalancing Imperial forces in the region.
+
+FORGES
+
+Tau: 1x Emissary Class Light Cruiser (Taros Pattern),
+commanded by Nua’ta, Ld 8; 3x Castellan Class Escorts
+(Taros Pattern).
+
+Imperial: 1x Heavy Transport; 3x Transports; 2x
+Sword Class Escorts.
+
+BATTLEZONE
+
+Set up a large gas giant with a 30cm long asteroid field
+in its gravity well.
+
+SET-UP
+
+The convoy must pass between the asteroid field and
+the planet. Nua’ta will deploy from the opposite side of
+the table from the convoy and must be in position by
+the time they arrive at the field. The 3 Castellans are to
+attack from the asteroid field after the convoy has
+passed. The Imperial escorts may not break formation
+or take offensive action until the convoy reaches the
+asteroid field.
+
+IMPERIAL GONVOY
+
+‘SGASTELLANS ATTACK
+FROM THE ASTEROID
+FEO
+
+NUATTA DEPLOYS HERE
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second.
+
+GAME LENGTH
+
+The game continues for eight turns, or until one fleet
+disengages.
+
+SPEGIAL RULES
+
+Upon reaching the asteroid field, the Imperial convoy
+is revealed to be a Dark Eldar trap. Replace the Swords
+and a single transport with Corsair class escorts. The
+heavy transport is replaced by a light cruiser with the
+following profile:
+
+Hits: 4 / Speed: 40cm / Turns: 90° / Shields:
+Shadowfield / Armour: 5+ / Turrets: 0
+
+Prow Weapon Batteries — 30cm - strength 6 — F
+Prow Phantom Lance - 30cm - strength 2 - F
+
+VICTORY CONDITIONS
+
+Conduct the battle as a skirmish. VPs as normal, except
+that Nua’ta’s Emissary counts for double VPs if it is
+hulked in a boarding action (representing the Dark
+Eldar boarding and capturing or slaughtering everyone
+they encounter). No ships are allowed to disengage
+except by moving off a table edge.
+
+The two transports which do not turn out to be
+Corsairs do not have a victory point value and are not
+an objective of any form once the Dark Eldar are
+revealed, to show that they have already been
+plundered of crew and cargo and are merely on
+autopilot.
+

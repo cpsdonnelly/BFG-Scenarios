@@ -1,0 +1,130 @@
+-~
+
+SCENARIO ONE HUNDRED AND EIGHTY-ONE
+
+COMMERGE RAIDERS
+
+SOURGE | WARP RIFT #38
+
+AUTHOR | ITALIANIMOOSE
+
+The standard convoy scenario focuses on smaller forces; this one features roving
+capital ship squadrons raiding commercial traffic. In the extreme it can tell the
+story of a planetary assault fleet caught off guard in the outer reaches.
+
+FORGES
+
+Both players decide on a points total. The attacker may
+select up to that total. The defender may select up to
+that total and also receives the points total divided by
+100 (rounding up) in transports: the standard
+transports for that fleet (a 750pt game requires 8
+transports, a 1500pt game 15).
+
+The defender may spend points from the main fleet on
+upgrading the transports to any valid cargo-carrying
+vessel (a human fleet may upgrade to heavy transports,
+fast clippers etc. but not Q-ships). If transports are
+replaced, the convoy’s transport capacity must stay the
+same: two transports can be replaced with a single
+heavy transport, or one transport by two fast clippers.
+This makes each vessel a more valuable target and
+takes points from the protective fleet.
+
+Cargo-carrying vessels selected as part of the main fleet
+list (such as Rogue Trader transports) do not count as
+transports for victory points, only as normal fleet
+members. The defender may take Q-ships and deploy
+them with the convoy, and fleets that can select cargo
+ships as part of their normal list can place these in the
+convoy; just keep track of which is which.
+
+BATTLEZONE
+
+Heavy organised raiders are easily detected by the
+sensors of colonies and stations, so such engagements
+take place in the outer reaches or deep space. Roll a Dé:
+1-3 outer reaches, 4-6 deep space.
+
+SET-UP
+
+The defender sets up first in the two convoy
+deployment zones. The Convoy Leaders zone may
+contain up to one third of the defender’s points of
+military ships.
+
+The Convoy zone may contain the balance, and any
+number of military ships may be held in reserve as the
+rearguard; these move on from the convoy board edge
+in turn 2.
+
+The attacker may move any ships/squadrons onto the
+board from either the escape corridor edge or up to
+30cm along the long board edges in turn 1. Each
+successive turn allows ships to enter from 30cm further
+along the long edges (but not the escape corridor
+edge): on turn 2 up to 60cm along the long board
+edges, and so on.
+
+The attacker must move at least one unit on in turn
+one. Any units not deployed when the game ends
+count as disengaged for victory points.
+
+ATTACKER = ATTACKER
+* TURN TURNS
+
+‘ATTACKER *
+», TURN 2
+
+ATTAGKER
+TURN
+
+ATTACKER
+TURN 3:
+
+30cM 30GM
+CONVOY”
+
+Savy ADERS
+
+“ATTACKER ATTACKER
+TURN 6 TURN
+
+FIRST TURN
+
+The attacker takes the first turn.
+
+GAME LENGTH
+
+The game lasts until all transports move through the
+escape corridor, are destroyed, or the attackers are
+destroyed or driven off.
+
+VICTORY CONDITIONS
+
+Each transport destroyed by the attacker is worth 100
+victory points (plus any points spent upgrading it).
+Each transport that moves off through the escape
+corridor is worth the same to the defender. The
+defender additionally receives victory points from
+disengaged, damaged or destroyed attacking ships as
+normal. If the attacker is destroyed or driven off,
+transports remaining on the table count for the
+defender.
+
+Reminder: the attacker only gains victory points from
+destroying transports, not escorts.
+
+‘The distinction between Trade
+and Warfare is seen only by those
+who have no experience of either.
+
+- Heironymo Sondar, High
+Master of Vervunhive
+
+__ RTTAGKER
+
+TURN 1
+
+acm @
+

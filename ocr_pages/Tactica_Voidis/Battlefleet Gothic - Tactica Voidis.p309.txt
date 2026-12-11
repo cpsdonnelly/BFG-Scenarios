@@ -1,0 +1,45 @@
+SCENARIO TWO HUNDRED
+
+SOURGE | WARP STORM AUTHOR | ANDY CHAMBERS
+
+The raider player may voluntarily activate one counter
+at the start of his own movement phase, to represent
+his forces detecting the approaching hunters. If any of
+the hunting player’s ships are using special orders, the
+attacking player may voluntarily activate up to two
+counters.
+
+Squadrons: Place one ship from the squadron on top
+of the counter. The rest of the squadron is placed in
+formation with the first ship, no closer to the enemy
+than the first ship placed.
+
+The ships may be deployed facing in any direction but
+all the ships in the squadron must be pointing in the
+same direction.
+
+Orbital defences, cruisers or battlecruisers: Place the
+orbital defence unit, cruiser or battlecruiser on top of
+the counter, facing in whichever direction the raider
+player chooses.
+
+The vessels docked at the planet may not move out of
+low orbit until they pass a Leadership test at the
+beginning of their turn. Note that this is not a
+command check so you can continue testing for each
+ship or squadron even if you fail a roll. Units moving
+out of low orbit may not be placed on special orders in
+the same turn.
+
+VIGTORY GONOIMTIONS
+
+The hunters and raiders score standard victory points
+for destroying or crippling ships, but the hunter
+receives no victory points for raider ships which
+disengage. Instead the hunter scores bonus VPs equal
+to the points value of any of his ships which are in low
+orbit over the raiders’ planetoid at the end of the game
+(they can quickly land and capture the raider’s base).
+The raiding player scores bonus VPs equal to 10% of
+the points value of any ships which disengage by the
+end of the game.

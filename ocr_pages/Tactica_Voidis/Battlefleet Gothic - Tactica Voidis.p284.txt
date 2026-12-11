@@ -1,0 +1,92 @@
+&
+=
+=
+=
+=
+—
+2
+=
+=
+:-
+|=
+
+SGENARIO ONE HUNDRED AND EIGHTY-THREE
+
+LET THEM BURN!
+
+SOURGE | WARP RIFT #40
+
+Solblades: scenario two. A supernova shockwave has caught a Tyranid tendril and
+the Hivemind is fleeing the blast. A daring Solblade has the task of destroying the
+leading Hiveship so the smaller creatures are more likely to get caught.
+
+FORGES
+
+The Solblade player may choose up to 250 points. The
+Tyranid player must choose a fleet of 1500 points.
+
+BATTLEZONE
+This battle can take place in any battlezone. Set up
+
+celestial phenomena per the rulebook or by mutual
+agreement.
+
+SET-UP
+
+The Tyranid fleet starts up to 30cm away from a short
+table edge. The Solblade enters from either long table
+edge.
+
+SOLBLADE ENTRY
+
+~~ SILBLADE ENTRY
+
+FIRST TURN
+
+The Tyranid fleet takes the first turn.
+
+GAME LENGTH
+
+The game continues until the Tyranid fleet has been
+destroyed or has escaped.
+
+SPEGIAL RULES
+
+The shockwave blast enters from turn two on, from the
+short table edge behind the Tyranid fleet, and moves
+15cm onto the table. At the start of each subsequent
+movement phase (both players) it moves 15cm
+forward. When a creature or ship is caught in the
+shockwave it is destroyed (the stem counts for
+measuring).
+
+AUTHOR | HORIZON
+
+Special barrage gunnery: each turn the Solblade
+vessels may choose to fire a barrage instead of their
+usual weapon batteries. For a capital ship, place a blast
+marker up to 15cm away, within the respective arc, per
+point of weapon battery strength; escorts place two
+blast markers per vessel up to 15cm away. These
+markers may not overlap or touch each other, cannot
+be removed in the following end phase, and in every
+end phase after that can be removed like a regular blast
+marker.
+
+VICTORY CONDITIONS
+
+The Tyranid fleet wins if it escapes the shockwave with
+at least 50% of its fleet value. The Solblade wins if it can
+prevent this.
+
+CAMPAIGN IDEAS
+
+Turn this into a running scenario in which the Tyranid
+fleet starts in the mercurial zone and must traverse
+each zone until it reaches deep space, with the Solblade
+getting an attempt at each stage (consider a 2500-point
+Tyranid fleet). The shockwave could move faster in the
+zones closer to the sun and slow down further away,
+while the Solblade adds reinforcements in the Outer
+Reaches and Deep Space zones.
+

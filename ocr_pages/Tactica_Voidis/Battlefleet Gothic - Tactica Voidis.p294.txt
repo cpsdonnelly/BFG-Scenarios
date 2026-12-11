@@ -1,0 +1,79 @@
+SCENARIO ONE HUNDRED AND NINETY-ONE
+
+THE FALL OF HYORA
+
+SOURGE | WARP RIFT #45
+
+Drop pod: random hex of the OPR game board. A
+team of 5 marines armed with bolters lands with a drop
+pod. Take the centre of the hex as the starting point
+and move the Drop Pod D6 x 2.5cm with the scatter
+die. If the drop pod hits a unit after scattering, this unit
+receives a (A4, AP1) hit.
+
+A single capital ship can only provide orbital support
+once and must move again on the following turn as it is
+exposed to the high gravitational pull. If, for whatever
+reason, it cannot move at least 5cm afterwards, it
+crashes to the surface and is considered destroyed.
+
+VICTORY GONDITIONS
+
+Secessionists: Each successfully executed orbital
+support counts as one victory point. Each capital ship
+or escort squadron that disengages over the escape
+zone or flies over the edge of the zone and disengages
+counts as one victory point. Ifa ship tries to disengage
+while a Kill Team boarding action is still taking place
+on it, the result of the Kill Team match will still affect
+the victory point.
+
+Loyalists: Each successfully executed orbital support
+counts as one victory point. Each destroyed
+Secessionist capital ship or escort squadron counts as
+one victory point.
+
+PRE-MADE FLEET LISTS: LOYALISTS
+
+Fleet 1 (740pts): Armageddon Battlecruiser; 2 Space
+Marine Strike Cruisers; 3 Space Marine Gladius
+Frigates; 2 Space Marine Hunter Destroyers.
+
+Fleet 2 (740pts): Overlord Battlecruiser; Lunar Cruiser;
+Space Marine Strike Cruiser; 3 Sword Frigates; 3 Cobra
+Destroyers.
+
+Fleet 3 (730pts): Retribution Battleship; Space Marine
+Strike Cruiser; 2 Space Marine Vanguard Cruisers.
+
+Fleet 4 (750pts): Space Marine Battlebarge; Space
+Marine Strike Cruiser; 4 Space Marine Gladius
+Frigates.
+
+Fleet 5 (750pts): 2 Space Marine Strike Cruisers; 2
+Space Marine Vanguard Cruisers; 2 Dauntless Light
+Cruisers.
+
+AUTHOR | DOUBLEBASEFANATIC
+
+PRE-MADE FLEET LISTS: SEGESSIONISTS
+Fleet 1 (750pts): Overlord Battlecruiser; Cardinal
+
+Battle Cruiser; Space Marine Strike Cruiser; 3 Sword
+Frigates; 3 Cobra Destroyers.
+
+Fleet 2 (735pts): Chaos Acheron Heavy Cruiser; 2
+Space Marine Strike Cruisers; 3 Space Marine Gladius
+Frigates; 3 Chaos Infidel Raiders.
+
+Fleet 3 (750pts): Space Marine Battlebarge; 2
+Dauntless Light Cruisers; 3 Sword Frigates.
+
+Fleet 4 (750pts): Space Marine Battlebarge; Space
+Marine Strike Cruiser; 4 Space Marine Gladius
+Frigates.
+
+Fleet 5 (750pts): 2 Space Marine Strike Cruisers; 2
+Space Marine Vanguard Cruisers; 2 Dauntless Light
+Cruisers.
+

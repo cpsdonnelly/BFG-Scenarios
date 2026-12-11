@@ -1,0 +1,75 @@
+on
+
+LONE SHIP MUST EXIT HERE
+
+ao
+je
+
+SCENARIO TWO HUNDRED AND ONE
+
+TORPEDO RUN
+
+SOURGE | WARP STORM
+
+AUTHOR | DAVID CAMBURN
+
+A historical refight scenario from the Planet Killer fanzine preview. This mission
+can be played at two levels. The smaller version is simply an attack by torpedo
+destroyers on an enemy cruiser. The second version is as a historical engagement,
+recalling the famous pursuit and destruction of the Chaos Battleship Bloodwake.
+Any resemblance between this scenario and the famous WW2 film “Sink the
+
+Bismarck” is wholly deliberate.
+
+FORGES
+
+The Chaos player chooses a single warship, this can be
+a cruiser, battlecruiser or battleship depending on the
+size of game you want. The Imperial player takes a
+single Cruiser, and sufficient escort ships to equal the
+Chaos player’s points value. These escort ships should
+comprise a large number of torpedo-armed ships to
+keep in the spirit of the scenario. If you like you could
+reverse the forces and have a single Imperial ship being
+chased by a Chaos Cruiser and her escorts.
+
+BATTLEZONE
+
+The scenario takes place in deep space or the outer
+reaches of a system. There should not be too much
+cluttering scenery.
+
+SET-UP
+
+The lone warship deploys so that it must cross the
+longest part of the table. The other player deploys
+along either side of the table (see the map). Contact
+markers are used for his squadron and Cruiser in the
+same way as the Convoy scenario.
+
+LONE SHIP STARTS HERE
+
+pe
+
+FIRST TURN
+
+The players roll a D6. Whoever gets the highest may
+take either the first or second turn.
+
+GAME LENGTH
+
+The scenario lasts until the lone warship leaves the
+opposite edge of the table, or is destroyed. This is really
+death or glory.
+
+VICTORY CONDITIONS
+
+If the lone warship leaves the table on the opposite
+edge without being crippled, then it is a Decisive
+victory for him. If the ship is crippled but still manages
+to escape then it is a Marginal victory. If the lone ship is
+destroyed or immobilised it is a Decisive victory for his
+opponent. However if the attacker has lost more than
+half of his original force it is only a Marginal victory,
+there is a limit to the price higher command will pay!
+

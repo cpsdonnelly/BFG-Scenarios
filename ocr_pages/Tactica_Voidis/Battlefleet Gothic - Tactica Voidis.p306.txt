@@ -1,0 +1,92 @@
+SCENARIO ONE HUNDRED AND NINETY-NINE
+
+CONVOY VARIANTS
+
+SOURGE | WARP STORM AUTHOR | A.CHAMBERS, P.STAFA, M.POWERS
+
+Having played a lot more convoy runs (Scenario 6, p74 in Battlefleet Gothic) two
+things have made themselves apparent. Firstly the opposition gets a little predictable
+after a few runs (assault boats, more assault boats and then some more assault
+boats). Secondly certain ships (notably Eldar cruisers) can't make an appearance
+due to the 200 points upper limit on the attacking ships. So for a bit of fun I've
+knocked together some alternative forces tables for generating lurking piratical
+
+swine attempting to bushwack the convoy.
+
+BATTLEZONE
+
+The convoy could be attacked near a planet, or out in
+deep space, so set up celestial phenomena in any
+mutually agreed fashion. If you wish, you can use
+battlezone generators for the Convoy scenario. Roll to
+see which region of space the convoy is moving
+through
+
+and then generate celestial phenomena on the
+appropriate battlezone generator.
+
+SET-UP
+
+The attacking player sets up first. Place a face down
+Contact marker on the table for each capital ship,
+squadron, deadfall missile or attack craft cluster.
+Markers must be placed at least 30cm apart and may
+not be placed within 30cm ofa table edge. If all of the
+counters cannot fit onto the table, start to double them
+up by placing an extra counter on top of each one
+already placed.
+
+The convoy player then rolls a D6 to determine which
+short table edge the convoy enters from. Place one ship
+from the convoy at the edge of the table to mark the
+point where the convoy will move on from. The convoy
+may not enter the table within 45cm of either of the
+long table edges.
+
+‘GONVOY ZONE
+
+FIRST TURN
+
+The convoy player takes the first turn. The convoy
+moves onto the table from the point indicated. Any
+ships which do not enter the table on the first turn
+must move on in the second convoy player’s turn. Any
+convoy ships which fail to enter play on the second
+turn are considered to be lost in the warp and do not
+take part in the game.
+
+SPEGIAL RULES
+
+The attacker's face down counters are activated by a
+convoy vessel moving within 30cm of them. Turn the
+activated counter face up as soon as the vessel moves
+within range and then complete the vessel’s movement.
+Once the convoy player’s Movement Phase is finished,
+deploy the attacking forces for any activated counters
+as follows.
+
+The attacking player may voluntarily activate one
+counter at the start of his own Movement Phase to
+represent his forces detecting the approaching convoy.
+If any of the convoy player’s ships are using special
+orders the attacking player may voluntarily activate up
+to two counters.
+
+Deadfall torpedoes
+
+Replace the Contact marker with a D6+2 Strength
+torpedo salvo. The attacking player may orientate the
+torpedo salvo to fire in whichever direction he wishes.
+The torpedoes have a speed of 30cm and start moving
+in the next Ordnance Phase.
+
+Attack Craft
+
+Replace the Contact marker with D3+1 squadrons of
+attack craft. The attacking player can select any mix of
+fighters, bombers or assault boats and may place them
+together into a wave if he wants. The attack craft start
+moving in the next Ordnance Phase.
+
+:
+

@@ -1,0 +1,95 @@
+SGENARIO ONE HUNDRED AND SIXTY-SIX
+
+ORK STATION RAID
+
+SOURGE | WARP RIFT #26
+
+AUTHOR | REG STEINER
+
+Ork raiders against an Imperial orbital installation. The Imperial ships are
+powered up and waiting for the “all clear” to run for the jump point, and the Orks
+
+are out to destroy the station.
+
+FORGES
+
+Imperial: 6 cargo supply/fuel ships; 4 Sword class
+escorts; 2 Dominator cruisers; 2 Firestorm escorts; 1
+orbital terminal station.
+
+Ork raiders: 2 Terror Kroozers; 4 Ravager escorts; 4
+Onslaught escorts; 1 Kill Kroozer escorted by 4
+Savages; 6 Ramship escorts.
+
+If ships must be substituted to fit a player’s collection,
+the replacement must be as close a fit as possible (a
+ship with no attack craft launch capacity must be
+replaced by one without).
+
+BATTLEZONE
+
+Place a medium or large planet 30cm from the exact
+centre of the table, to the left or right of centre toward a
+short table side, as close to equidistant from either long
+edge as possible.
+
+The Orbital Terminal is placed 20cm from the edge of
+the planet, toward the nearest short table edge, on an
+imaginary line with the planet’s centre. The station is a
+“way station” for the system’s jump routes. The planets
+are uninhabitable.
+
+The station has a single weapons battery of strength 8
+with a 360-degree fire arc, and 3 bombers with 3
+fighters in total.
+
+SET-UP
+
+All Imperial ships are in three groups close to the
+station, but no closer than 20cm to the planet. The
+cargo ships are not part of the warship deployment.
+The Imperial naval forces are two separate groups of 1
+Dominator, 2 Sword Escorts and 1 Firestorm Escort
+each. The scenario is meant for a separate player to
+command each of the three Imperial groups, so the
+stay-or-leave decision is a group effort (if there are too
+few players, the cargo ship group can be run by a player
+with warships).
+
+OGM FROM THE
+n> TABLE CENTRE
+
+Ls
+
+ORBITAL
+TERMINAL XN
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second.
+
+GAME LENGTH
+
+The game continues for eight turns, or until one fleet
+disengages.
+
+SPEGIAL RULES
+
+Jumping away: To make a jump, each of the three
+groups must start near the station and make two
+consecutive “All Ahead Full” moves towards the near
+short table edge. Only the first must be checked with a
+command roll; the second is automatic (just roll the
+distance). If ships have not exited the near short table
+edge after the second move they are removed anyway,
+having successfully jumped.
+
+VICTORY CONDITIONS
+
+The Ork mission is to destroy the station behind the
+planet. The Imperial forces are on orders to other
+systems. Victory points are awarded normally,
+although individual players’ kill scores seem to be what
+players compare.
+

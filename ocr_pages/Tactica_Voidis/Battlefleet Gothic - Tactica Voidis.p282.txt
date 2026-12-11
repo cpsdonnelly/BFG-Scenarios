@@ -1,0 +1,116 @@
+SGENARIO ONE HUNDRED AND EIGHTY-TWO
+
+THE MASTER NODE
+
+SOURGE | WARP RIFT #40
+
+AUTHOR | HORIZON
+
+Solblades: scenario one. In the Fourth Tyrannic War small elite Imperial strike
+forces (Solblades) hit and run against the Tyranid tendrils. A tendril of Nautilon
+has engulfed an Imperial planet and is feeding on it to strengthen itself for the push
+toward Terra. Intel says a master hive node is on the planet; killing it will cause a
+setback in the surrounding fleet. Games are 250 points of Imperial assets against
+
+1500 points of Tyranids.
+
+SOLBLADE RULES IN BRIEF
+
+Solblades are one to three warships (often escorts
+only). The Tyranids use the Battlefleet Gothic
+Remastered fleetbook with changes; each Hiveship
+takes a squadron of 6-12 Escort drones and may add
+1-12 Kraken or Vanguard escorts, in squadrons of 3—
+12; hivemind evolutions are not allowed by default.
+
+Damaged escorts: when an escort suffers a hit that
+would destroy it, roll a Dé. 1-3 Out of Action: the
+vessel is out of the fight (blast marker in contact, drifts
+5cm in a random direction each turn; in the end phase
+a1 means it is lost). 4-5 Damage Control: move
+directly forward half speed, then roll again with +1
+(single bonus). 6 Battles On: add a blast marker; the
+escort stays in the game. Escorts may operate alone
+without squadron coherency, and Solblade vessels need
+not test leadership to fire at other than the nearest
+target. Teleport attacks ignore the lesser-hit-points
+restriction.
+
+Attack craft: each launch bay carries three markers of
+each type. A marker shot down by spores returns to the
+carrier on a D6 roll of 44; otherwise it is removed from
+the pool.
+
+Silent running: a ship can run silent without a
+command check, declared at the start of the movement
+phase. It cannot be targeted unless detected or if it acts,
+drifts 10cm forward, has shields of zero and cannot use
+special orders, shoot or launch ordnance. A Tyranid
+that ends movement within 10cm detects it (a Hiveship
+senses anything within 20cm).
+
+Swarm bases: Tyranid escort squadrons can be
+represented on 120mm swarm bases (2-6 escorts
+each); measure from the centre stem, the whole swarm
+fires if the stem is in range, and blast markers affect
+every escort on the base.
+
+FORGES
+
+The Solblade player may choose up to 250 points. The
+Tyranid player must choose a fleet of 1500 points.
+
+BATTLEZONE
+
+This battle is most likely in the inner or primary
+biosphere of a system.
+
+Place one medium planet in the centre of the table.
+Determine one long table edge as sunward. Place D3-1
+asteroid fields and D3-1 gas clouds randomly in each
+60cm x 60cm quadrant, or set up phenomena by
+mutual agreement.
+
+SET-UP
+
+The Solblade enters from either short table edge. The
+Tyranid fleet is set up around the planet, in a perimeter
+between 30cm and 45cm away from the planet’s edge,
+with the creatures abeam to the planet.
+
+TYRAQJO DEPLOYMENT ZONE
+
+=
+=
+g
+=
+=
+5
+
+FIRST TURN
+
+The Solblade takes the first turn.
+
+GAME LENGTH
+
+The game continues until the Solblade makes a
+successful landing or has been destroyed.
+
+SPEGIAL RULES
+
+The Solblade must try to reach the planet. If it lands at
+least two Thunderhawks or Assault Craft on the planet
+it counts as a win. To do so a Solblade vessel must be
+within the planet’s gravity well and launch the attack
+craft; in the Ordnance phase they must reach the
+planet’s edge. For gaming purposes the Solblade keeps
+two attack craft on standby, with no Reload Ordnance
+needed to activate them.
+
+If the Solblade has no attack craft, drop pods are used
+with the same effect: a capital ship has two drop pods,
+an escort one, and the ship must touch the planet
+template.
+
+‘AMINA 30W18105
+

@@ -1,0 +1,82 @@
+SCENARIO ONE HUNDRED AND SEVENTY-SIX
+
+BATTLES IN THE WARP
+
+SOURGE | WARP RIFT #30
+
+AUTHOR | DAN LEE
+
+Fighting space battles in the Warp is suicidal, but some admirals are desperate or
+crazy enough to try. Auguries do not work in the warp and ships must divert power
+to the Geller field, which maintains a bubble of real space around them. Best fought
+as a one-off battle both players agree on beforehand, or as a twist in a narrative
+campaign. Small forces work best (a small fleet engagement or cruiser clash), as the
+
+rules are chaotic.
+
+BATTLEZONE
+
+There is no solar wind or starlight in the warp, so there
+is no need to roll for a sunward table edge (for Eldar
+movement, assume they always face away from the
+sunward edge). Roll a D6 on the generator:
+
+1 Warp tsunami: roll a Dé at the start of each player
+turn. Ona 6a tsunami occurs: every ship or squadron
+must pass a leadership test or be attacked by a strength
+2D6 lance battery (rolled separately for each). Shields
+and brace for impact apply as normal. If multiple
+tsunamis are generated, roll one D6 per turn and
+continue to roll each turn until all have arrived.
+
+2 Warp current: draw an arrow D3 x 10cm long,
+direction by scatter dice. Any ship crossing the arrow
+immediately moves in the arrow’s direction by 2D6cm
+without changing facing. If two currents cross, apply
+both in full.
+
+3 D3 Warp Currents.
+
+4 Shoal of Warp predators: D3 x 5cm by D3 x 5cm.
+Any ship in base contact with a shoal during
+movement suffers D6 hit and run attacks at the end of
+the movement phase. In every end phase, move each
+shoal Décm toward the nearest ship.
+
+5 D3 Shoals of Warp Predators.
+
+6 Ghost planet: place a small planet on the table. At
+the start of each player turn roll D3 and multiply by
+5cm to get the size of its gravity well.
+
+SPEGIAL RULES
+
+Beyond the Geller field: anything that passes beyond a
+ship’s Geller field begins to break down. Lances hit on a
+5+ if the target is over 30cm away and 6+ over 45cm.
+Weapons batteries suffer a right column shift for every
+15cm (or part thereof) the target is away. Ordnance
+waves lose a single squadron or torpedo at the end of
+each Ordnance phase. Teleport attacks do not work.
+Nova cannons may not be fired.
+
+Geller field failure: at the start of each end phase every
+ship or escort squadron that has taken a point or more
+of damage in the current turn, or is in contact with
+blast markers, makes a Geller field check. Roll 1D6 and
+add one for each point of damage taken that turn, plus
+one for each blast marker in contact (escort squadrons
+do not add damage taken, as damaged escorts are
+destroyed). Subtract the ship’s remaining hit points or
+the squadron’s remaining number of escorts. The ship
+or squadron then suffers a number of hit and run
+attacks equal to what remains as warp predators and
+daemons materialise on board; for escort squadrons
+the hits are distributed as evenly as possible.
+
+Battles in the warp work normally in all other respects:
+ships move normally, can disengage (an emergency
+real-space transition) and have shields. Losing shields
+is not the same as losing the Geller field.
+
+a

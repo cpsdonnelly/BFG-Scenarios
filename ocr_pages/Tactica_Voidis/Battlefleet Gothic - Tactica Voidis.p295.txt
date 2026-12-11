@@ -1,0 +1,103 @@
+SCENARIO ONE HUNDRED AND NINETY-TWO
+
+THE SHATTERED GATE
+
+SOURGE | WARP RIFT #47
+
+Astropathic choirs confirm a xenos Webway Gate of Aeldari origin in orbit above
+the dead world Cindara II, pulsing with energy on a par with a warp rift. Heretic
+Astartes, Ork Freebooters and Eldar craftworld vessels are converging on it. The
+Imperial orders: secure or annihilate the artefact, prevent Chaos from defiling it,
+and record all data for the Mechanicus.
+
+FORGES
+
+Each player brings a fleet of between 750 and 1250
+points, as agreed beforehand. If Eldar are present, the
+Eldar player must take the role of the Gate’s Protectors
+(Defenders).
+
+BATTLEZONE
+
+A regular 6x4 board. Place the Webway Gate (a large
+terrain piece) in the exact centre. Place D6+2 celestial
+phenomena (asteroid fields, gas clouds, dust nebulae or
+planets) around the table, none within 15cm of the
+gate.
+
+SET-UP
+
+Roll off; the winner chooses one of the long table edges.
+Each player deploys within 30cm of the long edge. The
+Eldar Protector fleet (if present) must deploy last,
+anywhere within 30cm of the Webway Gate.
+
+ONE PLAYER: WITHIN 306M OF A LONG EDGE
+
+ELDAR PROTECTOR
+
+FLEET WITHIN
+) 300M OF THE GATE
+
+OTHER PLAYER: WITHIN S0GM OF THE OPPOSITE LONG EDGE 4
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second.
+
+GAME LENGTH
+
+The battle lasts six turns or until one fleet disengages.
+
+SPEGIAL RULES
+
+Eldar reinforcements: If Eldar are one of the fleets
+they may keep one squadron of escorts or a single
+cruiser off the table. At the start of turn 3 they may
+bring it in through the Webway Gate, placing the
+ship(s) touching the Gate’s base edge facing any
+direction. They act normally from that turn onwards.
+
+AUTHOR | TURBIDIOUS TOM
+
+The Webway gate: The Gate counts as an immobile
+structure with 10 hits, 6+ armour, holofields and 3
+turrets (the defender rolls for holofields if Eldar are not
+present, at the start of the game). It does not fire, move
+or take special orders.
+
+If destroyed, remove it immediately and resolve a
+massive explosion: every ship within 15cm takes D6
+lance hits, each resolved against shields/armour. The
+blast wave creates a temporary rift: use the warp rift
+rules for the rest of the game, placing it where the Gate
+was. In addition, for the rest of the game any leadership
+check within 15cm suffers -1.
+
+VICTORY CONDITIONS
+
+Calculate victory conditions as normal, with the
+following additions.
+
+Non-Eldar players: a player who destroys the Webway
+Gate claims 200 victory points; one who claims the
+Gate without destroying it claims 300. To control the
+Gate, at the end of the game have at least one friendly
+capital ship within 10cm and no enemy ships within
+10cm of that ship.
+
+Eldar players: if the Eldar player keeps the Gate intact
+and free from enemy control at the end of the game he
+claims 300 victory points.
+
+Total victory points from objectives and enemy ships
+destroyed; the side with the most wins.
+
+‘Less exalted minds might waver to
+learn the secrets of the xenos. But
+
+we are stronger. We are better.
+
+~ Archmagos Nerovian
+

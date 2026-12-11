@@ -1,0 +1,115 @@
+SCENARIO ONE HUNDRED AND FIFTY-FOUR Cs
+
+GONVOY BATTLE
+
+SOURGE | WARP RIFT #19
+
+AUTHOR | GELS
+
+An Imperial merchant convoy is en route to its destination, carrying enormous
+amounts of valuable cargo, when a large enemy fleet appears and begins to engage.
+While initially trying to avoid battle in order to protect its cargo, the Imperial
+
+convoy is eventually trapped and must defend itself. The attackers must destroy as
+many Imperial transports as possible before the battle is over. From the Anargo
+
+Sector Project.
+
+FORGES
+
+The Imperial convoy may have any number of
+transport ships, each with a different transport
+capacity. However, for every 100 points of military
+vessels (using the Imperial Navy, Adeptus Astartes,
+Rogue Trader or Adeptus Mechanicus lists), the
+convoy must have 1.5 transport capacity points. For
+example, in a game of 2000 points, the convoy must
+have 30 transport capacity points divided between its
+transports. These 30 points could be divided amongst
+fifteen freighters, three heavy barges or a variety of
+other selections. Any upgrades made to the transports
+count towards these 2000 points. The attacker has an
+equal amount of points as the defender, the Imperial
+convoy.
+
+BATTLEZONE
+
+The convoy may be attacked anywhere, even in orbit of
+its destination or point of departure. Often, convoys
+will be attacked in deep space, just as they emerge from
+the warp. Any method for placing celestial phenomena
+which can be mutually agreed upon by the players is
+acceptable.
+
+SET-UP
+
+The attacker must split his forces so that between 25%
+and 50% of his fleet (calculated in terms of point cost,
+not number of ships) belongs to attack group A and the
+rest belongs to attack group B. The attacker first
+deploys attack group B, then the Imperial convoy
+deploys and finally the attacker deploys attack group A.
+Note that all ships in each deployment zone must face
+the same direction, as indicated in the deployment
+map.
+
+Attack groups A and B may be deployed up to 30cm
+from their short table edge, and the Imperial convoy
+may be deployed anywhere on the tabletop, but not
+within 30cm of the enemy. The set-up represents attack
+group B chasing the convoy into the jaws of attack
+group A.
+
+ATTACKER
+GROUP &
+
+ATTACKER
+GROUP A
+
+DEFENDER
+CONVOY
+
+—_>
+
+—<
+
+FIRST TURN
+
+Each player rolls a dice and the player with the higher
+score may choose whether to go first or second.
+
+GAME LENGTH
+
+The battle continues until either fleet has disengaged or
+been destroyed.
+
+SPEGIAL RULES
+
+The attackers have successfully brought the Imperial
+convoy to battle. Some attacking ships are kept in
+reserve at a distance, hoping to hunt down any fleeing
+transports that have disengaged and split away.
+Knowing that their best chances for survival lie in
+maintaining formation, not even the captains of the
+Navis Mercantilis will disengage from this battle unless
+forced. To represent this, the transports in the Imperial
+convoy may only disengage if they have been crippled.
+If able to disengage successfully, it is assumed that they
+have made it to safety (see Victory Conditions). All
+other ships on either side may disengage as normal.
+
+VICTORY CONDITIONS
+
+The success or failure of the convoy depends on how
+many transports survive the attack. Calculate the
+percentage of surviving transports based on transport
+capacity points. Crippled transports count as having
+lost half their cargo (i.e. transport capacity points),
+
+rounding down. 4
+0% survival - The entire convoy has been annihilated, a
+and the defeat is a major blow to the Navis Mercantilis +
+
+and the many Imperial worlds, armies and fleets
+awaiting supplies.
+

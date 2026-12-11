@@ -1,0 +1,100 @@
+SCENARIO ONE HUNDRED AND NINETY-THREE
+
+BATTLE OF SRINAGAR
+
+SOURGE | WARP RIFT #46
+
+The Word Bearers under Kor Phaeron, helped by the wizard Tenebrus of the Black
+Legion, attack the astropathic relay station of Srinagar to discover the nature and
+location of the Star Child. Battlegroup Iotus, led by Group Mistress Athagey, is
+
+tasked with defending the world.
+
+FORGES
+
+Both fleets are 2000 points. The Imperial Navy
+Defender must contain the Saint Aster as flagship and
+Group Mistress Athagey as Fleet Commander, and the
+Cantatum Bellum. The Chaos Word Bearers Attacker
+must contain the Dominant Will and Black Cardinal
+Kor Phaeron as Fleet Commander.
+
+BATTLEZONE
+
+The battle takes place in the primary or inner
+biosphere. Place a medium terrestrial planet (11-
+20cm) at the centre of the table with medium gravity,
+and a second little terrestrial planet (1-10cm) with
+medium gravity in orbit (1-30cm): Srinagar and its
+moon. Teleportation cannot occur in the gravity well of
+Srinagar (interference from the relay station).
+
+Srinagar is a binary system with two adjacent
+sunwards. At the start of each round roll 1D6: on a 5-6
+a Radiation Burst occurs (Remaster Rulebook p.115).
+
+SET-UP
+
+The Defender can place his ships anywhere on the table
+but more than 30cm from any edge, either on patrol or
+on standby in high orbit within the planet’s gravity
+wells. The Attacker can place his fleet within 15cm of
+one of the table edges that is not sunward.
+
+The Defender places first, then rolls a Dé: on 1-3 the
+Attacker places on one edge, on 4-6 on the other
+(decide which beforehand). The Cantatum Bellum is
+placed last, between Srinagar and the Attacker fleet, at
+least 15cm from any Attacker ship.
+
+SUNWARD
+
+OFFENDER
+DEPLOYMENT
+TONE
+
+ATTAGKER DEPLOYMENT ZONE 4-6
+
+f=
+
+ATTACKER DEPLOYMENT TONE 1-3
+
+AUTHOR | GAGASSI
+
+FIRST TURN
+
+The players roll a D6; the highest may take either the
+first or second turn.
+
+GAME LENGTH
+
+See Victory Conditions.
+
+SPEGIAL RULES
+
+The Cantatum Bellum starts in “Silent Running”: it
+cannot be targeted until it attacks or launches
+ordnance, moves at no more than half speed and
+cannot be on special orders. If destroyed, it explodes as
+a Warp Drive Implosion and the blast creates a
+temporary rift (use the warp rift rules for the rest of the
+game) in its place.
+
+VICTORY CONDITIONS
+
+Attacker: launch at least one planetary assault (a
+capital ship in the planet’s gravity well during its turn;
+it can do nothing else that turn) to deploy troops on
+the relay station, then leave the battlefield with at least
+half his capital ships, including the flagship, by a table
+edge that is not sunward.
+
+Defender: prevent the planetary assault and destroy as
+many Chaos ships as possible. If after 10 rounds there
+is no planetary assault, or the enemy flagship is
+destroyed, the Defender wins. If the Attacker launches
+the assault but leaves with less than half his ships it is
+only a Pyrrhic victory.
+
+ART - DMITRY BRUSHRAY
+

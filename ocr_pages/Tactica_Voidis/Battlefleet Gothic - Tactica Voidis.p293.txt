@@ -1,0 +1,105 @@
+Tepe
+
++
+
+SCENARIO ONE HUNDRED AND NINETY-ONE
+
+THE FALL OF HYDRA
+
+SOURGE | WARP RIFT #45
+
+AUTHOR | DOUBLEBASEFANATIC
+
+A narrative one-day campaign scenario in the Badab setting, played as a six-player
+Battlefleet Gothic game linked to Kill Team boarding actions and a One Page Rules
+(OPR) ground battle on the planet Hyra. The artificial moon Corosia has crashed
+onto Hyra, ringing the world with debris and exposing its secret core. The Loyalists
+want to destroy what lies beneath; the outnumbered Secessionists on the surface
+depend on orbital support, or on their starships to escape.
+
+FORGES
+
+Both the Secessionist and Loyalist sides consist of 3
+players each. Each player chooses one of the pre-made
+fleet lists before the game. All three players on each
+side act as one player when it comes to turn order or
+the use of command re-rolls. Loyalists have 3 re-rolls
+and Secessionists 2; the re-rolls count for the side, not
+the individual player.
+
+BATTLEZONE
+
+The game takes place on a 180cm x 120cm table. The
+planet Hyra is located in the centre of the battlefield.
+The deployment zones are located at the long edges of
+the battlefield as shown in the picture. There are
+several debris fields around Hyra that were created by
+the impact of the moon “Der Rotstern”.
+
+SET-UP
+
+The players take it in turns to place their fleets in the
+respective deployment zone, starting with the
+Secessionists. Once all players have placed their fleets,
+each side rolls dice to determine which of their capital
+ships is affected by a Kill Team boarding action.
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second.
+
+GAME LENGTH
+
+The game lasts for ten turns.
+
+SPEGIAL RULES
+
+Kill team boarding action: The outcome of each Kill
+Team game influences the fate of the respective ship. If
+the opposing side wins, the winner of the match rolls a
+D6 and checks the Catastrophic Damage Table. The
+effect occurs as soon as the Kill Team match is decided,
+regardless of which phase the BFG game is in (your
+own or the opponent’s).
+
+1-2 Drifting hulk: the boarders cause considerable
+damage to life support; the crew is reduced below the
+level needed to operate the ship.
+
+3-5 Plasma drive overload: the boarders fight their
+way to the plasma drives and initiate an overload.
+
+6 Warp drive implosion: the boarders fight their way
+to the warp drive and initiate an implosion.
+
+Gravity well: Due to the very high mass of the planet
+Hyra, it has a 20cm gravity well around it. Shipwrecks
+within this area are pulled towards the planet. At the
+beginning of the movement of the wreck and after
+every complete 10cm movement, it automatically
+performs a 45° rotation towards the centre of the
+planet. As soon as the wreck touches the planet’s
+template with its base, it is considered destroyed, is
+removed from the table and has an effect on the planet
+and the battle taking place there.
+
+The rain of debris: all hexes of the OPR game board.
+Each unit receives a (A3, AP2, Qua 4+) hit.
+
+Orbital support: Orbital support can only be
+performed by capital ships (a cruiser-sized ship can
+perform 1 orbital support; a battleship can perform 3).
+Ifa ship wants to do so, it must remain on the planet’s
+template for an entire turn and may not perform any
+other actions (except Brace for Impact). In the end
+phase of this turn, the commander may decide whether
+to drop troops or carry out an orbital bombardment,
+which has an effect on the OPR battle on the surface.
+
+Orbital bombardment: selectable hex of the OPR
+game board. Each unit in the hex receives a (A5, AP3,
+Qua 3+) hit. Combined units count as one unit that
+receives the hit once.
+
+CONTINUED ON NEXT PAGE >
