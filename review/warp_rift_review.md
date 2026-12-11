@@ -530,4 +530,18 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR219. Do not falter! (Solblades, scenario six).** What: Campaign ideas (Warhammer 40,000, Epic Armageddon, a transport escape scenario) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 219.
+## The Trap (Warp Rift 42 (file WarpRift42.pdf; printed issue number not checked); the contents page calls it 'The Trap (Page 37), a scenario by Francis', PDF p. 38 (contents: page 37; printed page 38))
+
+**WR220. The Trap.** What: 'Kor Caste Orbital City' is not found in the booklet, which lists a 'Tau Orbital City' (150 points) in 12_tau-allies.md. The source's name and its points value are not checked against the booklet. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR221. The Trap.** What: Smaller table: 'add 1 turn to when the defender arrives' and 'may not deploy further up the table until turn 3' are two separate restrictions, and the source does not say how they combine on a table 60cm or more shorter. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR222. The Trap.** What: Reinforcement distance: 'up to 30cm along the long table edges for each turn after the first' and 'up to 90cm along one of the long edges, measured from the defender's table edge' is printed in the example. The example's 90cm is the source's own figure, and the rule does not say whether it is cumulative with the turn count. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR223. The Trap.** What: Homebrew: 'other defences than the official ones may be taken' is printed, but the source does not say which official list applies when players disagree. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR224. The Trap.** What: Campaign and homebrew suggestions are printed on the page. They are not scenario rules, so the homebrew paragraph is transcribed as a rule only where it limits what may be taken. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR225. The Trap.** What: Defender's ships: 'up to 500 points of ships as reinforcements' is printed, but the source does not say whether the 500 points are split between the first and later turns. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 225.
