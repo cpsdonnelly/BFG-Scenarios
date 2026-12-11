@@ -181,4 +181,111 @@ class Diagram:
     def save(self, path):
         out = self.img.resize((W, H), Image.LANCZOS)
         out.save(path, optimize=True)
+        self.write_geometry(path)
         return out
+
+    # ---- machine-readable geometry (written next to the PNG)
+    def write_geometry(self, path):
+        import json, os, re, statistics
+        prims = self._log
+        texts = [p for p in prims if p["kind"] == "text"]
+        dims = []
+        for p in prims:
+            if p["kind"] == "dim" and p.get("label"):
+                m = re.search(r"(\d+(?:\.\d+)?)\s*cm", p["label"])
+                if m:
+                    length = math.hypot(p["x1"] - p["x0"], p["y1"] - p["y0"])
+                    cm = float(m.group(1))
+                    dims.append({"from": [p["x0"], p["y0"]], "to": [p["x1"], p["y1"]], "label": p["label"],
+                                 "cm": cm, "length_units": round(length, 1), "units_per_cm": round(length / cm, 3)})
+
+        def seg_dist(px, py, p):
+            ax, ay, bx, by = p["x0"], p["y0"], p["x1"], p["y1"]
+            dx, dy = bx - ax, by - ay
+            n = dx * dx + dy * dy
+            t = 0 if n == 0 else max(0, min(1, ((px - ax) * dx + (py - ay) * dy) / n))
+            return math.hypot(px - (ax + t * dx), py - (ay + t * dy))
+
+        have = {(d["label"], tuple(d["from"])) for d in dims}
+        segs = [p for p in prims if p["kind"] in ("line", "dim", "arrow") and (p["x0"], p["y0"]) != (p["x1"], p["y1"])]
+        for t in texts:
+            m = re.fullmatch(r"\s*(\d+(?:\.\d+)?)\s*cm\s*", t["text"] or "")
+            if not m or not segs:
+                continue
+            best = min(segs, key=lambda p: seg_dist(t["x"], t["y"], p))
+            if seg_dist(t["x"], t["y"], best) > 70 or (t["text"], (best["x0"], best["y0"])) in have:
+                continue
+            if best["kind"] == "dim" and best.get("label"):
+                continue
+            length = math.hypot(best["x1"] - best["x0"], best["y1"] - best["y0"])
+            cm = float(m.group(1))
+            dims.append({"from": [best["x0"], best["y0"]], "to": [best["x1"], best["y1"]], "label": t["text"],
+                         "cm": cm, "length_units": round(length, 1), "units_per_cm": round(length / cm, 3), "matched_by": "nearest label"})
+
+        def inside(t, p):
+            if p["kind"] == "rect":
+                return p["x0"] <= t["x"] <= p["x1"] and p["y0"] <= t["y"] <= p["y1"]
+            if p["kind"] == "circle":
+                return math.hypot(t["x"] - p["cx"], t["y"] - p["cy"]) <= p["r"]
+            return False
+
+        regions = []
+        for p in prims:
+            if p["kind"] in ("rect", "circle") and not (p["kind"] == "rect" and p["x0"] == 0 and p["y0"] == 0 and p["x1"] == self.tw and p["y1"] == self.th):
+                regions.append({"shape": p["kind"], **{k: v for k, v in p.items() if k != "kind"},
+                                "labels": [t["text"] for t in texts if inside(t, p)]})
+        upc = [d["units_per_cm"] for d in dims]
+        out = {
+            "image": os.path.basename(path),
+            "coordinates": "table units = pixels of the printed picture, origin top-left of the table frame, y down",
+            "table_units": [self.tw, self.th],
+            "scale": {"dimension_count": len(dims),
+                      "units_per_cm_median": round(statistics.median(upc), 3) if upc else None,
+                      "units_per_cm_min": min(upc) if upc else None, "units_per_cm_max": max(upc) if upc else None,
+                      "consistent": bool(upc) and max(upc) <= 1.15 * min(upc)},
+            "dimensions": dims,
+            "regions": regions,
+            "labels": [{"text": t["text"], "at": [t["x"], t["y"]]} for t in texts],
+            "primitives": prims,
+        }
+        json.dump(out, open(os.path.splitext(path)[0] + ".json", "w"), indent=1)
+
+
+def _recorded(name, argnames):
+    orig = getattr(Diagram, name)
+
+    def wrapper(self, *args, **kw):
+        outer = self._depth == 0
+        if outer:
+            rec = {"kind": name}
+            for k, v in zip(argnames, args):
+                rec[k] = v
+            for k, v in kw.items():
+                rec[k] = v
+            if name == "text":
+                rec = {"kind": "text", "x": rec.get("x"), "y": rec.get("y"), "text": rec.get("s"), "rotate": rec.get("rotate", 0)}
+            self._log.append(rec)
+        self._depth += 1
+        try:
+            return orig(self, *args, **kw)
+        finally:
+            self._depth -= 1
+    setattr(Diagram, name, wrapper)
+
+
+for _n, _a in (("rect", ("x0", "y0", "x1", "y1")), ("line", ("x0", "y0", "x1", "y1")), ("circle", ("cx", "cy", "r")),
+               ("dim", ("x0", "y0", "x1", "y1", "label")), ("arrow", ("x0", "y0", "x1", "y1")), ("poly", ("pts",)),
+               ("arc", ("cx", "cy", "r", "a0", "a1")), ("disc", ("x", "y", "r")), ("text", ("x", "y", "s"))):
+    _recorded(_n, _a)
+
+_orig_init = Diagram.__init__
+
+
+def _init(self, *a, **kw):
+    self._log = []
+    self._depth = 0
+    _orig_init(self, *a, **kw)
+    self._log = [p for p in self._log if not (p["kind"] == "rect" and p.get("x0") == 0 and p.get("y0") == 0 and p.get("x1") == self.tw and p.get("y1") == self.th)]
+
+
+Diagram.__init__ = _init
