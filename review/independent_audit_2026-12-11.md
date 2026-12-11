@@ -45,4 +45,12 @@ Proposed: when the Warp Rift batch finishes, add a "listed but not found / found
 
 Left alone on purpose: Warp Rift cataloguing (Claude holds it, active), the shortlist, and the render check.
 
+## Resolution (same day)
+
+- A1, A3: already fixed by the Claude session (HANDOFF, PROGRESS, "Listed but found under another title" table).
+- A2: `tools/gen/common.py` now derives the output path from `__file__`.
+- A4: the validator also rejects "Clarification:" labels (the "not ... but" check was left out: it matches legitimate source quotes).
+- A5: `scenarios.md` prints "(No summary written; ...)" when an entry has no summary. Writing the summaries stays open (own wording needs review).
+- A6: shortlist now exists (13 entries). A7, A8: still open, as planned.
+
 Decision:
