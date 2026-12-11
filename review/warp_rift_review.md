@@ -358,4 +358,24 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR145. Fleet Engagement Variant.** What: Tactica Voidis: the duplicates table lists 'Fleet Engagement' only as the Blue Book and BBGM scenarios. The Warp Rift variant is not in its table (text not compared). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 145.
+## Contact! (Warp Rift, issue printed as 30 (December 2010); file warprift32.pdf; the index and duplicates table call it issue 32, PDF p. 20 (printed 20))
+
+**WR146. Contact!.** What: Victory conditions and game length are not on this page. The source says to use the planetary assault scenario 'with the following modifications', so the victory conditions must come from that scenario. Shelved until it is checked against the planetary assault entry. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR147. Contact!.** What: Solar flare: the battlefield says a solar flare is present 'to represent how the Orks masked their approach as sensor ghosts', but no effect is given. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR148. Contact!.** What: Transports' leadership test: it is not clear whether each transport makes its own test to leave the dock, or whether one test covers them all. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR149. Contact!.** What: Battle stations: the text says the rest of the fleet 'must make their leadership test to come to battle stations and load weapons', but it does not say what happens on a failed test. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR150. Contact!.** What: Divine Judgment repair: 'Successful repair ends effect' does not say how a repair is attempted, what roll or test it needs, or when it can be tried. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR151. Contact!.** What: Ork Ripper Class Escort: a full profile is printed under the heading 'Ork Ripper Class Escort, 40 points', but the Ork forces list does not name a Ripper. Whether it is a force member or a reference profile for the Prow Big Boarder is not stated. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR152. Contact!.** What: Units and measures: the battlefield uses inches (6"x3", 5"x4") while the booklet uses centimetres. Left as printed. Shelved for a decision on conversion. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR153. Contact!.** What: Forces: no points values are printed for either force. The Imperial side has no fleet commander, and the Ork side's warbosses are named characters. The points total for the battle is not stated. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR154. Contact!.** What: Historical summary: the Ork ships 'entered from the planet's edge and from behind the asteroids'. The scenario does not say where either side's ships enter, apart from the transports and the docked start. Not used. Noted only. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 154.

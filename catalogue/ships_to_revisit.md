@@ -210,3 +210,9 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 - Space Wolf Hunter Hunted: Lunar class cruiser (captured vessel; the source suggests a Lunar).
 - Who Goes There?: the Ork hulk and roks (described in an article in the same issue, not catalogued here).
 - Siege of Fularis: the two Blackstone Fortresses (Blackstone rules in Warp Rift 5, not checked).
+
+## K. Warp Rift 32 (issue 30): Contact! (deferred; profiles not transcribed)
+- Imperial: Lunar class cruiser Divine Judgement; Dauntless (Torpedo) Aarwa's Bane; 4 Heavy Transports Red 5; 2 Cobras Tac Patrol; 3 Cobra Widowmakers Scrubbers; 3 Escort Carriers Detio.
+- Ork: Kill Kroozer (named "WAAAAAAGGGGHHH Of doom"); Terror ship "'ERE WE GO!"; 3 Brutes SMASH!, KILL!, What? and Where? (names as printed); 5 Ravagers Squeee!.
+- Ork Ripper Class Escort: a full profile is printed on the page, with a Prow Big Boarder (not in the Ork forces list).
+- Named Ork warbosses (Dagooztuffs; Movitmagots) are characters, not ships.
