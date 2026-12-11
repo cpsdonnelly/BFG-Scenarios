@@ -1,0 +1,98 @@
+SCENARIO ONE HUNDRED AND FIFTY-ONE
+
+THE SOLAR GOLLEGTORS
+
+SOURGE | WARP RIFT #15
+
+AUTHOR | MITCH
+
+A Diasporex scenario. The Diasporex have been discovered refuelling their ships in
+the flare region of a star system, and have several solar collectors orbiting in the
+star’s corona. The Diasporex cannot leave the system and enter warp space until
+they have refuelled, and so must defend the collectors for as long as possible so that
+they may escape. The enemy forces are determined to destroy the collectors and cut
+
+off the escape route of the Diasporex fleet.
+
+FORGES
+
+Agree a points limit for the battle. Both sides may
+spend up to this points limit in total.
+
+BATTLEZONE
+
+The battle takes place in the Flare region of a star
+system; generate celestial phenomena appropriate for
+this battlezone in accordance with the BEG rulebook.
+
+SET-UP
+
+First, determine which table edge is the sunward edge.
+The Diasporex set up their fleet and all of their solar
+collectors in their deployment zone (20cm wide) along
+the sunward table edge. Solar collectors must be no
+more than 10cm onward from the sunward edge, but
+may be spaced out as widely as the Diasporex player
+wishes. The attacker then sets up their entire fleet in
+their own deployment zone (20cm wide) along the
+opposite table edge.
+
+* ° ee *
+‘SUNWARD EDGE: OLASPOREX FLEE ANO SOLAR GOLLECTORS.
+
+‘COLLECTORS WO MORE THAN TOCM FROM THE
+‘SUNWIARD EDGE, SPACE AS WIDELY AS DESIRED
+
+FIRST TURN
+
+Roll a D6 to determine who has the first turn,
+
+GAME LENGTH
+
+The game lasts until either fleet is destroyed or
+disengages.
+
+SPEGIAL RULES
+
+‘The Diasporex have one solar collector for every 250
+points their fleet is worth. The collectors need at least 6
+turns to charge fully, after which the Diasporex may try
+to disengage and get them off the table.
+
+(The rules for Solar Collectors are in the Diasporex
+fleet rules.)
+
+There are two ways to do this: either by towing the
+collectors off the table edge with escorts, or bringing
+them aboard a capital ship's hold using tractor beams.
+In both cases, a friendly ship need only fly over a
+collector to pick it up (as if ramming or boarding, but
+without needing to be on AAF). If the ship is a capital
+ship, simply remove the collector: it has been taken
+aboard and is safe. Once an escort moves over a
+collector, it will capture it with its tractor beam and
+“drag” the collector along with it every time it moves
+(keep the collector in base contact at all times).
+
+Collectors being dragged by escorts are still viable
+targets, and any ship passing a Ld test may target the
+collector instead of the escort, which may result in both
+the escort and collector being destroyed if it explodes.
+
+ps either towing or carrying charged solar collectors
+can only disengage by leaving a table edge. They may
+not do so while still on the table, as the energy
+signatures from the charged collectors will betray their
+position.
+
+VIGTORY CONDITIONS
+
+‘The outcome of the battle is determined by Victory
+Points. In addition, the Diasporex gain 100 bonus
+victory points for every fully charged solar collector
+they can rescue by either transporting or towing it off
+any table edge. If the solar collectors are all destroyed,
+the attacker wins automatically.
+
+ART SEN
+

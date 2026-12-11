@@ -1,0 +1,104 @@
+SCENARIO ONE HUNDRED AND SIXTY-TWO
+
+LOOTING THE HULK: RAGE FOR THE HULK
+
+SOURGE | WARP RIFT #28
+
+A scenario for any size of fleet, played with a wrecked dr
+
+AUTHOR | 5.A.N.G.
+
+ig hulk as its
+
+centrepiece. It is best played with Imperial, Chaos and Ork fleets because they are
+the main races who salvage bits from such wrecks, though Tyranids might be looking
+for genes to steal or the Tau might wish to learn more of the enemy’s capabilities,
+This version is a straight race to the hulk; Looting the Hulk B is an infiltration of a
+
+perimeter.
+
+Both fleets are of equal points.
+
+BATTLEZONE
+
+Both players roll a D6; high roll places the first celestial
+phenomena. Alternate placement until all celestial
+phenomena have been placed.
+
+SET-UP
+
+Both fleets set up 40cm from the hulk on opposite sides
+of the table. The hulk is placed in the centre of the table
+on its base.
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second,
+
+GAME LENGTH
+
+The game continues for eight turns, or until one fleet
+disengages.
+
+SPEGIAL RULES
+
+Boarding the hulk: You can board the hulk to score
+extra victory points. Make a boarding action as usual,
+but you don’t need to roll to battle the enemy crew:
+they’re dead.
+
+Salvaging tech: Roll a D6 in the end phase; on a 5+ in
+the first turn you board, you have found a valuable
+piece of tech.
+
+You then announce whether you will leave the hulk or
+search for more (while the crew is boarding you cannot
+fire any weapons or move the boarding ship). If you
+search, roll again in the next end phase, on a 5+ you
+find another piece, and so on. After finding the second
+piece, roll a D6: ona 1 there is no more to be found.
+After the third piece, there is no more on a 1 or 2; after
+the fourth, ona 1, 2 or 3, and so on, If you fail to find
+tech in the first end phase you board it isa 4+ next
+time, then 3+, then 2+. After finding a new piece the
+roll is reset to 5+, then with each failure goes to 4+, 3+
+etc. Tech is stored on board the boarding ship, so you
+may want markers to remember how much is on which
+ship.
+
+Rival boarders: If someone has already boarded the
+hulk and someone from the other fleet boards, they can
+only board the hulk, not the boarding ship. Make a
+boarding action as normal except that the only
+modifiers are the race-specific ones (Orks, Chaos,
+Space Marines). The losing side has its ship turned into
+a drifting hulk and loses any tech on board to the
+victors. Boarding crews cannot roll to find tech in the
+turns they fight boarding actions.
+
+Towing: Alternatively, a cruiser-sized ship or larger
+can tow the hulk away by moving into base contact and
+declaring that it is towing, not boarding. The towing
+ship moves 10cm each movement phase and otherwise
+moves as normal. If the towing ship is destroyed, the
+hulk keeps moving in the direction and at the speed it
+was last moved, and only stops if boarded or towed
+again. Ifit leaves the table, it and the tech still inside it
+are lost.
+
+The hulk: The hulk is a cruiser with eight hits, shields
+equivalent to the ship boarding or towing it (none if no
+ship is in base contact) and armour 5+. Critical hits do
+nothing and there is no catastrophic damage roll.
+
+VIGTORY CONDITIONS
+
+VPs are awarded as normal plus 50 points for each
+piece of recovered tech. To recover tech you must
+disengage or move off the edge of the table a ship with
+tech inside it. If you tow the hulk off the table you get
+D6 x75 points. If you board a ship with tech in itand
+win, all the tech inside is transferred to your ship. Ifa
+ship with tech in it is destroyed, the tech is lost.
+
