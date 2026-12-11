@@ -1,6 +1,6 @@
 # Ships to revisit later
 
-Owner instruction: look at scenarios first and leave ships for later. This list records every ship, fleet vessel or character ship article seen so far so none is lost. Nothing here has been read for stats.
+Owner instruction: look at scenarios first and leave ships for later. This list records every ship, fleet vessel or character ship article seen so far so none is lost. Stats were extracted on 2026-12-11 (owner asked); see `extracted/ships/` and `catalogue/PROGRESS.md`. Ships with no printed profile have no file.
 
 Rules for adding to it: when a scenario or article needs a ship or profile, add a line here and move on. Do not read or transcribe ship stats until the owner asks.
 

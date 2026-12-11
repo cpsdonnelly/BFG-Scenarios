@@ -87,3 +87,10 @@ Titles that the index or duplicates table list differently from the catalogue en
 - Campaign sector maps (m18-elaysion-*) are not tabletop diagrams and say so.
 - Shelved (owner, 2026-12-11): the 77 extracted scenarios with no printed diagram. Five were checked by the owner and have no map. They describe deployment by table edges only, so they probably rely on the base rules' standard deployment layout. Return to them later to decide how to handle the missing layout. `review/diagram_spot_check_2026-12-11.md` holds the checked five.
 - Catalogue `diagram` field updated from "none" to "simple" for 25 entries whose extraction file has a Diagram section; catalogue rebuilt (233 entries).
+
+## Ship stat extraction (Copilot, S-SH, 2026-12-11)
+- Owner asked for ship stats on 2026-12-11, lifting the earlier deferral. Seven workers covered every row of `catalogue/ships_to_revisit.md`.
+- 177 files in `extracted/ships/<source>/`: verbatim stat blocks, special rules and an Unclear text section. Most were checked against page images. Text-layer-only files (flagged in their Unclear text): WR6, WR9, WR11, WR18, WR19, WR21, WR22, WR30, Fanatic Online 27/28/34, Tournament Pack research platform, Starblade, Mag 4 transports, Mag 7, Mag 8.
+- Ships with no printed profile have no file. Known gaps: Mag 8 Antioc 2/3, Mag 5 Cadian Line, Mag 1 Raiders, Tyranid, Eldar and Imperial class names in Distant Darkness, WR38 Ork Whaling Ship and Erzherzog, WR43 Larsik fleet, Warp Storm Emperor/Firestorm/Dauntless/Despoiler/Iconoclast/Repulsive.
+- Folder names are mixed (`warp-rift-NN`, `warp_rift_10`, `distant_darkness`, `project-distant-darkness`); not renamed.
+- Reprint differences are kept in both files (Mag 3 Vengeance Shields 2 vs Annual Shields 3; Distant Darkness Marauder 130 vs 150 pts).
