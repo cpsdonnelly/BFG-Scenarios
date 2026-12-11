@@ -502,4 +502,32 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR207. Asteroids? (Solblades, scenario four).** What: Campaign ideas (relating the final victory condition to a planetary assault) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 207.
+## Ahbtospar's Folly (Solblades, scenario five) (Warp Rift 42, 'Solblades', Scenario Five (file WarpRift42.pdf; printed issue number not checked), PDF p. 10 (printed 10))
+
+**WR208. Ahbtospar's Folly (Solblades, scenario five).** What: Success result: the victory text gives Leadership test modifiers by points band, but does not say whether one test is made, or one per ship that reaches the planet, or how the successes are counted. The text says 'the number of success is dependent on how many points of the Solblade fleet made it'. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR209. Ahbtospar's Folly (Solblades, scenario five).** What: Points made it: the source does not say how points that reach the planet are measured (for example whether a ship that is damaged counts in full). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR210. Ahbtospar's Folly (Solblades, scenario five).** What: Corridor: the corridor is 90cm from the planet, with parts A, B and C. The source does not say how wide the corridor is, or whether parts A to C are fixed positions along the corridor. The diagram shows the three parts. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR211. Ahbtospar's Folly (Solblades, scenario five).** What: Planet placement: '30cm away from a short table edge' is printed, and the diagram shows the planet on the table; the diagram's placement of the 30cm mark is read from the picture. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR212. Ahbtospar's Folly (Solblades, scenario five).** What: 'Historically seen one should use the Solblade Agemman list from the previous page but feel free change this': the fleet list is not in the scenario and the choice is left open. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR213. Ahbtospar's Folly (Solblades, scenario five).** What: Campaign ideas (Blockade Run variant, Planetary Assault variant, Kill Team and Warhammer 40,000 follow-up games) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Do not falter! (Solblades, scenario six) (Warp Rift 42, 'Solblades', Scenario Six (file WarpRift42.pdf; printed issue number not checked), PDF p. 11 (printed 11))
+
+**WR214. Do not falter! (Solblades, scenario six).** What: Game length mentions 'the Solblade plus defences have been destroyed', but this scenario has no defences. The same wording appears in Asteroids? (scenario four, which does have defences). Shelved; the source may have copied the line. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR215. Do not falter! (Solblades, scenario six).** What: Third wave: the second wave is 750 points, but the source does not say how many points the third wave contains (the fleet is 2000 points: the remaining 500 is implied, not printed). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR216. Do not falter! (Solblades, scenario six).** What: Wave entry: 'the Tyranid player moves the next 750 points of his fleet from his starting table edge' is printed, but the source does not say how the 750 points of the wave are placed on entry (for example along the table edge, as the first wave is). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR217. Do not falter! (Solblades, scenario six).** What: Planetary assault points: 'a planetary assault point is scored' per 100 points reaching the planet. The source does not say whether this uses the booklet's planetary assault rules, or whether it is a separate count. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR218. Do not falter! (Solblades, scenario six).** What: Evacuation success: the score bands are given as 'the Tyranid player scores 0-7 points'. The Solblade's own score is not stated. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR219. Do not falter! (Solblades, scenario six).** What: Campaign ideas (Warhammer 40,000, Epic Armageddon, a transport escape scenario) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 219.
