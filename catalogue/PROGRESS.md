@@ -48,7 +48,7 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 | Fanatic Magazine and Fanatic Online | 11 (`data/fanatic_batch.json`; Battle Over Kotol counted once) | done 2026-12-10 (Fanatic Magazine 1, 2, 7 and Online 26, 27, 28, 34, 53, 69); Magazines 3-6, 8-10 hold no scenarios by the index |
 | Project Distant Darkness | 28 (`data/distant_darkness.json`: Main 9, Chapter I 12, Chapter II 7) | done 2026-12-11; all 16 Tactica Voidis rows are title duplicates (text not compared; no text layer), Chapter I not in Tactica Voidis; shelved items in `review/distant_darkness_review.md` (DD1-DD33) |
 | Warp Storm and Planet Killer | 10 (`data/warp_storm_planet_killer.json`: Warp Storm 4, Planet Killer 1 6) | done 2026-12-11; Convoy Run Variants already in the Annual entry; shelved items in `review/warp_storm_planet_killer_review.md` (WSPK1-19) |
-| Warp Rift | 50 | in progress: 17 entries so far (issues 5, 9-11, 13-15, 19-24, 25 pending); see review/warp_rift_review.md |
+| Warp Rift | 55 (`data/warp_rift.json`) | done 2026-12-11; issues 5-50 as indexed; shelved items in `review/warp_rift_review.md`; Tactica Voidis rows checked for title only (text not compared) |
 | Tactica Voidis (3 new scenarios) | 3 | done (tv-points-of-interest, tv-star-fort-assault, tv-patrol-war); rest of the book is reprints, see `duplicates_tactica_voidis.md` |
 | Review file, shortlist | | last |
 
@@ -58,3 +58,16 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 - Page text for the PDFs with a text layer was extracted with `pdftotext -layout` into the scratchpad (regenerate if lost).
 - Project Distant Darkness opponents in the index were inferred from faction mentions on each mission page; confirmed when catalogued (2026-12-11).
 - Scenario entries were built from page images at 95-150 dpi where the source is OCR; the entry's `ocr_note` says so.
+
+## Listed but found under another title (Warp Rift batch)
+
+Titles that the index or duplicates table list differently from the catalogue entry. Each is a title match, not a text comparison.
+
+| Listed as | Found as | Where |
+|---|---|---|
+| "The hunt for the Eldar" (audit A3) | The Asteroids and The Haven (linked pair) | Warp Rift 16, PDF p.47-49; the page sub-heading is "The hunt for the Eldar" |
+| "Eldar Hunt: Asteroids" / "Eldar Hunt: The Haven" (duplicates rows 243-244) | Same pair | Warp Rift 16, not Warp Rift 36 (the duplicates row was corrected) |
+| "Scenario: Rescue (Solblades)" | Ahbtospar's Folly (Solblades, scenario five) | Warp Rift 42, PDF p.10; the page header is "Scenario Five: Ahbtospar's Folly" |
+| "The Fall of Hyra: a narrative one-day campaign" (index, campaign) | The Fall of Hyra (Badab Mahlstrom Komplex 2) | Warp Rift 45, PDF p.40-41; only the BFG scenario is catalogued |
+| "Scenario: The Eisner Incident" (index) | The Eisner Incident (Event Horizon) | Warp Rift 43, PDF p.57-58; the page header is "Scenario: Event Horizon" |
+| "Space Wolf Scenario I/II", "Looting the Hulk", "Down the Slot", "Ork Twin Raids" (Warp Rift 28-29 articles) | Catalogued as scenarios within those articles | Warp Rift 13, 28, 29 |

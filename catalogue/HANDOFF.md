@@ -3,8 +3,7 @@
 ## Where things stand
 Phase 1 (audit) is partly done. Phase 2 has not started and must not start until the owner (Ciaran) picks scenarios.
 - Step 1, `catalogue/content_index.md`: done for all 8 publications and audited against `ocr_pages/`.
-- Step 2, scenario catalogue: 79 entries written (BFG Advanced Scenarios, Tournament Mission Pack, Book of Nemesis, Starblade, 2002 Annual and Invasion, BFG Magazine 1-10, and the three Tactica Voidis scenarios that appear nowhere else).
-- Not yet catalogued: BFG Magazine 11-19, Fanatic Magazine and Fanatic Online, Project Distant Darkness, Warp Storm and Planet Killer, Warp Rift. `catalogue/PROGRESS.md` lists the scenarios to find in each.
+- Step 2, scenario catalogue: 204 entries written across every publication in the list (`catalogue/data/*.json`). Warp Rift (55 entries) was the last batch, completed 2026-12-11. `catalogue/PROGRESS.md` has the per-publication status and the titles that were listed but found under another name.
 - Step 3 not started: `catalogue/shortlist.json` (10-15 ranked, one-line reasons), then `review/scenario_catalogue_review.md` (S1 format from CLAUDE.md). Then STOP and wait for the owner's pick.
 - Every scenario in `reference/scenario_checklist.md` must map to an entry or be reported "listed but not found". Listing titles often differ from printed titles.
 
@@ -47,5 +46,5 @@ Never invent rules. Source wording verbatim (allowed: cut flavour, fix typos, Br
 
 ## Next actions, in order
 0. Duplicate check (CLAUDE.md Step 0) on BFG Magazine 11-19 using `catalogue/duplicates_tactica_voidis.md` as the map of what reprints what; then catalogue what remains.
-1. Magazine 11-19 (start with Numitor, Mag 12 PDF 14-19, partly read), then Fanatic, Distant Darkness (opponents inferred, confirm), Warp Storm / Planet Killer, Warp Rift. Commit and merge to main after each publication.
+1. Done: every publication is catalogued. Remaining Phase 1 work is the shortlist, the review file and the render check of `scenarios.md`.
 2. Shortlist, review file, render check of `scenarios.md`, then stop for the owner's picks.
