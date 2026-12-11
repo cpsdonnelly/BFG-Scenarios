@@ -30,3 +30,4 @@ Questions the extraction workers raised. Each shelved; the extracted file keeps 
 **Q12. TV Points of Interest and Patrol War.** Diagram notes only partly verified against page images. Decision:
 
 **Q13. Corribra campaign files (Planet Killer).** The verbatim sections contain bot notes (for example in pk-corribra-escalation.md) next to source text. Why: my wording sits inside the verbatim section. Proposed: move the notes to Unclear text. Decision:
+Status: bot notes moved out of the Verbatim text sections into Unclear text (2026-12-11).
