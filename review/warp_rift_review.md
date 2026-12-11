@@ -604,4 +604,20 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR252. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Drop pods: 'the drop pod ... scatters D6 inches' uses inches, while BFG uses centimetres. The OPR unit is printed as inches. Left as printed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 252.
+## The Shattered Gate (Warp Rift 47, October 2025 (file WarpRift47.pdf), PDF p. 27-28 (printed 27-28))
+
+**WR253. The Shattered Gate.** What: Temporary rift: the blast wave 'creates a temporary rift' and says to use the warp rift rules, which are in the booklet (00_core-rules.md, 'Warp Rifts'). The source does not say whether the temporary rift has the same size (the booklet gives D3x5cm wide and D3x10cm long) or whether it is placed by the same rules. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR254. The Shattered Gate.** What: Holofield roll: 'defender roll for holofields if Eldar are not present' does not say who is the defender when there is no Eldar player (the defender is not defined in the scenario when no Eldar is present). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR255. The Shattered Gate.** What: Control of the Gate: 'to control the Gate ... at least one friendly capital ship within 10cm and no enemy ships within 10cm' is printed for non-Eldar players, but the Eldar version says 'keep the Gate intact and free from enemy control', which is not defined. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR256. The Shattered Gate.** What: Claiming the gate: the source says a player who 'claim[s] the gate without destroying it' claims 300 points, but does not say whether 'claim' is the same as 'control' at the end of the game, or when the claim is made. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR257. The Shattered Gate.** What: Eldar reinforcements after the gate is destroyed: the source does not say whether the Eldar can still bring reinforcements through a gate that has become a temporary rift. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR258. The Shattered Gate.** What: Eldar reinforcements: the placement rule ('touching the Gate's base edge, facing any direction') is printed, but the source does not say whether a squadron placed this way must be within 30cm of the Gate's edge or can be placed anywhere along the touching edge. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR259. The Shattered Gate.** What: Diagram: the deployment map shows 30cm zones on the long edges and a 15cm zone around the gate. The map has no table dimensions beyond the text's 6x4 board. Checked against the image. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 259.
