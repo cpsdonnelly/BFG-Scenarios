@@ -239,3 +239,6 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 
 ## Q. Warp Rift 45: The Fall of Hyra (deferred; profiles not transcribed)
 - Pre-made fleet lists on PDF p.38 (Loyalist and Secessionist fleets: Armageddon, Overlord, Cardinal, Retribution, Lunar, Dauntless, Sword, Cobra, Gladius, Hunter, Acheron, Infidel, Vanguard and Strike Cruisers, Battlebarges and others). Ship profiles and the printed fleet points are not transcribed.
+
+## R. BFG Magazine 10: Macragge (extraction pass, not transcribed)
+- Prints replacement Tyranid ship stats (Hive Ship, 385 pts). Source: `extracted/bfg_magazine_a/m10-macragge.md`.
