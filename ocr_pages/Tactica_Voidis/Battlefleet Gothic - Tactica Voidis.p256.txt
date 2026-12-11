@@ -1,0 +1,111 @@
+SCENARIO ONE HUNDRED AND SIXTY-ONE
+
+DARKENING TECHNOLOGY RAID
+
+SOURGE | WARP RIFT #25
+
+AUTHOR | REG STEINER
+
+An example of a game using Darkening Technology to cover an attack force: an
+attack on a rear staging area. Star systems outside the immediate war-zone tend to
+be more relaxed concerning security. For two players or solo play.
+
+Defending force: Roll random Leadership values to
+ssign each warship.
+
+1 Light Cruiser (or, if unavailable, a unit of 3 Destroyer
+class escorts).
+
+4 Frigate class escorts, “parked” 20cm from the planet,
+15cm from the “parked” cargo ships.
+
+4 Cargo ships, in orbit around the planet, spaced fairly
+evenly 10cm from the planet. All Ld 6.
+
+4 Cargo ships, in “station keeping” 20cm from the
+planet, midway between the planet and the moon,
+formed up ina “box” formation, Scm apart. All Ld 6.
+
+2 Airfields on the planet, for a total of 4 units (markers)
+maximum per turn, of either bombers or fighters, or a
+mix; no assault boats. Units launched from the planet
+airfields are placed on the planet centre, ending the
+first ordnance phase. Next phase the ordnance markers
+are placed on the planet’s edge, and on following
+phases the markers move away normally (it takes 2
+ordnance phases to leave the planet). The airfields can
+only launch 3 times (12 total markers/units), then are
+out of warcraft for the rest of the game. No “reloading
+ordnance” is needed for the airfields.
+
+Attacking force: Roll random Leadership values to
+assign each vessel.
+
+1 Battle Cruiser, or equivalent, with fighter and
+bomber launch ability (no assault boats).
+
+1 Light Cruiser, or 4 Frigate class escorts if a Light
+Cruiser is unavailable.
+
+BATTLEZONE
+
+Place a medium planet directly in the centre of a 4 x 6
+table, with a small moon 40cm from the planet, directly
+between the planet and the centre ofa long table edge
+(which edge is unimportant). No other table “dressing”
+is needed or desirable,
+
+SET-UP
+
+Place the ships for the defender as listed above.
+
+The attacker force is placed 60cm from the planet edge,
+with the Light Cruiser within 7cm of the Battle Cruiser,
+but not closer than 60cm to the planet. This should
+position the attacker force midway between the planet
+and one short table edge; the attacker chooses which.
+
+No ordnance is yet launched; both ships are “running
+silent” with no turns possible, no shields, no energy
+weapons charged, to prevent discovery.
+
+The defending Light Cruiser is patrolling 30cm from
+the planet. Its orbit is predictable: it is placed directly
+opposite the attacker force, on the other side of the
+planet, with its bow facing one long table edge, in a
+30cm orbit, moving at 15cm per turn, Until combat
+begins, this patrolling vessel ends each movement at
+30cm from the planet edge.
+
+i) UEFENOING PATROL
+
+“ATTACKERS DEPLOVONENT ZONE
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second,
+
+GAME LENGTH
+
+The game continues for eight turns, or until one fleet
+disengages.
+
+SPEGIAL RULES
+
+Darkening technology (summary): Only Battleships,
+Grand Cruisers and Heavy/Battle Cruisers may have
+Darkening Technology; one other smaller capital ship
+or up to 4 escorts may “fly close” (within 7cm). Ships
+under Darkening cannot use shields. Each darkened
+group is represented by a triangular marker (markers
+10cm or more apart, moving 15cm per turn); a player
+may use one false marker for every two real ones, and
+must draw a secret map of where each ship actually is.
+
+Only the markers enter the table. Once a marker is
+within 60cm of an enemy capital ship, that ship may
+roll against its Leadership at -2 (one attempt per turn,
+using its combat phase) to detect; if successful,
+randomly determine which marker is detected.
+

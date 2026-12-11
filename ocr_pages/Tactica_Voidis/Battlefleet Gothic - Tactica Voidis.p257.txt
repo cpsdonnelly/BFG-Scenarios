@@ -1,0 +1,69 @@
+SCENARIO ONE HUNDRED AND SIXTY-ONE
+
+DARKENING TECHNOLOGY RAID
+
+SOURGE | WARP RIFT #25
+
+Darkened ships are automatically detected within
+30cm by any active escort or capital ship, and attack
+craft must come within 10cm. Ordering a turn,
+engaging shields or powering up removes the
+Darkening. On the first combat phase after “powering
+up” only weapons batteries and ordnance may fire (no
+lances or Nova cannon), Holofields cancel Darkening
+attempts.
+
+Begin the game: The attempt to locate the
+approaching attacker is made once per turn. ‘The planet,
+is the only close enough “installation” to make the
+attempt; use Leadership value 8 for the planet (still
+modified by the Darkening rules), Success means that
+the patrolling Light Cruiser breaks orbit and heads
+directly at the attacker force. Other warships can
+immediately roll against their Leadership value to
+“activate”, and will move and fight normally starting
+the turn after they activate.
+
+The attacker force will know they are detected once
+successful, and can speed up to maximum and begin
+combat, if desired. If the turn the attacker is discovered
+does not begin combat, then on the next attacker turn
+all weapons are at full strength. The restriction on
+energy weapons is only for the first combat phase after
+“stealth” is dropped.
+
+VIETORY GONDIMONS
+
+Attacker : Destroy enemy supply and
+reinforcement vessels. Cause as much damage to
+enemy installations as p
+own ships.
+
+Scoring: The attacker force must exit the battle along
+the short table edge opposite the short edge used to
+enter the battle, 50 points for each destroyed cargo
+class ship, and normal points for destroyed enemy
+warships. Any lost attacker vessels subtract their points
+cost from the total. Being a raid, any number of
+destroyed enemy ships is a victory; it is only a larger or
+smaller victory judged against attacker losses and
+enemy losses.
+
+TWO PLAYER VERSION
+
+‘A marker is used for the attacker force until detected
+‘The “blip” marker should start on a short table edge,
+rather than 60cm from the planet, to give the other
+player a better chance at detection. The scenario plays
+out normally once the Darkening technology is
+pierced, with the marker replaced with the proper ships
+at the distances laid out in the Darkening rules.
+
+AUTHOR | REG STEINER
+
+‘While we slept, our inferiors
+infested the worlds that belong to
+us. Now, we awaken once more.
+
+~ Szarekh, the Silent King
+

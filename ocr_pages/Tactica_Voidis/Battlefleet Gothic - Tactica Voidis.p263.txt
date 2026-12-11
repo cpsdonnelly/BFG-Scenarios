@@ -1,0 +1,93 @@
+SCENARIO ONE HUNDRED AND SIXTY-SEVEN
+
+IMPERIAL COUNTER-STRIKE
+
+SOURGE | WARP RIFT #28
+
+A renegade/Chaos force is escorting four liquid-gas container ships whose noble
+gases are sorely needed by both sides, The Imperial player wants to capture the
+cargo ships with assault boats.
+
+Imperial: 4 Cruisers; 10 Escort class.
+
+Renegade/Chaos: 2 Cruisers; 6 Escort class; 4 liquid-
+gas container ships (fuel cargo ships will do).
+
+The Imperial cruiser force may have one Battlecruiser.
+One Imperial cruiser must have launch bays and is also
+equipped with assault boats, as well as bombers and
+fighters. One Renegade cruiser may be a Battlecruiser;
+only one Renegade cruiser may have launch bays (or
+none).
+
+BATTLEZONE
+
+The large planet is centred on the 4x 6 foot table
+Choose the remaining terrain using the Random
+Method for each table segment.
+
+SET-UP
+
+2 Renegade cruisers and three escorts are placed 60em
+from one short table edge. The 4 cargo ships and 3
+Renegade escorts are placed in orbit, 20cm from the
+edge of the planet closest to a long table edge.
+
+Imperial ships all enter from the same short table edge
+that the Renegade force is nearest to (60cm), arranged
+in any manner and in any squadrons the owning player
+wishes, as the first part of Turn One.
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second.
+
+AUTHOR | REG STEINER
+
+GAME LENGTH
+
+The game continues for eight turns, or until one fleet
+disengages.
+
+SPEGIAL RULES
+
+Mission: The Imperial player’s mission is to capture
+the cargo ships by attacking with assault boats. Each
+assault boat is considered to have a crew factor of 1,
+and each cargo/container ship is crewed by a strength
+of 1. Use the Boarding Action rules in the main book,
+adding a crew strength of | for each successful assault
+boat attack that turn.
+
+For example, 3 assault boats succeed in attacking a
+cargo ship in the Ordnance phase. ‘The attacker rolls
+1D6+3 against a D6 for the cargo ship.
+
+Any “damage” result is not ship damage but crew
+casualties: if the defender rolled 6 and the attacker
+rolled 2 (+3) = 5, the attacking force drops from 3 to 2
+and the fight for control must wait for the next End
+Phase. Any result that equals a “Critical Hit” on the
+attacked ship destroys the cargo ship and all aboard. A
+critical hit on the attacker's ship is ignored.
+
+VIGTORY CONDITIONS
+
+Victory points are calculated as normal, except that the
+cargo ships are worth 50 points each to whoever owns
+one at the end of the game.
+
+Renegade-owned cargo ships (and any Renegade ship
+wishing to escape) must exit via the short table edge
+opposite the planet, from the Renegade cruisers’
+starting positions. Leaving by that route awards zero
+victory points to the opponent; leaving anywhere else
+
+gives full victory points to the Imperial player. Imperial
+ships can disengage by exiting any table edge. The
+Renegade player can of course try to destroy all
+Imperial ships instead of departing.
+
+Keep a tally of all victory points earned by each player
+across completed scenarios for later use.

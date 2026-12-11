@@ -1,0 +1,106 @@
+SCENARIO ONE HUNDRED AND NINETY
+ENGAGEMENT AT NORDUUN
+
+SOURGE | WARP RIFT #44
+
+AUTHOR | BLEAGHHAWK
+
+This engagement took place during the Chaos operations in the Rustroja Sector in
+early M40. Chaos reinforcements and supplies had to pass through the Norduun
+star cluster, feared for its stormy nebulae but one of the few places where the
+Imperium could threaten Chaos convoys. The Chaos Warmaster knew this well and
+multiple strong flotillas hunted continuously for Imperial raiding forces. The ship
+selection is not what you would usually expect, but fits the scenario’s historical
+
+intent and balance.
+
+STRATEGIC GOALS
+
+Imperial: destroy enemy reinforcements and supplies:
+preserve own forces and don’t engage in major battles.
+Chaos: defend the route to the warp gate to support
+invasions in the Rustroja Sector; destroy enemy raiding
+forces.
+
+FORGES
+
+The Imperial fleet: Admiral (Ld 9 and | re-roll);
+Vengeance class Grand Cruiser flagship with the
+Expert Gunnery crew skill (when attempting the Lock
+On special order it rolls 3D6 and discards the highest
+die); 4 Cobra class Destroyers (squadroned).
+
+As an alternative to the Vengeance, use a Vanquisher
+class Battleship with Auxiliary Power Relays refit and
+Expert Gunnery. If doing so, use 300 points and the
+Vanquisher for the Victory Conditions, and increase
+the number of Chaos Infidels and Iconoclasts to 4 each.
+
+The Chaos fleet:
+
+Force A: Chaos Warmaster (Ld 9 and 1 re-roll);
+Desolator class Battleship flagship with the Improved
+Sensor Array refit (+2 Leadership if enemy vessels are
+on Special Orders instead of +1); 1 Endurance class
+light cruiser (cannot take the 6+ prow option); 3 Infidel
+class escorts (squadroned).
+
+Force B: Inferno class cruiser; 2 Dauntless class light
+cruisers with torpedoes (squadroned); 3 Iconoclast
+class escorts (squadroned).
+
+Convoy: 12 transports in a single squadron (use radar
+blips or tokens if you lack models).
+
+BATTLEZONE
+
+Use the “Deep Space Generator” from the main
+rulebook to generate celestial phenomena.
+
+SET-UP
+
+All ships must be set up fully within their deployment
+zones with the bearings shown by the arrows on the
+map.
+
+‘CHARS FORCE B
+wa
+
+coor =>
+ach
+
+S:
+SCM MIPEUAL FOES
+
+FIRST TURN
+
+Each player rolls a D6: high roll chooses to go first or
+second,
+
+GAME LENGTH
+
+The game continues for eight turns, or until one fleet
+disengages.
+
+SPEGIAL RULES
+
+Use the leadership table on page 45 of the main
+Remastered rulebook; transports reduce their rolled
+leadership by 1
+
+Volatile nebulae: Escorts and Light Cruisers cannot
+use All Ahead Full special orders; capital ships discard
+the highest die when rolling the extra distance,
+Weapon batteries always suffer an additional right
+column shift, and lances only hit on 5+. Torpedoes
+cannot be shot at targets above 30cm; at the start of
+every ordnance phase, for every torpedo salvo, roll a
+D6 for every point of strength and each 4+ removes
+one point of strength (including in the first ordnance
+phase after placing torpedoes). When trying to
+disengage, ships always count as being within range of
+celestial phenomena.
+
+CONTINUED ON NEXT PAGE->
+
+WARP BATE
