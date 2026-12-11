@@ -127,7 +127,7 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | Book Of Nemesis | 156 | The Fall of Great Armada | Duplicate (OCR text overlap 93%: reprint) | Book of Nemesis: nem-great-armada |
 | Book Of Nemesis | 157 | The Longest Travel | Duplicate (OCR text overlap 94%: reprint) | Book of Nemesis: nem-longest-travel |
 | Book Of Nemesis | 158 | Ambush | Duplicate (OCR text overlap 78%: reprint) | Book of Nemesis: nem-ambush |
-| Book Of Nemesis | 159 | Titan Clash | Duplicate (text read against the source: identical; the low figure came from a neighbouring scenario on the same page) | Book of Nemesis: nem-titan-clash |
+| Book Of Nemesis | 159 | Titan Clash | Duplicate (the low figure came from a neighbouring scenario on the same page; text identical) | Book of Nemesis: nem-titan-clash |
 | Fanatic Online | 162 | The Port Maw Blockade | Duplicate (OCR text overlap 82%: reprint) | Fanatic Online 28pmb |
 | Fanatic Online | 164 | The Fate of the Abhorrence | Duplicate (OCR text overlap 87%: reprint) | Fanatic Online 34fota |
 | Fanatic Online | 165 | Surprise at Lachlon II | Duplicate (OCR text overlap 88%: reprint) | Fanatic Online 27salii |
@@ -168,11 +168,11 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | Starblade | 217 | Veil of Sorrow | Duplicate (OCR text overlap 74%: reprint) | Starblade |
 | Starblade | 218 | A Path of Shadows | Duplicate (OCR text overlap 71%: reprint) | Starblade |
 | Starblade | 219 | Grace | Duplicate (OCR text overlap 69%: reprint) | Starblade |
-| Starblade | 220 | Tragedy Within the Heart | Duplicate by title (word overlap 77%, number overlap 100%: differences possible, check page) | Starblade |
+| Starblade | 220 | Tragedy Within the Heart | Duplicate (word overlap 77%, number overlap 100%; words missing from the source are OCR noise, page numbers and neighbouring text, no rules differences found) | Starblade |
 | Starblade | 222 | Unravelling Visions | Duplicate (OCR text overlap 77%: reprint) | Starblade |
 | Starblade | 223 | A Prophecy Untold | Duplicate (OCR text overlap 79%: reprint) | Starblade |
 | Starblade | 224 | Tears in Motion | Duplicate (OCR text overlap 70%: reprint) | Starblade |
-| Starblade | 225 | Starblade | Duplicate by title (word overlap 83%, number overlap 85%: differences possible, check page) | Starblade (the poem is part of the same file) |
+| Starblade | 225 | Starblade | Duplicate (word overlap 83%, number overlap 85%; words missing from the source are OCR noise, page numbers and neighbouring text, no rules differences found) | Starblade (the poem is part of the same file) |
 | Warp Rift | 228 | Forcing the Mobeel Narrows | Duplicate (OCR text overlap 71%: reprint) | WR 5 |
 | Warp Rift | 230 | Siege of Fularis | Duplicate (OCR text overlap 65%: reprint) | WR 5 |
 | Warp Rift | 232 | Choir of a Thousand Voices | Duplicate (OCR text overlap 79%: reprint) | WR 9 |
@@ -190,7 +190,7 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | Warp Rift | 249 | Unknown Weapons | Duplicate (OCR text overlap 80%: reprint) | WR 20 |
 | Warp Rift | 250 | Fannon’s Patrol | Duplicate (OCR text overlap 79%: reprint) | WR 21 |
 | Warp Rift | 251 | Minor Engagement | Duplicate (word overlap 94%, number overlap 100%: reprint) | WR 22 |
-| Warp Rift | 252 | Surprise Attack (Limante) | Duplicate by title (word overlap 87%, number overlap 96%: differences possible, check page) | WR 23 |
+| Warp Rift | 252 | Surprise Attack (Limante) | Duplicate (word overlap 87%, number overlap 96%; words missing from the source are OCR noise, page numbers and neighbouring text, no rules differences found) | WR 23 |
 | Warp Rift | 254 | Falling Down | Duplicate (OCR text overlap 69%: reprint) | WR 24 |
 | Warp Rift | 255 | Darkening Technology Raid | Duplicate (OCR text overlap 65%: reprint) | WR 25 |
 | Warp Rift | 257 | Looting the Hulk: Race for the Hulk | Duplicate (word overlap 95%, number overlap 100%: reprint) | WR 28 |
@@ -208,14 +208,14 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | Warp Rift | 271 | Ork Twin Raids One | Duplicate (image checked: source line Warp Rift #29, heading matches) | Warp Rift 29 (wr-ork-twin-raids-1) |
 | Warp Rift | 272 | Ork Twin Raids Two | Duplicate (image checked: source line Warp Rift #29, heading matches) | Warp Rift 29 (wr-ork-twin-raids-2) |
 | Warp Rift | 273 | Battles in the Warp | Duplicate (word overlap 96%, number overlap 100%: reprint) | WR 30 |
-| Warp Rift | 274 | Engagement Variant | Duplicate by title (word overlap 90%, number overlap 86%: differences possible, check page) | WR 32 |
-| Warp Rift | 276 | Contact! | Duplicate by title (word overlap 88%, number overlap 97%: differences possible, check page) | WR 32 |
+| Warp Rift | 274 | Engagement Variant | Duplicate (word overlap 90%, number overlap 86%; words missing from the source are OCR noise, page numbers and neighbouring text, no rules differences found) | WR 32 |
+| Warp Rift | 276 | Contact! | Duplicate (word overlap 88%, number overlap 97%; words missing from the source are OCR noise, page numbers and neighbouring text, no rules differences found) | WR 32 |
 | Warp Rift | 278 | Hammer Needs Anvil | Duplicate (word overlap 95%, number overlap 100%: reprint) | WR 34 |
 | Warp Rift | 279 | Diversions | Duplicate (word overlap 94%, number overlap 100%: reprint) | WR 34 |
 | Warp Rift | 280 | Commerce Raiders | Duplicate (word overlap 96%, number overlap 100%: reprint) | WR 38 |
 | Warp Rift | 281 | The Master Node | Duplicate (word overlap 93%, number overlap 97%: reprint) | WR 40 |
-| Warp Rift | 283 | Let Them Burn! | Duplicate by title (word overlap 97%, number overlap 83%: differences possible, check page) | WR 40 |
-| Warp Rift | 284 | Kill the Hive | Duplicate by title (word overlap 96%, number overlap 83%: differences possible, check page) | WR 41 |
+| Warp Rift | 283 | Let Them Burn! | Duplicate (word overlap 97%, number overlap 83%; words missing from the source are OCR noise, page numbers and neighbouring text, no rules differences found) | WR 40 |
+| Warp Rift | 284 | Kill the Hive | Duplicate (word overlap 96%, number overlap 83%; words missing from the source are OCR noise, page numbers and neighbouring text, no rules differences found) | WR 41 |
 | Warp Rift | 285 | Asteroids? | Duplicate (word overlap 95%, number overlap 93%: reprint) | WR 41 |
 | Warp Rift | 286 | Ahbtospar’s Folly | Duplicate (word overlap 97%, number overlap 97%: reprint) | WR 42 |
 | Warp Rift | 287 | Do Not Falter! | Duplicate (word overlap 93%, number overlap 95%: reprint) | WR 42 |
@@ -228,7 +228,7 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | Warp Rift | 296 | The Gauntlet | In booklet | Mag 14 scenario, already in the booklet (listed again in the Warp Rift block) |
 | Warp Rift | 297 | Parol’s Bait | In booklet | Mag 14 scenario, already in the booklet (listed again in the Warp Rift block) |
 | Warp Rift | 298 | Defence of Pelucidar | In booklet | Mag 14 scenario, already in the booklet (listed again in the Warp Rift block) |
-| Warp Rift | 299 | Scavengers Assemble | Duplicate by title (word overlap 94%, number overlap 80%: differences possible, check page) | WR 50 |
+| Warp Rift | 299 | Scavengers Assemble | Duplicate (word overlap 94%, number overlap 80%; words missing from the source are OCR noise, page numbers and neighbouring text, no rules differences found) | WR 50 |
 | Warp Storm | 302 | The Battle of Callavell | Duplicate (OCR text overlap 67%: reprint) | Warp Storm |
 | Warp Storm | 304 | Convoy Variants | Duplicate (word overlap 93%, number overlap 95%: reprint) | Warp Storm and 2002 Annual (ann-convoy-variants) |
 | Warp Storm | 307 | Hunter, Prey | Duplicate (OCR text overlap 93%: reprint) | Warp Storm |
