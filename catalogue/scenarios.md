@@ -3730,7 +3730,7 @@ Six numbered derelict hulks, one holding an artefact. The fleet with the artefac
 
 **Conflicts with XR.**
 
-- Close to the Invasion Retrieval (inv-retrieval) but forces here are 1000 points; the full text was not compared line by line. XR check deferred (owner instruction).
+- Compared with Invasion Retrieval (inv-retrieval) on 2026-12-11. Same artefact mechanic, but this version adds: forces up to 1000 points (Invasion: equal points), six turns (Invasion: eight), derelicts 30cm from each other and the table edge, no ship within 60cm of an enemy, the D5/D10 search rule when the number cannot be hidden, the ban on disengaging with the artefact, and dropping the marker if the carrier leaves the table. It drops Invasion's sentence that a successful boarding action does no damage. XR check deferred (owner instruction).
 
 **Missing or unclear.**
 
