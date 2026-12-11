@@ -79,3 +79,9 @@ Titles that the index or duplicates table list differently from the catalogue en
 - 190 scenario files in `extracted/` (bundles S-WR1, S-WR2, S-WR3, S-DD, S-NS, S-TP, S-MA, S-MB, S-IW), copied to `scenarios/fanzine/<bundle>/` on `cpsdonnelly/BFG` branch `copilot/scenario-audit`. All claim rows released (build/unclaimed).
 - Skipped as in the booklet: m14-pelucidar, fm03-craftworld-assault.
 - Tournament Pack C1, C3, C6 checked against page images. Open questions are in `review/extraction_open_questions_2026-12-11.md`.
+
+## Diagram extraction (Copilot, S-DG, 2026-12-11)
+- 113 of the 190 extracted scenario files print a map or deployment diagram. Each has a cropped PNG in `extracted/<bundle>/diagrams/` and a `## Diagram` section (orientation, printed callouts, labelled objects, uncertainties). Several earlier "no diagram" notes were wrong and are corrected in Unclear text (nem-capture-hulk, nem-great-armada, nem-longest-travel, the-shattered-gate).
+- Every file without a diagram was re-viewed page by page in a second pass; none has a map. The `diagram` field in `catalogue/data/*.json` was not updated and can disagree.
+- Readings that differ from the rules text or earlier notes are in each file's Unclear text (for example m14-cerberus-3 "30cm" vs "50cm", the-eisner-incident horizon position, inv-chart asteroid row).
+- Campaign sector maps (m18-elaysion-*) are not tabletop diagrams and say so.
