@@ -38,7 +38,8 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The terrain map on page 15 (printed 13) was checked.",
     "length": "about 3 pages (rules and historical text)",
-    "notes": "Historical refight of the Callavell battle. Tactica Voidis reprints this title (row 302): duplicate by title, text not compared (no text layer). Historical fleet lists are not in this text."
+    "notes": "Historical refight of the Callavell battle. Tactica Voidis reprints this title (row 302): duplicate by title, text not compared (no text layer). Historical fleet lists are not in this text.",
+    "group": "Warp Storm and Planet Killer"
   },
   {
     "id": "ws-hunter-prey",
@@ -80,7 +81,8 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The scenario text was read from the layout text; no map was seen in it and the page image was not checked.",
     "length": "about 2 pages of scenario text within a longer battle report",
-    "notes": "This is a different scenario from Distant Darkness's Hunter-Prey (dd-hunter-prey), despite the same title. Tactica Voidis reprints this title (row 307): duplicate by title. The content index has no row for it, added in this batch."
+    "notes": "This is a different scenario from Distant Darkness's Hunter-Prey (dd-hunter-prey), despite the same title. Tactica Voidis reprints this title (row 307): duplicate by title. The content index has no row for it, added in this batch.",
+    "group": "Warp Storm and Planet Killer"
   },
   {
     "id": "ws-torpedo-run",
@@ -117,7 +119,8 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The deployment map on page 58 and victory text on page 59 were checked against the image.",
     "length": "about 2 pages",
-    "notes": "Tactica Voidis reprints this title (row 309): duplicate by title. The victory line about 'attacker' is the main unresolved point. The same magazine's Eldar refit tables on page 59 are not part of this scenario."
+    "notes": "Tactica Voidis reprints this title (row 309): duplicate by title. The victory line about 'attacker' is the main unresolved point. The same magazine's Eldar refit tables on page 59 are not part of this scenario.",
+    "group": "Warp Storm and Planet Killer"
   },
   {
     "id": "ws-cleanse-race-is-on",
@@ -151,7 +154,8 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The sidebar was read from the page image.",
     "length": "about 1 page",
-    "notes": "A sidebar in the Space Marine article To Cleanse the Stars (fleet list). The Annual version of that article is not catalogued here. Tactica Voidis does not list this sidebar."
+    "notes": "A sidebar in the Space Marine article To Cleanse the Stars (fleet list). The Annual version of that article is not catalogued here. Tactica Voidis does not list this sidebar.",
+    "group": "Warp Storm and Planet Killer"
   },
   {
     "id": "pk-corribra-blockade",
@@ -184,7 +188,8 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. Forces and victory were checked against the page 42 image.",
     "length": "about 1 page of scenario text",
-    "notes": "Tactica Voidis lists this title (row 186) as a duplicate of Planet Killer 1. The Tactica Voidis map has no row for the 'Invasion' heading. Campaign context is part of the same article."
+    "notes": "Tactica Voidis lists this title (row 186) as a duplicate of Planet Killer 1. The Tactica Voidis map has no row for the 'Invasion' heading. Campaign context is part of the same article.",
+    "group": "Warp Storm and Planet Killer"
   },
   {
     "id": "pk-corribra-baiting-violator",
@@ -217,7 +222,8 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The Chaos numbers are not fully confirmed; see missing_or_unclear.",
     "length": "about 1 page",
-    "notes": "Tactica Voidis lists this title (row 187) as a duplicate of Planet Killer 1."
+    "notes": "Tactica Voidis lists this title (row 187) as a duplicate of Planet Killer 1.",
+    "group": "Warp Storm and Planet Killer"
   },
   {
     "id": "pk-corribra-eldar-enter",
@@ -248,7 +254,8 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. Forces and victory checked against the page 43 image.",
     "length": "about 0.5 page",
-    "notes": "Tactica Voidis lists this title (row 188) as a duplicate of Planet Killer 1."
+    "notes": "Tactica Voidis lists this title (row 188) as a duplicate of Planet Killer 1.",
+    "group": "Warp Storm and Planet Killer"
   },
   {
     "id": "pk-corribra-escalation",
@@ -280,7 +287,8 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. Forces and victory checked against the page 43 image.",
     "length": "about 0.5 page",
-    "notes": "Tactica Voidis lists this title (row 189) as a duplicate of Planet Killer 1."
+    "notes": "Tactica Voidis lists this title (row 189) as a duplicate of Planet Killer 1.",
+    "group": "Warp Storm and Planet Killer"
   },
   {
     "id": "pk-corribra-liberation",
@@ -314,7 +322,8 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. Forces and victory were checked against the page 43 image.",
     "length": "about 1 page of scenario text, with historical refight text on pages 44-46",
-    "notes": "Tactica Voidis lists this title (row 190) as a duplicate of Planet Killer 1. Tactica Voidis has no row for rows 191-192; see the review file."
+    "notes": "Tactica Voidis lists this title (row 190) as a duplicate of Planet Killer 1. Tactica Voidis has no row for rows 191-192; see the review file.",
+    "group": "Warp Storm and Planet Killer"
   },
   {
     "id": "pk-space-hulk-convoy",
@@ -350,6 +359,7 @@
     "ocr": "yes",
     "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The deployment schematic and the victory text were checked against the page 50 image.",
     "length": "about 2.5 pages",
-    "notes": "Tactica Voidis lists this title (row 193) as a duplicate of Planet Killer 1."
+    "notes": "Tactica Voidis lists this title (row 193) as a duplicate of Planet Killer 1.",
+    "group": "Warp Storm and Planet Killer"
   }
 ]

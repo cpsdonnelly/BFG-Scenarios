@@ -89,7 +89,7 @@ def render(entries, shortlist):
     out += ["", "## Summary table", "",
             "| id | Title | Source | Type | Generic | In booklet | OCR |", "|---|---|---|---|---|---|---|"]
     for e in entries:
-        out.append("| " + " | ".join(cell(x) for x in [e["id"], e["title"], e["source"], e["type"],
+        out.append("| " + " | ".join(cell(x) for x in [e["id"].replace("-", "\u2011"), e["title"], e["source"], e["type"],
                    e["generic"], e["in_booklet"], e["ocr"]]) + " |")
     out += ["", "## Entries", ""]
     group = None

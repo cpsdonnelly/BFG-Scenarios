@@ -3604,7 +3604,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 2 pages of text, including the story",
-  "notes": "Printed map is a coloured photo-style backdrop with labels, so it would need redrawing. Tactica Voidis reprints this title (row 196): duplicate by title; that file has no text layer, so text not compared. Fleet list for the Tau side is on Main p. 17 (ships deferred)."
+  "notes": "Printed map is a coloured photo-style backdrop with labels, so it would need redrawing. Tactica Voidis reprints this title (row 196): duplicate by title; that file has no text layer, so text not compared. Fleet list for the Tau side is on Main p. 17 (ships deferred).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-light-and-darkness",
@@ -3637,7 +3638,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 1.5 pages of text",
-  "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Fleet deployment, Imperial Navy Escape Zone, Tau Entry Zone), so it needs redrawing. Tactica Voidis reprints this title (row 197): duplicate by title, text not compared. Ship profiles deferred (ships_to_revisit.md section E)."
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Fleet deployment, Imperial Navy Escape Zone, Tau Entry Zone), so it needs redrawing. Tactica Voidis reprints this title (row 197): duplicate by title, text not compared. Ship profiles deferred (ships_to_revisit.md section E).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-stolen-goods",
@@ -3672,7 +3674,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 1 page of text",
-  "notes": "Printed map is a coloured photo-style backdrop with labels (Rogue Traders Escape Zone, Tau Entry Zone, Orbital City), and a stats table for the Orbital City that is not transcribed here. Tactica Voidis reprints this title (row 198): duplicate by title, text not compared. Ship stats for the Orbital City, Archis Noca and Armed Cargo Vessels deferred (ships_to_revisit.md)."
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Rogue Traders Escape Zone, Tau Entry Zone, Orbital City), and a stats table for the Orbital City that is not transcribed here. Tactica Voidis reprints this title (row 198): duplicate by title, text not compared. Ship stats for the Orbital City, Archis Noca and Armed Cargo Vessels deferred (ships_to_revisit.md).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-barrage",
@@ -3707,7 +3710,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 2 pages of text",
-  "notes": "Printed map is a coloured photo-style backdrop with labels (Chaos Deployment Zone, Kor'vre Nua'ta Tau Entry Zone, distances 10cm, 20cm, 120cm, 150cm), so it needs redrawing. Tactica Voidis reprints this title (row 199): duplicate by title, text not compared. Ship stats deferred."
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Chaos Deployment Zone, Kor'vre Nua'ta Tau Entry Zone, distances 10cm, 20cm, 120cm, 150cm), so it needs redrawing. Tactica Voidis reprints this title (row 199): duplicate by title, text not compared. Ship stats deferred.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-crossfire",
@@ -3746,7 +3750,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 1.5 pages of text",
-  "notes": "Printed map is a coloured photo-style backdrop with labels (Ork deployment zone, Tau Entry Zone, Kor'el Tas'ka start). Tactica Voidis reprints this title (row 200): duplicate by title, text not compared. Ship profiles deferred."
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Ork deployment zone, Tau Entry Zone, Kor'el Tas'ka start). Tactica Voidis reprints this title (row 200): duplicate by title, text not compared. Ship profiles deferred.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-silent-strike",
@@ -3785,7 +3790,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 1.5 pages of text",
-  "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Navy patrol, Tau Strike Fleet, 30cm, 40cm, 60cm, 80cm). Tactica Voidis reprints this title (row 201; the contents text also repeats 'Silent Strike' on the next line, see the review file). Depot and fleet stats are not transcribed here."
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Navy patrol, Tau Strike Fleet, 30cm, 40cm, 60cm, 80cm). Tactica Voidis reprints this title (row 201; the contents text also repeats 'Silent Strike' on the next line, see the review file). Depot and fleet stats are not transcribed here.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-hunter-cadre",
@@ -3823,7 +3829,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 1 page of text",
-  "notes": "Text set-up only, with no printed map seen on the page image (checked at low resolution). Tactica Voidis reprints this title (row 203): duplicate by title, text not compared. Ship profiles deferred."
+  "notes": "Text set-up only, with no printed map seen on the page image (checked at low resolution). Tactica Voidis reprints this title (row 203): duplicate by title, text not compared. Ship profiles deferred.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-another-day",
@@ -3861,7 +3868,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 2 pages of text",
-  "notes": "Map not checked against the page image; the entry zones are in the text only. Tactica Voidis reprints this title (row 204): duplicate by title, text not compared. Ship profiles for Ly'tan's Explorer, its Wardens and the Solaris deferred (ships_to_revisit.md)."
+  "notes": "Map not checked against the page image; the entry zones are in the text only. Tactica Voidis reprints this title (row 204): duplicate by title, text not compared. Ship profiles for Ly'tan's Explorer, its Wardens and the Solaris deferred (ships_to_revisit.md).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-into-darkness",
@@ -3901,7 +3909,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 2 pages of text",
-  "notes": "Printed map is a coloured photo-style backdrop with labels (Dark Eldar Corsair, Kor'vre Nua'ta, 40cm, 60cm, 100cm). Tactica Voidis reprints this title (row 205): duplicate by title, text not compared. Ships deferred."
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Dark Eldar Corsair, Kor'vre Nua'ta, 40cm, 60cm, 100cm). Tactica Voidis reprints this title (row 205): duplicate by title, text not compared. Ships deferred.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m1",
@@ -3938,7 +3947,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 1.5 pages (story plus set-up)",
-  "notes": "Opening mission of the series. Not in Tactica Voidis. The mission page image was not checked; set-up is text only."
+  "notes": "Opening mission of the series. Not in Tactica Voidis. The mission page image was not checked; set-up is text only.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m2",
@@ -3971,7 +3981,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 3 pages (story plus set-up)",
-  "notes": "Set-up text only; mission page images not rendered. The story sections carry the scenario's narrative and are not transcribed."
+  "notes": "Set-up text only; mission page images not rendered. The story sections carry the scenario's narrative and are not transcribed.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m3",
@@ -4008,7 +4019,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 4 pages (story plus set-up and rules)",
-  "notes": "Mission page images not rendered; set-up text only. The Dockyard and Security Orbital profiles are not in the text and are deferred."
+  "notes": "Mission page images not rendered; set-up text only. The Dockyard and Security Orbital profiles are not in the text and are deferred.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m4",
@@ -4042,7 +4054,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 2 pages",
-  "notes": "Set-up text only; page images not rendered."
+  "notes": "Set-up text only; page images not rendered.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m5",
@@ -4076,7 +4089,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 3 pages",
-  "notes": "Set-up text only; page images not rendered. The hidden Merchant is a contact marker, so it is not a separate force on the table at the start."
+  "notes": "Set-up text only; page images not rendered. The hidden Merchant is a contact marker, so it is not a separate force on the table at the start.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m6",
@@ -4115,7 +4129,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 4 pages",
-  "notes": "Set-up text only; page images not rendered. The Dockyard profile is missing from the source, so the mission cannot be built as printed without it."
+  "notes": "Set-up text only; page images not rendered. The Dockyard profile is missing from the source, so the mission cannot be built as printed without it.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-sub7",
@@ -4150,7 +4165,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 1 page of set-up plus story",
-  "notes": "Sub-mission inside Chapter Seven. Set-up text only."
+  "notes": "Sub-mission inside Chapter Seven. Set-up text only.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m7",
@@ -4188,7 +4204,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 2 pages",
-  "notes": "Set-up text only; page images not rendered."
+  "notes": "Set-up text only; page images not rendered.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m8",
@@ -4223,7 +4240,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 4 pages (story plus fleet lists)",
-  "notes": "Fleet lists are in the source; no points values. Ship profiles deferred (ships_to_revisit.md)."
+  "notes": "Fleet lists are in the source; no points values. Ship profiles deferred (ships_to_revisit.md).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-sub9",
@@ -4260,7 +4278,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 1 page of set-up plus story",
-  "notes": "Sub-mission inside Chapter Nine. Set-up text only."
+  "notes": "Sub-mission inside Chapter Nine. Set-up text only.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m9",
@@ -4295,7 +4314,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 4 pages (story plus fleet lists)",
-  "notes": "Fleet lists in the source; no points values. Ship profiles deferred (ships_to_revisit.md)."
+  "notes": "Fleet lists in the source; no points values. Ship profiles deferred (ships_to_revisit.md).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch1-m10",
@@ -4331,7 +4351,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 4 pages (story plus set-up)",
-  "notes": "Ly'tan's Explorer and its Wardens also appear in Another Day, Another Plan (Main). Whether the two profiles match is not checked. Set-up text only; page images not rendered."
+  "notes": "Ly'tan's Explorer and its Wardens also appear in Another Day, Another Plan (Main). Whether the two profiles match is not checked. Set-up text only; page images not rendered.",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch2-claw",
@@ -4368,7 +4389,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 3 pages (story plus set-up)",
-  "notes": "Set-up is text only; the page images were not rendered. Tactica Voidis reprints this title (row 206): duplicate by title, text not compared (no text layer)."
+  "notes": "Set-up is text only; the page images were not rendered. Tactica Voidis reprints this title (row 206): duplicate by title, text not compared (no text layer).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch2-supply",
@@ -4406,7 +4428,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 4 pages (story plus set-up)",
-  "notes": "Set-up is text only. Tactica Voidis reprints this title (row 207): duplicate by title, text not compared (no text layer)."
+  "notes": "Set-up is text only. Tactica Voidis reprints this title (row 207): duplicate by title, text not compared (no text layer).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch2-nightmares",
@@ -4444,7 +4467,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 7 pages (story plus set-up)",
-  "notes": "Set-up is text only; the page images were not rendered. Tactica Voidis reprints this title (row 208): duplicate by title, text not compared (no text layer)."
+  "notes": "Set-up is text only; the page images were not rendered. Tactica Voidis reprints this title (row 208): duplicate by title, text not compared (no text layer).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch2-spirit",
@@ -4483,7 +4507,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 5 pages (story plus set-up)",
-  "notes": "Set-up is text only. Tactica Voidis reprints this title (row 209): duplicate by title, text not compared (no text layer). The Kill Kroozer and Onslaught profiles are deferred (ships_to_revisit.md)."
+  "notes": "Set-up is text only. Tactica Voidis reprints this title (row 209): duplicate by title, text not compared (no text layer). The Kill Kroozer and Onslaught profiles are deferred (ships_to_revisit.md).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch2-rising",
@@ -4520,7 +4545,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 4 pages (story plus set-up)",
-  "notes": "Set-up is text only. Tactica Voidis reprints this title (row 210): duplicate by title, text not compared (no text layer)."
+  "notes": "Set-up is text only. Tactica Voidis reprints this title (row 210): duplicate by title, text not compared (no text layer).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch2-abandon",
@@ -4560,7 +4586,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 9 pages (story plus set-up)",
-  "notes": "Set-up is text only; the 'Map A' and white box are not in the text. Tactica Voidis reprints this title (row 211): duplicate by title, text not compared (no text layer). The fleet is large and its profiles are deferred (ships_to_revisit.md)."
+  "notes": "Set-up is text only; the 'Map A' and white box are not in the text. Tactica Voidis reprints this title (row 211): duplicate by title, text not compared (no text layer). The fleet is large and its profiles are deferred (ships_to_revisit.md).",
+  "group": "Project Distant Darkness"
  },
  {
   "id": "dd-ch2-ever",
@@ -4603,7 +4630,8 @@
   "ocr": "no",
   "ocr_note": "",
   "length": "about 10 pages (story plus set-up and epilogue)",
-  "notes": "Set-up is text only. Tactica Voidis reprints this title (row 212); its contents text repeats 'Ever Dream' on the next line, see the review file. The epilogue is not transcribed."
+  "notes": "Set-up is text only. Tactica Voidis reprints this title (row 212); its contents text repeats 'Ever Dream' on the next line, see the review file. The epilogue is not transcribed.",
+  "group": "Project Distant Darkness"
  },
  {
   "in_booklet": "no",
@@ -6687,7 +6715,8 @@
   "diagram": "complex",
   "ocr": "no",
   "length": "about 4 pages",
-  "notes": "Based on the Battle of Mobile Bay (1864), stated in the source. Map attached in source (asteroid field, forts, gap). Tactica Voidis reprints the title (row 228); text not compared. Index lists pages 27-32."
+  "notes": "Based on the Battle of Mobile Bay (1864), stated in the source. Map attached in source (asteroid field, forts, gap). Tactica Voidis reprints the title (row 228); text not compared. Index lists pages 27-32.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-siege-fularis",
@@ -6726,7 +6755,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 3 pages",
-  "notes": "Gives an alternative to the Exterminatus scenario. Index lists pages 32-35. Tactica Voidis reprints the title (row 230); text not compared. Relies on Blackstone rules in the same issue."
+  "notes": "Gives an alternative to the Exterminatus scenario. Index lists pages 32-35. Tactica Voidis reprints the title (row 230); text not compared. Relies on Blackstone rules in the same issue.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-thousand-voices",
@@ -6765,7 +6795,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 3 pages",
-  "notes": "The source asks for hit and run and desecration rules, both needing the booklet's hit and run text. Tactica Voidis reprints this title (row 232); text not compared. Index lists pages 31-33."
+  "notes": "The source asks for hit and run and desecration rules, both needing the booklet's hit and run text. Tactica Voidis reprints this title (row 232); text not compared. Index lists pages 31-33.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-assassination",
@@ -6808,7 +6839,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 5 pages (including the re-enactment)",
-  "notes": "Based on the novel 'Shadow Point' (the excerpt at the start is fluff and is not catalogued). Tactica Voidis reprints the title (row 234); text not compared. Index lists pages 36-40. The source has the spelling 'loosing' for 'losing' (typo)."
+  "notes": "Based on the novel 'Shadow Point' (the excerpt at the start is fluff and is not catalogued). Tactica Voidis reprints the title (row 234); text not compared. Index lists pages 36-40. The source has the spelling 'loosing' for 'losing' (typo).",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-eliarenaths-gift",
@@ -6847,7 +6879,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 3 pages of rules",
-  "notes": "Text PDF with a three-column layout; the text layer scrambles the boxes, so the rules were read from the page images. Historical introduction is flavour and is not catalogued. Ship names (Daecis III, Eclipse class) are in catalogue/ships_to_revisit.md. Tactica Voidis reprints the title (row 236); text not compared. Index title 'Elerianath's Gift' is a misspelling of this title."
+  "notes": "Text PDF with a three-column layout; the text layer scrambles the boxes, so the rules were read from the page images. Historical introduction is flavour and is not catalogued. Ship names (Daecis III, Eclipse class) are in catalogue/ships_to_revisit.md. Tactica Voidis reprints the title (row 236); text not compared. Index title 'Elerianath's Gift' is a misspelling of this title.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-space-wolf-wolf-hunt",
@@ -6889,7 +6922,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "The map on page 37 is a shaded strip with jump point, asteroid field and convoy zone, with '45 cm' dimensions. Tactica Voidis reprints the title (row 238); text not compared. Index lists pages 36-37."
+  "notes": "The map on page 37 is a shaded strip with jump point, asteroid field and convoy zone, with '45 cm' dimensions. Tactica Voidis reprints the title (row 238); text not compared. Index lists pages 36-37.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-space-wolf-hunter-hunted",
@@ -6930,7 +6964,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "The map on page 39 shows the Imperial deployment strip (1-3 and 4-6 zones, 20cm), the Space Wolf deployment strip (10cm) and the captured ship's direction. Tactica Voidis reprints the title (row 239); text not compared. Index lists pages 38-39."
+  "notes": "The map on page 39 shows the Imperial deployment strip (1-3 and 4-6 zones, 20cm), the Space Wolf deployment strip (10cm) and the captured ship's direction. Tactica Voidis reprints the title (row 239); text not compared. Index lists pages 38-39.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-who-goes-there",
@@ -6969,7 +7004,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "The source says a warning for Ork players ahead of the scenario. Index lists pages 29-30. Tactica Voidis reprints the title (row 240); text not compared. Figure 1 is the only map (see missing_or_unclear)."
+  "notes": "The source says a warning for Ork players ahead of the scenario. Index lists pages 29-30. Tactica Voidis reprints the title (row 240); text not compared. Figure 1 is the only map (see missing_or_unclear).",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-cat-and-mouse",
@@ -7004,7 +7040,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 1 page",
-  "notes": "The source's 'Game Lenght' heading is a typo. Index lists it as 'Cat and Mouse' in Warp Rift 15 (duplicate row 241 to Warp Rift 15). Tactica Voidis reprints the title (row 241); text not compared."
+  "notes": "The source's 'Game Lenght' heading is a typo. Index lists it as 'Cat and Mouse' in Warp Rift 15 (duplicate row 241 to Warp Rift 15). Tactica Voidis reprints the title (row 241); text not compared.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-solar-collectors",
@@ -7046,7 +7083,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "The Diasporex are not a booklet faction; this scenario depends on their race rules, which are outside this issue. Index lists pages 32-33 for the campaign, and 32 for the scenario. Tactica Voidis reprints the title (row 242); text not compared."
+  "notes": "The Diasporex are not a booklet faction; this scenario depends on their race rules, which are outside this issue. Index lists pages 32-33 for the campaign, and 32 for the scenario. Tactica Voidis reprints the title (row 242); text not compared.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-convoy-battle",
@@ -7086,7 +7124,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Anargo Sector Project (Kage2020) setting; the Anargo sector article is in the index separately. Tactica Voidis reprints the title (row 245); text not compared. Also related: Warp Rift 19 index for Convoy Battle 29-30; the convoy page has a deployment map (complex map on page 29)."
+  "notes": "Anargo Sector Project (Kage2020) setting; the Anargo sector article is in the index separately. Tactica Voidis reprints the title (row 245); text not compared. Also related: Warp Rift 19 index for Convoy Battle 29-30; the convoy page has a deployment map (complex map on page 29).",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-fall-of-arcianr",
@@ -7134,7 +7173,8 @@
   "diagram": "complex",
   "ocr": "no",
   "length": "about 3 pages",
-  "notes": "Background is flavour. Tactica Voidis reprints the title (row 247); text not compared. Index lists pages 25-26. A tricky text layer; the rules were read from the page images. Some text runs under the diagram."
+  "notes": "Background is flavour. Tactica Voidis reprints the title (row 247); text not compared. Index lists pages 25-26. A tricky text layer; the rules were read from the page images. Some text runs under the diagram.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-unknown-weapons",
@@ -7174,7 +7214,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Background is flavour. Tau 'gravity hooks' and Tyranid evolutionary mutations are booklet terms. Index lists pages 27. Tactica Voidis reprints the title (row 249); text not compared."
+  "notes": "Background is flavour. Tau 'gravity hooks' and Tyranid evolutionary mutations are booklet terms. Index lists pages 27. Tactica Voidis reprints the title (row 249); text not compared.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-fannons-patrol",
@@ -7216,7 +7257,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "The source is part of a narrative campaign (Reg Steiner) to re-settle Ork-held stars. Index lists pages 24. Tactica Voidis reprints the title (row 250); text not compared. The layout was read from the page image; the 4x6 table is 180 x 120cm."
+  "notes": "The source is part of a narrative campaign (Reg Steiner) to re-settle Ork-held stars. Index lists pages 24. Tactica Voidis reprints the title (row 250); text not compared. The layout was read from the page image; the 4x6 table is 180 x 120cm.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-minor-engagement",
@@ -7252,7 +7294,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 1 page",
-  "notes": "Index lists pages 29. Tactica Voidis reprints the title (row 251); text not compared. Scenario notes are the author's own (not catalogued as rules)."
+  "notes": "Index lists pages 29. Tactica Voidis reprints the title (row 251); text not compared. Scenario notes are the author's own (not catalogued as rules).",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-special-surprise-attack-limante",
@@ -7294,7 +7337,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 1 page",
-  "notes": "The Battlefleet Limante article runs across this issue (pages 4-14). The scenario is listed as 'Special Surprise Attack Scenario' on the contents page (page 13). Tactica Voidis reprints the title as 'Surprise Attack (Limante)' (row 252); text not compared. Near-duplicate of the booklet's Surprise Attack; the booklet's rules are the base."
+  "notes": "The Battlefleet Limante article runs across this issue (pages 4-14). The scenario is listed as 'Special Surprise Attack Scenario' on the contents page (page 13). Tactica Voidis reprints the title as 'Surprise Attack (Limante)' (row 252); text not compared. Near-duplicate of the booklet's Surprise Attack; the booklet's rules are the base.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-falling-down",
@@ -7335,7 +7379,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "The page opens with a story (flavour, not catalogued). The scenario is set around Nua'ta, a character in the Distant Darkness background. Tactica Voidis reprints the title (row 254); text not compared. Index lists pages 32-35."
+  "notes": "The page opens with a story (flavour, not catalogued). The scenario is set around Nua'ta, a character in the Distant Darkness background. Tactica Voidis reprints the title (row 254); text not compared. Index lists pages 32-35.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-darkening-technology-raid",
@@ -7380,7 +7425,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Introduction and the attacker mission are on page 11-12; the source's 'Darkening Technology' article (pages 9-11) is by Reg Steiner. Index lists the raid at pages 10-12 and the article at 10. Tactica Voidis reprints the title (row 255, 'Darkening Technology Raid'); text not compared."
+  "notes": "Introduction and the attacker mission are on page 11-12; the source's 'Darkening Technology' article (pages 9-11) is by Reg Steiner. Index lists the raid at pages 10-12 and the article at 10. Tactica Voidis reprints the title (row 255, 'Darkening Technology Raid'); text not compared.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-looting-hulk-race",
@@ -7422,7 +7468,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 3 pages",
-  "notes": "Scenario 1 of the Drifting Hulks article (pages 15-19). The Option B scenario is in the same article (catalogued separately). Tactica Voidis reprints the title (row 257: 'Looting the Hulk: Race for the Hulk'); text not compared."
+  "notes": "Scenario 1 of the Drifting Hulks article (pages 15-19). The Option B scenario is in the same article (catalogued separately). Tactica Voidis reprints the title (row 257: 'Looting the Hulk: Race for the Hulk'); text not compared.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-looting-hulk-perimeter",
@@ -7459,7 +7506,8 @@
   "diagram": "complex",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Option B of the Looting the Hulk scenario (Drifting Hulks article). Tactica Voidis reprints the title (row 258: 'Looting the Hulk: The Perimeter'); text not compared."
+  "notes": "Option B of the Looting the Hulk scenario (Drifting Hulks article). Tactica Voidis reprints the title (row 258: 'Looting the Hulk: The Perimeter'); text not compared.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-pirate-hulks-scenario-2",
@@ -7495,7 +7543,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "The author calls this scenario 'short', for fighters and bombers only. Tactica Voidis lists 'Pirate Hulks' as a probable duplicate (row 259), not confirmed by title. Index lists Warp Rift 28 for the Drifting Hulks article."
+  "notes": "The author calls this scenario 'short', for fighters and bombers only. Tactica Voidis lists 'Pirate Hulks' as a probable duplicate (row 259), not confirmed by title. Index lists Warp Rift 28 for the Drifting Hulks article.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-spreading-war-raid-1-convoy",
@@ -7532,7 +7581,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "First of three 'Raid' scenarios in The Spreading War pt.1 (Warp Rift 28). The series is meant to follow the storyline; each scenario can be played 'as is'. Tactica Voidis: the Ork convoy raid is not reprinted by title (row 260 'probably duplicate'). Index lists the series at pages 23-24."
+  "notes": "First of three 'Raid' scenarios in The Spreading War pt.1 (Warp Rift 28). The series is meant to follow the storyline; each scenario can be played 'as is'. Tactica Voidis: the Ork convoy raid is not reprinted by title (row 260 'probably duplicate'). Index lists the series at pages 23-24.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-spreading-war-raid-2-orbital",
@@ -7570,7 +7620,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Second scenario of the raid series; the station's defence line is on page 24 at the top of the column. Tactica Voidis: 'Ork station raid' is a probable duplicate (row 261, not confirmed by title). Index lists the series at pages 23-24."
+  "notes": "Second scenario of the raid series; the station's defence line is on page 24 at the top of the column. Tactica Voidis: 'Ork station raid' is a probable duplicate (row 261, not confirmed by title). Index lists the series at pages 23-24.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-spreading-war-raid-3-counter-strike",
@@ -7609,7 +7660,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Third scenario of the raid series; it is on page 24 of Warp Rift 28. Tactica Voidis: 'Imperial Counter-Strike' is a duplicate of Warp Rift 28 (row 262; text not compared). Index lists the series at pages 23-24."
+  "notes": "Third scenario of the raid series; it is on page 24 of Warp Rift 28. Tactica Voidis: 'Imperial Counter-Strike' is a duplicate of Warp Rift 28 (row 262; text not compared). Index lists the series at pages 23-24.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-death-and-glory",
@@ -7647,7 +7699,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "First scenario of the fleet battles. The introduction (page 26) says the battles follow the storyline and players need not track damage between them. Tactica Voidis: 'Death and Glory!' is a duplicate (row 264, WR 28). Index lists the series at pages 26-27."
+  "notes": "First scenario of the fleet battles. The introduction (page 26) says the battles follow the storyline and players need not track damage between them. Tactica Voidis: 'Death and Glory!' is a duplicate (row 264, WR 28). Index lists the series at pages 26-27.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-death-and-glory-2-rear-guard",
@@ -7687,7 +7740,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Second scenario of the fleet battles (The Spreading War pt.1). Tactica Voidis: 'Rear Guard Action' is a duplicate (row 265, WR 28). Index lists it at pages 27."
+  "notes": "Second scenario of the fleet battles (The Spreading War pt.1). Tactica Voidis: 'Rear Guard Action' is a duplicate (row 265, WR 28). Index lists it at pages 27.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-down-the-slot",
@@ -7729,7 +7783,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 3 pages",
-  "notes": "Part of the 'Black Star Express' set (the third entry of The Spreading War pt.2). Tactica Voidis: 'Down the Slot' reprints under the title 'Down the Slot' (row 266, WR 29). Index lists the set at pages 19-22."
+  "notes": "Part of the 'Black Star Express' set (the third entry of The Spreading War pt.2). Tactica Voidis: 'Down the Slot' reprints under the title 'Down the Slot' (row 266, WR 29). Index lists the set at pages 19-22.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-down-the-slot-2-wrecking-yard",
@@ -7766,7 +7821,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Second scenario of the Black Star Express set (The Spreading War pt.2). Tactica Voidis: 'Down the Slot, pt 2' is not listed by title in the library text; the duplicates list shows 'Down the Slot' (row 266, WR 29)."
+  "notes": "Second scenario of the Black Star Express set (The Spreading War pt.2). Tactica Voidis: 'Down the Slot, pt 2' is not listed by title in the library text; the duplicates list shows 'Down the Slot' (row 266, WR 29).",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-planetary-assault-spreading-war",
@@ -7805,7 +7861,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 3 pages",
-  "notes": "The third scenario of the Black Star Express set (The Spreading War pt.2). Tactica Voidis: 'Planetary Assault' is listed as probably a duplicate, not found by title in the library text (row 268). Index lists the set at pages 19-22."
+  "notes": "The third scenario of the Black Star Express set (The Spreading War pt.2). Tactica Voidis: 'Planetary Assault' is listed as probably a duplicate, not found by title in the library text (row 268). Index lists the set at pages 19-22.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-take-the-stations",
@@ -7851,7 +7908,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 3 pages",
-  "notes": "First scenario of the fourth entry (Rebellion) of The Spreading War pt.2. The Set-Up text refers to the stations by their description, not a fixed model. Tactica Voidis: 'Take the Stations!' reprints this title (row 269, WR 29); text not compared. Index lists the set at pages 23-27."
+  "notes": "First scenario of the fourth entry (Rebellion) of The Spreading War pt.2. The Set-Up text refers to the stations by their description, not a fixed model. Tactica Voidis: 'Take the Stations!' reprints this title (row 269, WR 29); text not compared. Index lists the set at pages 23-27.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-ork-twin-raids-1",
@@ -7891,7 +7949,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 4 pages (both twin raids and the set-up)",
-  "notes": "The fifth entry of The Spreading War pt.2 is a pair of linked raids, 'Ork Twin Raids One' and 'Ork Twin Raids Two'. Tactica Voidis: both are probable duplicates, not found by title in the library text (rows 271 and 272). The fifth entry's introduction is on page 26; the scenarios are on pages 26-27. The scenario entry is the first of the pair."
+  "notes": "The fifth entry of The Spreading War pt.2 is a pair of linked raids, 'Ork Twin Raids One' and 'Ork Twin Raids Two'. Tactica Voidis: both are probable duplicates, not found by title in the library text (rows 271 and 272). The fifth entry's introduction is on page 26; the scenarios are on pages 26-27. The scenario entry is the first of the pair.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-ork-twin-raids-2",
@@ -7929,7 +7988,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Second of the pair of linked Ork twin raids (The Spreading War pt.2). Tactica Voidis: 'Ork Twin Raids Two' is a probable duplicate, not found by title (row 272). The planet-based scenario uses Blue Rulebook pages; they are not in the library."
+  "notes": "Second of the pair of linked Ork twin raids (The Spreading War pt.2). Tactica Voidis: 'Ork Twin Raids Two' is a probable duplicate, not found by title (row 272). The planet-based scenario uses Blue Rulebook pages; they are not in the library.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-fleet-engagement-variant",
@@ -7982,7 +8042,8 @@
   "diagram": "complex",
   "ocr": "no",
   "length": "about 3 pages of rules text, plus the picket diagram",
-  "notes": "Near-duplicate of the booklet's Fleet Engagement (Blue Book). The article's Designer's notes (PDF p.11) say stealth rules assume ships reveal at about 50cm, and that guard down can penalise a player heavily by design. Battlezone: 'Setup celestial phenomena in any mutually agreeable manner.' Ship names: none. The picket diagram is a dimensioned diagram with two zones and a 'your opponent's table half' label; it is redrawn in phase 2 only if chosen."
+  "notes": "Near-duplicate of the booklet's Fleet Engagement (Blue Book). The article's Designer's notes (PDF p.11) say stealth rules assume ships reveal at about 50cm, and that guard down can penalise a player heavily by design. Battlezone: 'Setup celestial phenomena in any mutually agreeable manner.' Ship names: none. The picket diagram is a dimensioned diagram with two zones and a 'your opponent's table half' label; it is redrawn in phase 2 only if chosen.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-contact",
@@ -8028,7 +8089,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 1 page of rules text, with a ship profile printed on the same page",
-  "notes": "Printed as a Planetary Assault variant ('the first recorded action against the Ork menace'). Index row: Contact! (WR32, p.20). Tactica Voidis: Warp Rift row 276 lists 'Contact!' as a duplicate (title found in issue; text not compared). The page is three columns; the text layer was checked against the page image. No map is printed on this page. Ship and character names are listed in catalogue/ships_to_revisit.md section K, and profiles are not transcribed."
+  "notes": "Printed as a Planetary Assault variant ('the first recorded action against the Ork menace'). Index row: Contact! (WR32, p.20). Tactica Voidis: Warp Rift row 276 lists 'Contact!' as a duplicate (title found in issue; text not compared). The page is three columns; the text layer was checked against the page image. No map is printed on this page. Ship and character names are listed in catalogue/ships_to_revisit.md section K, and profiles are not transcribed.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-hammer-needs-anvil",
@@ -8066,7 +8128,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 1 page of rules text, inside a fiction article",
-  "notes": "Printed inside 'Tales from the Book of the Void: The Diasporex Gambit', a fiction article. Only the scenario rules are catalogued; the story text is not transcribed. Scenario Two (Diversions) is a separate entry. Tactica Voidis: not checked for this title (see duplicates table, Warp Rift rows)."
+  "notes": "Printed inside 'Tales from the Book of the Void: The Diasporex Gambit', a fiction article. Only the scenario rules are catalogued; the story text is not transcribed. Scenario Two (Diversions) is a separate entry. Tactica Voidis: not checked for this title (see duplicates table, Warp Rift rows).",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-diversions",
@@ -8108,7 +8171,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 1 page of rules text",
-  "notes": "Second scenario in the same fiction article as The Hammer Needs an Anvil. Story text not transcribed. Ship names: 3 Inquisitorial Operations Vessels and the Metis are listed in catalogue/ships_to_revisit.md section L."
+  "notes": "Second scenario in the same fiction article as The Hammer Needs an Anvil. Story text not transcribed. Ship names: 3 Inquisitorial Operations Vessels and the Metis are listed in catalogue/ships_to_revisit.md section L.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-haven-asteroids",
@@ -8145,7 +8209,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 1 page of rules text, in a linked pair",
-  "notes": "Scenario one of a linked pair; scenario two is The Haven. Uncrippled ships carry over. The Haven Spire is printed on PDF p.47 with a profile and rules (ship stats not transcribed). Tactica Voidis: the duplicates table lists 'Eldar Hunt: Asteroids' against WR 36; the title is in WR 16 pp.48-49, so that row's issue number is wrong. Corrected in duplicates_tactica_voidis.md."
+  "notes": "Scenario one of a linked pair; scenario two is The Haven. Uncrippled ships carry over. The Haven Spire is printed on PDF p.47 with a profile and rules (ship stats not transcribed). Tactica Voidis: the duplicates table lists 'Eldar Hunt: Asteroids' against WR 36; the title is in WR 16 pp.48-49, so that row's issue number is wrong. Corrected in duplicates_tactica_voidis.md.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-haven",
@@ -8184,7 +8249,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 1 page of rules text, in a linked pair",
-  "notes": "Scenario two of a linked pair. The article's author note: the Haven 'is always found at the centre of an asteroid field' and 'the Eldar the maximum advantage' is the stated reason. The Haven Spire is a Corsair Eldar base. Ship names: catalogue/ships_to_revisit.md section M."
+  "notes": "Scenario two of a linked pair. The article's author note: the Haven 'is always found at the centre of an asteroid field' and 'the Eldar the maximum advantage' is the stated reason. The Haven Spire is a Corsair Eldar base. Ship names: catalogue/ships_to_revisit.md section M.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-commerce-raiders",
@@ -8229,7 +8295,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages of rules text",
-  "notes": "Variant of the booklet's Convoy scenario, written for roving capital ship squadrons. The page 31 diagram is a simple dimensioned set-up diagram with the attacker's turn deployment bands; it is redrawn in phase 2 only if chosen. Art by John 'Magelord' Reed (not used). Tactica Voidis: not checked for this title."
+  "notes": "Variant of the booklet's Convoy scenario, written for roving capital ship squadrons. The page 31 diagram is a simple dimensioned set-up diagram with the attacker's turn deployment bands; it is redrawn in phase 2 only if chosen. Art by John 'Magelord' Reed (not used). Tactica Voidis: not checked for this title.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-solblade-master-node",
@@ -8271,7 +8338,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 1 page of rules text",
-  "notes": "Scenario one of the Solblades article. The page has a dimensioned set-up diagram (Tyranid deployment ring, 30cm and 15cm) which matches the text (between 30cm and 45cm from the planet edge). Scenario two: The Let them burn! entry. Ship names are not in the rules text."
+  "notes": "Scenario one of the Solblades article. The page has a dimensioned set-up diagram (Tyranid deployment ring, 30cm and 15cm) which matches the text (between 30cm and 45cm from the planet edge). Scenario two: The Let them burn! entry. Ship names are not in the rules text.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-solblade-let-them-burn",
@@ -8316,7 +8384,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 1 page of rules text",
-  "notes": "Scenario two of the Solblades article. The page has a set-up picture with 'SOLBLADE ENTRY' and a 30cm Tyranid deployment label on the table edges. It is a picture, not a dimensioned map, so 'simple' is an estimate. Art not used."
+  "notes": "Scenario two of the Solblades article. The page has a set-up picture with 'SOLBLADE ENTRY' and a 30cm Tyranid deployment label on the table edges. It is a picture, not a dimensioned map, so 'simple' is an estimate. Art not used.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-solblade-kill-the-hive",
@@ -8357,7 +8426,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 1 page of rules text",
-  "notes": "Scenario three of the Solblades series, printed in issue 41. Set-up picture shows 'TYRANID ENTRY' (30cm) and 'SOLBLADE EDGE' (15cm). Image credit: W40K Lecicanum (not used)."
+  "notes": "Scenario three of the Solblades series, printed in issue 41. Set-up picture shows 'TYRANID ENTRY' (30cm) and 'SOLBLADE EDGE' (15cm). Image credit: W40K Lecicanum (not used).",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-solblade-asteroids",
@@ -8402,7 +8472,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 1 page of rules text",
-  "notes": "Scenario four of the Solblades series, printed in issue 41. Set-up picture shows 'TYRANID ENTRY' (30cm) and 'SOLBLADE EDGE' (15cm). The asteroid image is art, not a map. Image by Wintermans (not used)."
+  "notes": "Scenario four of the Solblades series, printed in issue 41. Set-up picture shows 'TYRANID ENTRY' (30cm) and 'SOLBLADE EDGE' (15cm). The asteroid image is art, not a map. Image by Wintermans (not used).",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-solblade-ahbtospars-folly",
@@ -8444,7 +8515,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 1 page of rules text",
-  "notes": "Titled 'Scenario Five: Ahbtospar's Folly' in the page header; the sub-heading is 'Rescue'. Catalogued under the header title. Scenario six is Do not falter! (separate entry). The set-up picture shows the planet, a 90cm corridor and the A/B/C deployment strips. The Solblade Agemman fleet list (PDF p.9) gives ship points values; ship profiles and costs are not transcribed."
+  "notes": "Titled 'Scenario Five: Ahbtospar's Folly' in the page header; the sub-heading is 'Rescue'. Catalogued under the header title. Scenario six is Do not falter! (separate entry). The set-up picture shows the planet, a 90cm corridor and the A/B/C deployment strips. The Solblade Agemman fleet list (PDF p.9) gives ship points values; ship profiles and costs are not transcribed.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-solblade-do-not-falter",
@@ -8484,7 +8556,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 1 page of rules text",
-  "notes": "Scenario six of the Solblades series. The set-up picture shows a planet 15cm from the long edge and 'TYRANID FLEET' with a 15cm arrow. Image by Wintermans (not used)."
+  "notes": "Scenario six of the Solblades series. The set-up picture shows a planet 15cm from the long edge and 'TYRANID FLEET' with a 15cm arrow. Image by Wintermans (not used).",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-the-trap",
@@ -8529,7 +8602,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages of rules text",
-  "notes": "Contents page calls it 'The Trap (Page 37) A scenario by Francis'. The set-up diagram shows the space station at the centre with 90cm marked to each side, on a 180cm table; checked against the image. Art 'Space Background by Kragon (AI)' not used. The Haven and Space Station points values match the booklet."
+  "notes": "Contents page calls it 'The Trap (Page 37) A scenario by Francis'. The set-up diagram shows the space station at the centre with 90cm marked to each side, on a 180cm table; checked against the image. Art 'Space Background by Kragon (AI)' not used. The Haven and Space Station points values match the booklet.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-eisner-incident",
@@ -8581,7 +8655,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages of rules text, plus the Event Horizon's special rules",
-  "notes": "Printed as 'Scenario: Event Horizon', with 'The Eisner Incident' as the story heading. The fluff (Anderson trade station, Fishnell system, Magos Ja Vala) is not transcribed. The map is a picture with deployment arrows at two corners and the planet and rings; the distances are in the text."
+  "notes": "Printed as 'Scenario: Event Horizon', with 'The Eisner Incident' as the story heading. The fluff (Anderson trade station, Fishnell system, Magos Ja Vala) is not transcribed. The map is a picture with deployment arrows at two corners and the planet and rings; the distances are in the text.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-engagement-at-norduun",
@@ -8633,7 +8708,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 3 pages of rules text, with a dimensioned deployment map",
-  "notes": "Issue 44 (June 2024). The deployment map is dimensioned and checked against the page image: Convoy 30cm wide top left, depth not printed; Chaos Force B 60cm x 15cm top right; Chaos Force A 30cm x 45cm bottom left; Imperial Forces 60cm x 45cm bottom right. The Warp Gate is on the right edge. The scenario is written against the Remastered rulebook, so it is a candidate for the Remastered-to-XR review. Art not used."
+  "notes": "Issue 44 (June 2024). The deployment map is dimensioned and checked against the page image: Convoy 30cm wide top left, depth not printed; Chaos Force B 60cm x 15cm top right; Chaos Force A 30cm x 45cm bottom left; Imperial Forces 60cm x 45cm bottom right. The Warp Gate is on the right edge. The scenario is written against the Remastered rulebook, so it is a candidate for the Remastered-to-XR review. Art not used.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-fall-of-hyra",
@@ -8681,7 +8757,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages of rules text, plus the fleet lists",
-  "notes": "Event scenario from the Badab Mahlstrom Komplex 2 event (Hamburg, August 2024). The article describes the event's lore, not rules, and is not transcribed beyond the scenario. Art and photos not used. The first BFG rules entry in the article is on PDF p.40. The scenario header in the file says 'Hydra'; the article title says 'Hyra'."
+  "notes": "Event scenario from the Badab Mahlstrom Komplex 2 event (Hamburg, August 2024). The article describes the event's lore, not rules, and is not transcribed beyond the scenario. Art and photos not used. The first BFG rules entry in the article is on PDF p.40. The scenario header in the file says 'Hydra'; the article title says 'Hyra'.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-shattered-gate",
@@ -8725,7 +8802,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages of rules text",
-  "notes": "Warp Rift 47 (October 2025). The Imperial intelligence dossier and intercepts on PDF p.27 are background and not transcribed. Art not used. Diagram on PDF p.28 shows the deployment zones and the Gate, and is checked against the image."
+  "notes": "Warp Rift 47 (October 2025). The Imperial intelligence dossier and intercepts on PDF p.27 are background and not transcribed. Art not used. Diagram on PDF p.28 shows the deployment zones and the Gate, and is checked against the image.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-battle-of-srinagar",
@@ -8776,7 +8854,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages of rules text",
-  "notes": "Warp Rift 48 (February 2026). Deployment diagram on PDF p.27 shows the Defender zone (30cm from edges), the Attacker's zone 1-3 along the bottom edge (15cm deep), zone 4-6 along the right edge, and the sunward edges (top and left). Checked against the image. The Scenario Background and Italianmoose's RAT article on PDF p.28 are not transcribed."
+  "notes": "Warp Rift 48 (February 2026). Deployment diagram on PDF p.27 shows the Defender zone (30cm from edges), the Attacker's zone 1-3 along the bottom edge (15cm deep), zone 4-6 along the right edge, and the sunward edges (top and left). Checked against the image. The Scenario Background and Italianmoose's RAT article on PDF p.28 are not transcribed.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-nest-raid",
@@ -8819,7 +8898,8 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 1 page of rules text",
-  "notes": "Warp Rift 49 (June 2026). Psultoroth swarms and eggs are scenario fluff for a token; no creature profile is printed. Art not used."
+  "notes": "Warp Rift 49 (June 2026). Psultoroth swarms and eggs are scenario fluff for a token; no creature profile is printed. Art not used.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-planetary-disease",
@@ -8865,7 +8945,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages of rules text",
-  "notes": "Warp Rift 49 (June 2026). The scenario background (a planet overridden by a mania-inducing bacteria) and the fluff are not transcribed. The large planet's placement is the only map feature; no dimensioned map is printed. Art not used."
+  "notes": "Warp Rift 49 (June 2026). The scenario background (a planet overridden by a mania-inducing bacteria) and the fluff are not transcribed. The large planet's placement is the only map feature; no dimensioned map is printed. Art not used.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-the-corpse",
@@ -8908,7 +8989,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 2 pages of rules text",
-  "notes": "Warp Rift 49 (June 2026). The background sentence on PDF p.39 is not transcribed. The corpse is a model on a 60mm base, not a printed profile; no map. Art not used."
+  "notes": "Warp Rift 49 (June 2026). The background sentence on PDF p.39 is not transcribed. The corpse is a model on a 60mm base, not a printed profile; no map. Art not used.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "wr-scavengers-assemble",
@@ -8954,7 +9036,8 @@
   "diagram": "simple",
   "ocr": "no",
   "length": "about 1 page of rules text, with a dimensioned deployment diagram",
-  "notes": "Warp Rift 50 (November 2026). The scenario background is not transcribed. The page image shows a photo of a game in progress; not used. The deployment diagram is dimensioned and is checked against the image."
+  "notes": "Warp Rift 50 (November 2026). The scenario background is not transcribed. The page image shows a photo of a game in progress; not used. The deployment diagram is dimensioned and is checked against the image.",
+  "group": "Warp Rift (issues 5-50)"
  },
  {
   "id": "ws-callavell",
@@ -8995,7 +9078,8 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The terrain map on page 15 (printed 13) was checked.",
   "length": "about 3 pages (rules and historical text)",
-  "notes": "Historical refight of the Callavell battle. Tactica Voidis reprints this title (row 302): duplicate by title, text not compared (no text layer). Historical fleet lists are not in this text."
+  "notes": "Historical refight of the Callavell battle. Tactica Voidis reprints this title (row 302): duplicate by title, text not compared (no text layer). Historical fleet lists are not in this text.",
+  "group": "Warp Storm and Planet Killer"
  },
  {
   "id": "ws-hunter-prey",
@@ -9037,7 +9121,8 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The scenario text was read from the layout text; no map was seen in it and the page image was not checked.",
   "length": "about 2 pages of scenario text within a longer battle report",
-  "notes": "This is a different scenario from Distant Darkness's Hunter-Prey (dd-hunter-prey), despite the same title. Tactica Voidis reprints this title (row 307): duplicate by title. The content index has no row for it, added in this batch."
+  "notes": "This is a different scenario from Distant Darkness's Hunter-Prey (dd-hunter-prey), despite the same title. Tactica Voidis reprints this title (row 307): duplicate by title. The content index has no row for it, added in this batch.",
+  "group": "Warp Storm and Planet Killer"
  },
  {
   "id": "ws-torpedo-run",
@@ -9074,7 +9159,8 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The deployment map on page 58 and victory text on page 59 were checked against the image.",
   "length": "about 2 pages",
-  "notes": "Tactica Voidis reprints this title (row 309): duplicate by title. The victory line about 'attacker' is the main unresolved point. The same magazine's Eldar refit tables on page 59 are not part of this scenario."
+  "notes": "Tactica Voidis reprints this title (row 309): duplicate by title. The victory line about 'attacker' is the main unresolved point. The same magazine's Eldar refit tables on page 59 are not part of this scenario.",
+  "group": "Warp Storm and Planet Killer"
  },
  {
   "id": "ws-cleanse-race-is-on",
@@ -9108,7 +9194,8 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The sidebar was read from the page image.",
   "length": "about 1 page",
-  "notes": "A sidebar in the Space Marine article To Cleanse the Stars (fleet list). The Annual version of that article is not catalogued here. Tactica Voidis does not list this sidebar."
+  "notes": "A sidebar in the Space Marine article To Cleanse the Stars (fleet list). The Annual version of that article is not catalogued here. Tactica Voidis does not list this sidebar.",
+  "group": "Warp Storm and Planet Killer"
  },
  {
   "id": "pk-corribra-blockade",
@@ -9141,7 +9228,8 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. Forces and victory were checked against the page 42 image.",
   "length": "about 1 page of scenario text",
-  "notes": "Tactica Voidis lists this title (row 186) as a duplicate of Planet Killer 1. The Tactica Voidis map has no row for the 'Invasion' heading. Campaign context is part of the same article."
+  "notes": "Tactica Voidis lists this title (row 186) as a duplicate of Planet Killer 1. The Tactica Voidis map has no row for the 'Invasion' heading. Campaign context is part of the same article.",
+  "group": "Warp Storm and Planet Killer"
  },
  {
   "id": "pk-corribra-baiting-violator",
@@ -9174,7 +9262,8 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The Chaos numbers are not fully confirmed; see missing_or_unclear.",
   "length": "about 1 page",
-  "notes": "Tactica Voidis lists this title (row 187) as a duplicate of Planet Killer 1."
+  "notes": "Tactica Voidis lists this title (row 187) as a duplicate of Planet Killer 1.",
+  "group": "Warp Storm and Planet Killer"
  },
  {
   "id": "pk-corribra-eldar-enter",
@@ -9205,7 +9294,8 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. Forces and victory checked against the page 43 image.",
   "length": "about 0.5 page",
-  "notes": "Tactica Voidis lists this title (row 188) as a duplicate of Planet Killer 1."
+  "notes": "Tactica Voidis lists this title (row 188) as a duplicate of Planet Killer 1.",
+  "group": "Warp Storm and Planet Killer"
  },
  {
   "id": "pk-corribra-escalation",
@@ -9237,7 +9327,8 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. Forces and victory checked against the page 43 image.",
   "length": "about 0.5 page",
-  "notes": "Tactica Voidis lists this title (row 189) as a duplicate of Planet Killer 1."
+  "notes": "Tactica Voidis lists this title (row 189) as a duplicate of Planet Killer 1.",
+  "group": "Warp Storm and Planet Killer"
  },
  {
   "id": "pk-corribra-liberation",
@@ -9271,7 +9362,8 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. Forces and victory were checked against the page 43 image.",
   "length": "about 1 page of scenario text, with historical refight text on pages 44-46",
-  "notes": "Tactica Voidis lists this title (row 190) as a duplicate of Planet Killer 1. Tactica Voidis has no row for rows 191-192; see the review file."
+  "notes": "Tactica Voidis lists this title (row 190) as a duplicate of Planet Killer 1. Tactica Voidis has no row for rows 191-192; see the review file.",
+  "group": "Warp Storm and Planet Killer"
  },
  {
   "id": "pk-space-hulk-convoy",
@@ -9307,6 +9399,7 @@
   "ocr": "yes",
   "ocr_note": "OCR text layer; the numbers were checked against the page image where noted. The deployment schematic and the victory text were checked against the page 50 image.",
   "length": "about 2.5 pages",
-  "notes": "Tactica Voidis lists this title (row 193) as a duplicate of Planet Killer 1."
+  "notes": "Tactica Voidis lists this title (row 193) as a duplicate of Planet Killer 1.",
+  "group": "Warp Storm and Planet Killer"
  }
 ]

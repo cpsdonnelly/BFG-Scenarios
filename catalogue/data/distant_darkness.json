@@ -33,7 +33,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 2 pages of text, including the story",
-    "notes": "Printed map is a coloured photo-style backdrop with labels, so it would need redrawing. Tactica Voidis reprints this title (row 196): duplicate by title; that file has no text layer, so text not compared. Fleet list for the Tau side is on Main p. 17 (ships deferred)."
+    "notes": "Printed map is a coloured photo-style backdrop with labels, so it would need redrawing. Tactica Voidis reprints this title (row 196): duplicate by title; that file has no text layer, so text not compared. Fleet list for the Tau side is on Main p. 17 (ships deferred).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-light-and-darkness",
@@ -66,7 +67,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 1.5 pages of text",
-    "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Fleet deployment, Imperial Navy Escape Zone, Tau Entry Zone), so it needs redrawing. Tactica Voidis reprints this title (row 197): duplicate by title, text not compared. Ship profiles deferred (ships_to_revisit.md section E)."
+    "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Fleet deployment, Imperial Navy Escape Zone, Tau Entry Zone), so it needs redrawing. Tactica Voidis reprints this title (row 197): duplicate by title, text not compared. Ship profiles deferred (ships_to_revisit.md section E).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-stolen-goods",
@@ -101,7 +103,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 1 page of text",
-    "notes": "Printed map is a coloured photo-style backdrop with labels (Rogue Traders Escape Zone, Tau Entry Zone, Orbital City), and a stats table for the Orbital City that is not transcribed here. Tactica Voidis reprints this title (row 198): duplicate by title, text not compared. Ship stats for the Orbital City, Archis Noca and Armed Cargo Vessels deferred (ships_to_revisit.md)."
+    "notes": "Printed map is a coloured photo-style backdrop with labels (Rogue Traders Escape Zone, Tau Entry Zone, Orbital City), and a stats table for the Orbital City that is not transcribed here. Tactica Voidis reprints this title (row 198): duplicate by title, text not compared. Ship stats for the Orbital City, Archis Noca and Armed Cargo Vessels deferred (ships_to_revisit.md).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-barrage",
@@ -136,7 +139,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 2 pages of text",
-    "notes": "Printed map is a coloured photo-style backdrop with labels (Chaos Deployment Zone, Kor'vre Nua'ta Tau Entry Zone, distances 10cm, 20cm, 120cm, 150cm), so it needs redrawing. Tactica Voidis reprints this title (row 199): duplicate by title, text not compared. Ship stats deferred."
+    "notes": "Printed map is a coloured photo-style backdrop with labels (Chaos Deployment Zone, Kor'vre Nua'ta Tau Entry Zone, distances 10cm, 20cm, 120cm, 150cm), so it needs redrawing. Tactica Voidis reprints this title (row 199): duplicate by title, text not compared. Ship stats deferred.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-crossfire",
@@ -175,7 +179,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 1.5 pages of text",
-    "notes": "Printed map is a coloured photo-style backdrop with labels (Ork deployment zone, Tau Entry Zone, Kor'el Tas'ka start). Tactica Voidis reprints this title (row 200): duplicate by title, text not compared. Ship profiles deferred."
+    "notes": "Printed map is a coloured photo-style backdrop with labels (Ork deployment zone, Tau Entry Zone, Kor'el Tas'ka start). Tactica Voidis reprints this title (row 200): duplicate by title, text not compared. Ship profiles deferred.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-silent-strike",
@@ -214,7 +219,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 1.5 pages of text",
-    "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Navy patrol, Tau Strike Fleet, 30cm, 40cm, 60cm, 80cm). Tactica Voidis reprints this title (row 201; the contents text also repeats 'Silent Strike' on the next line, see the review file). Depot and fleet stats are not transcribed here."
+    "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Navy patrol, Tau Strike Fleet, 30cm, 40cm, 60cm, 80cm). Tactica Voidis reprints this title (row 201; the contents text also repeats 'Silent Strike' on the next line, see the review file). Depot and fleet stats are not transcribed here.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-hunter-cadre",
@@ -252,7 +258,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 1 page of text",
-    "notes": "Text set-up only, with no printed map seen on the page image (checked at low resolution). Tactica Voidis reprints this title (row 203): duplicate by title, text not compared. Ship profiles deferred."
+    "notes": "Text set-up only, with no printed map seen on the page image (checked at low resolution). Tactica Voidis reprints this title (row 203): duplicate by title, text not compared. Ship profiles deferred.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-another-day",
@@ -290,7 +297,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 2 pages of text",
-    "notes": "Map not checked against the page image; the entry zones are in the text only. Tactica Voidis reprints this title (row 204): duplicate by title, text not compared. Ship profiles for Ly'tan's Explorer, its Wardens and the Solaris deferred (ships_to_revisit.md)."
+    "notes": "Map not checked against the page image; the entry zones are in the text only. Tactica Voidis reprints this title (row 204): duplicate by title, text not compared. Ship profiles for Ly'tan's Explorer, its Wardens and the Solaris deferred (ships_to_revisit.md).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-into-darkness",
@@ -330,7 +338,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 2 pages of text",
-    "notes": "Printed map is a coloured photo-style backdrop with labels (Dark Eldar Corsair, Kor'vre Nua'ta, 40cm, 60cm, 100cm). Tactica Voidis reprints this title (row 205): duplicate by title, text not compared. Ships deferred."
+    "notes": "Printed map is a coloured photo-style backdrop with labels (Dark Eldar Corsair, Kor'vre Nua'ta, 40cm, 60cm, 100cm). Tactica Voidis reprints this title (row 205): duplicate by title, text not compared. Ships deferred.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m1",
@@ -367,7 +376,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 1.5 pages (story plus set-up)",
-    "notes": "Opening mission of the series. Not in Tactica Voidis. The mission page image was not checked; set-up is text only."
+    "notes": "Opening mission of the series. Not in Tactica Voidis. The mission page image was not checked; set-up is text only.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m2",
@@ -400,7 +410,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 3 pages (story plus set-up)",
-    "notes": "Set-up text only; mission page images not rendered. The story sections carry the scenario's narrative and are not transcribed."
+    "notes": "Set-up text only; mission page images not rendered. The story sections carry the scenario's narrative and are not transcribed.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m3",
@@ -437,7 +448,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 4 pages (story plus set-up and rules)",
-    "notes": "Mission page images not rendered; set-up text only. The Dockyard and Security Orbital profiles are not in the text and are deferred."
+    "notes": "Mission page images not rendered; set-up text only. The Dockyard and Security Orbital profiles are not in the text and are deferred.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m4",
@@ -471,7 +483,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 2 pages",
-    "notes": "Set-up text only; page images not rendered."
+    "notes": "Set-up text only; page images not rendered.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m5",
@@ -505,7 +518,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 3 pages",
-    "notes": "Set-up text only; page images not rendered. The hidden Merchant is a contact marker, so it is not a separate force on the table at the start."
+    "notes": "Set-up text only; page images not rendered. The hidden Merchant is a contact marker, so it is not a separate force on the table at the start.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m6",
@@ -544,7 +558,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 4 pages",
-    "notes": "Set-up text only; page images not rendered. The Dockyard profile is missing from the source, so the mission cannot be built as printed without it."
+    "notes": "Set-up text only; page images not rendered. The Dockyard profile is missing from the source, so the mission cannot be built as printed without it.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-sub7",
@@ -579,7 +594,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 1 page of set-up plus story",
-    "notes": "Sub-mission inside Chapter Seven. Set-up text only."
+    "notes": "Sub-mission inside Chapter Seven. Set-up text only.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m7",
@@ -617,7 +633,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 2 pages",
-    "notes": "Set-up text only; page images not rendered."
+    "notes": "Set-up text only; page images not rendered.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m8",
@@ -652,7 +669,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 4 pages (story plus fleet lists)",
-    "notes": "Fleet lists are in the source; no points values. Ship profiles deferred (ships_to_revisit.md)."
+    "notes": "Fleet lists are in the source; no points values. Ship profiles deferred (ships_to_revisit.md).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-sub9",
@@ -689,7 +707,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 1 page of set-up plus story",
-    "notes": "Sub-mission inside Chapter Nine. Set-up text only."
+    "notes": "Sub-mission inside Chapter Nine. Set-up text only.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m9",
@@ -724,7 +743,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 4 pages (story plus fleet lists)",
-    "notes": "Fleet lists in the source; no points values. Ship profiles deferred (ships_to_revisit.md)."
+    "notes": "Fleet lists in the source; no points values. Ship profiles deferred (ships_to_revisit.md).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch1-m10",
@@ -760,7 +780,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 4 pages (story plus set-up)",
-    "notes": "Ly'tan's Explorer and its Wardens also appear in Another Day, Another Plan (Main). Whether the two profiles match is not checked. Set-up text only; page images not rendered."
+    "notes": "Ly'tan's Explorer and its Wardens also appear in Another Day, Another Plan (Main). Whether the two profiles match is not checked. Set-up text only; page images not rendered.",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch2-claw",
@@ -797,7 +818,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 3 pages (story plus set-up)",
-    "notes": "Set-up is text only; the page images were not rendered. Tactica Voidis reprints this title (row 206): duplicate by title, text not compared (no text layer)."
+    "notes": "Set-up is text only; the page images were not rendered. Tactica Voidis reprints this title (row 206): duplicate by title, text not compared (no text layer).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch2-supply",
@@ -835,7 +857,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 4 pages (story plus set-up)",
-    "notes": "Set-up is text only. Tactica Voidis reprints this title (row 207): duplicate by title, text not compared (no text layer)."
+    "notes": "Set-up is text only. Tactica Voidis reprints this title (row 207): duplicate by title, text not compared (no text layer).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch2-nightmares",
@@ -873,7 +896,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 7 pages (story plus set-up)",
-    "notes": "Set-up is text only; the page images were not rendered. Tactica Voidis reprints this title (row 208): duplicate by title, text not compared (no text layer)."
+    "notes": "Set-up is text only; the page images were not rendered. Tactica Voidis reprints this title (row 208): duplicate by title, text not compared (no text layer).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch2-spirit",
@@ -912,7 +936,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 5 pages (story plus set-up)",
-    "notes": "Set-up is text only. Tactica Voidis reprints this title (row 209): duplicate by title, text not compared (no text layer). The Kill Kroozer and Onslaught profiles are deferred (ships_to_revisit.md)."
+    "notes": "Set-up is text only. Tactica Voidis reprints this title (row 209): duplicate by title, text not compared (no text layer). The Kill Kroozer and Onslaught profiles are deferred (ships_to_revisit.md).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch2-rising",
@@ -949,7 +974,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 4 pages (story plus set-up)",
-    "notes": "Set-up is text only. Tactica Voidis reprints this title (row 210): duplicate by title, text not compared (no text layer)."
+    "notes": "Set-up is text only. Tactica Voidis reprints this title (row 210): duplicate by title, text not compared (no text layer).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch2-abandon",
@@ -989,7 +1015,8 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 9 pages (story plus set-up)",
-    "notes": "Set-up is text only; the 'Map A' and white box are not in the text. Tactica Voidis reprints this title (row 211): duplicate by title, text not compared (no text layer). The fleet is large and its profiles are deferred (ships_to_revisit.md)."
+    "notes": "Set-up is text only; the 'Map A' and white box are not in the text. Tactica Voidis reprints this title (row 211): duplicate by title, text not compared (no text layer). The fleet is large and its profiles are deferred (ships_to_revisit.md).",
+    "group": "Project Distant Darkness"
   },
   {
     "id": "dd-ch2-ever",
@@ -1032,6 +1059,7 @@
     "ocr": "no",
     "ocr_note": "",
     "length": "about 10 pages (story plus set-up and epilogue)",
-    "notes": "Set-up is text only. Tactica Voidis reprints this title (row 212); its contents text repeats 'Ever Dream' on the next line, see the review file. The epilogue is not transcribed."
+    "notes": "Set-up is text only. Tactica Voidis reprints this title (row 212); its contents text repeats 'Ever Dream' on the next line, see the review file. The epilogue is not transcribed.",
+    "group": "Project Distant Darkness"
   }
 ]

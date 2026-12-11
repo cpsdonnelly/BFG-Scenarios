@@ -24,210 +24,210 @@ Ranked. Reasons are one line each; the full entries follow.
 
 | id | Title | Source | Type | Generic | In booklet | OCR |
 |---|---|---|---|---|---|---|
-| adv-road-to-hell | The Road to Hell | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
-| adv-unexpected-encounter | An Unexpected Encounter | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
-| adv-brace-for-impact | Brace for Impact | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
-| adv-capture-station | Capture the Station | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
-| adv-black-hole | The Black Hole | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
-| adv-wrecks-o-plenty | Wrecks O'Plenty | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
-| inv-chart | The Chart | Battlefleet Gothic Invasion | battle | yes | no | yes |
-| inv-conquest | Conquest | Battlefleet Gothic Invasion | battle | yes | no | yes |
-| inv-breakthrough | Breakthrough | Battlefleet Gothic Invasion | battle | yes | no | yes |
-| inv-head-snake | Head of the Snake | Battlefleet Gothic Invasion | battle | yes | no | yes |
-| inv-retrieval | Retrieval | Battlefleet Gothic Invasion | battle | yes | no | yes |
-| inv-defensive-ring | Defensive Ring | Battlefleet Gothic Invasion | battle | yes | no | yes |
-| inv-port-maw | Port Maw | Battlefleet Gothic Invasion | battle | yes | no | yes |
-| inv-boarding-party | Boarding Party (BFG half) | Battlefleet Gothic Invasion | small-game | no | no | yes |
-| inv-deadline | Deadline (BFG half) | Battlefleet Gothic Invasion | small-game | no | no | yes |
-| ann-convoy-variants | Convoy Run Variants (with Eldar rules and variant convoy ships) | BFG 2002 Annual; also Warp Storm | raid | yes | no | yes |
-| ann-sm-scenarios | Scenarios Involving Space Marines (five variant ideas) | BFG 2002 Annual; also Warp Storm | narrative | no | no | yes |
-| m01-raiders | Raiders (new scenario, Magazine 1) | BFG Magazine | raid | yes | no | yes |
-| m01-pirates | Pirates (new scenario, Magazine 1) | BFG Magazine | campaign-linked | yes | no | yes |
-| m01-corribra-1 | Corribra: Mission I, First Blood | BFG Magazine | campaign-linked | yes | no | yes |
-| m01-corribra-2 | Corribra: Mission II, Running the Gork's Pay to Ground | BFG Magazine | campaign-linked | yes | no | yes |
-| m01-corribra-3 | Corribra: Mission III, Saving the Thebes | BFG Magazine | campaign-linked | yes | no | yes |
-| m01-corribra-4 | Corribra: Mission IV, Destroy the Gork's Pay! | BFG Magazine | campaign-linked | yes | no | yes |
-| m04-treasure-fleet | Treasure Fleet | BFG Magazine | raid | yes | no | yes |
-| m04-evacuation | Evacuation | BFG Magazine | battle | yes | no | yes |
-| m05-cadian-line | Cadian Line | BFG Magazine | battle | yes | no | yes |
-| m06-ahriman | Ahriman's Arrival | BFG Magazine | campaign-linked | yes | no | yes |
-| m07-rath-last-stand | Rath's Last Stand | BFG Magazine | battle | no | no | yes |
-| m07-wolf-packs-raid | Pirate Raid scenario table (Wolf Packs) | BFG Magazine | raid | yes | no | yes |
-| m08-antioc-1 | Antioc 1: Reconnaissance Run | BFG Magazine | campaign-linked | yes | no | yes |
-| m08-antioc-2 | Antioc 2: Desperate Search | BFG Magazine | campaign-linked | yes | no | yes |
-| m08-antioc-3 | Antioc 3: Critical Intercept | BFG Magazine | campaign-linked | yes | no | yes |
-| m08-antioc-4 | Antioc 4: Carrier Clash | BFG Magazine | battle | yes | no | yes |
-| m08-execution-hour | Execution Hour | BFG Magazine | narrative | no | no | yes |
-| m09-siege | The Siege | BFG Magazine | battle | yes | no | yes |
-| m10-macragge | The Defence of Macragge | BFG Magazine | battle | no | no | yes |
-| m12-numitor | The Battle of Numitor | BFG Magazine 12 | battle | no | no | yes |
-| m13-cold-passage | The Battle of the Cold Passage | BFG Magazine 13 | battle | no | no | yes |
-| m13-murder | They Come Only to Murder | BFG Magazine 13 | raid | yes | no | no |
-| m13-cerberus-1-into-the-nebula | Cerberus Scenario 1: Into the Nebula | BFG Magazine 13 (Cerberus scenario 1) | campaign-linked | no | no | partly |
-| m14-cerberus-2-warp-space | Cerberus Scenario 2: Warp Space | BFG Magazine 14 (Cerberus War Part II) | campaign-linked | no | no | partly |
-| m14-cerberus-3-hold-the-line | Cerberus Scenario 3: Hold the Line | BFG Magazine 14 (Cerberus War Part II) | campaign-linked | no | no | no |
-| m14-cerberus-4-apotheosis | Cerberus Scenario 4: Apotheosis | BFG Magazine 14 (Cerberus War Part II) | campaign-linked | no | no | partly |
-| m14-gauntlet | The Gauntlet | BFG Magazine 14 | battle | yes | variant | yes |
-| m14-parols-bait | Parol's Bait | BFG Magazine 14 | battle | yes | variant | yes |
-| m14-pelucidar | Pelucidar | BFG Magazine 14 | battle | yes | yes | yes |
-| m16-belis-corona-campaign | The Belis Corona Mini-Campaign | BFG Magazine 16 | campaign-linked | no | no | no |
-| m16-crown-belt | Battle 1: The Crown Belt | BFG Magazine 16 | battle | no | no | no |
-| m16-bairsten-prime | Battle 2: Bairsten Prime | BFG Magazine 16 | battle | no | no | no |
-| m16-laurentix | Battle 3: Laurentix | BFG Magazine 16 | battle | no | no | no |
-| m16-belis-corona-battle | Battle 4: Belis Corona | BFG Magazine 16 | battle | no | no | no |
-| m18-elaysion-campaign | The Elaysion Crusade (campaign frame) | BFG Magazine 18 | campaign-linked | no | no | no |
-| m18-elaysion-battle-1-reconnaissance | Battle 1: Reconnaissance Run of Antioc (Elaysion) | BFG Magazine 18 | campaign-linked | no | no | no |
-| m18-elaysion-battle-2-evacuation | Battle 2: Evacuation of Guidus Prime (Elaysion) | BFG Magazine 18 | campaign-linked | no | no | no |
-| m18-elaysion-battle-3-centris | Battle 3: Liberation of Centris (Elaysion) | BFG Magazine 18 | battle | yes | no | no |
-| m19-cruiser-crash-hydrass | Scenario One: Cruiser Crash at Hydrass | BFG Magazine 19 (Damocles Gulf Crusade) | battle | no | no | partly |
-| m19-evacuation-sylkell | Scenario Two: Evacuation of Sy'Lklell | BFG Magazine 19 (Damocles Gulf Crusade) | battle | no | no | partly |
-| nem-death-governor | Death of the Governor | Book of Nemesis | campaign-linked | no | no | no |
-| nem-guns-naravona | Guns of Naravona | Book of Nemesis | campaign-linked | no | no | no |
-| nem-shadow-comet | Shadow of the Comet | Book of Nemesis | campaign-linked | no | no | no |
-| nem-line-gehenna | Line of Gehenna | Book of Nemesis | campaign-linked | no | no | no |
-| nem-kravertus | Incident at Kravertus II | Book of Nemesis | narrative | no | no | no |
-| nem-great-armada | The Fall of Great Armada | Book of Nemesis | narrative | no | no | no |
-| nem-longest-travel | The Longest Travel | Book of Nemesis | narrative | no | no | no |
-| nem-recon-force | Recon in Force | Book of Nemesis | tournament/matched | yes | no | no |
-| nem-tearing-flanks | Tearing the Flanks | Book of Nemesis | tournament/matched | yes | no | no |
-| nem-titan-clash | Titan Clash | Book of Nemesis | tournament/matched | yes | no | no |
-| nem-capture-hulk | Capture the Hulk | Book of Nemesis | tournament/matched | yes | no | no |
-| nem-ambush | Ambush (Book of Nemesis version) | Book of Nemesis | small-game | yes | no | no |
-| nem-gunnery-practice | Gunnery Practice | Book of Nemesis | small-game | yes | no | no |
-| dd-hunter-prey | Hunter-Prey | Project Distant Darkness Main (Revival) | small-game | no | no | no |
-| dd-light-and-darkness | Light and Darkness | Project Distant Darkness Main (Revival) | raid | no | no | no |
-| dd-stolen-goods | Stolen Goods | Project Distant Darkness Main (Revival) | raid | no | no | no |
-| dd-barrage | Barrage | Project Distant Darkness Main (Revival) | raid | no | no | no |
-| dd-crossfire | Crossfire | Project Distant Darkness Main (Revival) | battle | no | no | no |
-| dd-silent-strike | Silent Strike | Project Distant Darkness Main (Revival) | raid | no | no | no |
-| dd-hunter-cadre | Hunter Cadre | Project Distant Darkness Main (Revival) | battle | no | no | no |
-| dd-another-day | Another Day, Another Plan | Project Distant Darkness Main (Revival) | battle | no | no | no |
-| dd-into-darkness | Into Darkness | Project Distant Darkness Main (Revival) | narrative | no | no | no |
-| dd-ch1-m1 | Chapter One, Mission One (When it all Comes Back) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
-| dd-ch1-m2 | Chapter Two, Mission Two (Awakening in the Labyrinth) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
-| dd-ch1-m3 | Chapter Three, Mission Three (The Truth of Scheming) | Project Distant Darkness Chapter I: The Art of Command | raid | no | no | no |
-| dd-ch1-m4 | Chapter Four, Mission Four (To find the Light) | Project Distant Darkness Chapter I: The Art of Command | raid | no | no | no |
-| dd-ch1-m5 | Chapter Five, Mission Five (No Way Out) | Project Distant Darkness Chapter I: The Art of Command | raid | no | no | no |
-| dd-ch1-m6 | Chapter Six, Mission Six (Distant Darkness) | Project Distant Darkness Chapter I: The Art of Command | raid | no | no | no |
-| dd-ch1-sub7 | Chapter Seven, Sub-Mission Seven (The Lost Tale) | Project Distant Darkness Chapter I: The Art of Command | small-game | no | no | no |
-| dd-ch1-m7 | Chapter Seven, Mission Seven | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
-| dd-ch1-m8 | Chapter Eight, Mission Eight (The Art of Command pt.1) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
-| dd-ch1-sub9 | Chapter Nine, Sub-Mission Nine (Garit's escape) | Project Distant Darkness Chapter I: The Art of Command | small-game | no | no | no |
-| dd-ch1-m9 | Chapter Nine, Mission Nine (Cruiser Clash) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
-| dd-ch1-m10 | Chapter Ten, Mission Ten (For the Greater Good) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
-| dd-ch2-claw | Chapter One, Into the Claw | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
-| dd-ch2-supply | Chapter Two, Supply and Demand | Project Distant Darkness Chapter II: Distant Sun | raid | no | no | no |
-| dd-ch2-nightmares | Chapter Three, Nightmares | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
-| dd-ch2-spirit | Chapter Four, Spirit Within, Spirit Without | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
-| dd-ch2-rising | Chapter Five, Rising Shadow | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
-| dd-ch2-abandon | Chapter Six, Abandon All Hope | Project Distant Darkness Chapter II: Distant Sun | raid | no | no | no |
-| dd-ch2-ever | Chapter Seven, Ever Dream | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
-| fm01-pursuit-at-resvar-six | Scenario Three: Pursuit at Resvar Six | Fanatic Magazine 1 (The Damocles Gulf Crusade Part II) | battle | no | no | yes |
-| fm01-assault-on-prayen | Scenario Four: Assault on Pra'yen | Fanatic Magazine 1 (The Damocles Gulf Crusade Part II) | battle | no | no | yes |
-| privateer-s1-wolf-packs | Privateer Scenario I: The Wolf Packs | Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article | raid | yes | no | yes |
-| privateer-s2-tau-space-tau-trade | Privateer Scenario II: Tau Space, Tau Trade | Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article | battle | yes | no | yes |
-| fo26-reunion-at-daemon-run | Reunion at Daemon Run | Fanatic Online 26 (Reunion at Daemon Run) | battle | no | no | yes |
-| fo27-surprise-at-lachlon-ii | Surprise at Lachlon II | Fanatic Online 27 (Surprise at Lachlon II) | battle | no | no | yes |
-| fo28-port-maw-blockade | The Port Maw Blockade | Fanatic Online 28 (The Port Maw Blockade) | battle | no | no | yes |
-| fo34-fate-of-the-abhorrence | The Fate of the Abhorrence | Fanatic Online 34 (The Fate of the Abhorrence) | battle | no | no | yes |
-| fo53-battle-over-kotol | Battle Over Kotol (five-battle campaign) | Fanatic Online 53 (Battle Over Kotol) | campaign-linked | yes | no | yes |
-| fo69-planet-fall | Planet Fall | Fanatic Online 69 (Planet Fall) | raid | no | no | yes |
-| fm02-craftworld-assault | Craftworld Assault | Fanatic Magazine 2 (Privateer) | battle | no | yes | yes |
-| star-1-dark-crescent | Starblade I: Dark Crescent Moon | Starblade | campaign-linked | no | no | no |
-| star-2-veil-sorrow | Starblade II: Veil of Sorrow | Starblade | campaign-linked | no | no | no |
-| star-3-path-shadows | Starblade III: A Path of Shadows | Starblade | campaign-linked | no | no | no |
-| star-4-grace | Starblade IV: Grace | Starblade | campaign-linked | no | no | no |
-| star-5-tragedy | Starblade V: Tragedy Within the Heart | Starblade | campaign-linked | no | no | no |
-| star-6-unravelling | Starblade VI: Unravelling Visions | Starblade | campaign-linked | no | no | no |
-| star-7-prophecy | Starblade VII: A Prophecy Untold | Starblade | campaign-linked | no | no | no |
-| star-8-tears | Starblade VIII: Tears in Motion | Starblade | campaign-linked | no | no | no |
-| star-9-starblade | Starblade IX: Starblade | Starblade | campaign-linked | no | no | no |
-| tv-points-of-interest | Points of Interest | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
-| tv-star-fort-assault | Star Fort Assault | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
-| tv-patrol-war | Patrol War | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
-| tp-a1-manna | A1 Manna from the Heaven | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-a2-road-to-hell | A2 The Road to Hell | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-a3-space-power | A3 The Influence of Space Power | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-a4-edge-of-warp | A4 Battle on the Edge of the Warp | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-a5-scavenger-hunt | A5 Scavenger Hunt | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-a6-black-hole | A6 The Black Hole | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-b1-sink-bismark | B1 Sink the Bismark | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-b2-supply-run | B2 Supply Run | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-b3-unexpected-encounter | B3 An Unexpected Encounter | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-b4-derelict-base | B4 Battle in the Derelict Base | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-b5-research-platform | B5 Capture the Research Platform | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-b6-retrieve-salvage | B6 Retrieve the Salvage | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-c1-protect-salvage | C1 Protect the Salvage | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-c2-brace-for-impact | C2 Brace for Impact | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-c3-wrecks | C3 Wrecks O' Plenty | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-c4-neutron-star | C4 Neutron Star | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-c5-shepard-moon | C5 Shepard Moon | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| tp-c6-hide-seek | C6 Hide n' Seek | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
-| wr-mobeel-narrows | Forcing the Mobeel Narrows | Warp Rift 5 (Nov/Dec 2004) | battle | no | no | no |
-| wr-siege-fularis | Siege of Fularis | Warp Rift 5 (Nov/Dec 2004) | battle | no | no | no |
-| wr-thousand-voices | Choir of a Thousand Voices | Warp Rift 9 | raid | no | no | no |
-| wr-assassination | Assassination | Warp Rift 10 | battle | no | no | no |
-| wr-eliarenaths-gift | Eliarenath's Gift | Warp Rift 11 | battle | no | no | no |
-| wr-space-wolf-wolf-hunt | Space Wolf Scenario I: Wolf Hunt | Warp Rift 13 (Void Stalker) | raid | no | no | no |
-| wr-space-wolf-hunter-hunted | Space Wolf Scenario II: Hunter Hunted | Warp Rift 13 (Void Stalker) | raid | no | no | no |
-| wr-who-goes-there | Who Goes There? | Warp Rift 14 (Void Stalker) | battle | no | no | no |
-| wr-cat-and-mouse | Cat and Mouse | Warp Rift 15 (Void Stalker, Diasporex) | raid | no | no | no |
-| wr-solar-collectors | The Solar Collectors | Warp Rift 15 (Void Stalker, Diasporex) | raid | no | no | no |
-| wr-convoy-battle | Convoy Battle | Warp Rift 19 (Void Stalker) | raid | no | no | no |
-| wr-fall-of-arcianr | Fall of Ar'Cianr | Warp Rift 20 (Void Stalker) | battle | no | no | no |
-| wr-unknown-weapons | Unknown Weapons | Warp Rift 20 (Void Stalker) | battle | no | no | no |
-| wr-fannons-patrol | Fannon's Patrol | Warp Rift 21 (Void Stalker) | battle | no | no | no |
-| wr-minor-engagement | Minor Engagement | Warp Rift 22 (Void Stalker) | small-game | yes | no | no |
-| wr-special-surprise-attack-limante | Special Surprise Attack Scenario (Limante) | Warp Rift 23 (Battlefleet Limante) | raid | no | variant | no |
-| wr-falling-down | Falling Down | Warp Rift 24 (Void Stalker, Distant Darkness) | raid | no | no | no |
-| wr-darkening-technology-raid | Darkening Technology Raid | Warp Rift 25 (Encyclopaedia Gothica, Darkening Technology) | raid | yes | no | no |
-| wr-looting-hulk-race | Looting the Hulk: Race for the Hulk (Option A) | Warp Rift 28 (Drifting Hulks article) | battle | yes | no | no |
-| wr-looting-hulk-perimeter | Looting the Hulk: The Perimeter (Option B) | Warp Rift 28 (Drifting Hulks article) | raid | yes | no | no |
-| wr-pirate-hulks-scenario-2 | Pirate Hulks (Scenario 2, untitled in the text) | Warp Rift 28 (Drifting Hulks article) | battle | no | no | no |
-| wr-spreading-war-raid-1-convoy | Raid First Scenario: Ork raiders vs Imperial convoy | Warp Rift 28 (The Spreading War pt.1, raid series) | raid | no | no | no |
-| wr-spreading-war-raid-2-orbital | Raid Second Scenario: Ork raiders vs Imperial orbital installation | Warp Rift 28 (The Spreading War pt.1, raid series) | raid | no | no | no |
-| wr-spreading-war-raid-3-counter-strike | Imperial Counter-Strike | Warp Rift 28 (The Spreading War pt.1, raid series) | raid | no | no | no |
-| wr-death-and-glory | Death and Glory! | Warp Rift 28 (The Spreading War pt.1, fleet battles) | battle | no | no | no |
-| wr-death-and-glory-2-rear-guard | Death and Glory 2: Rear Guard Action | Warp Rift 28 (The Spreading War pt.1, fleet battles) | battle | no | no | no |
-| wr-down-the-slot | Down the 'Slot' (First Scenario of the Black Star Express set) | Warp Rift 29 (The Spreading War pt.2, third entry) | raid | no | no | no |
-| wr-down-the-slot-2-wrecking-yard | Down the Slot, pt. 2: Through the Wrecking Yard! | Warp Rift 29 (The Spreading War pt.2, third entry) | raid | no | no | no |
-| wr-planetary-assault-spreading-war | Planetary Assault (Third Scenario of the Black Star Express set) | Warp Rift 29 (The Spreading War pt.2, third entry) | battle | no | no | no |
-| wr-take-the-stations | Take the Stations! | Warp Rift 29 (The Spreading War pt.2, fourth entry: Rebellion) | battle | no | no | no |
-| wr-ork-twin-raids-1 | Ork Twin Raids One | Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion) | raid | no | no | no |
-| wr-ork-twin-raids-2 | Ork Twin Raids Two | Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion) | raid | no | no | no |
-| wr-fleet-engagement-variant | Fleet Engagement Variant | Warp Rift 30 (Encyclopaedia Gothica; printed issue 30, index says 32) | battle | yes | variant | no |
-| wr-contact | Contact! | Warp Rift 30 (printed issue 30, index says 32) | battle | no | no | no |
-| wr-hammer-needs-anvil | The Hammer Needs an Anvil | Warp Rift 34 (Tales from the Book of the Void) | narrative | no | no | no |
-| wr-diversions | Diversions | Warp Rift 34 (Tales from the Book of the Void) | battle | no | no | no |
-| wr-haven-asteroids | The Asteroids (Eldar Haven, scenario one) | Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven) | campaign-linked | no | no | no |
-| wr-haven | The Haven (Eldar Haven, scenario two) | Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven) | campaign-linked | no | no | no |
-| wr-commerce-raiders | Commerce Raiders | Warp Rift 38 | campaign-linked | yes | variant | no |
-| wr-solblade-master-node | The Master Node (Solblades, scenario one) | Warp Rift 40 (Solblades) | battle | no | no | no |
-| wr-solblade-let-them-burn | Let them burn! (Solblades, scenario two) | Warp Rift 40 (Solblades) | battle | no | no | no |
-| wr-solblade-kill-the-hive | Kill the Hive (Solblades, scenario three) | Warp Rift 41 (Solblades) | battle | no | no | no |
-| wr-solblade-asteroids | Asteroids? (Solblades, scenario four) | Warp Rift 41 (Solblades) | battle | no | no | no |
-| wr-solblade-ahbtospars-folly | Ahbtospar's Folly (Solblades, scenario five) | Warp Rift 42 (Solblades) | battle | no | no | no |
-| wr-solblade-do-not-falter | Do not falter! (Solblades, scenario six) | Warp Rift 42 (Solblades) | battle | no | no | no |
-| wr-the-trap | The Trap | Warp Rift 42 | battle | yes | no | no |
-| wr-eisner-incident | The Eisner Incident (Event Horizon) | Warp Rift 43 | battle | no | no | no |
-| wr-engagement-at-norduun | The Engagement at Norduun | Warp Rift 44 (June 2024) | battle | no | no | no |
-| wr-fall-of-hyra | The Fall of Hyra (Badab Mahlstrom Komplex 2) | Warp Rift 45 (October) | battle | no | no | no |
-| wr-shattered-gate | The Shattered Gate | Warp Rift 47 (October 2025) | battle | yes | no | no |
-| wr-battle-of-srinagar | Battle of Srinagar | Warp Rift 48 (February 2026) | narrative | no | no | no |
-| wr-nest-raid | Nest Raid | Warp Rift 49 (June 2026) | small-game | yes | no | no |
-| wr-planetary-disease | Planetary Disease | Warp Rift 49 (June 2026) | battle | yes | no | no |
-| wr-the-corpse | The Corpse | Warp Rift 49 (June 2026) | small-game | yes | no | no |
-| wr-scavengers-assemble | Scavengers Assemble | Warp Rift 50 (November 2026) | battle | yes | no | no |
-| ws-callavell | The Battle of Callavell | Warp Storm (White Dwarf Presents) | battle | no | no | yes |
-| ws-hunter-prey | Hunter, Prey | Warp Storm (White Dwarf Presents) (battle report with scenario, part 2) | raid | no | no | yes |
-| ws-torpedo-run | Torpedo Run | Warp Storm (White Dwarf Presents) (part 2) | battle | no | no | yes |
-| ws-cleanse-race-is-on | The Race Is On (Space Marine variant of Planetary Assault) | Warp Storm (White Dwarf Presents) (To Cleanse the Stars, sidebar) | battle | no | no | yes |
-| pk-corribra-blockade | The Blockade (Blockade Run) | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
-| pk-corribra-baiting-violator | The Baiting Violator (The Bait) | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
-| pk-corribra-eldar-enter | The Eldar Enter the War | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
-| pk-corribra-escalation | Escalation | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
-| pk-corribra-liberation | The Liberation of Phillipa II | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
-| pk-space-hulk-convoy | Space Hulk Convoy | Planet Killer 1 (Fanatic Press) | raid | no | no | yes |
+| adv‑road‑to‑hell | The Road to Hell | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
+| adv‑unexpected‑encounter | An Unexpected Encounter | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
+| adv‑brace‑for‑impact | Brace for Impact | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
+| adv‑capture‑station | Capture the Station | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
+| adv‑black‑hole | The Black Hole | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
+| adv‑wrecks‑o‑plenty | Wrecks O'Plenty | BFG Advanced Scenarios | tournament/matched | yes | no | yes |
+| inv‑chart | The Chart | Battlefleet Gothic Invasion | battle | yes | no | yes |
+| inv‑conquest | Conquest | Battlefleet Gothic Invasion | battle | yes | no | yes |
+| inv‑breakthrough | Breakthrough | Battlefleet Gothic Invasion | battle | yes | no | yes |
+| inv‑head‑snake | Head of the Snake | Battlefleet Gothic Invasion | battle | yes | no | yes |
+| inv‑retrieval | Retrieval | Battlefleet Gothic Invasion | battle | yes | no | yes |
+| inv‑defensive‑ring | Defensive Ring | Battlefleet Gothic Invasion | battle | yes | no | yes |
+| inv‑port‑maw | Port Maw | Battlefleet Gothic Invasion | battle | yes | no | yes |
+| inv‑boarding‑party | Boarding Party (BFG half) | Battlefleet Gothic Invasion | small-game | no | no | yes |
+| inv‑deadline | Deadline (BFG half) | Battlefleet Gothic Invasion | small-game | no | no | yes |
+| ann‑convoy‑variants | Convoy Run Variants (with Eldar rules and variant convoy ships) | BFG 2002 Annual; also Warp Storm | raid | yes | no | yes |
+| ann‑sm‑scenarios | Scenarios Involving Space Marines (five variant ideas) | BFG 2002 Annual; also Warp Storm | narrative | no | no | yes |
+| m01‑raiders | Raiders (new scenario, Magazine 1) | BFG Magazine | raid | yes | no | yes |
+| m01‑pirates | Pirates (new scenario, Magazine 1) | BFG Magazine | campaign-linked | yes | no | yes |
+| m01‑corribra‑1 | Corribra: Mission I, First Blood | BFG Magazine | campaign-linked | yes | no | yes |
+| m01‑corribra‑2 | Corribra: Mission II, Running the Gork's Pay to Ground | BFG Magazine | campaign-linked | yes | no | yes |
+| m01‑corribra‑3 | Corribra: Mission III, Saving the Thebes | BFG Magazine | campaign-linked | yes | no | yes |
+| m01‑corribra‑4 | Corribra: Mission IV, Destroy the Gork's Pay! | BFG Magazine | campaign-linked | yes | no | yes |
+| m04‑treasure‑fleet | Treasure Fleet | BFG Magazine | raid | yes | no | yes |
+| m04‑evacuation | Evacuation | BFG Magazine | battle | yes | no | yes |
+| m05‑cadian‑line | Cadian Line | BFG Magazine | battle | yes | no | yes |
+| m06‑ahriman | Ahriman's Arrival | BFG Magazine | campaign-linked | yes | no | yes |
+| m07‑rath‑last‑stand | Rath's Last Stand | BFG Magazine | battle | no | no | yes |
+| m07‑wolf‑packs‑raid | Pirate Raid scenario table (Wolf Packs) | BFG Magazine | raid | yes | no | yes |
+| m08‑antioc‑1 | Antioc 1: Reconnaissance Run | BFG Magazine | campaign-linked | yes | no | yes |
+| m08‑antioc‑2 | Antioc 2: Desperate Search | BFG Magazine | campaign-linked | yes | no | yes |
+| m08‑antioc‑3 | Antioc 3: Critical Intercept | BFG Magazine | campaign-linked | yes | no | yes |
+| m08‑antioc‑4 | Antioc 4: Carrier Clash | BFG Magazine | battle | yes | no | yes |
+| m08‑execution‑hour | Execution Hour | BFG Magazine | narrative | no | no | yes |
+| m09‑siege | The Siege | BFG Magazine | battle | yes | no | yes |
+| m10‑macragge | The Defence of Macragge | BFG Magazine | battle | no | no | yes |
+| m12‑numitor | The Battle of Numitor | BFG Magazine 12 | battle | no | no | yes |
+| m13‑cold‑passage | The Battle of the Cold Passage | BFG Magazine 13 | battle | no | no | yes |
+| m13‑murder | They Come Only to Murder | BFG Magazine 13 | raid | yes | no | no |
+| m13‑cerberus‑1‑into‑the‑nebula | Cerberus Scenario 1: Into the Nebula | BFG Magazine 13 (Cerberus scenario 1) | campaign-linked | no | no | partly |
+| m14‑cerberus‑2‑warp‑space | Cerberus Scenario 2: Warp Space | BFG Magazine 14 (Cerberus War Part II) | campaign-linked | no | no | partly |
+| m14‑cerberus‑3‑hold‑the‑line | Cerberus Scenario 3: Hold the Line | BFG Magazine 14 (Cerberus War Part II) | campaign-linked | no | no | no |
+| m14‑cerberus‑4‑apotheosis | Cerberus Scenario 4: Apotheosis | BFG Magazine 14 (Cerberus War Part II) | campaign-linked | no | no | partly |
+| m14‑gauntlet | The Gauntlet | BFG Magazine 14 | battle | yes | variant | yes |
+| m14‑parols‑bait | Parol's Bait | BFG Magazine 14 | battle | yes | variant | yes |
+| m14‑pelucidar | Pelucidar | BFG Magazine 14 | battle | yes | yes | yes |
+| m16‑belis‑corona‑campaign | The Belis Corona Mini-Campaign | BFG Magazine 16 | campaign-linked | no | no | no |
+| m16‑crown‑belt | Battle 1: The Crown Belt | BFG Magazine 16 | battle | no | no | no |
+| m16‑bairsten‑prime | Battle 2: Bairsten Prime | BFG Magazine 16 | battle | no | no | no |
+| m16‑laurentix | Battle 3: Laurentix | BFG Magazine 16 | battle | no | no | no |
+| m16‑belis‑corona‑battle | Battle 4: Belis Corona | BFG Magazine 16 | battle | no | no | no |
+| m18‑elaysion‑campaign | The Elaysion Crusade (campaign frame) | BFG Magazine 18 | campaign-linked | no | no | no |
+| m18‑elaysion‑battle‑1‑reconnaissance | Battle 1: Reconnaissance Run of Antioc (Elaysion) | BFG Magazine 18 | campaign-linked | no | no | no |
+| m18‑elaysion‑battle‑2‑evacuation | Battle 2: Evacuation of Guidus Prime (Elaysion) | BFG Magazine 18 | campaign-linked | no | no | no |
+| m18‑elaysion‑battle‑3‑centris | Battle 3: Liberation of Centris (Elaysion) | BFG Magazine 18 | battle | yes | no | no |
+| m19‑cruiser‑crash‑hydrass | Scenario One: Cruiser Crash at Hydrass | BFG Magazine 19 (Damocles Gulf Crusade) | battle | no | no | partly |
+| m19‑evacuation‑sylkell | Scenario Two: Evacuation of Sy'Lklell | BFG Magazine 19 (Damocles Gulf Crusade) | battle | no | no | partly |
+| nem‑death‑governor | Death of the Governor | Book of Nemesis | campaign-linked | no | no | no |
+| nem‑guns‑naravona | Guns of Naravona | Book of Nemesis | campaign-linked | no | no | no |
+| nem‑shadow‑comet | Shadow of the Comet | Book of Nemesis | campaign-linked | no | no | no |
+| nem‑line‑gehenna | Line of Gehenna | Book of Nemesis | campaign-linked | no | no | no |
+| nem‑kravertus | Incident at Kravertus II | Book of Nemesis | narrative | no | no | no |
+| nem‑great‑armada | The Fall of Great Armada | Book of Nemesis | narrative | no | no | no |
+| nem‑longest‑travel | The Longest Travel | Book of Nemesis | narrative | no | no | no |
+| nem‑recon‑force | Recon in Force | Book of Nemesis | tournament/matched | yes | no | no |
+| nem‑tearing‑flanks | Tearing the Flanks | Book of Nemesis | tournament/matched | yes | no | no |
+| nem‑titan‑clash | Titan Clash | Book of Nemesis | tournament/matched | yes | no | no |
+| nem‑capture‑hulk | Capture the Hulk | Book of Nemesis | tournament/matched | yes | no | no |
+| nem‑ambush | Ambush (Book of Nemesis version) | Book of Nemesis | small-game | yes | no | no |
+| nem‑gunnery‑practice | Gunnery Practice | Book of Nemesis | small-game | yes | no | no |
+| dd‑hunter‑prey | Hunter-Prey | Project Distant Darkness Main (Revival) | small-game | no | no | no |
+| dd‑light‑and‑darkness | Light and Darkness | Project Distant Darkness Main (Revival) | raid | no | no | no |
+| dd‑stolen‑goods | Stolen Goods | Project Distant Darkness Main (Revival) | raid | no | no | no |
+| dd‑barrage | Barrage | Project Distant Darkness Main (Revival) | raid | no | no | no |
+| dd‑crossfire | Crossfire | Project Distant Darkness Main (Revival) | battle | no | no | no |
+| dd‑silent‑strike | Silent Strike | Project Distant Darkness Main (Revival) | raid | no | no | no |
+| dd‑hunter‑cadre | Hunter Cadre | Project Distant Darkness Main (Revival) | battle | no | no | no |
+| dd‑another‑day | Another Day, Another Plan | Project Distant Darkness Main (Revival) | battle | no | no | no |
+| dd‑into‑darkness | Into Darkness | Project Distant Darkness Main (Revival) | narrative | no | no | no |
+| dd‑ch1‑m1 | Chapter One, Mission One (When it all Comes Back) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
+| dd‑ch1‑m2 | Chapter Two, Mission Two (Awakening in the Labyrinth) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
+| dd‑ch1‑m3 | Chapter Three, Mission Three (The Truth of Scheming) | Project Distant Darkness Chapter I: The Art of Command | raid | no | no | no |
+| dd‑ch1‑m4 | Chapter Four, Mission Four (To find the Light) | Project Distant Darkness Chapter I: The Art of Command | raid | no | no | no |
+| dd‑ch1‑m5 | Chapter Five, Mission Five (No Way Out) | Project Distant Darkness Chapter I: The Art of Command | raid | no | no | no |
+| dd‑ch1‑m6 | Chapter Six, Mission Six (Distant Darkness) | Project Distant Darkness Chapter I: The Art of Command | raid | no | no | no |
+| dd‑ch1‑sub7 | Chapter Seven, Sub-Mission Seven (The Lost Tale) | Project Distant Darkness Chapter I: The Art of Command | small-game | no | no | no |
+| dd‑ch1‑m7 | Chapter Seven, Mission Seven | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
+| dd‑ch1‑m8 | Chapter Eight, Mission Eight (The Art of Command pt.1) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
+| dd‑ch1‑sub9 | Chapter Nine, Sub-Mission Nine (Garit's escape) | Project Distant Darkness Chapter I: The Art of Command | small-game | no | no | no |
+| dd‑ch1‑m9 | Chapter Nine, Mission Nine (Cruiser Clash) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
+| dd‑ch1‑m10 | Chapter Ten, Mission Ten (For the Greater Good) | Project Distant Darkness Chapter I: The Art of Command | battle | no | no | no |
+| dd‑ch2‑claw | Chapter One, Into the Claw | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
+| dd‑ch2‑supply | Chapter Two, Supply and Demand | Project Distant Darkness Chapter II: Distant Sun | raid | no | no | no |
+| dd‑ch2‑nightmares | Chapter Three, Nightmares | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
+| dd‑ch2‑spirit | Chapter Four, Spirit Within, Spirit Without | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
+| dd‑ch2‑rising | Chapter Five, Rising Shadow | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
+| dd‑ch2‑abandon | Chapter Six, Abandon All Hope | Project Distant Darkness Chapter II: Distant Sun | raid | no | no | no |
+| dd‑ch2‑ever | Chapter Seven, Ever Dream | Project Distant Darkness Chapter II: Distant Sun | battle | no | no | no |
+| fm01‑pursuit‑at‑resvar‑six | Scenario Three: Pursuit at Resvar Six | Fanatic Magazine 1 (The Damocles Gulf Crusade Part II) | battle | no | no | yes |
+| fm01‑assault‑on‑prayen | Scenario Four: Assault on Pra'yen | Fanatic Magazine 1 (The Damocles Gulf Crusade Part II) | battle | no | no | yes |
+| privateer‑s1‑wolf‑packs | Privateer Scenario I: The Wolf Packs | Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article | raid | yes | no | yes |
+| privateer‑s2‑tau‑space‑tau‑trade | Privateer Scenario II: Tau Space, Tau Trade | Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article | battle | yes | no | yes |
+| fo26‑reunion‑at‑daemon‑run | Reunion at Daemon Run | Fanatic Online 26 (Reunion at Daemon Run) | battle | no | no | yes |
+| fo27‑surprise‑at‑lachlon‑ii | Surprise at Lachlon II | Fanatic Online 27 (Surprise at Lachlon II) | battle | no | no | yes |
+| fo28‑port‑maw‑blockade | The Port Maw Blockade | Fanatic Online 28 (The Port Maw Blockade) | battle | no | no | yes |
+| fo34‑fate‑of‑the‑abhorrence | The Fate of the Abhorrence | Fanatic Online 34 (The Fate of the Abhorrence) | battle | no | no | yes |
+| fo53‑battle‑over‑kotol | Battle Over Kotol (five-battle campaign) | Fanatic Online 53 (Battle Over Kotol) | campaign-linked | yes | no | yes |
+| fo69‑planet‑fall | Planet Fall | Fanatic Online 69 (Planet Fall) | raid | no | no | yes |
+| fm02‑craftworld‑assault | Craftworld Assault | Fanatic Magazine 2 (Privateer) | battle | no | yes | yes |
+| star‑1‑dark‑crescent | Starblade I: Dark Crescent Moon | Starblade | campaign-linked | no | no | no |
+| star‑2‑veil‑sorrow | Starblade II: Veil of Sorrow | Starblade | campaign-linked | no | no | no |
+| star‑3‑path‑shadows | Starblade III: A Path of Shadows | Starblade | campaign-linked | no | no | no |
+| star‑4‑grace | Starblade IV: Grace | Starblade | campaign-linked | no | no | no |
+| star‑5‑tragedy | Starblade V: Tragedy Within the Heart | Starblade | campaign-linked | no | no | no |
+| star‑6‑unravelling | Starblade VI: Unravelling Visions | Starblade | campaign-linked | no | no | no |
+| star‑7‑prophecy | Starblade VII: A Prophecy Untold | Starblade | campaign-linked | no | no | no |
+| star‑8‑tears | Starblade VIII: Tears in Motion | Starblade | campaign-linked | no | no | no |
+| star‑9‑starblade | Starblade IX: Starblade | Starblade | campaign-linked | no | no | no |
+| tv‑points‑of‑interest | Points of Interest | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
+| tv‑star‑fort‑assault | Star Fort Assault | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
+| tv‑patrol‑war | Patrol War | Tactica Voidis (BFG BBGM section) | battle | yes | no | no |
+| tp‑a1‑manna | A1 Manna from the Heaven | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑a2‑road‑to‑hell | A2 The Road to Hell | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑a3‑space‑power | A3 The Influence of Space Power | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑a4‑edge‑of‑warp | A4 Battle on the Edge of the Warp | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑a5‑scavenger‑hunt | A5 Scavenger Hunt | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑a6‑black‑hole | A6 The Black Hole | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑b1‑sink‑bismark | B1 Sink the Bismark | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑b2‑supply‑run | B2 Supply Run | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑b3‑unexpected‑encounter | B3 An Unexpected Encounter | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑b4‑derelict‑base | B4 Battle in the Derelict Base | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑b5‑research‑platform | B5 Capture the Research Platform | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑b6‑retrieve‑salvage | B6 Retrieve the Salvage | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑c1‑protect‑salvage | C1 Protect the Salvage | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑c2‑brace‑for‑impact | C2 Brace for Impact | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑c3‑wrecks | C3 Wrecks O' Plenty | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑c4‑neutron‑star | C4 Neutron Star | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑c5‑shepard‑moon | C5 Shepard Moon | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| tp‑c6‑hide‑seek | C6 Hide n' Seek | BFG Tournament Mission Pack | tournament/matched | yes | no | no |
+| wr‑mobeel‑narrows | Forcing the Mobeel Narrows | Warp Rift 5 (Nov/Dec 2004) | battle | no | no | no |
+| wr‑siege‑fularis | Siege of Fularis | Warp Rift 5 (Nov/Dec 2004) | battle | no | no | no |
+| wr‑thousand‑voices | Choir of a Thousand Voices | Warp Rift 9 | raid | no | no | no |
+| wr‑assassination | Assassination | Warp Rift 10 | battle | no | no | no |
+| wr‑eliarenaths‑gift | Eliarenath's Gift | Warp Rift 11 | battle | no | no | no |
+| wr‑space‑wolf‑wolf‑hunt | Space Wolf Scenario I: Wolf Hunt | Warp Rift 13 (Void Stalker) | raid | no | no | no |
+| wr‑space‑wolf‑hunter‑hunted | Space Wolf Scenario II: Hunter Hunted | Warp Rift 13 (Void Stalker) | raid | no | no | no |
+| wr‑who‑goes‑there | Who Goes There? | Warp Rift 14 (Void Stalker) | battle | no | no | no |
+| wr‑cat‑and‑mouse | Cat and Mouse | Warp Rift 15 (Void Stalker, Diasporex) | raid | no | no | no |
+| wr‑solar‑collectors | The Solar Collectors | Warp Rift 15 (Void Stalker, Diasporex) | raid | no | no | no |
+| wr‑convoy‑battle | Convoy Battle | Warp Rift 19 (Void Stalker) | raid | no | no | no |
+| wr‑fall‑of‑arcianr | Fall of Ar'Cianr | Warp Rift 20 (Void Stalker) | battle | no | no | no |
+| wr‑unknown‑weapons | Unknown Weapons | Warp Rift 20 (Void Stalker) | battle | no | no | no |
+| wr‑fannons‑patrol | Fannon's Patrol | Warp Rift 21 (Void Stalker) | battle | no | no | no |
+| wr‑minor‑engagement | Minor Engagement | Warp Rift 22 (Void Stalker) | small-game | yes | no | no |
+| wr‑special‑surprise‑attack‑limante | Special Surprise Attack Scenario (Limante) | Warp Rift 23 (Battlefleet Limante) | raid | no | variant | no |
+| wr‑falling‑down | Falling Down | Warp Rift 24 (Void Stalker, Distant Darkness) | raid | no | no | no |
+| wr‑darkening‑technology‑raid | Darkening Technology Raid | Warp Rift 25 (Encyclopaedia Gothica, Darkening Technology) | raid | yes | no | no |
+| wr‑looting‑hulk‑race | Looting the Hulk: Race for the Hulk (Option A) | Warp Rift 28 (Drifting Hulks article) | battle | yes | no | no |
+| wr‑looting‑hulk‑perimeter | Looting the Hulk: The Perimeter (Option B) | Warp Rift 28 (Drifting Hulks article) | raid | yes | no | no |
+| wr‑pirate‑hulks‑scenario‑2 | Pirate Hulks (Scenario 2, untitled in the text) | Warp Rift 28 (Drifting Hulks article) | battle | no | no | no |
+| wr‑spreading‑war‑raid‑1‑convoy | Raid First Scenario: Ork raiders vs Imperial convoy | Warp Rift 28 (The Spreading War pt.1, raid series) | raid | no | no | no |
+| wr‑spreading‑war‑raid‑2‑orbital | Raid Second Scenario: Ork raiders vs Imperial orbital installation | Warp Rift 28 (The Spreading War pt.1, raid series) | raid | no | no | no |
+| wr‑spreading‑war‑raid‑3‑counter‑strike | Imperial Counter-Strike | Warp Rift 28 (The Spreading War pt.1, raid series) | raid | no | no | no |
+| wr‑death‑and‑glory | Death and Glory! | Warp Rift 28 (The Spreading War pt.1, fleet battles) | battle | no | no | no |
+| wr‑death‑and‑glory‑2‑rear‑guard | Death and Glory 2: Rear Guard Action | Warp Rift 28 (The Spreading War pt.1, fleet battles) | battle | no | no | no |
+| wr‑down‑the‑slot | Down the 'Slot' (First Scenario of the Black Star Express set) | Warp Rift 29 (The Spreading War pt.2, third entry) | raid | no | no | no |
+| wr‑down‑the‑slot‑2‑wrecking‑yard | Down the Slot, pt. 2: Through the Wrecking Yard! | Warp Rift 29 (The Spreading War pt.2, third entry) | raid | no | no | no |
+| wr‑planetary‑assault‑spreading‑war | Planetary Assault (Third Scenario of the Black Star Express set) | Warp Rift 29 (The Spreading War pt.2, third entry) | battle | no | no | no |
+| wr‑take‑the‑stations | Take the Stations! | Warp Rift 29 (The Spreading War pt.2, fourth entry: Rebellion) | battle | no | no | no |
+| wr‑ork‑twin‑raids‑1 | Ork Twin Raids One | Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion) | raid | no | no | no |
+| wr‑ork‑twin‑raids‑2 | Ork Twin Raids Two | Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion) | raid | no | no | no |
+| wr‑fleet‑engagement‑variant | Fleet Engagement Variant | Warp Rift 30 (Encyclopaedia Gothica; printed issue 30, index says 32) | battle | yes | variant | no |
+| wr‑contact | Contact! | Warp Rift 30 (printed issue 30, index says 32) | battle | no | no | no |
+| wr‑hammer‑needs‑anvil | The Hammer Needs an Anvil | Warp Rift 34 (Tales from the Book of the Void) | narrative | no | no | no |
+| wr‑diversions | Diversions | Warp Rift 34 (Tales from the Book of the Void) | battle | no | no | no |
+| wr‑haven‑asteroids | The Asteroids (Eldar Haven, scenario one) | Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven) | campaign-linked | no | no | no |
+| wr‑haven | The Haven (Eldar Haven, scenario two) | Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven) | campaign-linked | no | no | no |
+| wr‑commerce‑raiders | Commerce Raiders | Warp Rift 38 | campaign-linked | yes | variant | no |
+| wr‑solblade‑master‑node | The Master Node (Solblades, scenario one) | Warp Rift 40 (Solblades) | battle | no | no | no |
+| wr‑solblade‑let‑them‑burn | Let them burn! (Solblades, scenario two) | Warp Rift 40 (Solblades) | battle | no | no | no |
+| wr‑solblade‑kill‑the‑hive | Kill the Hive (Solblades, scenario three) | Warp Rift 41 (Solblades) | battle | no | no | no |
+| wr‑solblade‑asteroids | Asteroids? (Solblades, scenario four) | Warp Rift 41 (Solblades) | battle | no | no | no |
+| wr‑solblade‑ahbtospars‑folly | Ahbtospar's Folly (Solblades, scenario five) | Warp Rift 42 (Solblades) | battle | no | no | no |
+| wr‑solblade‑do‑not‑falter | Do not falter! (Solblades, scenario six) | Warp Rift 42 (Solblades) | battle | no | no | no |
+| wr‑the‑trap | The Trap | Warp Rift 42 | battle | yes | no | no |
+| wr‑eisner‑incident | The Eisner Incident (Event Horizon) | Warp Rift 43 | battle | no | no | no |
+| wr‑engagement‑at‑norduun | The Engagement at Norduun | Warp Rift 44 (June 2024) | battle | no | no | no |
+| wr‑fall‑of‑hyra | The Fall of Hyra (Badab Mahlstrom Komplex 2) | Warp Rift 45 (October) | battle | no | no | no |
+| wr‑shattered‑gate | The Shattered Gate | Warp Rift 47 (October 2025) | battle | yes | no | no |
+| wr‑battle‑of‑srinagar | Battle of Srinagar | Warp Rift 48 (February 2026) | narrative | no | no | no |
+| wr‑nest‑raid | Nest Raid | Warp Rift 49 (June 2026) | small-game | yes | no | no |
+| wr‑planetary‑disease | Planetary Disease | Warp Rift 49 (June 2026) | battle | yes | no | no |
+| wr‑the‑corpse | The Corpse | Warp Rift 49 (June 2026) | small-game | yes | no | no |
+| wr‑scavengers‑assemble | Scavengers Assemble | Warp Rift 50 (November 2026) | battle | yes | no | no |
+| ws‑callavell | The Battle of Callavell | Warp Storm (White Dwarf Presents) | battle | no | no | yes |
+| ws‑hunter‑prey | Hunter, Prey | Warp Storm (White Dwarf Presents) (battle report with scenario, part 2) | raid | no | no | yes |
+| ws‑torpedo‑run | Torpedo Run | Warp Storm (White Dwarf Presents) (part 2) | battle | no | no | yes |
+| ws‑cleanse‑race‑is‑on | The Race Is On (Space Marine variant of Planetary Assault) | Warp Storm (White Dwarf Presents) (To Cleanse the Stars, sidebar) | battle | no | no | yes |
+| pk‑corribra‑blockade | The Blockade (Blockade Run) | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
+| pk‑corribra‑baiting‑violator | The Baiting Violator (The Bait) | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
+| pk‑corribra‑eldar‑enter | The Eldar Enter the War | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
+| pk‑corribra‑escalation | Escalation | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
+| pk‑corribra‑liberation | The Liberation of Phillipa II | Planet Killer 1 (Fanatic Press) | battle | no | no | yes |
+| pk‑space‑hulk‑convoy | Space Hulk Convoy | Planet Killer 1 (Fanatic Press) | raid | no | no | yes |
 
 ## Entries
 
@@ -2073,7 +2073,7 @@ A solo exercise on a 120 x 120cm table. Each turn 2D6 asteroids enter from a cho
 
 **Notes.** Solo game; for green crews in a campaign.
 
-### None
+### Project Distant Darkness
 
 #### Hunter-Prey (`dd-hunter-prey`)
 
@@ -3829,7 +3829,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 - When the penalty ends (assumed at the end of the player turn).
 - 'Command Ship Does Not Lose Any Leadership' (secondary objective): it is not defined which ship is the command ship.
 
-### None
+### Warp Rift (issues 5-50)
 
 #### Forcing the Mobeel Narrows (`wr-mobeel-narrows`)
 
@@ -5281,6 +5281,8 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 - Deployment zone diagram: the zones are drawn 30cm deep with a 60cm central band, and a '30cm' label on the right side. The right-hand label is not clearly tied to a dimension on the printed diagram. Checked against the image; shelved for confirmation.
 
 **Notes.** Warp Rift 50 (November 2026). The scenario background is not transcribed. The page image shows a photo of a game in progress; not used. The deployment diagram is dimensioned and is checked against the image.
+
+### Warp Storm and Planet Killer
 
 #### The Battle of Callavell (`ws-callavell`)
 
