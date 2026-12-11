@@ -1533,5 +1533,50 @@
   "ocr": "no",
   "length": "about 1 page of rules text, in a linked pair",
   "notes": "Scenario two of a linked pair. The article's author note: the Haven 'is always found at the centre of an asteroid field' and 'the Eldar the maximum advantage' is the stated reason. The Haven Spire is a Corsair Eldar base. Ship names: catalogue/ships_to_revisit.md section M."
+ },
+ {
+  "id": "wr-commerce-raiders",
+  "title": "Commerce Raiders",
+  "source": "Warp Rift 38 (file WarpRift38.pdf; printed issue number not checked)",
+  "pages": "PDF p. 29-31 (printed not checked); the deployment diagram is on PDF p. 31",
+  "author": "Italianmoose",
+  "in_booklet": "variant",
+  "type": "campaign-linked",
+  "generic": "yes",
+  "factions_required": "any",
+  "forces": "Both players decide on a points total for the game. Attacker: up to the chosen points total. Defender: up to the chosen points total, and receives the points total divided by 100 (rounding up) number of transports, which are the standard transports for that fleet. Example: a 750 point game requires 8 transports; a 1500 point game requires 15.",
+  "special_rules": [
+   "Upgrading transports: the defender may spend points from the main fleet on upgrading the transports to any valid cargo-carrying vessel, but not to Q-ships. If transports are replaced, the transport capacity of the convoy must be the same. Two transports may be replaced with a single heavy transport, or one transport by two fast clippers.",
+   "Cargo ships in the main fleet: vessels capable of carrying cargo in the defending fleet, selected as part of the main fleet list (for example Rogue Trader transports), do not count as transports for the purpose of victory points, only as normal members of the defending fleet.",
+   "Q-ships: the defending fleet may take Q-ships and deploy them with the rest of the convoy. Fleets which can select cargo-carrying ships as part of their normal fleet list can place these as part of the convoy.",
+   "Battlezone: roll a d6. On a 1-3 the location is the outer reaches; on a 4-6 the location is deep space. Set up celestial phenomena according to the appropriate battlezone generator.",
+   "Set-up: the defender sets up first in the two convoy deployment zones. The Convoy Leaders zone may contain up to one third of the defender's points of military ships. The Convoy zone may then contain the balance, and any number of military ships may be held in reserve representing the rearguard. These reserves will move onto the field from the convoy board edge in turn 2.",
+   "Attacker deployment: the attacker can move any ships or squadrons they choose onto the board from either the escape corridor edge or up to 30cm along the long board edges in turn 1. Each successive turn allows the attacker to move ships of their choice onto the board from 30cm further along the long edges (but not the escape corridor edge). The attacker must move at least one unit onto the board in turn one. If any units are not deployed by the time the game ends, they count as disengaged for the purposes of victory points.",
+   "First turn: the attacker takes the first turn.",
+   "Game length: the game lasts until all the transports move through the escape corridor, are destroyed, or the attackers are destroyed or driven off.",
+   "Victory conditions: each transport destroyed by the attacker is worth 100 victory points (plus any points spent upgrading the transport). Each transport which moves off through the escape corridor is worth the same amount to the defender. The defender additionally receives victory points from disengaged, damaged, or destroyed attacking ships as normal. If the attacker is destroyed or driven off, any transports remaining on the table are counted for the defender.",
+   "Reminder (printed in italics): the attacker only gains victory points from destroying transport vessels, not from destroying the escorting vessels."
+  ],
+  "xr_dependencies": [
+   "Convoy scenario (booklet 14_scenarios.md, 'Convoy'; this is a variant of it)",
+   "Q-ships (booklet 06_support-assets.md; the term is used here without definition)",
+   "Battlezone generator, celestial phenomena (booklet core rules; not checked)",
+   "'Driven off', 'disengaged', 'damaged' (booklet core rules; not checked)"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Escape corridor: the diagram shows a green corridor on one short edge with '30 cm' marks at each end. The text does not give its length or width. Shelved.",
+   "'Valid cargo-carrying vessel' is not defined. The text gives Q-ships as the excluded case, and the booklet's own definition of a valid transport is not stated. Shelved.",
+   "Transport capacity: 'the transport capacity of the convoy must be the same' is printed, but capacity is not defined in the source. Shelved.",
+   "Zone sizes: the diagram shows the Convoy and Convoy Leaders zones (30cm wide each, 15cm deep) and the attacker's turn bands (30cm each, turns 1 to 6 along the long edges). The text does not state these dimensions; they are read from the diagram. Shelved.",
+   "Rearguard reserves: 'any number of military ships may be held in reserve'. The source does not limit the reserve by points, and does not say whether reserves count towards the one third in the Convoy Leaders zone. Shelved.",
+   "Q-ship placement: 'fleets which can select cargo-carrying ships as part of their normal fleet list can place these as part of the convoy' is printed. The source does not say whether these ships are counted as transports for the defender's number of transports. Shelved."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 2 pages of rules text",
+  "notes": "Variant of the booklet's Convoy scenario, written for roving capital ship squadrons. The page 31 diagram is a simple dimensioned set-up diagram with the attacker's turn deployment bands; it is redrawn in phase 2 only if chosen. Art by John 'Magelord' Reed (not used). Tactica Voidis: not checked for this title."
  }
 ]

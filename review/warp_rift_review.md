@@ -434,4 +434,18 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR178. The Haven (Eldar Haven, scenario two).** What: Haven Spire profile and weapon statistics are printed on PDF p.47 and are not transcribed. The spire's '500 pts' value is the only points value printed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 178.
+## Commerce Raiders (Warp Rift 38 (file WarpRift38.pdf; printed issue number not checked), PDF p. 29-31 (printed not checked); the deployment diagram is on PDF p. 31)
+
+**WR179. Commerce Raiders.** What: Escape corridor: the diagram shows a green corridor on one short edge with '30 cm' marks at each end. The text does not give its length or width. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR180. Commerce Raiders.** What: 'Valid cargo-carrying vessel' is not defined. The text gives Q-ships as the excluded case, and the booklet's own definition of a valid transport is not stated. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR181. Commerce Raiders.** What: Transport capacity: 'the transport capacity of the convoy must be the same' is printed, but capacity is not defined in the source. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR182. Commerce Raiders.** What: Zone sizes: the diagram shows the Convoy and Convoy Leaders zones (30cm wide each, 15cm deep) and the attacker's turn bands (30cm each, turns 1 to 6 along the long edges). The text does not state these dimensions; they are read from the diagram. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR183. Commerce Raiders.** What: Rearguard reserves: 'any number of military ships may be held in reserve'. The source does not limit the reserve by points, and does not say whether reserves count towards the one third in the Convoy Leaders zone. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR184. Commerce Raiders.** What: Q-ship placement: 'fleets which can select cargo-carrying ships as part of their normal fleet list can place these as part of the convoy' is printed. The source does not say whether these ships are counted as transports for the defender's number of transports. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 184.
