@@ -81,7 +81,7 @@ The attacker's objective is to destroy the Primary Defence; the defender's objec
 
 ## Unclear text
 
-- The battlezone table reads "2-3: Inner Biosphere" and "3-5: Primary Biosphere": 3 is printed in both. Reading: "4-5: Primary Biosphere". Owner to confirm.
+- The battlezone table reads "2-3: Inner Biosphere" and "3-5: Primary Biosphere": 3 is printed in both. Reading: "4-5: Primary Biosphere". Confirmed by the owner, 2026-12-11.
 - Table size is not stated.
 - "The defender also receives D6x10 additional points ... for every portion of 500 points": reading, per 500 points or part of the attackers' fleet (the Magazine 1 Pirates campaign uses "per 500 points or part").
 - Whether the Primary Defence's cost counts against the defender's points total (it is "taken from the defender's fleet list at the appropriate cost").
