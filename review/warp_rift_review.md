@@ -338,7 +338,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR136. Ork Twin Raids Two.** What: The source does not state the victory conditions beyond the scoring paragraph. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Fleet Engagement Variant (Warp Rift, Encyclopedia Gothica article (issue printed as 30, December 2010; file warprift32.pdf; Tactica Voidis and the index call it issue 32), PDF p. 10-11 (printed 10-11))
+## Fleet Engagement Variant (Warp Rift 30 (Encyclopaedia Gothica; printed issue 30, index says 32), PDF p. 10-11 (printed 10-11))
 
 **WR137. Fleet Engagement Variant.** What: Mixed set-up choices are not covered. The text covers both stealth, both picket and the guard down results, but not stealth against picket, stealth against convoy, picket against convoy, or any pair involving convoy. The first line says each player selects one of the three options, so the result of these pairings is not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -358,7 +358,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR145. Fleet Engagement Variant.** What: Tactica Voidis: the duplicates table lists 'Fleet Engagement' only as the Blue Book and BBGM scenarios. The Warp Rift variant is not in its table (text not compared). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Contact! (Warp Rift, issue printed as 30 (December 2010); file warprift32.pdf; the index and duplicates table call it issue 32, PDF p. 20 (printed 20))
+## Contact! (Warp Rift 30 (printed issue 30, index says 32), PDF p. 20 (printed 20))
 
 **WR146. Contact!.** What: Victory conditions and game length are not on this page. The source says to use the planetary assault scenario 'with the following modifications', so the victory conditions must come from that scenario. Shelved until it is checked against the planetary assault entry. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -378,7 +378,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR154. Contact!.** What: Historical summary: the Ork ships 'entered from the planet's edge and from behind the asteroids'. The scenario does not say where either side's ships enter, apart from the transports and the docked start. Not used. Noted only. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Hammer Needs an Anvil (Warp Rift 34 (Tales from the Book of the Void, The Diasporex Gambit, by Jeremiah Crowe); printed as issue 34 in the file name, PDF p. 45 (printed not checked))
+## The Hammer Needs an Anvil (Warp Rift 34 (Tales from the Book of the Void), PDF p. 45 (printed not checked))
 
 **WR155. The Hammer Needs an Anvil.** What: Victory conditions are printed as: Jeremiah Crowe wins if he captures Premar Lart; Premar Lart wins if he escapes from the opposing table edge or destroys the Damnation's Fear. No draw result is printed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -392,7 +392,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR160. The Hammer Needs an Anvil.** What: Set-up: 'plotted its course so it will intercept the Premar Lart head-on' is a set-up instruction in flavour wording. Recorded as printed; no rule added. Shelved for the owner's decision. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Diversions (Warp Rift 34 (Tales from the Book of the Void, The Diasporex Gambit, by Jeremiah Crowe); printed as issue 34 in the file name, PDF p. 46 (printed not checked))
+## Diversions (Warp Rift 34 (Tales from the Book of the Void), PDF p. 46 (printed not checked))
 
 **WR161. Diversions.** What: Template sizes: '5 x 10 centimetres', '10 x 10 centimetres', '10 x 15 centimetres' are read as width by length. The source does not say, so the dimension reading is an assumption. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -408,7 +408,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR167. Diversions.** What: Typos fixed in this entry (noted for the closing list, not as separate items): 'pendicular' to 'perpendicular'; 'Meris Light Combat Cruiser' to 'Metis Light Combat Cruiser'. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Asteroids (Eldar Haven, scenario one) (Warp Rift 16, 'A Linked Pair of Scenarios to Introduce the Haven' (file warprift16.pdf), PDF p. 48 (printed 48); Haven Spire rules PDF p. 47)
+## The Asteroids (Eldar Haven, scenario one) (Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven), PDF p. 48 (printed 48); Haven Spire rules PDF p. 47)
 
 **WR168. The Asteroids (Eldar Haven, scenario one).** What: Objective and victory: the objective says 'The Eldar player wins big time if he can prevent this!', but the victory text says 'The game ends when the Eldar withdraw conceding a minor victory to the searcher'. The Eldar's result for preventing the search is not defined in one place. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -420,7 +420,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR172. The Asteroids (Eldar Haven, scenario one).** What: Forces: 'The searcher has 1500 points the Eldar 1000'. The printed sentence has no 'and' and no ship or fleet limits. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Haven (Eldar Haven, scenario two) (Warp Rift 16, 'A Linked Pair of Scenarios to Introduce the Haven' (file warprift16.pdf), PDF p. 49 (printed 49); Haven Spire rules PDF p. 47)
+## The Haven (Eldar Haven, scenario two) (Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven), PDF p. 49 (printed 49); Haven Spire rules PDF p. 47)
 
 **WR173. The Haven (Eldar Haven, scenario two).** What: Re-deployment: the note says the Haven 'will always re-deploy after discovery' and that the searchers 'will have ONE chance to destroy the Haven before it redeploys via the webway'. The source does not say where it re-deploys, when, or what happens to its damage. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -434,7 +434,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR178. The Haven (Eldar Haven, scenario two).** What: Haven Spire profile and weapon statistics are printed on PDF p.47 and are not transcribed. The spire's '500 pts' value is the only points value printed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Commerce Raiders (Warp Rift 38 (file WarpRift38.pdf; printed issue number not checked), PDF p. 29-31 (printed not checked); the deployment diagram is on PDF p. 31)
+## Commerce Raiders (Warp Rift 38, PDF p. 29-31 (printed not checked); the deployment diagram is on PDF p. 31)
 
 **WR179. Commerce Raiders.** What: Escape corridor: the diagram shows a green corridor on one short edge with '30 cm' marks at each end. The text does not give its length or width. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -448,7 +448,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR184. Commerce Raiders.** What: Q-ship placement: 'fleets which can select cargo-carrying ships as part of their normal fleet list can place these as part of the convoy' is printed. The source does not say whether these ships are counted as transports for the defender's number of transports. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Master Node (Solblades, scenario one) (Warp Rift 40, 'Solblades', Scenario One (file WarpRift40.pdf; printed issue number not checked), PDF p. 15 (printed 15))
+## The Master Node (Solblades, scenario one) (Warp Rift 40 (Solblades), PDF p. 15 (printed 15))
 
 **WR185. The Master Node (Solblades, scenario one).** What: 'Feeding threshold' is used for the Solblade's major victory, but is not defined. The Tyranid's major victory is 'feed at least 50% of the total fleet value'. It is not clear whether the threshold is the same 50%, or a different figure. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -460,7 +460,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR189. The Master Node (Solblades, scenario one).** What: Campaign ideas, Kill Team and Warhammer 40,000 suggestions are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Let them burn! (Solblades, scenario two) (Warp Rift 40, 'Solblades', Scenario Two (file WarpRift40.pdf; printed issue number not checked), PDF p. 16 (printed 16))
+## Let them burn! (Solblades, scenario two) (Warp Rift 40 (Solblades), PDF p. 16 (printed 16))
 
 **WR190. Let them burn! (Solblades, scenario two).** What: 'The shockwave blast enters from turn two on (Tyranid player)' is ambiguous. It is not clear whether the shockwave enters at the start of turn two, or during the Tyranid player's turn two. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -474,7 +474,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR195. Let them burn! (Solblades, scenario two).** What: The Solblade vessels 'may choose each turn to fire a barrage instead of their usual weapon batteries': the source does not say whether this changes their firing arc or line of fire. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Kill the Hive (Solblades, scenario three) (Warp Rift 41, 'Solblades', Scenario Three (file WarpRift41.pdf; printed issue number not checked), PDF p. 17 (printed 17))
+## Kill the Hive (Solblades, scenario three) (Warp Rift 41 (Solblades), PDF p. 17 (printed 17))
 
 **WR196. Kill the Hive (Solblades, scenario three).** What: 'Kill the Hiveships through boarding damage only' uses the plural, although only one Hiveship may be taken. The source does not say whether this means the one Hiveship, or a general rule for any Hiveships. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -486,7 +486,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR200. Kill the Hive (Solblades, scenario three).** What: Campaign ideas (Warhammer 40,000 boarding action, Mind) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Asteroids? (Solblades, scenario four) (Warp Rift 41, 'Solblades', Scenario Four (file WarpRift41.pdf; printed issue number not checked), PDF p. 18 (printed 18))
+## Asteroids? (Solblades, scenario four) (Warp Rift 41 (Solblades), PDF p. 18 (printed 18))
 
 **WR201. Asteroids? (Solblades, scenario four).** What: Victory scale overlap: '7-10 = minor Tyranid victory' and '3-7 = draw' both include 7. The scale is not a partition, so a result of 7 is unclear. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -502,7 +502,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR207. Asteroids? (Solblades, scenario four).** What: Campaign ideas (relating the final victory condition to a planetary assault) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Ahbtospar's Folly (Solblades, scenario five) (Warp Rift 42, 'Solblades', Scenario Five (file WarpRift42.pdf; printed issue number not checked), PDF p. 10 (printed 10))
+## Ahbtospar's Folly (Solblades, scenario five) (Warp Rift 42 (Solblades), PDF p. 10 (printed 10))
 
 **WR208. Ahbtospar's Folly (Solblades, scenario five).** What: Success result: the victory text gives Leadership test modifiers by points band, but does not say whether one test is made, or one per ship that reaches the planet, or how the successes are counted. The text says 'the number of success is dependent on how many points of the Solblade fleet made it'. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -516,7 +516,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR213. Ahbtospar's Folly (Solblades, scenario five).** What: Campaign ideas (Blockade Run variant, Planetary Assault variant, Kill Team and Warhammer 40,000 follow-up games) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Do not falter! (Solblades, scenario six) (Warp Rift 42, 'Solblades', Scenario Six (file WarpRift42.pdf; printed issue number not checked), PDF p. 11 (printed 11))
+## Do not falter! (Solblades, scenario six) (Warp Rift 42 (Solblades), PDF p. 11 (printed 11))
 
 **WR214. Do not falter! (Solblades, scenario six).** What: Game length mentions 'the Solblade plus defences have been destroyed', but this scenario has no defences. The same wording appears in Asteroids? (scenario four, which does have defences). Shelved; the source may have copied the line. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -530,7 +530,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR219. Do not falter! (Solblades, scenario six).** What: Campaign ideas (Warhammer 40,000, Epic Armageddon, a transport escape scenario) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Trap (Warp Rift 42 (file WarpRift42.pdf; printed issue number not checked); the contents page calls it 'The Trap (Page 37), a scenario by Francis', PDF p. 38 (contents: page 37; printed page 38))
+## The Trap (Warp Rift 42, PDF p. 38 (contents: page 37; printed page 38))
 
 **WR220. The Trap.** What: 'Kor Caste Orbital City' is not found in the booklet, which lists a 'Tau Orbital City' (150 points) in 12_tau-allies.md. The source's name and its points value are not checked against the booklet. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -544,7 +544,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR225. The Trap.** What: Defender's ships: 'up to 500 points of ships as reinforcements' is printed, but the source does not say whether the 500 points are split between the first and later turns. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Eisner Incident (Event Horizon) (Warp Rift 43 (file WarpRift43.pdf; printed issue number not checked), PDF p. 57-58 (printed 57-58); the Event Horizon's special rules are on PDF p. 58)
+## The Eisner Incident (Event Horizon) (Warp Rift 43, PDF p. 57-58 (printed 57-58); the Event Horizon's special rules are on PDF p. 58)
 
 **WR226. The Eisner Incident (Event Horizon).** What: Boarding dice: 'make a leadership test on 3D6 and discard the lowest dice' does not say which dice are kept, or what the result is compared with. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -562,7 +562,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR233. The Eisner Incident (Event Horizon).** What: Special rules text the source describes as 'in regular games' (the Event Horizon may be taken in any Chaos fleet, once) is a rules variant for regular play, and is not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Engagement at Norduun (Warp Rift 44, June 2024 (file warprift44.pdf; the printed issue number matches), PDF p. 15-17 (printed 15-17))
+## The Engagement at Norduun (Warp Rift 44 (June 2024), PDF p. 15-17 (printed 15-17))
 
 **WR234. The Engagement at Norduun.** What: Table size: the map gives the zone sizes but the size of the table is not printed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -586,7 +586,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR244. The Engagement at Norduun.** What: Ship list note: 'the following selection of ships is not what you would usually expect' is printed. The fleet lists are kept as printed. Ship stats are not transcribed (ships_to_revisit section P). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Fall of Hyra (Badab Mahlstrom Komplex 2) (Warp Rift 45, October (file WarpRift45.pdf); event article 'The Fall of Hyra - All about the event' (PDF p.33-36), PDF p. 40-41 (scenario); pre-made fleet lists PDF p. 38; the event article PDF p. 33-36)
+## The Fall of Hyra (Badab Mahlstrom Komplex 2) (Warp Rift 45 (October), PDF p. 40-41 (scenario); pre-made fleet lists PDF p. 38; the event article PDF p. 33-36)
 
 **WR245. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Kill team table: the three entries are printed as 12, 35 and 6. The source does not say which dice are rolled for the table (for example a D66 or two D6), or what each number covers beyond the three listed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -604,7 +604,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR252. The Fall of Hyra (Badab Mahlstrom Komplex 2).** What: Drop pods: 'the drop pod ... scatters D6 inches' uses inches, while BFG uses centimetres. The OPR unit is printed as inches. Left as printed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Shattered Gate (Warp Rift 47, October 2025 (file WarpRift47.pdf), PDF p. 27-28 (printed 27-28))
+## The Shattered Gate (Warp Rift 47 (October 2025), PDF p. 27-28 (printed 27-28))
 
 **WR253. The Shattered Gate.** What: Temporary rift: the blast wave 'creates a temporary rift' and says to use the warp rift rules, which are in the booklet (00_core-rules.md, 'Warp Rifts'). The source does not say whether the temporary rift has the same size (the booklet gives D3x5cm wide and D3x10cm long) or whether it is placed by the same rules. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -620,7 +620,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR259. The Shattered Gate.** What: Diagram: the deployment map shows 30cm zones on the long edges and a 15cm zone around the gate. The map has no table dimensions beyond the text's 6x4 board. Checked against the image. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Battle of Srinagar (Warp Rift 48, February 2026 (file WarpRift48.pdf), PDF p. 27 (printed 27); the Campaign article on PDF p.28 is a separate entry (not catalogued here))
+## Battle of Srinagar (Warp Rift 48 (February 2026), PDF p. 27 (printed 27); the Campaign article on PDF p.28 is a separate entry (not catalogued here))
 
 **WR260. Battle of Srinagar.** What: Srinagar's position: the battlezone says a medium planet (11-20cm) is at the centre, then a second planet (1-10cm) 'in orbit', and then 'It is Srinagar and its moon'. The sentence does not say which planet is Srinagar. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -640,7 +640,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR268. Battle of Srinagar.** What: Cantatum Bellum placement: 'where the Defender wants' is printed; the source does not limit the Defender's choice on this point. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Nest Raid (Warp Rift 49, June 2026 (file WarpRift49.pdf), PDF p. 37 (printed 37))
+## Nest Raid (Warp Rift 49 (June 2026), PDF p. 37 (printed 37))
 
 **WR269. Nest Raid.** What: Egg value: the special rules give 'full' and 'half' victory points for eggs, and the victory table gives 200 and 100. The source does not say that 200 and 100 are the full and half values, though that is the likely reading. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -652,7 +652,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR273. Nest Raid.** What: Psultoroth egg: the eggs are a scenario token, but the scenario does not say what a token is or how many there are in the nest. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Planetary Disease (Warp Rift 49, June 2026 (file WarpRift49.pdf), PDF p. 38 (printed 38))
+## Planetary Disease (Warp Rift 49 (June 2026), PDF p. 38 (printed 38))
 
 **WR274. Planetary Disease.** What: Roles: the source does not say who is the attacker and who is the defender, except that the attacker's objective is intelligence and the defender places the planet. The roles are assumed to be the two players, but the source does not give a rule for choosing them. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -666,7 +666,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR279. Planetary Disease.** What: Madness table, entry 4: 'move from the low orbit' refers to 'the higher table'. The source does not define the higher table on this scenario's table. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## The Corpse (Warp Rift 49, June 2026 (file WarpRift49.pdf), PDF p. 39 (printed 39))
+## The Corpse (Warp Rift 49 (June 2026), PDF p. 39 (printed 39))
 
 **WR280. The Corpse.** What: Corpse statistics: 'armour value of 4 and HP of 15' are printed. The booklet's rules for a non-ship object with hit points are not checked. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -680,7 +680,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR285. The Corpse.** What: Destroying teams: 'on a roll of 5 D3 ... on a roll of 6 D6' is printed; the source does not say whether one roll is made per hit, or whether a 1-4 result does nothing. Read as one roll per hit, with 1-4 doing nothing. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Scavengers Assemble (Warp Rift 50, November 2026 (file WarpRift50.pdf), PDF p. 38 (printed 38))
+## Scavengers Assemble (Warp Rift 50 (November 2026), PDF p. 38 (printed 38))
 
 **WR286. Scavengers Assemble.** What: Attacker and defender: 'the attacker gets the first turn' is printed, but the scenario does not say how the attacker is chosen. The set-up only has the dice roll for the table edge. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 

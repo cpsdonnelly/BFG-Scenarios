@@ -1,0 +1,93 @@
+[
+ {
+  "rank": 1,
+  "id": "wr-the-trap",
+  "title": "The Trap",
+  "source": "Warp Rift 42",
+  "reason": "A raid on a defended space station with defender reinforcements and a dimensioned set-up diagram; the Haven and space station points match the booklet, and six items are open."
+ },
+ {
+  "rank": 2,
+  "id": "m09-siege",
+  "title": "The Siege",
+  "source": "BFG Magazine",
+  "reason": "A defended-planet battle with a hidden Primary Defence and staggered defender reinforcements; the magazine's notes call it close to Destroy the Docks, and three items are open."
+ },
+ {
+  "rank": 3,
+  "id": "wr-commerce-raiders",
+  "title": "Commerce Raiders",
+  "source": "Warp Rift 38",
+  "reason": "A convoy variant written for capital-ship raiders, with a checked set-up diagram; six items are open, mainly on the escape corridor and what counts as a cargo vessel."
+ },
+ {
+  "rank": 4,
+  "id": "m05-cadian-line",
+  "title": "Cadian Line",
+  "source": "BFG Magazine",
+  "reason": "A single-session patrol-and-detection battle on a fixed map, with Chaos ships escaping the far edge; three items are open, mainly on detection ranges."
+ },
+ {
+  "rank": 5,
+  "id": "wr-solblade-kill-the-hive",
+  "title": "Kill the Hive (Solblades, scenario three)",
+  "source": "Warp Rift 41 (Solblades)",
+  "reason": "A boarding attack on a single Hiveship with a short victory test; five items are open, and the Solblade fleet lists are not in the booklet."
+ },
+ {
+  "rank": 6,
+  "id": "nem-tearing-flanks",
+  "title": "Tearing the Flanks",
+  "source": "Book of Nemesis",
+  "reason": "A three-sector edge battle from Book of Nemesis with a checked diagram; two items are open, and the table size needs confirming."
+ },
+ {
+  "rank": 7,
+  "id": "inv-conquest",
+  "title": "Conquest",
+  "source": "Battlefleet Gothic Invasion",
+  "reason": "A simple race to a central planet, scored by the ships near it at the end; three items are open, including the planet's size."
+ },
+ {
+  "rank": 8,
+  "id": "inv-breakthrough",
+  "title": "Breakthrough",
+  "source": "Battlefleet Gothic Invasion",
+  "reason": "A convoy race that scores each convoy ship reaching the attacker's edge; three items are open, and it uses attack ratings."
+ },
+ {
+  "rank": 9,
+  "id": "wr-shattered-gate",
+  "title": "The Shattered Gate",
+  "source": "Warp Rift 47 (October 2025)",
+  "reason": "A large-fleet battle over a Webway gate with a clear victory table and optional Eldar roles; seven items are open, including the wording on the warp rift the gate leaves."
+ },
+ {
+  "rank": 10,
+  "id": "wr-eisner-incident",
+  "title": "The Eisner Incident (Event Horizon)",
+  "source": "Warp Rift 43",
+  "reason": "A narrative boarding battle over a daemonship with its own special rules; eight items are open, mainly on the boarding dice."
+ },
+ {
+  "rank": 11,
+  "id": "m04-treasure-fleet",
+  "title": "Treasure Fleet",
+  "source": "BFG Magazine",
+  "reason": "A raid to capture transports held in a gravity well; three items are open, including the transport profile the scenario relies on."
+ },
+ {
+  "rank": 12,
+  "id": "tv-patrol-war",
+  "title": "Patrol War",
+  "source": "Tactica Voidis (BFG BBGM section)",
+  "reason": "A reserves scenario for larger games with staged arrivals; it appears only in Tactica Voidis, and five items are open, including the table size."
+ },
+ {
+  "rank": 13,
+  "id": "m13-murder",
+  "title": "They Come Only to Murder",
+  "source": "BFG Magazine 13",
+  "reason": "A Dark Eldar raid on a planet with staged reinforcements; two items are open, but the planetary defence points table is not given."
+ }
+]

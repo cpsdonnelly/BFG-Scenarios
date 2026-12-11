@@ -1282,7 +1282,7 @@
  {
   "id": "wr-fleet-engagement-variant",
   "title": "Fleet Engagement Variant",
-  "source": "Warp Rift, Encyclopedia Gothica article (issue printed as 30, December 2010; file warprift32.pdf; Tactica Voidis and the index call it issue 32)",
+  "source": "Warp Rift 30 (Encyclopaedia Gothica; printed issue 30, index says 32)",
   "pages": "PDF p. 10-11 (printed 10-11)",
   "author": "Dan Lee",
   "in_booklet": "variant",
@@ -1335,7 +1335,7 @@
  {
   "id": "wr-contact",
   "title": "Contact!",
-  "source": "Warp Rift, issue printed as 30 (December 2010); file warprift32.pdf; the index and duplicates table call it issue 32",
+  "source": "Warp Rift 30 (printed issue 30, index says 32)",
   "pages": "PDF p. 20 (printed 20)",
   "author": "not printed on the page (check the issue contents)",
   "in_booklet": "no",
@@ -1381,7 +1381,7 @@
  {
   "id": "wr-hammer-needs-anvil",
   "title": "The Hammer Needs an Anvil",
-  "source": "Warp Rift 34 (Tales from the Book of the Void, The Diasporex Gambit, by Jeremiah Crowe); printed as issue 34 in the file name",
+  "source": "Warp Rift 34 (Tales from the Book of the Void)",
   "pages": "PDF p. 45 (printed not checked)",
   "author": "Jeremiah Crowe",
   "in_booklet": "no",
@@ -1419,7 +1419,7 @@
  {
   "id": "wr-diversions",
   "title": "Diversions",
-  "source": "Warp Rift 34 (Tales from the Book of the Void, The Diasporex Gambit, by Jeremiah Crowe); printed as issue 34 in the file name",
+  "source": "Warp Rift 34 (Tales from the Book of the Void)",
   "pages": "PDF p. 46 (printed not checked)",
   "author": "Jeremiah Crowe",
   "in_booklet": "no",
@@ -1461,7 +1461,7 @@
  {
   "id": "wr-haven-asteroids",
   "title": "The Asteroids (Eldar Haven, scenario one)",
-  "source": "Warp Rift 16, 'A Linked Pair of Scenarios to Introduce the Haven' (file warprift16.pdf)",
+  "source": "Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven)",
   "pages": "PDF p. 48 (printed 48); Haven Spire rules PDF p. 47",
   "author": "not printed on the scenario page (the Haven Spire rules are credited to Fafrin)",
   "in_booklet": "no",
@@ -1498,7 +1498,7 @@
  {
   "id": "wr-haven",
   "title": "The Haven (Eldar Haven, scenario two)",
-  "source": "Warp Rift 16, 'A Linked Pair of Scenarios to Introduce the Haven' (file warprift16.pdf)",
+  "source": "Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven)",
   "pages": "PDF p. 49 (printed 49); Haven Spire rules PDF p. 47",
   "author": "not printed on the scenario page (the Haven Spire rules are credited to Fafrin)",
   "in_booklet": "no",
@@ -1537,7 +1537,7 @@
  {
   "id": "wr-commerce-raiders",
   "title": "Commerce Raiders",
-  "source": "Warp Rift 38 (file WarpRift38.pdf; printed issue number not checked)",
+  "source": "Warp Rift 38",
   "pages": "PDF p. 29-31 (printed not checked); the deployment diagram is on PDF p. 31",
   "author": "Italianmoose",
   "in_booklet": "variant",
@@ -1582,7 +1582,7 @@
  {
   "id": "wr-solblade-master-node",
   "title": "The Master Node (Solblades, scenario one)",
-  "source": "Warp Rift 40, 'Solblades', Scenario One (file WarpRift40.pdf; printed issue number not checked)",
+  "source": "Warp Rift 40 (Solblades)",
   "pages": "PDF p. 15 (printed 15)",
   "author": "not printed on the scenario page (check the article's byline)",
   "in_booklet": "no",
@@ -1624,7 +1624,7 @@
  {
   "id": "wr-solblade-let-them-burn",
   "title": "Let them burn! (Solblades, scenario two)",
-  "source": "Warp Rift 40, 'Solblades', Scenario Two (file WarpRift40.pdf; printed issue number not checked)",
+  "source": "Warp Rift 40 (Solblades)",
   "pages": "PDF p. 16 (printed 16)",
   "author": "not printed on the scenario page (check the article's byline)",
   "in_booklet": "no",
@@ -1669,7 +1669,7 @@
  {
   "id": "wr-solblade-kill-the-hive",
   "title": "Kill the Hive (Solblades, scenario three)",
-  "source": "Warp Rift 41, 'Solblades', Scenario Three (file WarpRift41.pdf; printed issue number not checked)",
+  "source": "Warp Rift 41 (Solblades)",
   "pages": "PDF p. 17 (printed 17)",
   "author": "not printed on the scenario page (check the article's byline)",
   "in_booklet": "no",
@@ -1710,7 +1710,7 @@
  {
   "id": "wr-solblade-asteroids",
   "title": "Asteroids? (Solblades, scenario four)",
-  "source": "Warp Rift 41, 'Solblades', Scenario Four (file WarpRift41.pdf; printed issue number not checked)",
+  "source": "Warp Rift 41 (Solblades)",
   "pages": "PDF p. 18 (printed 18)",
   "author": "not printed on the scenario page (check the article's byline)",
   "in_booklet": "no",
@@ -1755,7 +1755,7 @@
  {
   "id": "wr-solblade-ahbtospars-folly",
   "title": "Ahbtospar's Folly (Solblades, scenario five)",
-  "source": "Warp Rift 42, 'Solblades', Scenario Five (file WarpRift42.pdf; printed issue number not checked)",
+  "source": "Warp Rift 42 (Solblades)",
   "pages": "PDF p. 10 (printed 10)",
   "author": "not printed on the scenario page (check the article's byline)",
   "in_booklet": "no",
@@ -1797,7 +1797,7 @@
  {
   "id": "wr-solblade-do-not-falter",
   "title": "Do not falter! (Solblades, scenario six)",
-  "source": "Warp Rift 42, 'Solblades', Scenario Six (file WarpRift42.pdf; printed issue number not checked)",
+  "source": "Warp Rift 42 (Solblades)",
   "pages": "PDF p. 11 (printed 11)",
   "author": "not printed on the scenario page (check the article's byline)",
   "in_booklet": "no",
@@ -1837,7 +1837,7 @@
  {
   "id": "wr-the-trap",
   "title": "The Trap",
-  "source": "Warp Rift 42 (file WarpRift42.pdf; printed issue number not checked); the contents page calls it 'The Trap (Page 37), a scenario by Francis'",
+  "source": "Warp Rift 42",
   "pages": "PDF p. 38 (contents: page 37; printed page 38)",
   "author": "Francis (from the contents page)",
   "in_booklet": "no",
@@ -1882,7 +1882,7 @@
  {
   "id": "wr-eisner-incident",
   "title": "The Eisner Incident (Event Horizon)",
-  "source": "Warp Rift 43 (file WarpRift43.pdf; printed issue number not checked)",
+  "source": "Warp Rift 43",
   "pages": "PDF p. 57-58 (printed 57-58); the Event Horizon's special rules are on PDF p. 58",
   "author": "not printed on the scenario page (check the article's byline)",
   "in_booklet": "no",
@@ -1934,7 +1934,7 @@
  {
   "id": "wr-engagement-at-norduun",
   "title": "The Engagement at Norduun",
-  "source": "Warp Rift 44, June 2024 (file warprift44.pdf; the printed issue number matches)",
+  "source": "Warp Rift 44 (June 2024)",
   "pages": "PDF p. 15-17 (printed 15-17)",
   "author": "Bleachhawk",
   "in_booklet": "no",
@@ -1986,7 +1986,7 @@
  {
   "id": "wr-fall-of-hyra",
   "title": "The Fall of Hyra (Badab Mahlstrom Komplex 2)",
-  "source": "Warp Rift 45, October (file WarpRift45.pdf); event article 'The Fall of Hyra - All about the event' (PDF p.33-36)",
+  "source": "Warp Rift 45 (October)",
   "pages": "PDF p. 40-41 (scenario); pre-made fleet lists PDF p. 38; the event article PDF p. 33-36",
   "author": "not printed on the scenario page; the event article's author is not checked",
   "in_booklet": "no",
@@ -2034,7 +2034,7 @@
  {
   "id": "wr-shattered-gate",
   "title": "The Shattered Gate",
-  "source": "Warp Rift 47, October 2025 (file WarpRift47.pdf)",
+  "source": "Warp Rift 47 (October 2025)",
   "pages": "PDF p. 27-28 (printed 27-28)",
   "author": "Turbidious Tom",
   "in_booklet": "no",
@@ -2078,7 +2078,7 @@
  {
   "id": "wr-battle-of-srinagar",
   "title": "Battle of Srinagar",
-  "source": "Warp Rift 48, February 2026 (file WarpRift48.pdf)",
+  "source": "Warp Rift 48 (February 2026)",
   "pages": "PDF p. 27 (printed 27); the Campaign article on PDF p.28 is a separate entry (not catalogued here)",
   "author": "Gagassi",
   "in_booklet": "no",
@@ -2129,7 +2129,7 @@
  {
   "id": "wr-nest-raid",
   "title": "Nest Raid",
-  "source": "Warp Rift 49, June 2026 (file WarpRift49.pdf)",
+  "source": "Warp Rift 49 (June 2026)",
   "pages": "PDF p. 37 (printed 37)",
   "author": "Si (Grotesque Misalignment)",
   "in_booklet": "no",
@@ -2172,7 +2172,7 @@
  {
   "id": "wr-planetary-disease",
   "title": "Planetary Disease",
-  "source": "Warp Rift 49, June 2026 (file WarpRift49.pdf)",
+  "source": "Warp Rift 49 (June 2026)",
   "pages": "PDF p. 38 (printed 38)",
   "author": "Si (Grotesque Misalignment)",
   "in_booklet": "no",
@@ -2218,7 +2218,7 @@
  {
   "id": "wr-the-corpse",
   "title": "The Corpse",
-  "source": "Warp Rift 49, June 2026 (file WarpRift49.pdf)",
+  "source": "Warp Rift 49 (June 2026)",
   "pages": "PDF p. 39 (printed 39)",
   "author": "Si (Grotesque Misalignment)",
   "in_booklet": "no",
@@ -2261,7 +2261,7 @@
  {
   "id": "wr-scavengers-assemble",
   "title": "Scavengers Assemble",
-  "source": "Warp Rift 50, November 2026 (file WarpRift50.pdf)",
+  "source": "Warp Rift 50 (November 2026)",
   "pages": "PDF p. 38 (printed 38)",
   "author": "Benitzcvf",
   "in_booklet": "no",
