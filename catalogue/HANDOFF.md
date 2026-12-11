@@ -2,7 +2,7 @@
 
 ## Where things stand
 Source check (owner, 2026-12-11): finished. See `review/source_check_2026-12-11.md`. Every PDF checked for identity; Warp Storm parts join; all 28 open page references now match their pages; the Fleet Engagement Variant and Contact! entries are Warp Rift 32; Craftworld Assault is Fanatic Magazine 3; the Ork raid titles come from the Tactica Voidis contents. Still open: the three Tactica Voidis entries with no text layer, the five Warp Rift index page counts one lower than the files (each file's last page has no text), and the shelved title and spelling items (Planetary Assault, Ork raids, Hyra/Hydra). The BBGM question is shelved at the owner's request.
-Phase 1 (audit) is partly done. Phase 2 has not started and must not start until the owner (Ciaran) picks scenarios.
+Phase 1 (audit) is done, apart from the open decisions listed at the end. Phase 2 has not started and must not start until the owner (Ciaran) picks scenarios.
 - Step 1, `catalogue/content_index.md`: done for all 8 publications and audited against `ocr_pages/`.
 - Step 2, scenario catalogue: 204 entries written across every publication in the list (`catalogue/data/*.json`). Warp Rift (55 entries) was the last batch, completed 2026-12-11. `catalogue/PROGRESS.md` has the per-publication status and the titles that were listed but found under another name.
 - Step 3 done (2026-12-11): `catalogue/shortlist.json` holds 13 ranked picks with one-line reasons; `review/shortlist_review.md` gives the owner the S1 table to pick from, plus the excluded Remastered-sourced items (Norduun, Srinagar) and the Haven MMS 1.6 question. The render check of `catalogue/scenarios.md` is done (see below). Work now waits for the owner's picks; phase 2 must not start before them.
@@ -47,8 +47,22 @@ Never invent rules. Source wording verbatim (allowed: cut flavour, fix typos, Br
 - Open question for the owner: what "BBGM" stands for. Warp Rift 49's editorial calls it "Battlefleet Gothic BBGM - fan edits to try and achieve a better competitive balance". The nine Blue Book scenarios in that Tactica Voidis section may be edited versions of the booklet's; compare them with `reference/booklet_rules/14_scenarios.md` when rules checks come back.
 - Tactica Voidis: only its three new scenarios are catalogued. Six Ork raid titles (Pirate Hulks, Ork Convoy Raid, Ork Station Raid, Ork Twin Raids One and Two, Planetary Assault) were not found by title; look in Warp Rift 28 and 29 page images (The Spreading War). OCR for that book does not exist (tesseract was not installed); read page images.
 
-## Next actions, in order
-0. Duplicate check (CLAUDE.md Step 0) on BFG Magazine 11-19 using `catalogue/duplicates_tactica_voidis.md` as the map of what reprints what; then catalogue what remains.
-1. Done: every publication is catalogued; the shortlist, its review file and the render check are done.
-2. Open, not blocking: index Tactica Voidis page by page (`catalogue/PROGRESS.md` says the pages are not indexed; the three new scenarios are catalogued); compare reprint text where a text layer exists; the audit items A5 (20 Distant Darkness entries lack `summary`) and A8 (Tactica Voidis text comparison needs OCR).
-3. Stop for the owner's picks from `review/shortlist_review.md`. Do not start phase 2 before them.
+## Status at the end of text extraction (2026-12-11)
+This section supersedes the older "Where things stand" and "Tactica Voidis" notes above where they conflict.
+
+- Text extraction is finished for the bundles in `extracted/` (`bfg_magazine_a`, `bfg_magazine_b`, `distant_darkness`, `invasion_storm_tv`, `nemesis_starblade`, `tournament_advanced`, `warp_rift_a`, `warp_rift_b`, `warp_rift_shortlist`). The bundle claims are released in `docs/CLAIMS.md` on `cpsdonnelly/BFG`.
+- Tactica Voidis is OCR'd for every page with no text layer (`ocr_pages/Tactica_Voidis/`). It is reconciled against the catalogue and the booklet: 233 catalogue entries in total, including 17 booklet cross-check entries (`catalogue/data/booklet_crosscheck.json`) and `tv-pirate-hulks-revised`.
+- Page-image checks done in this pass: Tactica pages 25, 75, 84, 260, 261, 262, 269, 272, 273; Warp Rift 20, 22, 27 (p.31), 29, 30, 32 (last pages, all art or adverts). Reviews: `review/tactica_voidis_scan_2026-12-11.md`, `review/booklet_crosscheck_2026-12-11.md`, `review/warp_rift_page_checks_2026-12-11.md`.
+
+## Maps and diagrams: next stage
+Each catalogue entry has a `diagram` field: `complex` (26 entries), `simple` (97), `none` (110). Start with the 26 complex ones; the list is in the catalogue JSON (`diagram == "complex"`). Booklet diagrams are in `reference/booklet_rules/media/`. Source maps are on the PDF pages named in each entry's `pages` field. Any drawn map is a redraw: check dimensions and orientation against the image, and record each redraw as a review item (`review/`) before it goes into the supplement. Do not start phase 2 (the supplement) until the owner picks scenarios.
+
+## Open decisions for the owner (all shelved, none blocks the map stage)
+- `review/booklet_crosscheck_2026-12-11.md` B1: generic and faction flags on the 17 booklet entries (set to `yes` by default, not checked against each Forces text).
+- `review/tactica_voidis_scan_2026-12-11.md` T2: whether Tactica's boarding victory paragraph on Pirate Hulks is a revision to keep.
+- T4: whether a rules variant (Battles in the Warp, WR30) counts as a scenario. It is a 96% reprint, so only its status is open.
+- Earlier shelved items: BBGM meaning; "Hyra" against "Hydra"; the Haven pair (MMS 1.6 against v2.0); Norduun and Srinagar (Remastered); Kor Caste against the booklet's Tau Orbital City; Solblade, Event Horizon and Ork ship profiles (`catalogue/ships_to_revisit.md`); 20 Distant Darkness summaries (audit A5); and the Warp Rift review file (`review/warp_rift_review.md`).
+
+## Claims and branches
+- Before any batch: fetch every branch of `cpsdonnelly/BFG` and read `docs/CLAIMS.md`. Other sessions claim scenario bundles there (the `S-*` rows).
+- `cpsdonnelly/BFG-Scenarios`: work on `claude/blissful-meitner-4kdr30`, then fast-forward `main`. Nothing is unpushed as of this handoff.
