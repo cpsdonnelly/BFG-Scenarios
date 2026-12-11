@@ -1,6 +1,7 @@
 # Handoff for the next Claude (read this, then CLAUDE.md and README.md)
 
 ## Where things stand
+Top priority (owner, 2026-12-11): the source check. See `review/source_check_2026-12-11.md`. Done: every PDF's identity and each split part (Warp Storm). Fixed: Fleet Engagement Variant and Contact! are Warp Rift 32, not 30; Craftworld Assault is Fanatic Magazine 3, not 2; the Ork Twin Raids titles come from the Tactica Voidis contents, not the source. Open: 28 entries whose page references need an eye check against the page image (listed in the report), 3 Tactica Voidis entries with no text layer, and the five Warp Rift index page counts that are one lower than the files. The BBGM question is shelved at the owner's request.
 Phase 1 (audit) is partly done. Phase 2 has not started and must not start until the owner (Ciaran) picks scenarios.
 - Step 1, `catalogue/content_index.md`: done for all 8 publications and audited against `ocr_pages/`.
 - Step 2, scenario catalogue: 204 entries written across every publication in the list (`catalogue/data/*.json`). Warp Rift (55 entries) was the last batch, completed 2026-12-11. `catalogue/PROGRESS.md` has the per-publication status and the titles that were listed but found under another name.

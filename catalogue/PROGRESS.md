@@ -45,7 +45,7 @@ Source of truth: `catalogue/data/*.json` (one file per publication) and `catalog
 | 2002 Annual and Invasion | 11 | done |
 | BFG Magazine 1-10 | 19 | done |
 | BFG Magazine 11-19 | 21 (`data/bfg_mag_c.json`) | done 2026-12-10: all 13 checklist rows mapped; Magazine 11 and 15 have no scenarios; shelved items in `review/bfg_magazine_11-19_review.md` |
-| Fanatic Magazine and Fanatic Online | 11 (`data/fanatic_batch.json`; Battle Over Kotol counted once) | done 2026-12-10 (Fanatic Magazine 1, 2, 7 and Online 26, 27, 28, 34, 53, 69); Magazines 3-6, 8-10 hold no scenarios by the index |
+| Fanatic Magazine and Fanatic Online | 11 (`data/fanatic_batch.json`; Battle Over Kotol counted once) | done 2026-12-10 (Fanatic Magazine 1, 3, 7 and Online 26, 27, 28, 34, 53, 69); Magazines 3-6, 8-10 hold no scenarios by the index |
 | Project Distant Darkness | 28 (`data/distant_darkness.json`: Main 9, Chapter I 12, Chapter II 7) | done 2026-12-11; all 16 Tactica Voidis rows are title duplicates (text not compared; no text layer), Chapter I not in Tactica Voidis; shelved items in `review/distant_darkness_review.md` (DD1-DD33) |
 | Warp Storm and Planet Killer | 10 (`data/warp_storm_planet_killer.json`: Warp Storm 4, Planet Killer 1 6) | done 2026-12-11; Convoy Run Variants already in the Annual entry; shelved items in `review/warp_storm_planet_killer_review.md` (WSPK1-19) |
 | Warp Rift | 55 (`data/warp_rift.json`) | done 2026-12-11; issues 5-50 as indexed; shelved items in `review/warp_rift_review.md`; Tactica Voidis rows checked for title only (text not compared) |

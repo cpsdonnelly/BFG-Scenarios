@@ -5027,7 +5027,7 @@
   "generic": "no",
   "diagram": "none",
   "length": "about 1 page",
-  "notes": "Short entry: in the booklet. Magazine text not read in full on this pass.",
+  "notes": "Short entry: in the booklet. Magazine text not read in full on this pass. Corrected on 2026-12-11: this entry was first filed under Fanatic Magazine 2, which is the first Privateer part. The article is in Fanatic Magazine 3, Doom of the Eldar.",
   "missing_or_unclear": [
    "Magazine text not read in full; the booklet version is the reference. Shelved."
   ],
@@ -5035,11 +5035,11 @@
    "Craftworld Assault (booklet, Scenarios section)"
   ],
   "special_rules": [],
-  "group": "Fanatic Magazine 2",
-  "source": "Fanatic Magazine 2 (Privateer)",
-  "id": "fm02-craftworld-assault",
+  "group": "Fanatic Magazine 3",
+  "source": "Fanatic Magazine 3 (Doom of the Eldar)",
+  "id": "fm03-craftworld-assault",
   "title": "Craftworld Assault",
-  "pages": "Fanatic Magazine 2, PDF p.13-14 (per the content index)",
+  "pages": "Fanatic Magazine 3, PDF p.13-14 (page text checked on 2026-12-11)",
   "author": "not recorded",
   "type": "battle",
   "factions_required": "Eldar (craftworld) vs any",
@@ -7949,7 +7949,7 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 4 pages (both twin raids and the set-up)",
-  "notes": "The fifth entry of The Spreading War pt.2 is a pair of linked raids, 'Ork Twin Raids One' and 'Ork Twin Raids Two'. Tactica Voidis: both are probable duplicates, not found by title in the library text (rows 271 and 272). The fifth entry's introduction is on page 26; the scenarios are on pages 26-27. The scenario entry is the first of the pair.",
+  "notes": "The fifth entry of The Spreading War pt.2 is a pair of linked raids. Warp Rift 29 prints no title for them and calls them 'First and Second Scenario'; the names 'Ork Twin Raids One' and 'Two' come from the Tactica Voidis contents page (see review/source_check_2026-12-11.md). Tactica Voidis: both are probable duplicates, not found by title in the library text (rows 271 and 272). The fifth entry's introduction is on page 26; the scenarios are on pages 26-27. The scenario entry is the first of the pair.",
   "group": "Warp Rift (issues 5-50)"
  },
  {
@@ -7994,7 +7994,7 @@
  {
   "id": "wr-fleet-engagement-variant",
   "title": "Fleet Engagement Variant",
-  "source": "Warp Rift 30 (Encyclopaedia Gothica; printed issue 30, index says 32)",
+  "source": "Warp Rift 32 (Encyclopaedia Gothica)",
   "pages": "PDF p. 10-11 (printed 10-11)",
   "author": "Dan Lee",
   "in_booklet": "variant",
@@ -8036,7 +8036,7 @@
    "Guard Down: 'wherever possible' is attached to the 15cm spacing. It is unclear whether it also relaxes the 30cm edge distance. Shelved.",
    "Picket and convoy: 'If both players pick picket, the defender uses picket and the attacker must use guard down' is the only clear picket rule. The picket zone depths come from the diagram ('escort and strike craft deployment zone', 15cm deep). The article does not give the zone's lateral extent, so the diagram is the only source. Shelved.",
    "Leadership admiral: 'the player with the highest leadership admiral' does not say what happens if a fleet has no admiral. Shelved.",
-   "Issue number: the printed page says Warp Rift Issue 30, December 2010. The index, duplicates table and file name say issue 32. Left as printed in the source field, shelved for the owner to confirm.",
+   "Issue number: resolved from the file. The cover, the contents page and the articles say Issue 32, May 2011. The running heads of this file say 'Issue 30, December 2010', which looks like a leftover in the magazine's template. Source field corrected to issue 32 on the source check of 2026-12-11 (review/source_check_2026-12-11.md).",
    "Tactica Voidis: the duplicates table lists 'Fleet Engagement' only as the Blue Book and BBGM scenarios. The Warp Rift variant is not in its table (text not compared)."
   ],
   "diagram": "complex",
@@ -8048,7 +8048,7 @@
  {
   "id": "wr-contact",
   "title": "Contact!",
-  "source": "Warp Rift 30 (printed issue 30, index says 32)",
+  "source": "Warp Rift 32",
   "pages": "PDF p. 20 (printed 20)",
   "author": "not printed on the page (check the issue contents)",
   "in_booklet": "no",

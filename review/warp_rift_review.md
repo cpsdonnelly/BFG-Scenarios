@@ -338,7 +338,7 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR136. Ork Twin Raids Two.** What: The source does not state the victory conditions beyond the scoring paragraph. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Fleet Engagement Variant (Warp Rift 30 (Encyclopaedia Gothica; printed issue 30, index says 32), PDF p. 10-11 (printed 10-11))
+## Fleet Engagement Variant (Warp Rift 32 (Encyclopaedia Gothica), PDF p. 10-11 (printed 10-11))
 
 **WR137. Fleet Engagement Variant.** What: Mixed set-up choices are not covered. The text covers both stealth, both picket and the guard down results, but not stealth against picket, stealth against convoy, picket against convoy, or any pair involving convoy. The first line says each player selects one of the three options, so the result of these pairings is not stated. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
@@ -354,11 +354,11 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR143. Fleet Engagement Variant.** What: Leadership admiral: 'the player with the highest leadership admiral' does not say what happens if a fleet has no admiral. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-**WR144. Fleet Engagement Variant.** What: Issue number: the printed page says Warp Rift Issue 30, December 2010. The index, duplicates table and file name say issue 32. Left as printed in the source field, shelved for the owner to confirm. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+**WR144. Fleet Engagement Variant.** What: Issue number: resolved from the file. The cover, the contents page and the articles say Issue 32, May 2011. The running heads of this file say 'Issue 30, December 2010', which looks like a leftover in the magazine's template. Source field corrected to issue 32 on the source check of 2026-12-11 (review/source_check_2026-12-11.md). Why: resolved from the file. Proposed: none; the issue is 32. Decision:
 
 **WR145. Fleet Engagement Variant.** What: Tactica Voidis: the duplicates table lists 'Fleet Engagement' only as the Blue Book and BBGM scenarios. The Warp Rift variant is not in its table (text not compared). Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-## Contact! (Warp Rift 30 (printed issue 30, index says 32), PDF p. 20 (printed 20))
+## Contact! (Warp Rift 32, PDF p. 20 (printed 20))
 
 **WR146. Contact!.** What: Victory conditions and game length are not on this page. The source says to use the planetary assault scenario 'with the following modifications', so the victory conditions must come from that scenario. Shelved until it is checked against the planetary assault entry. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 

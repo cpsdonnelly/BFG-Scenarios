@@ -1,418 +1,418 @@
 [
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "no",
-  "diagram": "simple",
-  "length": "about 2 pages",
-  "notes": "Part II of the Damocles Gulf Crusade campaign; Scenario Four is Assault on Pra'yen. Not in the Tactica Voidis contents text (searched; not found by title). Ship profiles (Tau orbitals, Chaos and Eldar ships) are in the article and deferred (see ships_to_revisit.md).",
-  "missing_or_unclear": [
-   "Victory points for crippled and destroyed ships are referred to as normal, but the rule does not say whether Nicassar Dhows count as capital ships for the victory modifiers.",
-   "Tau reinforcement rule: the set-up text is partly garbled in the text layer; the phrase 'the required roll reducing by one after every game turn (5+ in Turn 3, 4+ in Turn 4, etc.)' was read from the page text. Check the image.",
-   "Which Tau ships count as 'the entire defending fleet' for the 2,000 point limit when Scenario One survivors are added separately is not settled."
-  ],
-  "xr_dependencies": [
-   "Deep space / celestial phenomena (booklet, not checked)",
-   "Demiurg rules (BFG Magazine 6 and 10, and the booklet's Demiurg section, not checked)",
-   "Tau fleet lists (BFG Magazine 17; booklet Tau section, not checked)",
-   "Scenario One (BFG Magazine 19, Cruiser Crash at Hydrass) for survivors"
-  ],
-  "special_rules": [
-   "Demiurg ships move, shoot and make special orders normally. Any move to disengage or turn toward the nearest edge instead moves them directly toward the opposite short edge.",
-   "Surviving Tau escort squadrons may join from Scenario One, but arrived by the slow method so escort squadrons may use only surviving vessels, and capital ships with sustained damage repair only D2 hits before entering play (all critical damage is repaired).",
-   "Tau player may use Nicassar Dhows as proxies.",
-   "Victory: victory points for crippled and destroyed ships decide the winner, with these modifiers. Defender Major Victory (+2 renown): the Demiurg vessels escape (even if crippled) and every attacking capital ship that came within 30cm of a Demiurg vessel or Nicassar Dhow is destroyed. Attacker Victory (+1 renown): every Demiurg vessel is destroyed. Attacker Major Victory (+2 renown): every Demiurg vessel is destroyed and at least one capital ship that came within 30cm of a Demiurg or Nicassar vessel escapes by the closest table edge. If Bastion cruisers are used, either both survive in any condition, or the single survivor must not be crippled, to count the defender's bonus."
-  ],
-  "group": "Fanatic Magazine 1",
-  "source": "Fanatic Magazine 1 (The Damocles Gulf Crusade Part II)",
-  "id": "fm01-pursuit-at-resvar-six",
-  "title": "Scenario Three: Pursuit at Resvar Six",
-  "pages": "Fanatic Magazine 1, PDF p.1-2",
-  "author": "Nate Montes",
-  "type": "battle",
-  "factions_required": "Imperial vs Tau with Demiurg (Damocles Gulf Crusade)",
-  "forces": "Attacker: up to 1,000 points, no fleet commander flagship and no re-rolls. Defender: a Demiurg Stronghold commerce vessel or two Demiurg Bastion cruisers (rules in BFG Magazine 6 p.4 or 10 p.4) with a Tau fleet of any vessels on the current Tau fleet or allies list (BFG Magazine 17), except Hero class cruisers. The defending fleet cannot total more than 2,000 points. Ships that survived Scenario One may be added separately.",
-  "summary": "Battlezone: flare or Mercurial regions; roll celestial phenomena normally. Forces approach from opposite short edges. The Demiurg vessels are placed in the centre no more than 60cm from the attacker's edge, facing it. The attacker places its fleet up to 15cm from the short edge nearest the Demiurg ship, and the defender places the rest of the Tau fleet along the opposite edge. From the Tau player's turns after the first, a D6 roll brings Tau reinforcements from Scenario One onto the defender's edge on a 6 (the required roll drops by one each turn: 5+ in Turn 3, 4+ in Turn 4). First turn: attacker. Game length: until all Demiurg vessels in play leave the opposite short edge or are destroyed.",
-  "xr_conflicts": [
-   "Renown modifiers come from the magazine's own Damocles campaign rules. XR check deferred (owner instruction)",
-   "Demiurg movement under 'disengage or turn' is a magazine special rule, kept as written. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "no",
-  "diagram": "simple",
-  "length": "about 2 pages",
-  "notes": "Part II of the Damocles Gulf Crusade. A forge-world note in the article suggests a Forgeworld Tau station model; not a rule.",
-  "missing_or_unclear": [
-   "Set-up: 'placed at an equal distance from the long table edges at various points' is read from the page text; the exact placement is not clear. Check the image (Fanatic Magazine 1, PDF p.4).",
-   "The article says the attacker cannot place the defender's ships, but the defender's free orbital cluster placement is not stated."
-  ],
-  "xr_dependencies": [
-   "Planetary Assault (booklet, Scenarios section)",
-   "Low orbit table (booklet s.39 Planets, not checked)",
-   "Tau Orbital Cluster and orbital station profiles (in the article; ship stats deferred)"
-  ],
-  "special_rules": [
-   "Except where stated otherwise, the scenario follows all planetary assault rules on p.76 of the rulebook.",
-   "The attacker's fleet does not get to position the defender's vessels; the defender is free to set up as it wishes within the rules."
-  ],
-  "group": "Fanatic Magazine 1",
-  "source": "Fanatic Magazine 1 (The Damocles Gulf Crusade Part II)",
-  "id": "fm01-assault-on-prayen",
-  "title": "Scenario Four: Assault on Pra'yen",
-  "pages": "Fanatic Magazine 1, PDF p.3-4",
-  "author": "Nate Montes",
-  "type": "battle",
-  "factions_required": "Imperial (attacker) vs Tau (defender, with Orbital Cluster)",
-  "forces": "Equal points on each side (agreed). Attacker: any number of ships from its fleet list (including replacements and reinforcements); must include the fleet commander's flagship and the ships needed to field it (such as two cruisers if the flagship is a battlecruiser), and at least two Space Marine strike cruisers. Up to two transports for every 500 points of Imperial Navy vessels (not Space Marine ships); for 30 points each, a heavy transport may replace every two regular transports counted against the list. Defender: any ships on its fleet list except Nicassar vessels, plus a free Tau Orbital Cluster (profile in the article), and up to D6 x 10 points of planetary defences for every 500 points in the attacker's list. Orbital platforms are used only per the table in the article.",
-  "summary": "Battlezone: Pra'yen is a medium planet in the Outer Reaches. Place a medium planet as for Planetary Assault (p.76 of the rulebook), with a moon if desired. Roll Outer Reaches celestial phenomena normally, ignoring any extra planet. Set-up: the defender sets up first as p.76, but the Tau Security Orbital Station is placed at an equal distance from the long table edges at various points on the side of the planet facing the attacker, no more than 15cm from the planet template edge. Other planetary defences are placed normally. The attacker sets up normally for a planetary assault, and a separate low orbit table is needed. First turn: highest D6. Game length: until one fleet is destroyed or disengages, or the attacker has scored 10 or more assault points. Victory: as for Planetary Assault (p.76).",
-  "xr_conflicts": [
-   "Planetary Assault cited at p.76 of the original rulebook; the booklet's version replaces it. Pointer swap only. XR check deferred (owner instruction)",
-   "Orbital platform and Orbital Cluster profiles are the magazine's own; deferred. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "yes",
-  "diagram": "none",
-  "length": "about 2 pages (scenario only; the article is longer)",
-  "notes": "Duplicate: Fanatic Online 04 is the same article, not compared text by text. Tactica Voidis reprints it (map: The Wolf Packs). Privateer articles are a series; the general rules are not catalogued here.",
-  "missing_or_unclear": [
-   "Game length: the game ends when the last defending ship leaves or is destroyed, and it can also end once the attackers disengage. The text is read as 'the attacker's disengage'; the wording in the text layer is garbled, so check the image (PDF p.3).",
-   "Victory points: 'the attacker earns VP equal to the total cost of the ship' for each transport destroyed, and the defender earns VP for the ship's cost when it leaves a table edge; the text layer is partly garbled, so check the image (PDF p.3-4).",
-   "Whether the defender scores for escaping transports is not settled by the text read (check image, PDF p.4)."
-  ],
-  "xr_dependencies": [
-   "Privateer general rules in the same article (fleet re-roll for fleets with no ship worth over 50 points; damage control; escort rules); the rules check is deferred",
-   "Armada Appendix II transports (not checked)",
-   "Celestial phenomena (booklet, not checked)"
-  ],
-  "special_rules": [
-   "Attacker's face-down counters activate when a defending vessel moves within 30cm of them. The counter turns face up as the vessel moves in range (the vessel then completes its move). After the defender finishes its movement, models for revealed counters are deployed.",
-   "At the start of its own movement phase the attacker may voluntarily reveal any number of counters to swoop out early. For each counter revealed this way, roll a D6: on a 5 or 6 the trap is sprung and the defender gets a bonus re-roll for this game only.",
-   "Wolf Packs do not follow the normal ordnance rules; the article gives a specific ordnance roll (one D6 per 100 points or part) and a Wolf Pack fleet list. The fleet list is not transcribed here (ship stats deferred)."
-  ],
-  "group": "Fanatic Magazine 7 and Fanatic Online 04",
-  "source": "Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article",
-  "id": "privateer-s1-wolf-packs",
-  "title": "Privateer Scenario I: The Wolf Packs",
-  "pages": "Fanatic Magazine 7, printed p.82-87 (PDF p.2-5); Fanatic Online 04 (same article)",
-  "author": "Matt Keefe",
-  "type": "raid",
-  "factions_required": "Privateer defenders (merchant convoy) vs Wolf Packs (escorts only)",
-  "forces": "Agree a points total of up to 400 points. Defender: a merchant convoy from any fleet list, with at most one capital ship, all other vessels escorts; at least two transports, each given a cargo cost chosen by the defender (minimum 10 points, no maximum; no free transports); optional Armada Appendix II transport types cost extra and that cost does not count as cargo. Heavy transports allowed (up to a third of the transports), each with at least 60 points of cargo. Attacker: the Wolf Packs fleet list from the article, escort vessels only, from any one fleet list.",
-  "summary": "Battlezone: attack near a planet or in deep space on the way to a jump point; celestial phenomena agreed by both players. Set-up: the attacker sets up first, placing a face-down contact marker for each escort, squadron or attack craft marker in its fleet, at least 30cm apart and not within 30cm of a table edge (if the counters do not fit, double them up). The defender rolls a D6 to choose its short edge, marks its entry point with one ship, and keeps the convoy at least 45cm from both long edges. First turn: defender. The defender's whole fleet must be on the table by the end of its second movement phase.",
-  "xr_conflicts": [
-   "The Privateer general rules are the article's own; they do not come from the booklet. XR check deferred (owner instruction)",
-   "Wolf Pack ordnance is the article's own rule and sits outside the booklet's ordnance rules. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "yes",
-  "diagram": "none",
-  "length": "about 2 pages",
-  "notes": "The OCR heading reads 'Scenario I'; the page image reads 'Scenario II: Tau Space, Tau Trade' (checked, PDF p.5). Duplicate: Fanatic Online 04 (same article), Tactica Voidis reprints it (map: Tau Space, Tau Trade).",
-  "missing_or_unclear": [
-   "Whether a leaving ship that is crippled counts toward the defender's VP is not settled by the text read.",
-   "Whether the attacker's Commerce Representative (0-1 per fleet) counts toward its escort-only restriction is not settled."
-  ],
-  "xr_dependencies": [
-   "Privateer general rules in the same article (deferred)",
-   "Tau fleet lists (booklet Tau section, not checked)",
-   "Celestial phenomena (booklet, not checked)"
-  ],
-  "special_rules": [
-   "Attacker's face-down counters and their activation work as in Privateer Scenario I (activation within 30cm; the attacker may reveal counters at the start of its movement phase, with a D6 5 or 6 giving the defender a bonus re-roll for this game only).",
-   "Commerce Representative (leader, 0-1 per fleet): adds +1 leadership to the ship it is assigned to; comes with one fleet commander re-roll, and may buy one more for +25 points.",
-   "Allies, subjects and mercenaries: for each Tau escort, one vessel from the article's allied list may be taken."
-  ],
-  "group": "Fanatic Magazine 7 and Fanatic Online 04",
-  "source": "Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article",
-  "id": "privateer-s2-tau-space-tau-trade",
-  "title": "Privateer Scenario II: Tau Space, Tau Trade",
-  "pages": "Fanatic Magazine 7, printed p.86 (PDF p.5); Fanatic Online 04 (same article)",
-  "author": "Matt Keefe",
-  "type": "battle",
-  "factions_required": "Privateer defenders vs Tau Commerce Protection Fleets (escort-only, Privateer scale)",
-  "forces": "Agree a points value for the defending fleet, up to that total. The attacker may take up to that total plus 50% more. Both fleets may include only escorts. Attacker: the Tau Commerce Protection Fleets list from the article (Commerce Representative leader, Messenger and Defender class starships, allies and mercenaries, a single Tau orbital permitted); the list is not transcribed here (ship stats deferred). Defenders may be any piratical types (Orks, Eldar, Wolf Packs, Rogue Traders).",
-  "summary": "Battlezone: the system's primary or inner biosphere, where the pirates have their base. Celestial phenomena generated by agreement. Decide which short edge is sunward. Set-up: the defenders set up within 60cm of the sunward edge and at least 45cm from either long edge. The attacker then places one contact marker for each escort, squadron or attack craft marker in its fleet, at least 90cm from the sunward edge and no more than 45cm from a long edge. First turn: highest D6 chooses first or second. Game length: until the last defending ship has left the table or is destroyed. Victory: the defender scores the cost of each of its ships that leaves by the short edge opposite the sunward edge, since it cannot enter warp in the system. The attacker scores the cost of each defending ship destroyed. No other VP are awarded, and the highest total wins.",
-  "xr_conflicts": [
-   "The Commerce Protection Fleets list and the Commerce Representative are the article's own; not checked against the booklet's Tau section. XR check deferred (owner instruction)",
-   "The defender's victory points for escaping ships are an article rule, not a booklet rule. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "no",
-  "diagram": "simple",
-  "length": "about 2 pages",
-  "notes": "Competition runner-up. Tactica Voidis reprints it (map: Reunion at Daemon Run). Ship profiles are in the article and deferred (see ships_to_revisit.md).",
-  "missing_or_unclear": [
-   "Stray text in the text layer ('Michael's own ships enacting out the scenario') reads as a page-end note; check the image before relying on the set-up. Shelved.",
-   "No points total is given; the scenario uses historical forces only."
-  ],
-  "xr_dependencies": [
-   "Deep Space celestial phenomena generator (booklet, not checked)",
-   "Space Marine fleet rules (booklet, not checked)",
-   "Daemonhunter rules (BFG Magazine 16, not checked)",
-   "Boarding rules (booklet, not checked)"
-  ],
-  "special_rules": [
-   "Grey Knights use the standard Space Marine fleet rules.",
-   "Inquisitor Coldiron gives a +1 boarding modifier.",
-   "All Grey Knight vessels ignore the effects of the Mark of Slaanesh.",
-   "Option: the Daemonhunter rules from Battlefleet Gothic Magazine 16 may be used instead of the above special rules.",
-   "The Favoured Concubine may not disengage.",
-   "Victory: Favoured Concubine escapes without being boarded: Major Chaos Victory. Escapes after being boarded: Minor Chaos Victory. Destroyed without being boarded: Minor Grey Knight Victory. Destroyed after being boarded: Major Grey Knight Victory. Any other result is a draw."
-  ],
-  "group": "Fanatic Online",
-  "source": "Fanatic Online 26 (Reunion at Daemon Run)",
-  "id": "fo26-reunion-at-daemon-run",
-  "title": "Reunion at Daemon Run",
-  "pages": "Fanatic Online file 26radr, PDF p.1-2",
-  "author": "Michael Pike (BFG Scenario competition runner-up)",
-  "type": "battle",
-  "factions_required": "Imperial (Grey Knights) vs Chaos (Slaanesh)",
-  "forces": "Historical forces, no points total. Grey Knights: Inquisitor Lord Gyorgy Coldiron; Brother-Captain Andros (Ld 10, 1 re-roll, Master of the Fleet) and a Terminator boarding party aboard Divine Blade (battle barge); Nemesis, Valorus, Aegis, Emperor's Chosen and Hammerhands (strike cruisers); Bannishers (3 Nova frigates); Exorcists (4 Hunter destroyers); Gladius frigates (3). Chaos: Warmistress Lady Erzsebet Coldiron (Ld 9, 1 re-roll, Mark of Slaanesh) aboard Favoured Concubine (Despoiler battleship; a character ship that may not disengage); Daemonette (Repulsive grand cruiser, daemonship); Insatiable (Devastation); Deviant Lust (Carnage); Wanton Desire (Murder); Incubus and Succubus (Slaughter); Sirens of Cruelty (4 Infidel raiders).",
-  "summary": "Battlezone: generate celestial phenomena from the Deep Space table. The Grey Knights player may place one more asteroid field anywhere between the midpoint and its own edge after the Chaos player sets up. The sunward edge is either short edge. Set-up: Chaos places its whole fleet within 30cm of the sunward edge; the Grey Knights place theirs within 30cm of the opposite short edge. First turn: Chaos. Game length: until the Favoured Concubine is destroyed or escapes by the short edge opposite its set-up area.",
-  "xr_conflicts": [
-   "Mark of Slaanesh and the Daemonhunter option are the magazine's own; not checked. XR check deferred (owner instruction)",
-   "Favoured Concubine (character ship) profile is in its own Fanatic Online file (60fc); deferred. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "no",
-  "diagram": "complex",
-  "length": "about 3 pages",
-  "notes": "Competition runner-up. Tactica Voidis reprints it (map: Surprise at Lachlon II). Ship profiles are in the article and deferred (see ships_to_revisit.md).",
-  "missing_or_unclear": [
-   "The Legatus Stygies' hit count is set at 10 and it may not reload, but the text does not say whether 'Brace For Impact' remains usable after it is crippled.",
-   "The space station's weapons range change applies only to the shifting columns; the text is clear, but the rule for the nova cannon is not given."
-  ],
-  "xr_dependencies": [
-   "Primary biosphere, asteroid belts and moons (booklet, s.39 Planets, not checked)",
-   "Space station and planetary rules (booklet, not checked)",
-   "Brace For Impact (booklet special orders)",
-   "Victory points (booklet standard rules)"
-  ],
-  "special_rules": [
-   "Imperial space station: its weapons battery range is 30cm (for the shifting columns only; keep 60cm for other purposes). Lance battery and ordnance are normal. It can be crippled and put out of action, but no Catastrophic Damage roll is made when that happens, and it cannot be completely destroyed in this game.",
-   "Legatus Stygies: the flagship, may not carry Shark assault boats, is not paid for, has hits set at 10 (crippling and out of action use 10), and may use no special orders except Brace For Impact. Its full ordnance is present but it may not reload, as the reload order is barred: it can launch only once.",
-   "Victory: Chaos wins automatically if the Legatus Stygies is destroyed. The Imperial player wins automatically if it moves the Legatus Stygies into base contact with the station and declares it in high orbit, then survives one turn. If no such condition is met after 10 turns, calculate victory points as normal.",
-   "Points: destroying the Foe-Reaper gives the Imperial player 125% of its normal VP. The Chaos player counts the Legatus Stygies at 50% of its value if crippled but not destroyed. Holding the field counts for nothing; destruction is all that matters."
-  ],
-  "group": "Fanatic Online",
-  "source": "Fanatic Online 27 (Surprise at Lachlon II)",
-  "id": "fo27-surprise-at-lachlon-ii",
-  "title": "Surprise at Lachlon II",
-  "pages": "Fanatic Online file 27salii, PDF p.1-3",
-  "author": "Reinout Hubbers (BFG Scenario competition runner-up)",
-  "type": "battle",
-  "factions_required": "Imperial Navy (Legatus Stygies) vs Chaos (Foe-Reaper)",
-  "forces": "Both fleets are 1,000 points. Imperial: the Emperor class battleship Legatus Stygies free of charge as flagship, and a space station at 130 points (in place of 150), paid from the allowance. Chaos: the Repulsive class grand cruiser Foe-Reaper free of charge, as flagship. Both players choose an Admiral as normal. Neither may take other battleships, battlecruisers, grand cruisers or heavy cruisers.",
-  "summary": "Battlefield: 120cm by 180cm (may be larger). Primary Biosphere with at least one asteroid belt, one medium planet and two moons. Place the planet in the north-east corner, sunward edge due south, touching the north and east edges. Moons are placed at D6 x 10cm from the planet's centre, in the south-west, by the zone method in the article. The space station sits exactly midway between the moons. An asteroid field fills the north-west corner, extending south for at least half the battlefield. Set-up: Imperial first, in a zone as wide as the south-west quadrant and 15cm deep, or a single cruiser or squadron at the station as vanguard. Chaos in the north-west quadrant, 15cm deep, with ships crossing the asteroid belt. First turn: Chaos. Game length: 10 turns or until a victory condition is met.",
-  "xr_conflicts": [
-   "The scenario's own space station and flagship modifications are kept as written. XR check deferred (owner instruction)",
-   "Legatus Stygies' 'hits set at 10' and no-reload rule are the magazine's own; not checked against the booklet. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "no",
-  "diagram": "complex",
-  "length": "about 3 pages",
-  "notes": "Competition winner. Tactica Voidis reprints it (map: The Port Maw Blockade). The Invasion 'Port Maw' entry is a different scenario. Ship profiles are in the article and deferred (see ships_to_revisit.md).",
-  "missing_or_unclear": [
-   "Outcome table row 'Attacker's Minor Victory' says '10-14 mines launched and all minelayers survived' as a separate alternative; read as written.",
-   "The sizes of 'Area to be mined' (60cm and 75cm on the map) are read from the image; check before building."
-  ],
-  "xr_dependencies": [
-   "Orbital mines (booklet, rulebook p.142 in the original; booklet equivalent not checked)",
-   "Planetary defences and gravity wells (booklet, not checked)",
-   "Celestial phenomena (booklet, not checked)"
-  ],
-  "special_rules": [
-   "Minelayers: a minelayer's launch bays carry orbital mines instead of attack craft. One mine is launched per bay in the same way as attack craft squadrons, but mines cannot be formed into waves. Orbital mines follow p.142 of the rulebook. Turrets can fire at attack craft, torpedoes or mines in one ordnance phase, not two.",
-   "If a minelayer takes a critical hit to its launch bays, it takes an extra D3 damage as some mines detonate.",
-   "Battleships may not be minelayers.",
-   "Outcome table: 15+ mines launched and all minelayers survive: Attacker's Major Victory. 15+ mines launched and some minelayers destroyed, or 10-14 mines launched and all minelayers survive: Attacker's Minor Victory. 15+ mines launched and all minelayers destroyed: Draw. 0-9 mines launched and all minelayers survive, or 0-14 mines launched and some minelayers destroyed: Defender's Minor Victory. 0-14 mines launched and all minelayers destroyed: Defender's Major Victory."
-  ],
-  "group": "Fanatic Online",
-  "source": "Fanatic Online 28 (The Port Maw Blockade)",
-  "id": "fo28-port-maw-blockade",
-  "title": "The Port Maw Blockade",
-  "pages": "Fanatic Online file 28pmb, PDF p.1-3",
-  "author": "Alan Jackson (BFG Scenario competition winner)",
-  "type": "battle",
-  "factions_required": "Imperial (defender) vs Chaos (minelayers)",
-  "forces": "Agreed points for both fleets. Defender: an extra 2D6 x 10 points of planetary defences for every 500 points (or part) in its fleet, and up to 25% of its fleet points on additional planetary defences. Attacker: for every 500 points (or part) in its fleet, a Devastation or Styx class cruiser, upgraded to a minelayer at no extra cost. Historical forces: Imperial Lux Imperator (Dictator, Fleet-Admiral Hoshi), Retribution (Lunar), Hammer of Justice (Dominator), 12th Destroyer Squadron (4 Cobras), Port Maw Patrol Squadrons Alpha and Gamma (3 Swords each), 3 orbital weapons platforms, 2 orbital torpedo launchers. Chaos: Death Bringer (Styx, minelayer, Warmaster Ferrix), Unforgivable (Devastation, minelayer), Monstrous (Murder), Damnators (3 Infidels), Bloodied Claws (6 Iconoclasts).",
-  "summary": "Battlezone: primary biosphere around Port Maw. A medium planet no more than 15cm from one short edge; Port Maw has two moons, set up as normal (a moon that ends up off the table takes no part). The short edge nearest the planet is sunward. Other celestial phenomena are set up as normal. Set-up: the defender's ships within 30cm of the planet, facing any direction; planetary defences in the gravity well of the planet or its moons. The attacker's fleet within 15cm of the short edge opposite the planet. First turn: attacker. Game length: six turns. Victory: the table in the article, counting only mines launched in the marked 'Area to be mined'.",
-  "xr_conflicts": [
-   "Orbital mines are cited at p.142 of the original rulebook; pointer swap only. XR check deferred (owner instruction)",
-   "Minelayer upgrade is the article's own; the booklet's ship upgrades are not checked. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "no",
-  "diagram": "simple",
-  "length": "about 2 pages",
-  "notes": "Tactica Voidis reprints it (map: The Fate of the Abhorrence). Ship profiles in the article are deferred. Ship profiles are in the article and deferred (see ships_to_revisit.md).",
-  "missing_or_unclear": [
-   "'If you tow the Abhorrence off your table edge it's worth 500 VPs' does not say which side's VP; read as the towing side. Shelved.",
-   "Towing with mixed escort types: 'Two escorts of the same type may tow it at half speed, or three may tow it at full speed' and 'four escorts may tow it at full speed as well'; read as written."
-  ],
-  "xr_dependencies": [
-   "Low orbit table (booklet s.39 Planets, not checked)",
-   "Critical hit tables (booklet, not checked)",
-   "Victory points (booklet standard rules)"
-  ],
-  "special_rules": [
-   "Abhorrence critical hits: port and starboard armaments damaged, prow armament damaged, shields collapse, engine room damaged, thrusters damaged. It has four damage points and cannot repair critical hits, except those received during the battle.",
-   "From the sixth turn, after both sides have had their turns, the Abhorrence fires at the closest ship within range.",
-   "If the Abhorrence drifts into the planet, the game ends at once.",
-   "Towing: the Abhorrence can be towed only by ships in base contact. A battleship or grand cruiser tows it at half speed. One cruiser tows at a quarter speed. Two cruisers tow at full speed if they have the same speed. Two escorts of the same type tow at half speed; three tow at full speed, and four escorts tow at full speed. Towing never reduces the distance a ship must move before turning.",
-   "If the Abhorrence is towed off the table edge, it is worth 500 VPs."
-  ],
-  "group": "Fanatic Online",
-  "source": "Fanatic Online 34 (The Fate of the Abhorrence)",
-  "id": "fo34-fate-of-the-abhorrence",
-  "title": "The Fate of the Abhorrence",
-  "pages": "Fanatic Online file 34fota, PDF p.1-2",
-  "author": "Nicholas Beach",
-  "type": "battle",
-  "factions_required": "Imperial vs Eldar (fight over the crippled Chaos battleship Abhorrence)",
-  "forces": "Imperial: Undeniable (Vengeance grand cruiser, Ld 9), Crown of Steel (Tyrant cruiser, Ld 8), a Gothic class cruiser, a Lunar class cruiser, a Dictator class cruiser, a Dauntless light cruiser, 4 Cobras, 3 Swords, 3 Firestorms. Eldar: Shrouded (Shadow class cruiser, Ld 9), an Eclipse class cruiser, 6 Hellbores, 3 Acconites, 6 Nightshades, 3 Hemlocks. The Abhorrence (Desolator class battleship) is the prize, not a player's fleet.",
-  "summary": "Battle in low orbit. The Abhorrence sets up opposite the planet edge. The Imperial Crown of Steel, Gothic cruiser, Lunar cruiser and Swords set up on the table; the rest of the Imperial fleet enter from any of the three table edges on turn five. The Eldar take the first turn. A points match is also possible, but it must include the Abhorrence. The game ends when the Abhorrence drifts into the planet or is towed away, or when one side is destroyed.",
-  "xr_conflicts": [
-   "Towing rules are the article's own; not checked against the booklet. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "yes",
-  "diagram": "none",
-  "length": "about 5 pages (story and campaign rules; the story is not catalogued)",
-  "notes": "Five-battle narrative campaign; each battle is a separate scenario and is catalogued here as one entry. Tactica Voidis does not list it by title (searched contents text; not found). The article is mostly fiction; only the rules are kept.",
-  "missing_or_unclear": [
-   "Battle 1 to 5 'victory point conditions': the article does not state any special VP values, so standard VP is assumed. Shelved.",
-   "Battle 2 deployment of defenders 'between 60cm onto the board but no less than 20cm' is read from the page text; check the image.",
-   "The attacker's choice of defending cruiser damage ('D3 damage ... cannot cripple a ship') is read as written; the text layer shows garbled wording in the Battle 2 list.",
-   "Battle stations, platforms and batteries are defences with profiles in the article; deferred."
-  ],
-  "xr_dependencies": [
-   "Planetary assault and planetary defences (booklet, not checked)",
-   "Critical hit table (booklet, not checked)",
-   "Reload rules (booklet, not checked)"
-  ],
-  "special_rules": [
-   "Battle 1: no scenery; attacker deploys 30cm onto the board and 30cm from flank edges; defenders dispersed, no ship or squadron within 15cm of another; sunward edge always to the left of the defenders' zone; first turn by highest D6.",
-   "Battle 2: attacker may choose three ships or squadrons whose facing is changed by a scatter dice.",
-   "Battle 3: three attacking cruisers chosen by the defender must roll on the critical hit table before the battle; retreating defenders placed in the centre are crippled if cruisers, or have no shields and armour 3+ if escorts; all retreating defenders and all attackers must reload ordnance before using it.",
-   "Battle 4: three attacking cruisers take D3 damage, chosen by the defender (no critical hits). Two defending cruisers begin crippled, chosen by the attacker. Defenders must reload on a 5+.",
-   "Battle 5: four attacking cruisers roll on the critical hit table; one attacking cruiser starts crippled, chosen by the defender; three defending cruisers start with D2 damage chosen by the attacker and roll for critical hits. Defenders deploy first, up to 90cm onto the board. The attacker's first victory here wins the campaign.",
-   "Battle stations, orbital weapons platforms, planetary battery emplacements and an airbase have their own defence profiles in the article (deferred as ship stats)."
-  ],
-  "group": "Fanatic Online",
-  "source": "Fanatic Online 53 (Battle Over Kotol)",
-  "id": "fo53-battle-over-kotol",
-  "title": "Battle Over Kotol (five-battle campaign)",
-  "pages": "Fanatic Online file 53bok, PDF p.1-5",
-  "author": "Wesley Vickers",
-  "type": "campaign-linked",
-  "factions_required": "Imperial Navy defenders vs any attacker",
-  "forces": "Five battles, each with points limits (see the battles below). Defenders are the Imperial Navy; attackers can be any of the Empire's enemies (deliberately unnamed in the story).",
-  "summary": "Campaign: any attacker may challenge any defender to play Battle 1. If the defender wins, the attacker must challenge another defender until it wins, and the winning defender gains defence points. If the attacker wins, the defender gets zero defence points, and the attacker moves on to the next battle with the next instalment of the story. A defender may not face the same attacker twice in a row. The first attacker to win Battle 5 wins the campaign; the defence points are then totalled, and the defender with the highest total wins. Battles (each 6 turns): 1 Contact (attacker up to 750, defender up to 500, deep space, dispersed defenders, defensive win = 3 defence points); 2 Hold the Line (attacker up to 750, defender up to 750, defender deploys between 20cm and 60cm onto the board, one defending cruiser with D3 damage and one crippled, both chosen by the attacker, defensive win = 3 defence points); 3 It Begins (attacker up to 1000, defender up to 1000, a moon with an airbase for the defender, defensive win = 2 defence points); 4 Counter Attack (attacker up to 1000, defender up to 1250, a moon, defensive win = 1 defence point); 5 The Defence of Kolot (attacker up to 1500, defender up to 1500, 6 x 4 ft board, planet, two battle stations, three orbital platforms and three planetary battery emplacements, defensive win = 2 defence points).",
-  "xr_conflicts": [
-   "Victory points: each battle says 'won or lost on victory point conditions', but the article gives no VP rule of its own, so the booklet standard rules are assumed. Check. XR check deferred (owner instruction)",
-   "Campaign defence point system is the article's own; not checked. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "no",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "no",
-  "diagram": "simple",
-  "length": "about 2 pages (scenario only; the article introduces a campaign)",
-  "notes": "Tactica Voidis reprints it (map: Planet Fall). Medusa V campaign framing is not catalogued. Ship profiles are in the article and deferred (see ships_to_revisit.md).",
-  "missing_or_unclear": [
-   "'within 2cm' is read from the text layer; check the image (PDF p.2) because the unit may be a different distance.",
-   "Dust cloud placement: '1D3 dust clouds roughly 10cm in diameter ... anywhere 30cm away from the planet' is read as 30cm or more."
-  ],
-  "xr_dependencies": [
-   "Planetary defences and low orbit (booklet s.39 Planets, not checked)",
-   "Scatter dice (booklet, not checked)",
-   "Victory points (replaced by the scenario's own counting)"
-  ],
-  "special_rules": [
-   "Planet fall: a ship must spend a whole turn in low orbit of the planet (within 2cm). For each turn a ship spends in low orbit doing nothing, the attacker gains a point.",
-   "A ship can spend only one turn in contact with the planet per hit point.",
-   "Ships with attack craft may deploy them during planet fall, or instead gain one extra point.",
-   "Victory: normal victory points do not apply. The Imperial side gains one point at the end of the game for each ship at half hit points or above, and one point for each enemy vessel crippled or destroyed. The attacker gains points by the special rules above, and one point for each Imperial vessel destroyed or crippled."
-  ],
-  "group": "Fanatic Online",
-  "source": "Fanatic Online 69 (Planet Fall)",
-  "id": "fo69-planet-fall",
-  "title": "Planet Fall",
-  "pages": "Fanatic Online file 69pf, PDF p.1-2",
-  "author": "Nick Schindler",
-  "type": "raid",
-  "factions_required": "Imperial blockade (defender, Medusa V) vs Eldar or Ork raiders (attacker)",
-  "forces": "Imperial: up to 750 points of a standard Imperial fleet. Medusa V itself has up to 250 points of orbital defences. Raiders: up to 1,000 points from the appropriate fleet list, from any attacking force from Eldar to Orks.",
-  "summary": "Battlezone: a 4 ft by 4 ft table with a single planet at the centre. Roll D3 for dust clouds about 10cm across, placed anywhere 30cm or more from the planet. Set-up: Imperial forces deploy within 25cm of Medusa V. The attackers move on in the first turn from a random board edge (scatter dice). First turn: attackers, who must use it to move on to the table. Game length: 8 turns, after which the attackers automatically break off, or until one fleet is totally destroyed.",
-  "xr_conflicts": [
-   "Victory points are replaced by the scenario's own point counting. XR check deferred (owner instruction)",
-   "Planet fall (low orbit) is the article's own; not checked against the booklet. XR check deferred (owner instruction)"
-  ]
- },
- {
-  "in_booklet": "yes",
-  "ocr": "yes",
-  "ocr_note": "",
-  "generic": "no",
-  "diagram": "none",
-  "length": "about 1 page",
-  "notes": "Short entry: in the booklet. Magazine text not read in full on this pass.",
-  "missing_or_unclear": [
-   "Magazine text not read in full; the booklet version is the reference. Shelved."
-  ],
-  "xr_dependencies": [
-   "Craftworld Assault (booklet, Scenarios section)"
-  ],
-  "special_rules": [],
-  "group": "Fanatic Magazine 2",
-  "source": "Fanatic Magazine 2 (Privateer)",
-  "id": "fm02-craftworld-assault",
-  "title": "Craftworld Assault",
-  "pages": "Fanatic Magazine 2, PDF p.13-14 (per the content index)",
-  "author": "not recorded",
-  "type": "battle",
-  "factions_required": "Eldar (craftworld) vs any",
-  "forces": "Booklet scenario (in_booklet: yes).",
-  "summary": "The booklet's Craftworld Assault scenario is already in the booklet. The magazine version is not read in full on this pass; catalogued as a cross-check only.",
-  "xr_conflicts": [
-   "Booklet version is the reference. XR check deferred (owner instruction)"
-  ]
- }
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "no",
+    "diagram": "simple",
+    "length": "about 2 pages",
+    "notes": "Part II of the Damocles Gulf Crusade campaign; Scenario Four is Assault on Pra'yen. Not in the Tactica Voidis contents text (searched; not found by title). Ship profiles (Tau orbitals, Chaos and Eldar ships) are in the article and deferred (see ships_to_revisit.md).",
+    "missing_or_unclear": [
+      "Victory points for crippled and destroyed ships are referred to as normal, but the rule does not say whether Nicassar Dhows count as capital ships for the victory modifiers.",
+      "Tau reinforcement rule: the set-up text is partly garbled in the text layer; the phrase 'the required roll reducing by one after every game turn (5+ in Turn 3, 4+ in Turn 4, etc.)' was read from the page text. Check the image.",
+      "Which Tau ships count as 'the entire defending fleet' for the 2,000 point limit when Scenario One survivors are added separately is not settled."
+    ],
+    "xr_dependencies": [
+      "Deep space / celestial phenomena (booklet, not checked)",
+      "Demiurg rules (BFG Magazine 6 and 10, and the booklet's Demiurg section, not checked)",
+      "Tau fleet lists (BFG Magazine 17; booklet Tau section, not checked)",
+      "Scenario One (BFG Magazine 19, Cruiser Crash at Hydrass) for survivors"
+    ],
+    "special_rules": [
+      "Demiurg ships move, shoot and make special orders normally. Any move to disengage or turn toward the nearest edge instead moves them directly toward the opposite short edge.",
+      "Surviving Tau escort squadrons may join from Scenario One, but arrived by the slow method so escort squadrons may use only surviving vessels, and capital ships with sustained damage repair only D2 hits before entering play (all critical damage is repaired).",
+      "Tau player may use Nicassar Dhows as proxies.",
+      "Victory: victory points for crippled and destroyed ships decide the winner, with these modifiers. Defender Major Victory (+2 renown): the Demiurg vessels escape (even if crippled) and every attacking capital ship that came within 30cm of a Demiurg vessel or Nicassar Dhow is destroyed. Attacker Victory (+1 renown): every Demiurg vessel is destroyed. Attacker Major Victory (+2 renown): every Demiurg vessel is destroyed and at least one capital ship that came within 30cm of a Demiurg or Nicassar vessel escapes by the closest table edge. If Bastion cruisers are used, either both survive in any condition, or the single survivor must not be crippled, to count the defender's bonus."
+    ],
+    "group": "Fanatic Magazine 1",
+    "source": "Fanatic Magazine 1 (The Damocles Gulf Crusade Part II)",
+    "id": "fm01-pursuit-at-resvar-six",
+    "title": "Scenario Three: Pursuit at Resvar Six",
+    "pages": "Fanatic Magazine 1, PDF p.1-2",
+    "author": "Nate Montes",
+    "type": "battle",
+    "factions_required": "Imperial vs Tau with Demiurg (Damocles Gulf Crusade)",
+    "forces": "Attacker: up to 1,000 points, no fleet commander flagship and no re-rolls. Defender: a Demiurg Stronghold commerce vessel or two Demiurg Bastion cruisers (rules in BFG Magazine 6 p.4 or 10 p.4) with a Tau fleet of any vessels on the current Tau fleet or allies list (BFG Magazine 17), except Hero class cruisers. The defending fleet cannot total more than 2,000 points. Ships that survived Scenario One may be added separately.",
+    "summary": "Battlezone: flare or Mercurial regions; roll celestial phenomena normally. Forces approach from opposite short edges. The Demiurg vessels are placed in the centre no more than 60cm from the attacker's edge, facing it. The attacker places its fleet up to 15cm from the short edge nearest the Demiurg ship, and the defender places the rest of the Tau fleet along the opposite edge. From the Tau player's turns after the first, a D6 roll brings Tau reinforcements from Scenario One onto the defender's edge on a 6 (the required roll drops by one each turn: 5+ in Turn 3, 4+ in Turn 4). First turn: attacker. Game length: until all Demiurg vessels in play leave the opposite short edge or are destroyed.",
+    "xr_conflicts": [
+      "Renown modifiers come from the magazine's own Damocles campaign rules. XR check deferred (owner instruction)",
+      "Demiurg movement under 'disengage or turn' is a magazine special rule, kept as written. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "no",
+    "diagram": "simple",
+    "length": "about 2 pages",
+    "notes": "Part II of the Damocles Gulf Crusade. A forge-world note in the article suggests a Forgeworld Tau station model; not a rule.",
+    "missing_or_unclear": [
+      "Set-up: 'placed at an equal distance from the long table edges at various points' is read from the page text; the exact placement is not clear. Check the image (Fanatic Magazine 1, PDF p.4).",
+      "The article says the attacker cannot place the defender's ships, but the defender's free orbital cluster placement is not stated."
+    ],
+    "xr_dependencies": [
+      "Planetary Assault (booklet, Scenarios section)",
+      "Low orbit table (booklet s.39 Planets, not checked)",
+      "Tau Orbital Cluster and orbital station profiles (in the article; ship stats deferred)"
+    ],
+    "special_rules": [
+      "Except where stated otherwise, the scenario follows all planetary assault rules on p.76 of the rulebook.",
+      "The attacker's fleet does not get to position the defender's vessels; the defender is free to set up as it wishes within the rules."
+    ],
+    "group": "Fanatic Magazine 1",
+    "source": "Fanatic Magazine 1 (The Damocles Gulf Crusade Part II)",
+    "id": "fm01-assault-on-prayen",
+    "title": "Scenario Four: Assault on Pra'yen",
+    "pages": "Fanatic Magazine 1, PDF p.3-4",
+    "author": "Nate Montes",
+    "type": "battle",
+    "factions_required": "Imperial (attacker) vs Tau (defender, with Orbital Cluster)",
+    "forces": "Equal points on each side (agreed). Attacker: any number of ships from its fleet list (including replacements and reinforcements); must include the fleet commander's flagship and the ships needed to field it (such as two cruisers if the flagship is a battlecruiser), and at least two Space Marine strike cruisers. Up to two transports for every 500 points of Imperial Navy vessels (not Space Marine ships); for 30 points each, a heavy transport may replace every two regular transports counted against the list. Defender: any ships on its fleet list except Nicassar vessels, plus a free Tau Orbital Cluster (profile in the article), and up to D6 x 10 points of planetary defences for every 500 points in the attacker's list. Orbital platforms are used only per the table in the article.",
+    "summary": "Battlezone: Pra'yen is a medium planet in the Outer Reaches. Place a medium planet as for Planetary Assault (p.76 of the rulebook), with a moon if desired. Roll Outer Reaches celestial phenomena normally, ignoring any extra planet. Set-up: the defender sets up first as p.76, but the Tau Security Orbital Station is placed at an equal distance from the long table edges at various points on the side of the planet facing the attacker, no more than 15cm from the planet template edge. Other planetary defences are placed normally. The attacker sets up normally for a planetary assault, and a separate low orbit table is needed. First turn: highest D6. Game length: until one fleet is destroyed or disengages, or the attacker has scored 10 or more assault points. Victory: as for Planetary Assault (p.76).",
+    "xr_conflicts": [
+      "Planetary Assault cited at p.76 of the original rulebook; the booklet's version replaces it. Pointer swap only. XR check deferred (owner instruction)",
+      "Orbital platform and Orbital Cluster profiles are the magazine's own; deferred. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "yes",
+    "diagram": "none",
+    "length": "about 2 pages (scenario only; the article is longer)",
+    "notes": "Duplicate: Fanatic Online 04 is the same article, not compared text by text. Tactica Voidis reprints it (map: The Wolf Packs). Privateer articles are a series; the general rules are not catalogued here.",
+    "missing_or_unclear": [
+      "Game length: the game ends when the last defending ship leaves or is destroyed, and it can also end once the attackers disengage. The text is read as 'the attacker's disengage'; the wording in the text layer is garbled, so check the image (PDF p.3).",
+      "Victory points: 'the attacker earns VP equal to the total cost of the ship' for each transport destroyed, and the defender earns VP for the ship's cost when it leaves a table edge; the text layer is partly garbled, so check the image (PDF p.3-4).",
+      "Whether the defender scores for escaping transports is not settled by the text read (check image, PDF p.4)."
+    ],
+    "xr_dependencies": [
+      "Privateer general rules in the same article (fleet re-roll for fleets with no ship worth over 50 points; damage control; escort rules); the rules check is deferred",
+      "Armada Appendix II transports (not checked)",
+      "Celestial phenomena (booklet, not checked)"
+    ],
+    "special_rules": [
+      "Attacker's face-down counters activate when a defending vessel moves within 30cm of them. The counter turns face up as the vessel moves in range (the vessel then completes its move). After the defender finishes its movement, models for revealed counters are deployed.",
+      "At the start of its own movement phase the attacker may voluntarily reveal any number of counters to swoop out early. For each counter revealed this way, roll a D6: on a 5 or 6 the trap is sprung and the defender gets a bonus re-roll for this game only.",
+      "Wolf Packs do not follow the normal ordnance rules; the article gives a specific ordnance roll (one D6 per 100 points or part) and a Wolf Pack fleet list. The fleet list is not transcribed here (ship stats deferred)."
+    ],
+    "group": "Fanatic Magazine 7 and Fanatic Online 04",
+    "source": "Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article",
+    "id": "privateer-s1-wolf-packs",
+    "title": "Privateer Scenario I: The Wolf Packs",
+    "pages": "Fanatic Magazine 7, printed p.82-87 (PDF p.2-5); Fanatic Online 04 (same article)",
+    "author": "Matt Keefe",
+    "type": "raid",
+    "factions_required": "Privateer defenders (merchant convoy) vs Wolf Packs (escorts only)",
+    "forces": "Agree a points total of up to 400 points. Defender: a merchant convoy from any fleet list, with at most one capital ship, all other vessels escorts; at least two transports, each given a cargo cost chosen by the defender (minimum 10 points, no maximum; no free transports); optional Armada Appendix II transport types cost extra and that cost does not count as cargo. Heavy transports allowed (up to a third of the transports), each with at least 60 points of cargo. Attacker: the Wolf Packs fleet list from the article, escort vessels only, from any one fleet list.",
+    "summary": "Battlezone: attack near a planet or in deep space on the way to a jump point; celestial phenomena agreed by both players. Set-up: the attacker sets up first, placing a face-down contact marker for each escort, squadron or attack craft marker in its fleet, at least 30cm apart and not within 30cm of a table edge (if the counters do not fit, double them up). The defender rolls a D6 to choose its short edge, marks its entry point with one ship, and keeps the convoy at least 45cm from both long edges. First turn: defender. The defender's whole fleet must be on the table by the end of its second movement phase.",
+    "xr_conflicts": [
+      "The Privateer general rules are the article's own; they do not come from the booklet. XR check deferred (owner instruction)",
+      "Wolf Pack ordnance is the article's own rule and sits outside the booklet's ordnance rules. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "yes",
+    "diagram": "none",
+    "length": "about 2 pages",
+    "notes": "The OCR heading reads 'Scenario I'; the page image reads 'Scenario II: Tau Space, Tau Trade' (checked, PDF p.5). Duplicate: Fanatic Online 04 (same article), Tactica Voidis reprints it (map: Tau Space, Tau Trade).",
+    "missing_or_unclear": [
+      "Whether a leaving ship that is crippled counts toward the defender's VP is not settled by the text read.",
+      "Whether the attacker's Commerce Representative (0-1 per fleet) counts toward its escort-only restriction is not settled."
+    ],
+    "xr_dependencies": [
+      "Privateer general rules in the same article (deferred)",
+      "Tau fleet lists (booklet Tau section, not checked)",
+      "Celestial phenomena (booklet, not checked)"
+    ],
+    "special_rules": [
+      "Attacker's face-down counters and their activation work as in Privateer Scenario I (activation within 30cm; the attacker may reveal counters at the start of its movement phase, with a D6 5 or 6 giving the defender a bonus re-roll for this game only).",
+      "Commerce Representative (leader, 0-1 per fleet): adds +1 leadership to the ship it is assigned to; comes with one fleet commander re-roll, and may buy one more for +25 points.",
+      "Allies, subjects and mercenaries: for each Tau escort, one vessel from the article's allied list may be taken."
+    ],
+    "group": "Fanatic Magazine 7 and Fanatic Online 04",
+    "source": "Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article",
+    "id": "privateer-s2-tau-space-tau-trade",
+    "title": "Privateer Scenario II: Tau Space, Tau Trade",
+    "pages": "Fanatic Magazine 7, printed p.86 (PDF p.5); Fanatic Online 04 (same article)",
+    "author": "Matt Keefe",
+    "type": "battle",
+    "factions_required": "Privateer defenders vs Tau Commerce Protection Fleets (escort-only, Privateer scale)",
+    "forces": "Agree a points value for the defending fleet, up to that total. The attacker may take up to that total plus 50% more. Both fleets may include only escorts. Attacker: the Tau Commerce Protection Fleets list from the article (Commerce Representative leader, Messenger and Defender class starships, allies and mercenaries, a single Tau orbital permitted); the list is not transcribed here (ship stats deferred). Defenders may be any piratical types (Orks, Eldar, Wolf Packs, Rogue Traders).",
+    "summary": "Battlezone: the system's primary or inner biosphere, where the pirates have their base. Celestial phenomena generated by agreement. Decide which short edge is sunward. Set-up: the defenders set up within 60cm of the sunward edge and at least 45cm from either long edge. The attacker then places one contact marker for each escort, squadron or attack craft marker in its fleet, at least 90cm from the sunward edge and no more than 45cm from a long edge. First turn: highest D6 chooses first or second. Game length: until the last defending ship has left the table or is destroyed. Victory: the defender scores the cost of each of its ships that leaves by the short edge opposite the sunward edge, since it cannot enter warp in the system. The attacker scores the cost of each defending ship destroyed. No other VP are awarded, and the highest total wins.",
+    "xr_conflicts": [
+      "The Commerce Protection Fleets list and the Commerce Representative are the article's own; not checked against the booklet's Tau section. XR check deferred (owner instruction)",
+      "The defender's victory points for escaping ships are an article rule, not a booklet rule. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "no",
+    "diagram": "simple",
+    "length": "about 2 pages",
+    "notes": "Competition runner-up. Tactica Voidis reprints it (map: Reunion at Daemon Run). Ship profiles are in the article and deferred (see ships_to_revisit.md).",
+    "missing_or_unclear": [
+      "Stray text in the text layer ('Michael's own ships enacting out the scenario') reads as a page-end note; check the image before relying on the set-up. Shelved.",
+      "No points total is given; the scenario uses historical forces only."
+    ],
+    "xr_dependencies": [
+      "Deep Space celestial phenomena generator (booklet, not checked)",
+      "Space Marine fleet rules (booklet, not checked)",
+      "Daemonhunter rules (BFG Magazine 16, not checked)",
+      "Boarding rules (booklet, not checked)"
+    ],
+    "special_rules": [
+      "Grey Knights use the standard Space Marine fleet rules.",
+      "Inquisitor Coldiron gives a +1 boarding modifier.",
+      "All Grey Knight vessels ignore the effects of the Mark of Slaanesh.",
+      "Option: the Daemonhunter rules from Battlefleet Gothic Magazine 16 may be used instead of the above special rules.",
+      "The Favoured Concubine may not disengage.",
+      "Victory: Favoured Concubine escapes without being boarded: Major Chaos Victory. Escapes after being boarded: Minor Chaos Victory. Destroyed without being boarded: Minor Grey Knight Victory. Destroyed after being boarded: Major Grey Knight Victory. Any other result is a draw."
+    ],
+    "group": "Fanatic Online",
+    "source": "Fanatic Online 26 (Reunion at Daemon Run)",
+    "id": "fo26-reunion-at-daemon-run",
+    "title": "Reunion at Daemon Run",
+    "pages": "Fanatic Online file 26radr, PDF p.1-2",
+    "author": "Michael Pike (BFG Scenario competition runner-up)",
+    "type": "battle",
+    "factions_required": "Imperial (Grey Knights) vs Chaos (Slaanesh)",
+    "forces": "Historical forces, no points total. Grey Knights: Inquisitor Lord Gyorgy Coldiron; Brother-Captain Andros (Ld 10, 1 re-roll, Master of the Fleet) and a Terminator boarding party aboard Divine Blade (battle barge); Nemesis, Valorus, Aegis, Emperor's Chosen and Hammerhands (strike cruisers); Bannishers (3 Nova frigates); Exorcists (4 Hunter destroyers); Gladius frigates (3). Chaos: Warmistress Lady Erzsebet Coldiron (Ld 9, 1 re-roll, Mark of Slaanesh) aboard Favoured Concubine (Despoiler battleship; a character ship that may not disengage); Daemonette (Repulsive grand cruiser, daemonship); Insatiable (Devastation); Deviant Lust (Carnage); Wanton Desire (Murder); Incubus and Succubus (Slaughter); Sirens of Cruelty (4 Infidel raiders).",
+    "summary": "Battlezone: generate celestial phenomena from the Deep Space table. The Grey Knights player may place one more asteroid field anywhere between the midpoint and its own edge after the Chaos player sets up. The sunward edge is either short edge. Set-up: Chaos places its whole fleet within 30cm of the sunward edge; the Grey Knights place theirs within 30cm of the opposite short edge. First turn: Chaos. Game length: until the Favoured Concubine is destroyed or escapes by the short edge opposite its set-up area.",
+    "xr_conflicts": [
+      "Mark of Slaanesh and the Daemonhunter option are the magazine's own; not checked. XR check deferred (owner instruction)",
+      "Favoured Concubine (character ship) profile is in its own Fanatic Online file (60fc); deferred. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "no",
+    "diagram": "complex",
+    "length": "about 3 pages",
+    "notes": "Competition runner-up. Tactica Voidis reprints it (map: Surprise at Lachlon II). Ship profiles are in the article and deferred (see ships_to_revisit.md).",
+    "missing_or_unclear": [
+      "The Legatus Stygies' hit count is set at 10 and it may not reload, but the text does not say whether 'Brace For Impact' remains usable after it is crippled.",
+      "The space station's weapons range change applies only to the shifting columns; the text is clear, but the rule for the nova cannon is not given."
+    ],
+    "xr_dependencies": [
+      "Primary biosphere, asteroid belts and moons (booklet, s.39 Planets, not checked)",
+      "Space station and planetary rules (booklet, not checked)",
+      "Brace For Impact (booklet special orders)",
+      "Victory points (booklet standard rules)"
+    ],
+    "special_rules": [
+      "Imperial space station: its weapons battery range is 30cm (for the shifting columns only; keep 60cm for other purposes). Lance battery and ordnance are normal. It can be crippled and put out of action, but no Catastrophic Damage roll is made when that happens, and it cannot be completely destroyed in this game.",
+      "Legatus Stygies: the flagship, may not carry Shark assault boats, is not paid for, has hits set at 10 (crippling and out of action use 10), and may use no special orders except Brace For Impact. Its full ordnance is present but it may not reload, as the reload order is barred: it can launch only once.",
+      "Victory: Chaos wins automatically if the Legatus Stygies is destroyed. The Imperial player wins automatically if it moves the Legatus Stygies into base contact with the station and declares it in high orbit, then survives one turn. If no such condition is met after 10 turns, calculate victory points as normal.",
+      "Points: destroying the Foe-Reaper gives the Imperial player 125% of its normal VP. The Chaos player counts the Legatus Stygies at 50% of its value if crippled but not destroyed. Holding the field counts for nothing; destruction is all that matters."
+    ],
+    "group": "Fanatic Online",
+    "source": "Fanatic Online 27 (Surprise at Lachlon II)",
+    "id": "fo27-surprise-at-lachlon-ii",
+    "title": "Surprise at Lachlon II",
+    "pages": "Fanatic Online file 27salii, PDF p.1-3",
+    "author": "Reinout Hubbers (BFG Scenario competition runner-up)",
+    "type": "battle",
+    "factions_required": "Imperial Navy (Legatus Stygies) vs Chaos (Foe-Reaper)",
+    "forces": "Both fleets are 1,000 points. Imperial: the Emperor class battleship Legatus Stygies free of charge as flagship, and a space station at 130 points (in place of 150), paid from the allowance. Chaos: the Repulsive class grand cruiser Foe-Reaper free of charge, as flagship. Both players choose an Admiral as normal. Neither may take other battleships, battlecruisers, grand cruisers or heavy cruisers.",
+    "summary": "Battlefield: 120cm by 180cm (may be larger). Primary Biosphere with at least one asteroid belt, one medium planet and two moons. Place the planet in the north-east corner, sunward edge due south, touching the north and east edges. Moons are placed at D6 x 10cm from the planet's centre, in the south-west, by the zone method in the article. The space station sits exactly midway between the moons. An asteroid field fills the north-west corner, extending south for at least half the battlefield. Set-up: Imperial first, in a zone as wide as the south-west quadrant and 15cm deep, or a single cruiser or squadron at the station as vanguard. Chaos in the north-west quadrant, 15cm deep, with ships crossing the asteroid belt. First turn: Chaos. Game length: 10 turns or until a victory condition is met.",
+    "xr_conflicts": [
+      "The scenario's own space station and flagship modifications are kept as written. XR check deferred (owner instruction)",
+      "Legatus Stygies' 'hits set at 10' and no-reload rule are the magazine's own; not checked against the booklet. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "no",
+    "diagram": "complex",
+    "length": "about 3 pages",
+    "notes": "Competition winner. Tactica Voidis reprints it (map: The Port Maw Blockade). The Invasion 'Port Maw' entry is a different scenario. Ship profiles are in the article and deferred (see ships_to_revisit.md).",
+    "missing_or_unclear": [
+      "Outcome table row 'Attacker's Minor Victory' says '10-14 mines launched and all minelayers survived' as a separate alternative; read as written.",
+      "The sizes of 'Area to be mined' (60cm and 75cm on the map) are read from the image; check before building."
+    ],
+    "xr_dependencies": [
+      "Orbital mines (booklet, rulebook p.142 in the original; booklet equivalent not checked)",
+      "Planetary defences and gravity wells (booklet, not checked)",
+      "Celestial phenomena (booklet, not checked)"
+    ],
+    "special_rules": [
+      "Minelayers: a minelayer's launch bays carry orbital mines instead of attack craft. One mine is launched per bay in the same way as attack craft squadrons, but mines cannot be formed into waves. Orbital mines follow p.142 of the rulebook. Turrets can fire at attack craft, torpedoes or mines in one ordnance phase, not two.",
+      "If a minelayer takes a critical hit to its launch bays, it takes an extra D3 damage as some mines detonate.",
+      "Battleships may not be minelayers.",
+      "Outcome table: 15+ mines launched and all minelayers survive: Attacker's Major Victory. 15+ mines launched and some minelayers destroyed, or 10-14 mines launched and all minelayers survive: Attacker's Minor Victory. 15+ mines launched and all minelayers destroyed: Draw. 0-9 mines launched and all minelayers survive, or 0-14 mines launched and some minelayers destroyed: Defender's Minor Victory. 0-14 mines launched and all minelayers destroyed: Defender's Major Victory."
+    ],
+    "group": "Fanatic Online",
+    "source": "Fanatic Online 28 (The Port Maw Blockade)",
+    "id": "fo28-port-maw-blockade",
+    "title": "The Port Maw Blockade",
+    "pages": "Fanatic Online file 28pmb, PDF p.1-3",
+    "author": "Alan Jackson (BFG Scenario competition winner)",
+    "type": "battle",
+    "factions_required": "Imperial (defender) vs Chaos (minelayers)",
+    "forces": "Agreed points for both fleets. Defender: an extra 2D6 x 10 points of planetary defences for every 500 points (or part) in its fleet, and up to 25% of its fleet points on additional planetary defences. Attacker: for every 500 points (or part) in its fleet, a Devastation or Styx class cruiser, upgraded to a minelayer at no extra cost. Historical forces: Imperial Lux Imperator (Dictator, Fleet-Admiral Hoshi), Retribution (Lunar), Hammer of Justice (Dominator), 12th Destroyer Squadron (4 Cobras), Port Maw Patrol Squadrons Alpha and Gamma (3 Swords each), 3 orbital weapons platforms, 2 orbital torpedo launchers. Chaos: Death Bringer (Styx, minelayer, Warmaster Ferrix), Unforgivable (Devastation, minelayer), Monstrous (Murder), Damnators (3 Infidels), Bloodied Claws (6 Iconoclasts).",
+    "summary": "Battlezone: primary biosphere around Port Maw. A medium planet no more than 15cm from one short edge; Port Maw has two moons, set up as normal (a moon that ends up off the table takes no part). The short edge nearest the planet is sunward. Other celestial phenomena are set up as normal. Set-up: the defender's ships within 30cm of the planet, facing any direction; planetary defences in the gravity well of the planet or its moons. The attacker's fleet within 15cm of the short edge opposite the planet. First turn: attacker. Game length: six turns. Victory: the table in the article, counting only mines launched in the marked 'Area to be mined'.",
+    "xr_conflicts": [
+      "Orbital mines are cited at p.142 of the original rulebook; pointer swap only. XR check deferred (owner instruction)",
+      "Minelayer upgrade is the article's own; the booklet's ship upgrades are not checked. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "no",
+    "diagram": "simple",
+    "length": "about 2 pages",
+    "notes": "Tactica Voidis reprints it (map: The Fate of the Abhorrence). Ship profiles in the article are deferred. Ship profiles are in the article and deferred (see ships_to_revisit.md).",
+    "missing_or_unclear": [
+      "'If you tow the Abhorrence off your table edge it's worth 500 VPs' does not say which side's VP; read as the towing side. Shelved.",
+      "Towing with mixed escort types: 'Two escorts of the same type may tow it at half speed, or three may tow it at full speed' and 'four escorts may tow it at full speed as well'; read as written."
+    ],
+    "xr_dependencies": [
+      "Low orbit table (booklet s.39 Planets, not checked)",
+      "Critical hit tables (booklet, not checked)",
+      "Victory points (booklet standard rules)"
+    ],
+    "special_rules": [
+      "Abhorrence critical hits: port and starboard armaments damaged, prow armament damaged, shields collapse, engine room damaged, thrusters damaged. It has four damage points and cannot repair critical hits, except those received during the battle.",
+      "From the sixth turn, after both sides have had their turns, the Abhorrence fires at the closest ship within range.",
+      "If the Abhorrence drifts into the planet, the game ends at once.",
+      "Towing: the Abhorrence can be towed only by ships in base contact. A battleship or grand cruiser tows it at half speed. One cruiser tows at a quarter speed. Two cruisers tow at full speed if they have the same speed. Two escorts of the same type tow at half speed; three tow at full speed, and four escorts tow at full speed. Towing never reduces the distance a ship must move before turning.",
+      "If the Abhorrence is towed off the table edge, it is worth 500 VPs."
+    ],
+    "group": "Fanatic Online",
+    "source": "Fanatic Online 34 (The Fate of the Abhorrence)",
+    "id": "fo34-fate-of-the-abhorrence",
+    "title": "The Fate of the Abhorrence",
+    "pages": "Fanatic Online file 34fota, PDF p.1-2",
+    "author": "Nicholas Beach",
+    "type": "battle",
+    "factions_required": "Imperial vs Eldar (fight over the crippled Chaos battleship Abhorrence)",
+    "forces": "Imperial: Undeniable (Vengeance grand cruiser, Ld 9), Crown of Steel (Tyrant cruiser, Ld 8), a Gothic class cruiser, a Lunar class cruiser, a Dictator class cruiser, a Dauntless light cruiser, 4 Cobras, 3 Swords, 3 Firestorms. Eldar: Shrouded (Shadow class cruiser, Ld 9), an Eclipse class cruiser, 6 Hellbores, 3 Acconites, 6 Nightshades, 3 Hemlocks. The Abhorrence (Desolator class battleship) is the prize, not a player's fleet.",
+    "summary": "Battle in low orbit. The Abhorrence sets up opposite the planet edge. The Imperial Crown of Steel, Gothic cruiser, Lunar cruiser and Swords set up on the table; the rest of the Imperial fleet enter from any of the three table edges on turn five. The Eldar take the first turn. A points match is also possible, but it must include the Abhorrence. The game ends when the Abhorrence drifts into the planet or is towed away, or when one side is destroyed.",
+    "xr_conflicts": [
+      "Towing rules are the article's own; not checked against the booklet. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "yes",
+    "diagram": "none",
+    "length": "about 5 pages (story and campaign rules; the story is not catalogued)",
+    "notes": "Five-battle narrative campaign; each battle is a separate scenario and is catalogued here as one entry. Tactica Voidis does not list it by title (searched contents text; not found). The article is mostly fiction; only the rules are kept.",
+    "missing_or_unclear": [
+      "Battle 1 to 5 'victory point conditions': the article does not state any special VP values, so standard VP is assumed. Shelved.",
+      "Battle 2 deployment of defenders 'between 60cm onto the board but no less than 20cm' is read from the page text; check the image.",
+      "The attacker's choice of defending cruiser damage ('D3 damage ... cannot cripple a ship') is read as written; the text layer shows garbled wording in the Battle 2 list.",
+      "Battle stations, platforms and batteries are defences with profiles in the article; deferred."
+    ],
+    "xr_dependencies": [
+      "Planetary assault and planetary defences (booklet, not checked)",
+      "Critical hit table (booklet, not checked)",
+      "Reload rules (booklet, not checked)"
+    ],
+    "special_rules": [
+      "Battle 1: no scenery; attacker deploys 30cm onto the board and 30cm from flank edges; defenders dispersed, no ship or squadron within 15cm of another; sunward edge always to the left of the defenders' zone; first turn by highest D6.",
+      "Battle 2: attacker may choose three ships or squadrons whose facing is changed by a scatter dice.",
+      "Battle 3: three attacking cruisers chosen by the defender must roll on the critical hit table before the battle; retreating defenders placed in the centre are crippled if cruisers, or have no shields and armour 3+ if escorts; all retreating defenders and all attackers must reload ordnance before using it.",
+      "Battle 4: three attacking cruisers take D3 damage, chosen by the defender (no critical hits). Two defending cruisers begin crippled, chosen by the attacker. Defenders must reload on a 5+.",
+      "Battle 5: four attacking cruisers roll on the critical hit table; one attacking cruiser starts crippled, chosen by the defender; three defending cruisers start with D2 damage chosen by the attacker and roll for critical hits. Defenders deploy first, up to 90cm onto the board. The attacker's first victory here wins the campaign.",
+      "Battle stations, orbital weapons platforms, planetary battery emplacements and an airbase have their own defence profiles in the article (deferred as ship stats)."
+    ],
+    "group": "Fanatic Online",
+    "source": "Fanatic Online 53 (Battle Over Kotol)",
+    "id": "fo53-battle-over-kotol",
+    "title": "Battle Over Kotol (five-battle campaign)",
+    "pages": "Fanatic Online file 53bok, PDF p.1-5",
+    "author": "Wesley Vickers",
+    "type": "campaign-linked",
+    "factions_required": "Imperial Navy defenders vs any attacker",
+    "forces": "Five battles, each with points limits (see the battles below). Defenders are the Imperial Navy; attackers can be any of the Empire's enemies (deliberately unnamed in the story).",
+    "summary": "Campaign: any attacker may challenge any defender to play Battle 1. If the defender wins, the attacker must challenge another defender until it wins, and the winning defender gains defence points. If the attacker wins, the defender gets zero defence points, and the attacker moves on to the next battle with the next instalment of the story. A defender may not face the same attacker twice in a row. The first attacker to win Battle 5 wins the campaign; the defence points are then totalled, and the defender with the highest total wins. Battles (each 6 turns): 1 Contact (attacker up to 750, defender up to 500, deep space, dispersed defenders, defensive win = 3 defence points); 2 Hold the Line (attacker up to 750, defender up to 750, defender deploys between 20cm and 60cm onto the board, one defending cruiser with D3 damage and one crippled, both chosen by the attacker, defensive win = 3 defence points); 3 It Begins (attacker up to 1000, defender up to 1000, a moon with an airbase for the defender, defensive win = 2 defence points); 4 Counter Attack (attacker up to 1000, defender up to 1250, a moon, defensive win = 1 defence point); 5 The Defence of Kolot (attacker up to 1500, defender up to 1500, 6 x 4 ft board, planet, two battle stations, three orbital platforms and three planetary battery emplacements, defensive win = 2 defence points).",
+    "xr_conflicts": [
+      "Victory points: each battle says 'won or lost on victory point conditions', but the article gives no VP rule of its own, so the booklet standard rules are assumed. Check. XR check deferred (owner instruction)",
+      "Campaign defence point system is the article's own; not checked. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "no",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "no",
+    "diagram": "simple",
+    "length": "about 2 pages (scenario only; the article introduces a campaign)",
+    "notes": "Tactica Voidis reprints it (map: Planet Fall). Medusa V campaign framing is not catalogued. Ship profiles are in the article and deferred (see ships_to_revisit.md).",
+    "missing_or_unclear": [
+      "'within 2cm' is read from the text layer; check the image (PDF p.2) because the unit may be a different distance.",
+      "Dust cloud placement: '1D3 dust clouds roughly 10cm in diameter ... anywhere 30cm away from the planet' is read as 30cm or more."
+    ],
+    "xr_dependencies": [
+      "Planetary defences and low orbit (booklet s.39 Planets, not checked)",
+      "Scatter dice (booklet, not checked)",
+      "Victory points (replaced by the scenario's own counting)"
+    ],
+    "special_rules": [
+      "Planet fall: a ship must spend a whole turn in low orbit of the planet (within 2cm). For each turn a ship spends in low orbit doing nothing, the attacker gains a point.",
+      "A ship can spend only one turn in contact with the planet per hit point.",
+      "Ships with attack craft may deploy them during planet fall, or instead gain one extra point.",
+      "Victory: normal victory points do not apply. The Imperial side gains one point at the end of the game for each ship at half hit points or above, and one point for each enemy vessel crippled or destroyed. The attacker gains points by the special rules above, and one point for each Imperial vessel destroyed or crippled."
+    ],
+    "group": "Fanatic Online",
+    "source": "Fanatic Online 69 (Planet Fall)",
+    "id": "fo69-planet-fall",
+    "title": "Planet Fall",
+    "pages": "Fanatic Online file 69pf, PDF p.1-2",
+    "author": "Nick Schindler",
+    "type": "raid",
+    "factions_required": "Imperial blockade (defender, Medusa V) vs Eldar or Ork raiders (attacker)",
+    "forces": "Imperial: up to 750 points of a standard Imperial fleet. Medusa V itself has up to 250 points of orbital defences. Raiders: up to 1,000 points from the appropriate fleet list, from any attacking force from Eldar to Orks.",
+    "summary": "Battlezone: a 4 ft by 4 ft table with a single planet at the centre. Roll D3 for dust clouds about 10cm across, placed anywhere 30cm or more from the planet. Set-up: Imperial forces deploy within 25cm of Medusa V. The attackers move on in the first turn from a random board edge (scatter dice). First turn: attackers, who must use it to move on to the table. Game length: 8 turns, after which the attackers automatically break off, or until one fleet is totally destroyed.",
+    "xr_conflicts": [
+      "Victory points are replaced by the scenario's own point counting. XR check deferred (owner instruction)",
+      "Planet fall (low orbit) is the article's own; not checked against the booklet. XR check deferred (owner instruction)"
+    ]
+  },
+  {
+    "in_booklet": "yes",
+    "ocr": "yes",
+    "ocr_note": "",
+    "generic": "no",
+    "diagram": "none",
+    "length": "about 1 page",
+    "notes": "Short entry: in the booklet. Magazine text not read in full on this pass. Corrected on 2026-12-11: this entry was first filed under Fanatic Magazine 2, which is the first Privateer part. The article is in Fanatic Magazine 3, Doom of the Eldar.",
+    "missing_or_unclear": [
+      "Magazine text not read in full; the booklet version is the reference. Shelved."
+    ],
+    "xr_dependencies": [
+      "Craftworld Assault (booklet, Scenarios section)"
+    ],
+    "special_rules": [],
+    "group": "Fanatic Magazine 3",
+    "source": "Fanatic Magazine 3 (Doom of the Eldar)",
+    "id": "fm03-craftworld-assault",
+    "title": "Craftworld Assault",
+    "pages": "Fanatic Magazine 3, PDF p.13-14 (page text checked on 2026-12-11)",
+    "author": "not recorded",
+    "type": "battle",
+    "factions_required": "Eldar (craftworld) vs any",
+    "forces": "Booklet scenario (in_booklet: yes).",
+    "summary": "The booklet's Craftworld Assault scenario is already in the booklet. The magazine version is not read in full on this pass; catalogued as a cross-check only.",
+    "xr_conflicts": [
+      "Booklet version is the reference. XR check deferred (owner instruction)"
+    ]
+  }
 ]

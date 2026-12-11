@@ -132,7 +132,7 @@ Ranked. Reasons are one line each; the full entries follow.
 | fo34‑fate‑of‑the‑abhorrence | The Fate of the Abhorrence | Fanatic Online 34 (The Fate of the Abhorrence) | battle | no | no | yes |
 | fo53‑battle‑over‑kotol | Battle Over Kotol (five-battle campaign) | Fanatic Online 53 (Battle Over Kotol) | campaign-linked | yes | no | yes |
 | fo69‑planet‑fall | Planet Fall | Fanatic Online 69 (Planet Fall) | raid | no | no | yes |
-| fm02‑craftworld‑assault | Craftworld Assault | Fanatic Magazine 2 (Privateer) | battle | no | yes | yes |
+| fm03‑craftworld‑assault | Craftworld Assault | Fanatic Magazine 3 (Doom of the Eldar) | battle | no | yes | yes |
 | star‑1‑dark‑crescent | Starblade I: Dark Crescent Moon | Starblade | campaign-linked | no | no | no |
 | star‑2‑veil‑sorrow | Starblade II: Veil of Sorrow | Starblade | campaign-linked | no | no | no |
 | star‑3‑path‑shadows | Starblade III: A Path of Shadows | Starblade | campaign-linked | no | no | no |
@@ -195,8 +195,8 @@ Ranked. Reasons are one line each; the full entries follow.
 | wr‑take‑the‑stations | Take the Stations! | Warp Rift 29 (The Spreading War pt.2, fourth entry: Rebellion) | battle | no | no | no |
 | wr‑ork‑twin‑raids‑1 | Ork Twin Raids One | Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion) | raid | no | no | no |
 | wr‑ork‑twin‑raids‑2 | Ork Twin Raids Two | Warp Rift 29 (The Spreading War pt.2, fifth entry: Rebellion) | raid | no | no | no |
-| wr‑fleet‑engagement‑variant | Fleet Engagement Variant | Warp Rift 30 (Encyclopaedia Gothica; printed issue 30, index says 32) | battle | yes | variant | no |
-| wr‑contact | Contact! | Warp Rift 30 (printed issue 30, index says 32) | battle | no | no | no |
+| wr‑fleet‑engagement‑variant | Fleet Engagement Variant | Warp Rift 32 (Encyclopaedia Gothica) | battle | yes | variant | no |
+| wr‑contact | Contact! | Warp Rift 32 | battle | no | no | no |
 | wr‑hammer‑needs‑anvil | The Hammer Needs an Anvil | Warp Rift 34 (Tales from the Book of the Void) | narrative | no | no | no |
 | wr‑diversions | Diversions | Warp Rift 34 (Tales from the Book of the Void) | battle | no | no | no |
 | wr‑haven‑asteroids | The Asteroids (Eldar Haven, scenario one) | Warp Rift 16 (A Linked Pair of Scenarios to Introduce the Haven) | campaign-linked | no | no | no |
@@ -3002,11 +3002,11 @@ Battlezone: a 4 ft by 4 ft table with a single planet at the centre. Roll D3 for
 
 **Notes.** Tactica Voidis reprints it (map: Planet Fall). Medusa V campaign framing is not catalogued. Ship profiles are in the article and deferred (see ships_to_revisit.md).
 
-### Fanatic Magazine 2
+### Fanatic Magazine 3
 
-#### Craftworld Assault (`fm02-craftworld-assault`)
+#### Craftworld Assault (`fm03-craftworld-assault`)
 
-*Fanatic Magazine 2 (Privateer), Fanatic Magazine 2, PDF p.13-14 (per the content index). Author: not recorded. Type: battle. Generic: no. Factions: Eldar (craftworld) vs any. In booklet: yes. OCR: yes. Diagram: none. Rules text: about 1 page.*
+*Fanatic Magazine 3 (Doom of the Eldar), Fanatic Magazine 3, PDF p.13-14 (page text checked on 2026-12-11). Author: not recorded. Type: battle. Generic: no. Factions: Eldar (craftworld) vs any. In booklet: yes. OCR: yes. Diagram: none. Rules text: about 1 page.*
 
 The booklet's Craftworld Assault scenario is already in the booklet. The magazine version is not read in full on this pass; catalogued as a cross-check only.
 
@@ -3022,7 +3022,7 @@ The booklet's Craftworld Assault scenario is already in the booklet. The magazin
 
 - Magazine text not read in full; the booklet version is the reference. Shelved.
 
-**Notes.** Short entry: in the booklet. Magazine text not read in full on this pass.
+**Notes.** Short entry: in the booklet. Magazine text not read in full on this pass. Corrected on 2026-12-11: this entry was first filed under Fanatic Magazine 2, which is the first Privateer part. The article is in Fanatic Magazine 3, Doom of the Eldar.
 
 ### Starblade (Roy 'Horizon' Amkreutz)
 
@@ -4613,7 +4613,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 - The Imperial entry roll: the three possible entry rolls (turn one 5+, turn two 3+, turn three automatic) are read as written.
 - The source's 'rebels and their allies' note (paying off the Orks with weapons) is flavour, and is not a rule.
 
-**Notes.** The fifth entry of The Spreading War pt.2 is a pair of linked raids, 'Ork Twin Raids One' and 'Ork Twin Raids Two'. Tactica Voidis: both are probable duplicates, not found by title in the library text (rows 271 and 272). The fifth entry's introduction is on page 26; the scenarios are on pages 26-27. The scenario entry is the first of the pair.
+**Notes.** The fifth entry of The Spreading War pt.2 is a pair of linked raids. Warp Rift 29 prints no title for them and calls them 'First and Second Scenario'; the names 'Ork Twin Raids One' and 'Two' come from the Tactica Voidis contents page (see review/source_check_2026-12-11.md). Tactica Voidis: both are probable duplicates, not found by title in the library text (rows 271 and 272). The fifth entry's introduction is on page 26; the scenarios are on pages 26-27. The scenario entry is the first of the pair.
 
 #### Ork Twin Raids Two (`wr-ork-twin-raids-2`)
 
@@ -4642,7 +4642,7 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 
 #### Fleet Engagement Variant (`wr-fleet-engagement-variant`)
 
-*Warp Rift 30 (Encyclopaedia Gothica; printed issue 30, index says 32), PDF p. 10-11 (printed 10-11). Author: Dan Lee. Type: battle. Generic: yes. Factions: any. In booklet: variant. OCR: no. Diagram: complex. Rules text: about 3 pages of rules text, plus the picket diagram.*
+*Warp Rift 32 (Encyclopaedia Gothica), PDF p. 10-11 (printed 10-11). Author: Dan Lee. Type: battle. Generic: yes. Factions: any. In booklet: variant. OCR: no. Diagram: complex. Rules text: about 3 pages of rules text, plus the picket diagram.*
 
 
 
@@ -4665,14 +4665,14 @@ An anomaly sits at the centre of a dense asteroid field area. At the end of each
 - Guard Down: 'wherever possible' is attached to the 15cm spacing. It is unclear whether it also relaxes the 30cm edge distance. Shelved.
 - Picket and convoy: 'If both players pick picket, the defender uses picket and the attacker must use guard down' is the only clear picket rule. The picket zone depths come from the diagram ('escort and strike craft deployment zone', 15cm deep). The article does not give the zone's lateral extent, so the diagram is the only source. Shelved.
 - Leadership admiral: 'the player with the highest leadership admiral' does not say what happens if a fleet has no admiral. Shelved.
-- Issue number: the printed page says Warp Rift Issue 30, December 2010. The index, duplicates table and file name say issue 32. Left as printed in the source field, shelved for the owner to confirm.
+- Issue number: resolved from the file. The cover, the contents page and the articles say Issue 32, May 2011. The running heads of this file say 'Issue 30, December 2010', which looks like a leftover in the magazine's template. Source field corrected to issue 32 on the source check of 2026-12-11 (review/source_check_2026-12-11.md).
 - Tactica Voidis: the duplicates table lists 'Fleet Engagement' only as the Blue Book and BBGM scenarios. The Warp Rift variant is not in its table (text not compared).
 
 **Notes.** Near-duplicate of the booklet's Fleet Engagement (Blue Book). The article's Designer's notes (PDF p.11) say stealth rules assume ships reveal at about 50cm, and that guard down can penalise a player heavily by design. Battlezone: 'Setup celestial phenomena in any mutually agreeable manner.' Ship names: none. The picket diagram is a dimensioned diagram with two zones and a 'your opponent's table half' label; it is redrawn in phase 2 only if chosen.
 
 #### Contact! (`wr-contact`)
 
-*Warp Rift 30 (printed issue 30, index says 32), PDF p. 20 (printed 20). Author: not printed on the page (check the issue contents). Type: battle. Generic: no. Factions: Imperial vs Ork. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of rules text, with a ship profile printed on the same page.*
+*Warp Rift 32, PDF p. 20 (printed 20). Author: not printed on the page (check the issue contents). Type: battle. Generic: no. Factions: Imperial vs Ork. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of rules text, with a ship profile printed on the same page.*
 
 
 
