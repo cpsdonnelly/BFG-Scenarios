@@ -51,5 +51,17 @@ Each redraw `X.png` has `X.json` beside it: the table frame, every zone, circle,
 | R3 | tv-star-fort-assault-deployment-a | 407 x 210 | 3 | 1.733 | yes |
 | R3 | tv-star-fort-assault-deployment-b | 430 x 212 | 3 | 1.767 | yes |
 | R3 | ws-torpedo-run | 502 x 285 | 2 | 1.567 | yes |
+| R4 | nem-ambush | 444 x 426 | 2 | 3.942 | yes |
+| R4 | nem-capture-hulk | 508 x 375 | 2 | 33.867 | yes |
+| R4 | nem-death-governor | 403 x 400 | 1 | 1.4 | yes |
+| R4 | nem-great-armada | 487 x 320 | 2 | 2.9 | yes |
+| R4 | nem-gunnery-practice | 330 x 315 | 0 |  | no printed distances |
+| R4 | nem-guns-naravona | 630 x 377 | 1 | 3.438 | yes |
+| R4 | nem-kravertus | 700 x 378 | 2 | 3.9 | yes |
+| R4 | nem-line-gehenna | 608 x 388 | 3 | 5.067 | no (4.7 to 6.431) |
+| R4 | nem-longest-travel | 490 x 320 | 2 | 1.222 | yes |
+| R4 | nem-recon-force | 483 x 320 | 1 | 4.817 | yes |
+| R4 | nem-shadow-comet | 285 x 295 | 1 | 3.244 | yes |
+| R4 | nem-titan-clash | 631 x 420 | 3 | 3.4 | yes |
 
-Totals: 47 maps; 25 to scale, 17 not to scale, 5 with no printed distance.
+Totals: 59 maps; 35 to scale, 18 not to scale, 6 with no printed distance.
