@@ -227,3 +227,6 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 ## N. Warp Rift 40-41: Solblades (deferred; profiles not transcribed)
 - The Solblade vessels in the four scenarios, including the Solblade escorts and capital ships named in the article's fleet lists (not checked).
 - The Hiveship (Kill the Hive; maximum 300 points) and the Tyranid cruisers that throw asteroids (The Asteroids).
+
+## O. Warp Rift 43: The Eisner Incident (deferred; profiles not transcribed)
+- The Event Horizon (daemonship; profile on PDF p.58; costs 300 points and a heavy cruiser slot, as printed).

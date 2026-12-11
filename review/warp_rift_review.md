@@ -544,4 +544,22 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR225. The Trap.** What: Defender's ships: 'up to 500 points of ships as reinforcements' is printed, but the source does not say whether the 500 points are split between the first and later turns. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 225.
+## The Eisner Incident (Event Horizon) (Warp Rift 43 (file WarpRift43.pdf; printed issue number not checked), PDF p. 57-58 (printed 57-58); the Event Horizon's special rules are on PDF p. 58)
+
+**WR226. The Eisner Incident (Event Horizon).** What: Boarding dice: 'make a leadership test on 3D6 and discard the lowest dice' does not say which dice are kept, or what the result is compared with. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR227. The Eisner Incident (Event Horizon).** What: Multiple boarders: 'lower the highest dice with 1 per extra ship' and 'the highest dice is upped with a value of 1 per opposing ship' do not say which highest die is meant when several dice tie, or whether the adjustment is applied before or after the discard. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR228. The Eisner Incident (Event Horizon).** What: Shooting the Event Horizon: 'to deny the opponent precious knowledge and victory points' does not say how shooting changes the Event Horizon points or the victory points. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR229. The Eisner Incident (Event Horizon).** What: Game length: the source says both 'D3 turns to try and score Event Horizon points' and 'the game continues until the Event Horizon is removed', but does not say what happens if the Event Horizon is still on the table when those turns end and it has fallen back, or whether the second fleet can board after the first fleet has ended. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR230. The Eisner Incident (Event Horizon).** What: Spectral: 'As long as it is spectral' is used, but the source does not define 'spectral' or say when the Event Horizon is materialised. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR231. The Eisner Incident (Event Horizon).** What: Event Horizon profile: the source says it 'follows the profile as listed in the Special Rules of this scenario'. The profile is on PDF p.58 and is not transcribed. The cost (300 points, heavy cruiser slot) is printed. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR232. The Eisner Incident (Event Horizon).** What: Rogue Trader alternative: 'one or two Rogue Trader fleets of 750 points' is printed as an alternative to the two lists above, without saying which side is which. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR233. The Eisner Incident (Event Horizon).** What: Special rules text the source describes as 'in regular games' (the Event Horizon may be taken in any Chaos fleet, once) is a rules variant for regular play, and is not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 233.
