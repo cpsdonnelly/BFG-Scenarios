@@ -12,10 +12,11 @@ def station(d, x, y, s=1.0):
     d.poly([(x - 25 * s, y + 45 * s), (x + 25 * s, y + 45 * s), (x + 25 * s, y + 52 * s), (x - 25 * s, y + 52 * s)])
 
 
-def ship(d, x, y, s=1.0):
+def ship(d, x, y, s=1.0, flip=False):
     """Ship silhouette, nose to the left."""
     pts = [(-22, 0), (-8, -7), (6, -8), (10, -30), (16, -30), (16, -6), (26, -4), (26, 4), (16, 6), (16, 30), (10, 30), (6, 8), (-8, 7)]
-    d.poly([(x + px * s, y + py * s) for px, py in pts])
+    f = -1 if flip else 1
+    d.poly([(x + f * px * s, y + py * s) for px, py in pts])
 
 
 def prayen():
