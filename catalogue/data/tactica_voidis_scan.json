@@ -2,8 +2,8 @@
   {
     "id": "tv-pirate-hulks-revised",
     "title": "Pirate Hulks (Tactica Voidis version, untitled in Tactica)",
-    "source": "Tactica Voidis (printed p.259, PDF p.260, scenario 164; the source line says Warp Rift 26)",
-    "pages": "Tactica Voidis, printed p.259 (PDF p.260)",
+    "source": "Tactica Voidis (printed p.259, PDF p.260, scenario 164; source line reads Warp Rift #28)",
+    "pages": "Tactica Voidis, printed p.259 (PDF p.260), checked on the page image",
     "author": "S.A.N.G.",
     "in_booklet": "no",
     "type": "battle",
@@ -25,16 +25,15 @@
       "The fighter to-hit rules are the source's own (Warp Rift 27) and differ from the booklet's attack craft rules. XR check deferred (owner instruction)."
     ],
     "missing_or_unclear": [
-      "The source line says Warp Rift 26, but the Warp Rift 26 text does not contain this scenario. Warp Rift 28 is the matching text. Shelved for the attribution (review/tactica_voidis_scan_2026-12-11.md, item T1).",
-      "The Tactica introduction and the worked example are not in the Warp Rift 28 text. Whether the rules differ between the two copies is not compared. Shelved (T2).",
-      "The text is read from OCR and has not been checked against the page image. Shelved (T3).",
-      "No title is printed in Tactica. \"Pirate Hulks\" comes from the duplicates list, as in the Warp Rift 28 entry. Shelved with the title question."
+      "Tactica's victory paragraph adds boarding (assault boat counters, hit and run modifiers). The boarding rules it refers to are not defined in the scenario. Shelved (T2).",
+      "The Tactica introduction and the worked example are not in the Warp Rift 28 text. Whether the other rules differ between the two copies is not compared. Shelved (T2).",
+      "No title is printed in Tactica. \"Pirate Hulks\" comes from the duplicates list, as in the Warp Rift 28 entry. Shelved (T4)."
     ],
     "diagram": "none",
     "ocr": "partly",
     "length": "about 2 pages",
-    "notes": "Revised copy of wr-pirate-hulks-scenario-2 (Warp Rift 28, Drifting Hulks). The set-up, the 5+ armour and 8 hits, and the elite-squadron fighter rules match. Tactica adds an introduction (\"A short mini-scenario to be played while waiting for, or between, games\") and a worked example, and gives the source as Warp Rift 26. The Warp Rift 26 text layer, its pages 30-36 included, does not contain this scenario, so the attribution is unconfirmed. Duplicates table row 259 called this \"Pirate Hulks\".",
+    "notes": "Revised copy of wr-pirate-hulks-scenario-2 (Warp Rift 28, Drifting Hulks). The set-up, the 5+ armour and 8 hits, and the elite-squadron fighter rules match. Tactica adds an introduction, a worked example, and a victory paragraph that Warp Rift 28 does not have: \"You can also try taking the enemy hulk by boarding actions, adding assault boat counters and modifying hit and run attacks into some kind of boarding action.\" Tactica gives the source as Warp Rift #28 (image check). Duplicates table row 259.",
     "group": "Warp Rift (issues 5-50)",
-    "ocr_note": "Read from OCR of a page with no text layer. Numbers and rules text are not yet checked against the image."
+    "ocr_note": "Read from OCR, then checked against the page image for the source line and the victory text. Other numbers are from OCR."
   }
 ]

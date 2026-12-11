@@ -3571,6 +3571,540 @@
   "notes": "Solo game; for green crews in a campaign."
  },
  {
+  "id": "bk-cruiser-clash",
+  "title": "Cruiser Clash",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Cruiser Clash\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "Each fleet consists of between one and four cruisers (both sides have the same amount). Each ship is worth no more than 185 points, and all of a player's ships must come from the same fleet list (ignore any other restrictions). Refer to your faction list for points costs, characteristics, and so forth.",
+  "forces": "Each fleet consists of between one and four cruisers (both sides have the same amount). Each ship is worth no more than 185 points, and all of a player's ships must come from the same fleet list (ignore any other restrictions). Refer to your faction list for points costs, characteristics, and so forth.",
+  "special_rules": [
+   "Battlezone: For your first game, we suggest you do not place any celestial phenomena.",
+   "Set-up: Remember to roll for the Leadership values of your ships before setting them up, using the appropriate table. One player rolls a dice. On a 1, 2 or 3 they will set up in the area marked Fleet A on the map. On a 4, 5 or 6 their ships must be set up in the Fleet B zone. Next, both players roll a dice. The player with the lowest score sets up one of his cruisers first. The other player then sets up one of his ships and the players alternate deploying ships until all the cruisers are on the table. Ships may be put anywhere in the player's own deployment zone, but must be placed facing towards the opposite long table edge. Deployment diagram",
+   "First Turn: Both players roll a dice. The player with the highest score may choose whether to have the first or second turn.",
+   "Game Length: The game lasts until the players have had eight complete turns each or until one fleet has all its ships destroyed.",
+   "Victory Conditions: Normal victory points are not used in this scenario. Instead, at the end of the game, each player scores 1 point for each point of damage they have inflicted on the enemy ships. A player scores an additional point for each crippled enemy ship, or 3 additional points for each destroyed enemy ship. For example, if an enemy ship suffers 5 points of damage this earns the opposing player 5 points and an additional point because the ship has been crippled. Note that you only receive 3 additional points for destroyed ships, you do not also get the single point for the ship having been crippled before it was destroyed. The player who scores the most victory points is the winner. A Note on Introductory Games: For your first few games, you will probably want to avoid most of the content in the advanced rules (sections 12 and 31-37), at least until you feel comfortable commanding your fleet. Moreover, we recommend that you limit the amount of attack craft that both sides bring to the battle, as too much ordnance can be overwhelming for new players. Indeed, the ordnance phase can become a game unto itself when fleets' launch capacity gets large enough. Once you are ready for additional complexity, take a look at the Alternatives below or any of the other introductory scenarios in this book. ### Cruiser Clash - Alternatives Source: BFG:XR Rulebook, printed p.85. After playing this scenario a few times, you can try any of the following to introduce some additional complexity to your games:"
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 42 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Cruiser Clash\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-the-bait",
+  "title": "The Bait",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"The Bait\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "This scenario works with forces worth up to 750 points. These are divided as shown below: Pursuing forces (Attacker): up to 500 points. Pursued forces (Defender): one ship or squadron worth up to 250 points initially, with up to 500 points of reinforcements.",
+  "forces": "This scenario works with forces worth up to 750 points. These are divided as shown below: Pursuing forces (Attacker): up to 500 points. Pursued forces (Defender): one ship or squadron worth up to 250 points initially, with up to 500 points of reinforcements.",
+  "special_rules": [
+   "Battlezone: The battle will take place in the outer reaches or deep space. Use any standard method to determine the battlezone, or roll a D6: on a score of 1-3, the battle takes place in the outer reaches; otherwise, it takes place in deep space.",
+   "Set-up: The pursued vessel is placed in the centre of the table first, facing one of the short table edges. The pursuers are deployed more than 60cm away behind it. Reinforcements for the pursued ship enter from the table edge in front of it. Deployment diagram",
+   "First Turn: The defender (who controls the fleeing ship or squadron) takes the first turn.",
+   "Special Rules: Any reinforcements for the fleeing ship(s) may enter the table on any turn, including Turn 1. If the reinforcing ships enter after Turn 1, they may be deployed up to 30cm along one of the long table edges for each turn after the first (as measured from their short table edge). For example, a Slaughter class cruiser enters as reinforcements on Turn 4, so it may be placed on the defender's short table edge or up to 90cm away from it, along one of the long edges.",
+   "Game Length: The game continues until one fleet disengages or is destroyed.",
+   "Victory Conditions: The fleet with the highest victory point total at the end of the game wins. The Third Armageddon War: If you are playing in a Third Armageddon War Campaign, you may use the variant scenario below called Parol's Bait, which represents Admiral Parol's desperate attempt to break up the overwhelming number of Ork ships descending on the Armageddon system. ### Parol's Bait (Variant Scenario) Source: BFG:XR Rulebook, printed p.87. Campaign-specific variant of The Bait, for the Third Armageddon War Campaign. As the massive tidal wave of Ork ships spread throughout the Armageddon system, Admiral Parol was forced to disengage his ships from front line combat or run the risk of having his fleet destroyed before he was able to mount any serious challenge. With direct battle out of the question, Parol dispersed his forces with orders to harry the Orks' flanks wherever possible. With most of the alien vessels only too willing to seek combat, Parol hoped that he could distract and possibly destroy enough of the enemy to delay their arrival around Armageddon itself. Many textbook naval stratagems were tested to their limits. The Parol's Bait variant scenario uses all the same rules as Scenario Two (The Bait), with the following modifications:"
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 44 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"The Bait\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-chance-encounter",
+  "title": "Chance Encounter",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Chance Encounter\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "This scenario works best with a points limit between 750 and 1,000 points. The attacking force then receives an additional 250 points beyond the agreed limit. \\- Invading Forces (Attacker): The attacker must include one flagship and at least one cruiser. The flagship must have more than 12 starting hits or be worth at least 500 points. If the attacker's faction cannot meet this requirement, an Activated Blackstone Fortress may be used instead. The flagship must also embark a fleet commander (with Ld9 or better, if possible). Remaining forces may be chosen at the attacking player's discretion, but no battleships may be included (except the flagship, if it is one). \\- Patrolling Forces (Defender): The defender must include a single battlecruiser, grand cruiser, or heavy cruiser (or faction equivalent) as a flagship, and at least two other regular cruisers. The flagship must embark a fleet commander (with Ld9 or better, if possible). Remaining forces may be chosen at the defending player's discretion, but no battleships may be included.",
+  "forces": "This scenario works best with a points limit between 750 and 1,000 points. The attacking force then receives an additional 250 points beyond the agreed limit. \\- Invading Forces (Attacker): The attacker must include one flagship and at least one cruiser. The flagship must have more than 12 starting hits or be worth at least 500 points. If the attacker's faction cannot meet this requirement, an Activated Blackstone Fortress may be used instead. The flagship must also embark a fleet commander (with Ld9 or better, if possible). Remaining forces may be chosen at the attacking player's discretion, but no battleships may be included (except the flagship, if it is one). \\- Patrolling Forces (Defender): The defender must include a single battlecruiser, grand cruiser, or heavy cruiser (or faction equivalent) as a flagship, and at least two other regular cruisers. The flagship must embark a fleet commander (with Ld9 or better, if possible). Remaining forces may be chosen at the defending player's discretion, but no battleships may be included.",
+  "special_rules": [
+   "Battlezone: This battle will either take place in the outer reaches or in deep space. You may use any of the usual methods to determine the battlezone, or you may roll a D6: on a score of 1-3, the battle takes place in the outer reaches; otherwise, it takes place in deep space.",
+   "Set-up: The attacker begins by placing their chosen flagship on the centre line of their long table edge, 10cm in from the edge itself. Players then alternate placing one capital ship or escort squadron within their respective deployment zones until all models have been placed. Deployment diagram",
+   "First Turn: The defender may choose whether to go first or second.",
+   "Game Length: The game lasts six turns, or until one fleet disengages or is destroyed.",
+   "Victory Conditions: All the defending forces can hope to do is slow the invading fleet and buy time for their allies to regroup. As a result, the defenders are considered victorious if the attacker's flagship is crippled before the end of the game. If the defenders manage to actually destroy the attacker's flagship, it is a heroic victory instead! If the attacking flagship and at least one other attacking capital ship disengage by moving off the defender's long table edge, the attacker is victorious (unless their flagship is crippled, of course)."
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 26 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Chance Encounter\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-the-raiders",
+  "title": "The Raiders",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"The Raiders\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "Agree on a points limit for the battle. The defender may spend up to this points limit in total, while the attacker can spend up to half this amount.",
+  "forces": "Agree on a points limit for the battle. The defender may spend up to this points limit in total, while the attacker can spend up to half this amount.",
+  "special_rules": [
+   "Battlezone: The attack could take place anywhere from the flare region all the way to deep space. Use any of the methods in section 39 to determine the battlezone and any appropriate celestial phenomena.",
+   "Set-up: The defender deploys their whole fleet first. The defending fleet must be set up with all the ships facing the same table edge and at least 30cm from any table edge. Each defending ship or squadron must be set up at least 20cm apart. The attacker moves their fleet onto the table from any edge on their first turn. Deployment diagram",
+   "First Turn: The attacker takes the first turn and moves their fleet on from one table edge.",
+   "Special Rules: For the first D6 turns, all the defender's ships suffer a -1 Leadership penalty to represent their reduced state of alert.",
+   "Game Length: The game lasts eight turns, or until one fleet disengages or is destroyed.",
+   "Victory Conditions: Both fleets score victory points as normal, and the fleet with the highest victory points total at the end of the game wins. Note that this means it is possible for the attacker to be completely destroyed and still win the scenario!"
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 24 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"The Raiders\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-blockade-run",
+  "title": "Blockade Run",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Blockade Run\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "Agree on a points limit for the battle. The blockading player (the defender) may spend up to this many points on their fleet. The attacker (attempting to break the blockade) may spend up to half this total on their fleet.",
+  "forces": "Agree on a points limit for the battle. The blockading player (the defender) may spend up to this many points on their fleet. The attacker (attempting to break the blockade) may spend up to half this total on their fleet.",
+  "special_rules": [
+   "Battlezone: The blockading force is stationed at the edge of the system, so the battle will take place in either the outer reaches or deep space. You may use any of the usual methods to determine the battlezone, or you may roll a D6: on a score of 1-3, the battle takes place in the outer reaches; otherwise, it takes place in deep space.",
+   "Set-up: Divide the table lengthwise into thirds as shown below. The blockading player then sets up their fleet. Roll a D6 for each blockading ship or squadron to determine the area in which it must be deployed. Blockading ships may start facing in any direction, but may not be placed within 60cm of the attacker's table edge. The attacker then sets up their force within 15cm of their table edge. Deployment diagram",
+   "First Turn: Both players roll a D6. The player with the higher score may choose whether to go first or second. (Re-roll in the case of a tie).",
+   "Game Length: The game lasts six turns, or until one fleet disengages or is destroyed.",
+   "Victory Conditions: Both fleets score victory points as normal. In addition, the attacker scores bonus victory points for any vessels that he or she can move off the board (i.e. disengage) via the blockading player's table edge. Capital ships and escort squadrons that escape this way are worth 100% of their total points value if not crippled, otherwise they are only worth 25%. The side with the most victory points at the end of the game wins. Note that this means it is possible for the attacker to be completely destroyed and still win the scenario! Abaddon's 13th Black Crusade: If you are playing in a 13th Black Crusade Campaign, you may use the variant scenario below called Daemon Blockade, which represents a fleet of Imperial Navy reinforcements attempting to reach the embattled Scelus and Belis Corona sectors before the region falls to Abaddon the Despoiler. ### Daemon Blockade (Variant Scenario) Source: BFG:XR Rulebook, printed p.93. Campaign-specific variant of Blockade Run, for the 13th Black Crusade Campaign. Reinforcements en route to the Belis Corona and Scelus sectors find themselves having to penetrate widespread Chaos blockades. This is risky business indeed, and many Admirals are forced to lead their ships as fast as possible through treacherous minefields and withering barrages of hostile firepower. Surprise is the only thing on their side. To make matters worse, there are reports that the Ruinous Powers have infused the enemy's orbital mines with daemonic abilities. This can only be a bad thing. The Daemon Blockade variant scenario uses all the same rules as Scenario Two (Blockade Run), with the following modifications:"
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 40 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Blockade Run\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-daemon-blockade",
+  "title": "Daemon Blockade",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Blockade Run\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "When using the Daemon Blockade scenario in a 13th Black Crusade Campaign, the attacker plays as one of the \"Forces of Order\" (the Imperial Navy, Adeptus Mechanicus, Space Marines, Inquisition, or Eldar), and the defender plays as the blockading Chaos fleet. The Chaos player may spend up to the agreed points limit, minus 100 points, on their fleet. In addition to this, he or she receives ten daemon mines for free, which follow the special rules defined below. The attacking player may spend up to half the agreed points limit on their fleet, as normal.",
+  "forces": "When using the Daemon Blockade scenario in a 13th Black Crusade Campaign, the attacker plays as one of the \"Forces of Order\" (the Imperial Navy, Adeptus Mechanicus, Space Marines, Inquisition, or Eldar), and the defender plays as the blockading Chaos fleet. The Chaos player may spend up to the agreed points limit, minus 100 points, on their fleet. In addition to this, he or she receives ten daemon mines for free, which follow the special rules defined below. The attacking player may spend up to half the agreed points limit on their fleet, as normal.",
+  "special_rules": [
+   "Set-up: The scenario uses the same set-up rules as Blockade Run. In addition, the Chaos player must place his or her daemon mines one at a time, rolling for their deployment zone just like other blockading ships and squadrons.",
+   "Special Rules: Daemon mines use the normal rules for mines as described in section 17, with the following exceptions: they move 10+D6cm in each ordnance phase; they have a 4+ resilient save against enemy fighters (working just like it does for attack craft); and they automatically destroy any enemy ordnance they encounter (except fighters), without being removed themselves.",
+   "Victory Conditions: The scenario uses the same victory conditions as Blockade Run. In addition, each daemon mine destroyed by the attacker before it contacts one of his or her vessels adds +10 victory points to his or her final total."
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 40 lines",
+  "notes": "Variant of Blockade Run in the booklet (section \"Blockade Run\"); quoted from the Daemon Blockade paragraphs. Wording is the booklet's own. Catalogued for completeness (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-convoy",
+  "title": "Convoy",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Convoy\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "Agree on a transport capacity requirement for the defender (minimum 2). The defending fleet's points limit is equal to half its transport capacity requirement (rounded down) × 100. Note that in this scenario, convoy ships must be arranged in squadrons of at least 2 vessels and/or 2 transport capacity. The attacker generates his or her forces randomly. Make two rolls on the table below, plus one additional roll for every 2 transport capacity in the defending fleet. Escort squadrons and capital ships are chosen from the attacker's fleet list. These are free from most restrictions (such as ratios of ships), but cannot exceed the fleet list's normal maximums for ship classes or sizes. | D6 Roll | Result | |---|---| | 1 | One deadfall torpedo or attack craft cluster. | | 2 | Two deadfall torpedo or attack craft clusters (in any mix desired). | | 3 | Three deadfall torpedo or attack craft clusters (in any mix desired). | | 4 | One squadron of escort ships worth up to 100 points. | | 5 | One squadron of escort ships worth up to 150 points. | | 6 | One capital ship worth up to 200 points. |",
+  "forces": "Agree on a transport capacity requirement for the defender (minimum 2). The defending fleet's points limit is equal to half its transport capacity requirement (rounded down) × 100. Note that in this scenario, convoy ships must be arranged in squadrons of at least 2 vessels and/or 2 transport capacity. The attacker generates his or her forces randomly. Make two rolls on the table below, plus one additional roll for every 2 transport capacity in the defending fleet. Escort squadrons and capital ships are chosen from the attacker's fleet list. These are free from most restrictions (such as ratios of ships), but cannot exceed the fleet list's normal maximums for ship classes or sizes. | D6 Roll | Result | |---|---| | 1 | One deadfall torpedo or attack craft cluster. | | 2 | Two deadfall torpedo or attack craft clusters (in any mix desired). | | 3 | Three deadfall torpedo or attack craft clusters (in any mix desired). | | 4 | One squadron of escort ships worth up to 100 points. | | 5 | One squadron of escort ships worth up to 150 points. | | 6 | One capital ship worth up to 200 points. |",
+  "special_rules": [
+   "Battlezone: The attack could take place anywhere from the flare region all the way to deep space. Use any of the methods in section 39 to determine the battlezone and any appropriate celestial phenomena.",
+   "Set-up: The attacker sets up first, placing a face-down contact marker on the table for each capital ship, escort squadron, and deadfall torpedo or attack craft cluster in their fleet. Contact markers must be placed at least 30cm apart and may not be placed within 30cm of a table edge. If all of the counters cannot fit onto the table, start to double them up by placing an extra counter on top of each one already placed (and so on until all have been placed). The defender then rolls a D6 to determine the short table edge from which the convoy will move onto the board. He or she places one ship from the convoy at that edge of the table, at least 45cm from either long table edge, to mark the convoy's entry point. Deployment diagram Contact markers represent the locations of the attacker's forces. Each must be unique to its corresponding ship, squadron, or torpedo/attack craft cluster, but should not be identifiable to the defender. Classically, Battlefleet Gothic uses triangular tokens (25×30mm) with numbers on one side. A contact marker is activated as soon as a defending vessel moves within 30cm of it. Flip the marker face-up, then complete the defending ship's movement (if any). Once the defender's movement phase is finished, deploy the attacker's forces for each activated contact marker as described below: Deadfall Torpedoes: Replace the contact marker with an ordinary torpedo salvo (Strength D6+2), oriented as desired by the attacking player. These have a speed of 30cm and begin moving in the next ordnance phase. Attack Craft: Replace the contact marker with D3+1 squadrons of attack craft. These may be any mix of standard fighters, bombers, and/or assault boats, and may be combined into waves as desired by the attacking player. The attack craft begin moving in the next ordnance phase. Ship Squadron: Place one ship from the squadron on top of the contact marker. The rest of the squadron is placed in formation with the first ship, no closer to the enemy than the first placed vessel. The squadron may be deployed facing any direction as desired by the attacking player, but all members must be oriented the same way. Capital Ship: Place the capital ship on top of the contact marker, facing in any direction the attacking player chooses. In addition, the attacking player may voluntarily activate one contact marker at the start of his or her movement phase, plus an additional marker if the defender has any ships on special orders, to represent the attacking fleet detecting the approaching convoy. Deploy the forces for these markers immediately, using the rules described above.",
+   "First Turn: The defender takes the first turn. Each ship in the convoy moves onto the table from the point indicated. If desired, the defender may hold back up to half of his or her fleet's ships, which must move onto the table from the same entry point on his or her second turn.",
+   "Game Length: The game continues until the defender has no convoy ships left on the board.",
+   "Victory Conditions: The success or failure of the convoy depends on the total transport capacity of the convoy ships that move off the short table edge opposite the defender's entry point (rounding down). Only convoy ships that disengage in this manner count for victory purposes. | Transport Capacity Escaped | Game Result | |---|---| | None | Attackers Win. | | One | Attackers Marginal Win. | | Two | Convoy Marginal Win. | | Three or More | Convoy Win. | Note that if the attacking fleet disengages or is destroyed (with no remaining ships, deadfall torpedoes, or attack craft available), and at least one point of transport capacity has escaped or is still on the table, the game ends immediately and the defender is automatically victorious. The Third Armageddon War: If you are playing in a Third Armageddon War Campaign, you may use the variant scenario below called The Gauntlet, which represents a fleet of Imperial transport ships making a desperate run through Ork-infested space, in order to deliver critical supplies to the besieged worlds of the Armageddon Sector. ### The Gauntlet (Variant Scenario) Source: BFG:XR Rulebook, printed p.96. Campaign-specific variant of Convoy, for the Third Armageddon War Campaign. The ferocity and speed with which Ghazghkull's \"Waaagh!\" assailed the Armageddon sector left many worlds isolated, and left much of the Imperial Navy scattered. To ensure the sector did not become entirely strangled by the invading greenskins, many hundreds of daring convoy runs had to be made directly through Ork held space... The Gauntlet variant scenario uses all the same rules as Scenario Three (Convoy), with the following modifications:"
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 82 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Convoy\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-rearguard-attack",
+  "title": "Rearguard Attack",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Rearguard Attack\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "Agree on a points limit for the battle. The defender may spend up to this limit on their fleet, but must split at least 25% of its point value off as reinforcements. The attacker may only spend up to half the agreed points limit on their fleet.",
+  "forces": "Agree on a points limit for the battle. The defender may spend up to this limit on their fleet, but must split at least 25% of its point value off as reinforcements. The attacker may only spend up to half the agreed points limit on their fleet.",
+  "special_rules": [
+   "Battlezone: The attack could take place anywhere from the flare region all the way to deep space. Use any of the methods in section 39 to determine the battlezone and any appropriate celestial phenomena.",
+   "Set-up: Only the defender deploys their fleet. They must set up with all the ships facing the sunward table edge and at least 30cm from any long table edge and 60cm from the sunward table edge. Each defending ship or squadron must be set up at least 10cm away from all other defending ships or squadrons. Deployment diagram",
+   "First Turn: The attacker takes the first turn, moving their fleet onto the table from any table edge(s) of their choice.",
+   "Special Rules: For the first D6 turns, all the defender's ships suffer a -1 Leadership penalty to represent their reduced state of alert. Any reinforcements for the defender may enter the table from the sunward table edge on any turn, including Turn 1. If the reinforcing ships enter after Turn 1, they may be deployed up to 30cm along one of the long table edges for each turn after the first (as measured from the sunward table edge). For example, a Slaughter class cruiser enters as reinforcements on Turn 4, so it may be placed on the sunward table edge or up to 90cm away from it, along one of the long edges.",
+   "Game Length: The game lasts eight turns, or until one fleet disengages or is destroyed.",
+   "Victory Conditions: Both fleets score victory points as normal, and the fleet with the highest victory points total at the end of the game wins. Abaddon's 13th Black Crusade: If you are playing this scenario in a 13th Black Crusade Campaign, the Forces of Order will be the attackers, and the Forces of Disorder will be the defenders."
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 26 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Rearguard Attack\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-navigate-the-storm",
+  "title": "Navigate the Storm",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Navigate the Storm\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "The attacking player may spend up to 750 points on their fleet. The defending player may spend up to 1000 points on their fleet, and must take 10 transport capacity worth of convoy ships to represent the convoy their fleet is escorting through the storm.",
+  "forces": "The attacking player may spend up to 750 points on their fleet. The defending player may spend up to 1000 points on their fleet, and must take 10 transport capacity worth of convoy ships to represent the convoy their fleet is escorting through the storm.",
+  "special_rules": [
+   "Battlezone: Instead of using the normal battlezone rules, players take turns placing 8 warp rifts each, starting with the attacking player. Each warp rift must be at least 10cm from any other warp rift. Do not place any other celestial phenomena.",
+   "Set-up: Both players secretly set up their fleets in their respective deployment zones. You may use any suitable method to accomplish this, such as dividing the board with a tall screen or having players first privately sketch their ships' positions then deploy to match. Deployment zones and the exit point",
+   "First Turn: The attacker chooses whether to go first or second.",
+   "Special Rules: If an attacking ship fails to navigate a warp rift, it is not lost forever. Instead, during the attacker's end phase, they must do the following for each of their ships lost in the warp: choose a friendly or enemy capital ship already on the table and roll a D6. On a result of 2+, place the \"lost\" ship anywhere within 20cm of the target, facing any direction. Otherwise, the \"lost\" ship remains in the warp for another turn. Ships that arrive this way are materialising: they take no damage, do not interact with anything on the table, and can do nothing except move and turn. At the end of the attacker's movement phase, each materialising ship that is not in base contact with an enemy vessel returns to normal and must take a leadership test. If the test is failed, the ship's armaments function at half-strength until the end of the turn.",
+   "Game Length: The game lasts until victory conditions are met, or no transport capacity remains in play.",
+   "Victory Conditions: The attacking player needs to destroy at least 8 transport capacity worth of enemy ships and score at least 50% of the defending fleet's point value in victory points. Ships lost in warp rifts count towards this total, but those that evacuate via the exit point do not. The defending player needs to move at least 5 transport capacity and 25% of their fleet (by point total, ignoring crippled ships and squadrons) off the table via the exit point (see the deployment diagram). If only one player meets their objective, that player wins. Otherwise (both or neither do), the player that destroyed or evacuated the most transport capacity is the winner. If the players' totals are equal, the attacker wins. Flavour text: Every servant has his place, no matter how lowly or modest. To know it is his greatest comfort, to excel within it is his greatest solace, and his master's contentment is his greatest reward. Abaddon's 13th Black Crusade: If you are playing this scenario in a 13th Black Crusade Campaign, Chaos is the attacker and the Imperium is the defender. In this case, any Chaos ships that are lost in the warp are permanently transformed into daemonships (for the rest of the campaign), and must arrive via Warp Translation in the Chaos player's end phase rather than use the special rules of the scenario."
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 28 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Navigate the Storm\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-destroy-the-docks",
+  "title": "Destroy the Docks",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Destroy the Docks\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "The attacking player may spend up to 1500 points on their fleet, then must divide it into two forces with points values as equal as possible. The defender may only spend up to 750 points on their fleet, and cannot include any battleships. In exchange, the defender gains one fleet commander re-roll for free, along with 2 Space Stations, 1 Orbital Dock, 8 Orbital Mines, 1 Defence Monitor, and 2 System Escorts at no additional cost (Support Assets). The defender also chooses (separately from their fleet) eight of the following satellites in any mix desired: Orbital Weapons Platform, Orbital Defence Laser Platform, or Orbital Torpedo Launcher. These must be divided into two groups of four, referred to as the inner platforms and outer platforms respectively.",
+  "forces": "The attacking player may spend up to 1500 points on their fleet, then must divide it into two forces with points values as equal as possible. The defender may only spend up to 750 points on their fleet, and cannot include any battleships. In exchange, the defender gains one fleet commander re-roll for free, along with 2 Space Stations, 1 Orbital Dock, 8 Orbital Mines, 1 Defence Monitor, and 2 System Escorts at no additional cost (Support Assets). The defender also chooses (separately from their fleet) eight of the following satellites in any mix desired: Orbital Weapons Platform, Orbital Defence Laser Platform, or Orbital Torpedo Launcher. These must be divided into two groups of four, referred to as the inner platforms and outer platforms respectively.",
+  "special_rules": [
+   "Battlezone: Instead of using the normal battlezone rules, place a large planet in the centre of the table. Both players (starting with the attacker) then place an asteroid field anywhere outside the planet's gravity well (30cm from the marker's edge).",
+   "Set-up: The defending player starts by placing the orbital dock and two space stations anywhere within the planet's gravity well. Then, the defender places the outer platforms anywhere on the table (they do not need to be within a gravity well). The attacker then deploys one of their two forces within 10cm of a short table edge and deploys the other force within 10cm of the opposite table edge. The defender now places the inner platforms, system escorts, defence monitor, and orbital mines anywhere within the planet's gravity well. The remainder of the defender's forces are held in reserve and will arrive later.",
+   "First Turn: The attacker rolls 2D6 and the defender rolls 1D6. The player with the highest result chooses whether to go first or second.",
+   "Special Rules: The defender's reinforcements arrive at random. Roll a D6 for each ship and squadron in reserve at the start of the defender's turn and consult the chart below. For every two turns that a particular ship or squadron fails this roll, add a cumulative +1 modifier to all subsequent arrival rolls it makes. | Slowest Speed | 20cm or less | 21-29cm | 30cm+ | |---|---|---|---| | Arrives on a result of... | 5+ | 4+ | 3+ | Arriving reinforcements enter play from the table edge shown in the diagram below. Reinforcement edge, gravity well and attacker's deployment",
+   "Game Length: The game lasts for eight turns or until the attacking fleet has completely disengaged or been destroyed.",
+   "Victory Conditions: In order to win, the attacker must destroy both space stations, the orbital dock, all of the inner platforms, and at least 25% of the defender's reinforcement fleet (by point value). Otherwise, the defender wins. Abaddon's 13th Black Crusade: If you are playing in a 13th Black Crusade Campaign, this scenario may be used to represent the Chaos raid on Belis Corona (known as Above Belis Corona in previous editions of Battlefleet Gothic). In this case, the Forces of Disorder will be the attackers and the Forces of Order will be the defenders."
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 32 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Destroy the Docks\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-exterminatus",
+  "title": "Exterminatus!",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Exterminatus!\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "raid",
+  "generic": "yes",
+  "factions_required": "Agree on a points limit for the battle. Attacker: may spend up to the agreed limit on their fleet. For every 1,000 points (or portion thereof), the attacking player may nominate one of their capital ships to be an Exterminator, granting that ship an Armageddon weapon (replacing the ship's prow armament, if any). Alternatively, the attacking fleet may include a single Activated Blackstone Fortress as its Exterminator instead of refitting any capital ships (subject to the normal cost and restrictions in the General Fleet Support List; Support Assets). Defender: may spend up to the agreed limit on their fleet, plus an additional D6×10 points on planetary defences for every 500 points (or portion thereof) in their fleet. Keep in mind that the defender may also spend up to one third of their fleet's points on planetary defences (Support Assets).",
+  "forces": "Agree on a points limit for the battle. Attacker: may spend up to the agreed limit on their fleet. For every 1,000 points (or portion thereof), the attacking player may nominate one of their capital ships to be an Exterminator, granting that ship an Armageddon weapon (replacing the ship's prow armament, if any). Alternatively, the attacking fleet may include a single Activated Blackstone Fortress as its Exterminator instead of refitting any capital ships (subject to the normal cost and restrictions in the General Fleet Support List; Support Assets). Defender: may spend up to the agreed limit on their fleet, plus an additional D6×10 points on planetary defences for every 500 points (or portion thereof) in their fleet. Keep in mind that the defender may also spend up to one third of their fleet's points on planetary defences (Support Assets).",
+  "special_rules": [
+   "Battlezone: The defender determines whether the battle is fought in the primary or inner biosphere. Place a planet (D6: 1 = small, 2-5 = medium, 6 = large) no more than 150cm from any short table edge, as shown below. Use any method in section 39 to place additional celestial phenomena. Planet placement and deployment zones",
+   "Set-up: The defender has most of their fleet stationed near the planet, but several ships or squadrons are out on patrol and will arrive later. The defender must choose one capital ship or escort squadron to be away on patrol for every 500 points (or portion thereof) in their fleet. Set the chosen ships aside. The remainder of the defender's fleet may then be deployed anywhere on the table further than 30cm from a table edge. The attacker then sets up their entire fleet within 15cm of the short table edge furthest from the planet. Note: a separate low-orbit table is needed for this scenario (section 41).",
+   "First Turn: Each player rolls a D6. The player with the higher score chooses whether to go first or second.",
+   "Special Rules: The Exterminator(s) must enter low orbit to attack the planet. At the start of each turn that an Exterminator is within 45cm of the planet table edge, roll a D6. On a result of 4+ the ship successfully deploys its Armageddon weapon, destroying the planet! As a result of this threat, defending ships may always treat Exterminators as the closest enemy for the purpose of target priority. The defender's patrols arrive at random. Roll a D6 for each ship and squadron away on patrol at the start of the defender's turn and consult the chart below. Arriving patrols move onto the board from a random table edge, determined as shown below. Random arrival edge by D6 roll | Slowest Speed | 20cm or less | 21-29cm | 30cm+ | |---|---|---|---| | Arrives on a result of... | 5+ | 4+ | 3+ |",
+   "Game Length: The game lasts until the planet or all Exterminators are destroyed, or when one fleet disengages or is destroyed in its entirety.",
+   "Victory Conditions: If the planet is destroyed, the attacker wins. If all Exterminators are destroyed, the defender wins. Otherwise, whichever fleet holds the field at the end of the game is the winner. If you are playing in a campaign and the planet is destroyed, make a roll on the table below to determine the long-term consequences of the lost planet: | D6 Roll | Result | |---|---| | 1-3 | The system becomes uninhabited. Mark it as such on the subsector map. | | 4-6 | The system's primary world is destroyed but one or more other planets still bear life. Roll a D6 to see what the system's new primary planet is: 1-3 = agri-world, 4-6 = mining planet. | Note: If you are interested in playing out the ground portion of a planetary assault through a game of Warhammer 40,000 and/or Epic 40,000, each assault point is worth 2000 and 400 points, respectively (see the Planetary Assault scenario below for assault points). This ratio will create some truly impressive battles, but feel free to use a smaller one where appropriate for the players' collections. Flavour text: Heresy is like a tree, its roots lie in the darkness whilst its leaves wave in the sun and to those who suspect nought, it has an attractive and pleasing appearance. Truly, you can prune away its branches, or even cut the tree to the ground, but it will grow up again ever the stronger and ever more comely. Yet all awhile the root grows thick and black, gnawing at the bitter soil, drawing its nourishment from the darkness, and growing even greater and more deeply entrenched. Such is the nature of heresy, and this is why it is so hard to destroy, for it must be eradicated leaf, branch, trunk and root. It must be exorcised utterly or it will return all the stronger, time and time again, until it is too great to destroy. Then we are doomed., Prelude to The Abominatus Flavour text: \"We have arrived, and it is now that we perform our charge. In fealty to the God Emperor, our undying lord, and by the grace of the Golden Throne, I declare Exterminatus upon the Imperial world of Typhon Primaris. I hereby sign the death warrant of an entire world, and consign a million souls to oblivion. May Imperial justice account in all balance. The Emperor protects.\", Last transmission before the destruction of Typhon Primaris"
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 43 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Exterminatus!\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-alien-intervention",
+  "title": "Alien Intervention",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Alien Intervention\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "Agree on a points limit for the battle. The attacker may spend up to this limit on their fleet. The defender may spend up to 75% of the agreed points limit on their fleet, and up to 25% of the agreed limit on a separate fleet of allies of convenience chosen from a different faction (this fleet is entirely separate, built using its own fleet list). This fleet can also be controlled by a third player, if desired.",
+  "forces": "Agree on a points limit for the battle. The attacker may spend up to this limit on their fleet. The defender may spend up to 75% of the agreed points limit on their fleet, and up to 25% of the agreed limit on a separate fleet of allies of convenience chosen from a different faction (this fleet is entirely separate, built using its own fleet list). This fleet can also be controlled by a third player, if desired.",
+  "special_rules": [
+   "Battlezone: The attack could take place anywhere from the flare region all the way to deep space. Use any of the methods in section 39 to determine the battlezone and any appropriate celestial phenomena. In addition, you must include one planet and one drifting hulk (section 34; you may use any capital ship to represent the hulk) anywhere within 30cm of the table's centre.",
+   "Set-up: First, the defender deploys their entire fleet within 30cm of the table's centre line, as shown below. Each defending ship or squadron must be set up at least 10cm apart and facing in the same direction. The attacker then deploys their fleet anywhere within 20cm of either short table edge (divided in any way the attacker chooses). Deployment diagram",
+   "First Turn: The attacker rolls 2D6 and the defender rolls 1D6. The player with the highest total chooses whether to go first or second.",
+   "Special Rules: The defender's \"alien reinforcements\" are fickle, and will arrive randomly. Roll a D6 at the start of the defender's 2nd turn onward and consult the chart below. When the reinforcements arrive, the entire fleet enters from the long table edge of the controlling player's choice. | Turn Number | 2 | 3 | 4 | 5 | 6 | |---|---|---|---|---|---| | Alien fleet arrives on... | 4+ | 3+ | 2+ | 2+ | Auto |",
+   "Game Length: The game lasts eight turns, or until one side disengages or is destroyed.",
+   "Victory Conditions: Both fleets score victory points as normal, and the fleet with the highest victory points total at the end of the game wins. Note that all ships and squadrons from the \"alien reinforcements\" fleet are counted as part of the defender's forces for the purpose of scoring victory points. Flavour text: Trust not in their appearance, for the Eldar are as alien to good, honest men as the vile Tyranids and savage Orks. There is no understanding them for there is nothing to understand, they are a random force in the universe. Abaddon's 13th Black Crusade: If you are playing this scenario in a 13th Black Crusade Campaign, the Forces of Disorder are the attackers and the Forces of Order are the defenders, and the Eldar Corsairs represent the alien reinforcements."
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 32 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Alien Intervention\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-surprise-attack",
+  "title": "Surprise Attack",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Surprise Attack\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "Agree on a points limit for the battle. Both players may spend up to this limit on their fleets. In addition, the defender may spend an extra D6×10 points on planetary defences for every 500 points (or portion thereof) in their fleet.",
+  "forces": "Agree on a points limit for the battle. Both players may spend up to this limit on their fleets. In addition, the defender may spend an extra D6×10 points on planetary defences for every 500 points (or portion thereof) in their fleet.",
+  "special_rules": [
+   "Battlezone: The attack takes place in the primary or inner biosphere (defender's choice). Set up a planet in the middle of the table. The planet's size depends on the size of the battle: up to 500pts = small, 501-1500pts = medium, 1501pts or more = large. Use any method in section 39 to place additional celestial phenomena as desired.",
+   "Set-up: First, the defender must choose D3 ships or squadrons in their fleet to be on full alert. These ships may be deployed anywhere on the table at least 30cm from a table edge. The rest of the defending fleet is on standby. Ships and squadrons on standby must be deployed within 15cm of the planet, with all ships abeam of the planet's surface, as shown below. The attacking fleet does not deploy; it will move onto the table during the first turn. Full-alert and standby deployment",
+   "First Turn: The attacker goes first, choosing a table edge and moving their entire fleet onto the table from anywhere along that edge.",
+   "Special Rules: Ships and squadrons on standby may not move, shoot, launch ordnance, board, or make teleport attacks. However, they may attempt Brace for Impact orders, repair critical damage, and use their turrets against enemy ordnance. At the start of the defender's turn, each ship or squadron on standby may take a leadership test. Each ship or squadron that succeeds goes on full alert and may act normally, though it cannot use any special orders on that turn.",
+   "Game Length: The game lasts until one fleet disengages or is destroyed.",
+   "Victory Conditions: Both fleets score victory points as normal, and the fleet with the highest victory points total at the end of the game wins."
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 24 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Surprise Attack\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-planetary-assault",
+  "title": "Planetary Assault",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Planetary Assault\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "Agree on a points limit for the battle. Both players may spend up to this limit on their fleets. In addition, for every 500 points (or portion thereof) in the players' fleets, the attacker must take 2 transport capacity worth of convoy ships while the defender may spend an extra D6×10 points on planetary defences.",
+  "forces": "Agree on a points limit for the battle. Both players may spend up to this limit on their fleets. In addition, for every 500 points (or portion thereof) in the players' fleets, the attacker must take 2 transport capacity worth of convoy ships while the defender may spend an extra D6×10 points on planetary defences.",
+  "special_rules": [
+   "Battlezone: The defender determines whether the battle is fought in the primary or inner biosphere. Place a planet (D6: 1 = small, 2-5 = medium, 6 = large) no more than 150cm from any short table edge, as shown below. Use any method in section 39 to place additional celestial phenomena. Planet placement and deployment zones",
+   "Set-up: First, the defender must choose which ships and squadrons in their fleet are on patrol or on alert. Those on alert must be deployed within the planet's gravity well. For each ship or squadron on patrol, roll a D6. On a result of 1-3, that ship or squadron is placed by the attacker. Otherwise, it is placed by the defender. Ships on patrol must be deployed at least 30cm from a table edge, not within an area of celestial phenomena, and facing a direction of the defender's choice (regardless of who placed them). The attacker then sets up their entire fleet within 15cm of the short table edge furthest from the planet. Note: a separate low-orbit table is needed for this scenario (section 41).",
+   "First Turn: Each player rolls a D6. The player with the higher score chooses whether to go first or second.",
+   "Special Rules: At the start of the attacker's shooting phase, they may direct any of their capital ships and/or convoy vessels within 30cm of the planet table edge (excluding those that are in the process of boarding or being boarded) to assault the planet rather than fight normally. Ships attacking the planet must focus all their efforts on doing so and thus cannot shoot, launch ordnance, or make teleport attacks for the rest of the turn. For each ship that assaults the planet, the attacker scores a number of assault points equal to twice that ship's transport capacity. All capital ships are treated as having ½ a point of transport capacity at a minimum for this purpose, unless otherwise specified. Escort-sized convoy ships that land on the planet (section 41) may score on the same turn they do so (as if they were within 30cm of the planet table edge), but not on any subsequent turns. Furthermore, the defender will still score victory points for ships that disengage this way. Keep in mind that this scoring method is only for escort-sized vessels, capital ships cannot land!",
+   "Game Length: The game lasts until the attacker scores 10 or more assault points, or one fleet disengages or is destroyed.",
+   "Victory Conditions: Tally up the attacker's total assault points, adding +1 for every full 500 victory points they earned and subtracting 1 for every 500 victory points (or portion thereof) earned by the defender. If the attacker holds the field, each attacking capital ship and convoy ship on the table (not counting crippled ships) scores one final time (as described above). Look up the total result below: | Total | Result | |---|---| | 0-1 | Defender's Victory. | | 2-5 | Defender's Marginal Win. | | 6-9 | Attacker's Marginal Win. | | 10+ | Attacker's Victory. | Note: If you are interested in playing out the ground portion of a planetary assault through a game of Warhammer 40,000 and/or Epic 40,000, each assault point is worth 2000 and 400 points, respectively. (This ratio will create some truly impressive battles, but feel free to use a smaller one where appropriate for the players' collections.) Flavour text: \"When the people forget their duty they are no longer human and become something less than beasts. They have no place in the bosom of humanity nor in the heart of the Emperor. Let them die and be forgotten.\", Leto Barbaden, Governor of Salinas"
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 37 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Planetary Assault\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-escalating-engagement",
+  "title": "Escalating Engagement",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Escalating Engagement\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "Agree on a points limit for the battle. Both players may spend up to this limit on their fleets. Each player then gathers five contact markers (25×30mm triangular tokens with numbers on one side work best) and divides their fleet into divisions, each corresponding to one of their contact markers. Note which forces are assigned to each marker. There are no restrictions as to what ships can be in a division, but each division must have at least one ship or squadron assigned to it. Once a division moves onto the table, its ships may move normally; they are not constrained to stay together like a squadron.",
+  "forces": "Agree on a points limit for the battle. Both players may spend up to this limit on their fleets. Each player then gathers five contact markers (25×30mm triangular tokens with numbers on one side work best) and divides their fleet into divisions, each corresponding to one of their contact markers. Note which forces are assigned to each marker. There are no restrictions as to what ships can be in a division, but each division must have at least one ship or squadron assigned to it. Once a division moves onto the table, its ships may move normally; they are not constrained to stay together like a squadron.",
+  "special_rules": [
+   "Battlezone: The attack could take place anywhere from the flare region all the way to deep space. Use any of the methods in section 39 to determine the battlezone and any appropriate celestial phenomena.",
+   "Set-up: Both players must randomly select one contact marker (without showing their opponent the division it represents). These will be the players' starting forces. Each player then rolls a D6. The player with the higher score chooses whether to place their marker first or second. Contact markers may be placed anywhere on the table at least 30cm from the table edge and at least 60cm from an enemy contact marker. Once both markers have been placed, reveal the divisions they represent. The players then deploy those divisions' forces anywhere within 10cm of their respective markers, starting with whoever placed their contact marker last. Deployment diagram",
+   "First Turn: Each player rolls a D6. The player with the higher score chooses whether to go first or second.",
+   "Special Rules: In the end phase of each player's turn, that player randomly selects another one of their contact markers (again without showing their opponent the division it represents) and places it along a randomly rolled table edge according to the following restrictions: the marker cannot be placed within 60cm of any enemy ships; if there are friendly ships within 30cm of that table edge, the marker must be placed within 30cm of at least one of those ships. At the beginning of a player's turn, that player may try to bring additional ships into play by rolling a D6 for any of their contact markers already placed on a table edge and consulting the chart below: | Slowest Speed | Division arrives on\\ | |---|---| | 20cm or less | 5+ | | 21-29cm | 4+ | | 30cm+ | 3+ | If friendly ships are within 30cm of the contact marker, add +2 to the dice roll. If the division arrives successfully, each of its ships and squadrons must move onto the table from anywhere along the marker's table edge that is within 10cm of the marker. Then remove that division's contact marker from the game. Otherwise, the player may move that contact marker in either direction along its table edge, up to a distance equal to the speed of the slowest ship in the division.",
+   "Game Length: The game lasts until one fleet disengages or is destroyed.",
+   "Victory Conditions: Both fleets score victory points as normal, and the fleet with the highest victory points total at the end of the game wins."
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 36 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Escalating Engagement\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-fleet-engagement",
+  "title": "Fleet Engagement",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Fleet Engagement\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "Agree on a points limit for the battle. Both players may spend up to this limit on their fleets. For this scenario, ignore the usual rules for determining the attacker and defender; this will be decided by the set-up rules instead.",
+  "forces": "Agree on a points limit for the battle. Both players may spend up to this limit on their fleets. For this scenario, ignore the usual rules for determining the attacker and defender; this will be decided by the set-up rules instead.",
+  "special_rules": [
+   "Battlezone: The attack could take place anywhere from the flare region all the way to deep space. Use any of the methods in section 39 to determine the battlezone and any appropriate celestial phenomena.",
+   "Set-up: Each player secretly chooses one of the following formations for their fleet and writes it down. Reveal the opposing fleet's formations simultaneously and then compare the two formations on the table below to determine the attacker and defender, as well as which battle set-up to use. Sphere: This formation attempts to spread the fleet so that it envelops the enemy, surrounding it as the sphere closes in. It is vulnerable to the wedge formation however, which can break through the closing net. Wedge: This formation keeps the fleet closely packed together for mutual support and allows it to storm through thinly-spread opponents. However, it offers no flexibility against the cross formation. Cross: This formation spreads its ships out to run parallel with the enemy fleet, keeping them abeam for an extended engagement. The cross may be engulfed by the sphere formation, however. | Your Choice \\\\ Opponent's Choice | Sphere | Wedge | Cross | |---|---|---|---| | Sphere | B | A (Atk) / C (Atk) | A (Atk) / D (Atk) | | Wedge | A (Def) / C (Def) | D (Atk) / D (Def) | B | | Cross | A (Def) / D (Def) | B | B | Where the table shows two possible results (e.g. \"A (Atk) / C (Atk)\"), each player must roll a D6 and apply the following modifiers: | The Fleet With the... | Adds | |---|---| | Fastest ship (by Speed characteristic) | +1 | | Best commander (by Ld characteristic) | +1 | | Most escorts | +1 | The player with the higher score chooses which of the two set-up diagrams to use (A to D, below). Note that the choosing player always uses the formation comparison that applies to their own fleet. For example, if the choosing player is using the wedge formation and their opponent is using sphere formation, they will be the defender in their choice of either set-up A or set-up C. Alternatively, if both players are using the wedge formation, the choosing player decides whether they will be the attacker or the defender in set-up D. Once the proper set-up configuration has been determined, both players roll a further D6. Starting with whoever rolled the lowest, players alternate placing one ship or squadron in their respective deployment zones until all forces have been placed. The players' deployments are also subject to the following rules: Divisions: Some set-ups may split a fleet's deployment zone into several divisions. When this happens, the fleet must deploy at least one ship or squadron in each available division. Approach Angle: Each set-up diagram has arrows indicating the approach angles for the opposing fleets. As ships are deployed, they must be oriented so that they are facing in the same direction as the arrow in their division. Set-up A Set-up B Set-up C Set-up D",
+   "First Turn: Each player rolls a D6. The player with the higher score chooses whether to go first or second.",
+   "Game Length: The game lasts until one fleet disengages or is destroyed.",
+   "Victory Conditions: Both fleets score victory points as normal, and the fleet with the highest victory points total at the end of the game wins. Flavour text: I have seen with mine own eyes many long and terrible wars. I have met brave men and good men whose deaths have weighed heavily upon my soul. On Anathasia I was witness to the Conquests of Zhar and the burning ruins of Ramnion haunt me still. On Badab I watched as the Tyrant's own fortress fell in dark ruin after so many years of unholy war. Even then I was not glad, for too many had fallen who were needed elsewhere. Too many lives extinguished whilst our enemies grew ever more powerful. Yet in all my many years I have never seen a sight as terrible as that great battle at the Gates of Athan. That horde of Chaos came on as a sea of blood that stretched from horizon to horizon without end. Over it hung a stink of death, a black cloud of evil which tainted the sky with its obscenity. I cannot think of it still without terror, and must endure a moment's panic to write even these few words. Even so, the Eldar did not flinch but stood their ground with a determination that exceeded human resolve as the strength of steel outmatches mortal flesh. And that was when I witnessed for the first and only time the strange secret of that race, seeing then what few humans have seen, the thing beyond human comprehension, the great daemon that is the Avatar of the Eldar., Historicus Ostalan Varus"
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 64 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Fleet Engagement\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
+  "id": "bk-macharias-end",
+  "title": "Macharia's End",
+  "source": "BFG:XR companion booklet, Scenarios section",
+  "pages": "Booklet, Scenarios section: \"Macharia's End\"",
+  "author": "Not stated in the booklet",
+  "in_booklet": "yes",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "This battle is fought between the defending Imperial Navy and an attacking Chaos armada at the conclusion of Abaddon's 13th Black Crusade. The Chaos player may spend up to 1500 points on their fleet in addition to including the Planet Killer at no cost. The Imperial player may spend up to 2000 points on their fleet, of which 500 points may be split off as the fleet's vanguard.",
+  "forces": "This battle is fought between the defending Imperial Navy and an attacking Chaos armada at the conclusion of Abaddon's 13th Black Crusade. The Chaos player may spend up to 1500 points on their fleet in addition to including the Planet Killer at no cost. The Imperial player may spend up to 2000 points on their fleet, of which 500 points may be split off as the fleet's vanguard.",
+  "special_rules": [
+   "Battlezone: The battle takes place over Macharia, located in the system's primary biosphere. Place Macharia itself (a medium planet) in the centre of the Imperial player's short table edge, as shown below. Randomly generate any other celestial phenomena appropriate to the battlezone.",
+   "Set-up: First, the Imperial player deploys their main fleet (without the vanguard) within 20cm of their short table edge (the same side as the planet Macharia). The Chaos player then sets up their whole fleet except the Planet Killer within 10cm of their short table edge (on the other side of the board). The Imperial player may then deploy their vanguard forces anywhere within 5cm of the centreline dividing the Imperial and Chaos sides of the table. Deployment diagram",
+   "First Turn: The Imperial player takes the first turn. At the start of the first Chaos turn, the Planet Killer must move onto the board from the Chaos player's short table edge.",
+   "Special Rules: This scenario uses some additional special rules for the Planet Killer and its Armageddon Gun in conjunction with its rules found in the Chaos faction list. No Retreat: Abaddon is committed to his course; if the Planet Killer would disengage, treat it as being destroyed instead. Armageddon Overcharge: For this scenario, the Planet Killer needs to overcharge its main weapon in order to deal the deathblow to Macharia. While it can use this weapon normally if desired, it must overcharge the weapon in order to win the game. At the start of the Chaos player's turn, they may decide whether or not to begin the charge-up sequence for the Armageddon Gun. If they do, place a charge counter (such as a coin) next to the Planet Killer. Add another counter at the start of each subsequent Chaos turn. Once 3 counters have been accumulated the gun must fire during the Shooting Phase. While Overcharging the Gun: The Planet Killer cannot turn, attempt special orders, or fire its lances while charging, but it gains an additional +2 shields. Once started, the charging process cannot be stopped. Firing the Overcharged Gun: Place the Nova Cannon template so that it is touching the Planet Killer's stem, then move it directly ahead 60cm (just like firing it normally, but with shorter range). If any part of the template passes over any ship's base, that ship is completely destroyed. If the hole in the centre of the template touches Macharia, the planet is obliterated and the game is over. Recharging: If for some reason you manage to miss Macharia with the overcharged blast (how did you do that?!), the Planet Killer must pass two Reload Ordnance special orders across two consecutive turns to bring the weapon back online. During this time, it can do nothing except move (and attempt to Reload Ordnance). Game Length & Victory Conditions. The game lasts until Chaos wins by destroying Macharia, or the Imperial Navy wins by crippling or destroying the Planet Killer."
+  ],
+  "xr_dependencies": [
+   "Booklet scenario, rules authority (XR)"
+  ],
+  "xr_conflicts": [
+   "No conflict: the booklet is the rules authority for this scenario. Factions and generic flag were not checked against the forces text."
+  ],
+  "missing_or_unclear": [],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "Booklet section, 32 lines",
+  "notes": "Booklet entry, quoted from the Scenarios section of the companion booklet (section \"Macharia's End\"). Wording is the booklet's own; no XR check applies because the booklet is the rules authority. Catalogued so that the scenario list is complete (Tactica Voidis overlap item T5).",
+  "summary": "Booklet scenario. See the entry for the quoted rules."
+ },
+ {
   "id": "dd-hunter-prey",
   "title": "Hunter-Prey",
   "source": "Project Distant Darkness Main (Revival)",
@@ -6148,8 +6682,8 @@
  {
   "id": "tv-pirate-hulks-revised",
   "title": "Pirate Hulks (Tactica Voidis version, untitled in Tactica)",
-  "source": "Tactica Voidis (printed p.259, PDF p.260, scenario 164; the source line says Warp Rift 26)",
-  "pages": "Tactica Voidis, printed p.259 (PDF p.260)",
+  "source": "Tactica Voidis (printed p.259, PDF p.260, scenario 164; source line reads Warp Rift #28)",
+  "pages": "Tactica Voidis, printed p.259 (PDF p.260), checked on the page image",
   "author": "S.A.N.G.",
   "in_booklet": "no",
   "type": "battle",
@@ -6171,17 +6705,16 @@
    "The fighter to-hit rules are the source's own (Warp Rift 27) and differ from the booklet's attack craft rules. XR check deferred (owner instruction)."
   ],
   "missing_or_unclear": [
-   "The source line says Warp Rift 26, but the Warp Rift 26 text does not contain this scenario. Warp Rift 28 is the matching text. Shelved for the attribution (review/tactica_voidis_scan_2026-12-11.md, item T1).",
-   "The Tactica introduction and the worked example are not in the Warp Rift 28 text. Whether the rules differ between the two copies is not compared. Shelved (T2).",
-   "The text is read from OCR and has not been checked against the page image. Shelved (T3).",
-   "No title is printed in Tactica. \"Pirate Hulks\" comes from the duplicates list, as in the Warp Rift 28 entry. Shelved with the title question."
+   "Tactica's victory paragraph adds boarding (assault boat counters, hit and run modifiers). The boarding rules it refers to are not defined in the scenario. Shelved (T2).",
+   "The Tactica introduction and the worked example are not in the Warp Rift 28 text. Whether the other rules differ between the two copies is not compared. Shelved (T2).",
+   "No title is printed in Tactica. \"Pirate Hulks\" comes from the duplicates list, as in the Warp Rift 28 entry. Shelved (T4)."
   ],
   "diagram": "none",
   "ocr": "partly",
   "length": "about 2 pages",
-  "notes": "Revised copy of wr-pirate-hulks-scenario-2 (Warp Rift 28, Drifting Hulks). The set-up, the 5+ armour and 8 hits, and the elite-squadron fighter rules match. Tactica adds an introduction (\"A short mini-scenario to be played while waiting for, or between, games\") and a worked example, and gives the source as Warp Rift 26. The Warp Rift 26 text layer, its pages 30-36 included, does not contain this scenario, so the attribution is unconfirmed. Duplicates table row 259 called this \"Pirate Hulks\".",
+  "notes": "Revised copy of wr-pirate-hulks-scenario-2 (Warp Rift 28, Drifting Hulks). The set-up, the 5+ armour and 8 hits, and the elite-squadron fighter rules match. Tactica adds an introduction, a worked example, and a victory paragraph that Warp Rift 28 does not have: \"You can also try taking the enemy hulk by boarding actions, adding assault boat counters and modifying hit and run attacks into some kind of boarding action.\" Tactica gives the source as Warp Rift #28 (image check). Duplicates table row 259.",
   "group": "Warp Rift (issues 5-50)",
-  "ocr_note": "Read from OCR of a page with no text layer. Numbers and rules text are not yet checked against the image."
+  "ocr_note": "Read from OCR, then checked against the page image for the source line and the victory text. Other numbers are from OCR."
  },
  {
   "group": "BFG Tournament Mission Pack (AdeptiCon 2007-2010; booklet by Paolo Barbero)",
@@ -8328,7 +8861,7 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 3 pages",
-  "notes": "The third scenario of the Black Star Express set (The Spreading War pt.2). Tactica Voidis: 'Planetary Assault' is listed as probably a duplicate, not found by title in the library text (row 268). Index lists the set at pages 19-22.",
+  "notes": "The third scenario of the Black Star Express set (The Spreading War pt.2). Tactica Voidis: 'Planetary Assault' is listed as probably a duplicate, not found by title in the library text (row 268). Index lists the set at pages 19-22. Tactica Voidis prints the heading \"PLANETARY ASSAULT\" with the source line Warp Rift #29 (OCR, Tactica PDF p.269).",
   "group": "Warp Rift (issues 5-50)"
  },
  {
@@ -8416,7 +8949,7 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 4 pages (both twin raids and the set-up)",
-  "notes": "The fifth entry of The Spreading War pt.2 is a pair of linked raids. Warp Rift 29 prints no title for them and calls them 'First and Second Scenario'; the names 'Ork Twin Raids One' and 'Two' come from the Tactica Voidis contents page (see review/source_check_2026-12-11.md). Tactica Voidis: both are probable duplicates, not found by title in the library text (rows 271 and 272). The fifth entry's introduction is on page 26; the scenarios are on pages 26-27. The scenario entry is the first of the pair.",
+  "notes": "The fifth entry of The Spreading War pt.2 is a pair of linked raids. Warp Rift 29 prints no title for them and calls them 'First and Second Scenario'; the names 'Ork Twin Raids One' and 'Two' come from the Tactica Voidis contents page (see review/source_check_2026-12-11.md). Tactica Voidis: both are probable duplicates, not found by title in the library text (rows 271 and 272). The fifth entry's introduction is on page 26; the scenarios are on pages 26-27. The scenario entry is the first of the pair. Tactica Voidis prints the heading \"ORK TWIN RAIDS ONE\" with the source line Warp Rift #29 (image check, Tactica PDF p.272), so the title is printed in a published copy.",
   "group": "Warp Rift (issues 5-50)"
  },
  {
@@ -8455,7 +8988,7 @@
   "diagram": "none",
   "ocr": "no",
   "length": "about 2 pages",
-  "notes": "Second of the pair of linked Ork twin raids (The Spreading War pt.2). Tactica Voidis: 'Ork Twin Raids Two' is a probable duplicate, not found by title (row 272). The planet-based scenario uses Blue Rulebook pages; they are not in the library.",
+  "notes": "Second of the pair of linked Ork twin raids (The Spreading War pt.2). Tactica Voidis: 'Ork Twin Raids Two' is a probable duplicate, not found by title (row 272). The planet-based scenario uses Blue Rulebook pages; they are not in the library. Tactica Voidis prints the heading \"ORK TWIN RAIDS TWO\" with the source line Warp Rift #29 (image check, Tactica PDF p.273).",
   "group": "Warp Rift (issues 5-50)"
  },
  {

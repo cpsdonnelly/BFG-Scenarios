@@ -21,7 +21,7 @@ Update 2026-12-11: the whole book is now OCRed (`ocr_pages/Tactica_Voidis/`). Ea
 | Probably duplicate (title not found in library text) | 6 |
 | NEW | 3 |
 
-202 listed scenarios in all. Three have no other source in the library. Six more (the Ork raid scenarios) could not be placed by title and need a look at Warp Rift 28 and 29.
+202 listed scenarios in all. Three have no other source in the library. The six Ork and Planetary Assault rows were placed in Warp Rift 28 and 29 by image check (see review/tactica_voidis_scan_2026-12-11.md, T6).
 
 ## Not found elsewhere
 
@@ -195,18 +195,18 @@ Points of Interest (printed p.74, scenario 43, both fleets up to 750 points, Con
 | Warp Rift | 255 | Darkening Technology Raid | Duplicate (OCR text overlap 65%: reprint) | WR 25 |
 | Warp Rift | 257 | Looting the Hulk: Race for the Hulk | Duplicate (word overlap 95%, number overlap 100%: reprint) | WR 28 |
 | Warp Rift | 258 | Looting the Hulk: The Perimeter | Duplicate (word overlap 94%, number overlap 93%: reprint) | WR 28 |
-| Warp Rift | 259 | Pirate Hulks | Revised copy (text read from OCR; see tv-pirate-hulks-revised) | Warp Rift 28 (Drifting Hulks), Scenario 2; Tactica gives the source as Warp Rift 26, which does not contain it |
-| Warp Rift | 260 | Ork Convoy Raid | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
-| Warp Rift | 261 | Ork Station Raid | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
+| Warp Rift | 259 | Pirate Hulks | Revised copy (text read from OCR; see tv-pirate-hulks-revised) | Warp Rift 28 (Drifting Hulks), Scenario 2; Tactica's source line reads Warp Rift #28 (image check) and adds a boarding victory paragraph |
+| Warp Rift | 260 | Ork Convoy Raid | Duplicate (image checked: source line Warp Rift #28, heading matches) | Warp Rift 28 (Raid First Scenario, wr-spreading-war-raid-1-convoy) |
+| Warp Rift | 261 | Ork Station Raid | Duplicate (image checked: source line Warp Rift #28, heading matches) | Warp Rift 28 (Raid Second Scenario, wr-spreading-war-raid-2-orbital) |
 | Warp Rift | 262 | Imperial Counter-Strike | Duplicate (word overlap 92%, number overlap 96%: reprint) | WR 28 |
 | Warp Rift | 264 | Death and Glory! | Duplicate (word overlap 93%, number overlap 100%: reprint) | WR 28 |
 | Warp Rift | 265 | Rear Guard Action | Duplicate (word overlap 95%, number overlap 100%: reprint) | WR 28 |
 | Warp Rift | 266 | Down the Slot | Duplicate (word overlap 93%, number overlap 100%: reprint) | WR 29 |
 | Warp Rift | 267 | Wrecking Yard | Duplicate (word overlap 92%, number overlap 100%: reprint) | WR 29 |
-| Warp Rift | 268 | Planetary Assault | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
+| Warp Rift | 268 | Planetary Assault | Duplicate (OCR: source line Warp Rift #29, heading matches) | Warp Rift 29 (wr-planetary-assault-spreading-war) |
 | Warp Rift | 269 | Take the Stations! | Duplicate (word overlap 95%, number overlap 98%: reprint) | WR 29 |
-| Warp Rift | 271 | Ork Twin Raids One | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
-| Warp Rift | 272 | Ork Twin Raids Two | Probably duplicate (title not found in library text) | Most likely Warp Rift 28 or 29 (The Spreading War); verify against the page images |
+| Warp Rift | 271 | Ork Twin Raids One | Duplicate (image checked: source line Warp Rift #29, heading matches) | Warp Rift 29 (wr-ork-twin-raids-1) |
+| Warp Rift | 272 | Ork Twin Raids Two | Duplicate (image checked: source line Warp Rift #29, heading matches) | Warp Rift 29 (wr-ork-twin-raids-2) |
 | Warp Rift | 273 | Battles in the Warp | Duplicate (word overlap 96%, number overlap 100%: reprint) | WR 30 |
 | Warp Rift | 274 | Engagement Variant | Duplicate by title (word overlap 90%, number overlap 86%: differences possible, check page) | WR 32 |
 | Warp Rift | 276 | Contact! | Duplicate by title (word overlap 88%, number overlap 97%: differences possible, check page) | WR 32 |
