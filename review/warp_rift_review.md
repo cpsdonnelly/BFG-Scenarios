@@ -680,4 +680,20 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR285. The Corpse.** What: Destroying teams: 'on a roll of 5 D3 ... on a roll of 6 D6' is printed; the source does not say whether one roll is made per hit, or whether a 1-4 result does nothing. Read as one roll per hit, with 1-4 doing nothing. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 285.
+## Scavengers Assemble (Warp Rift 50, November 2026 (file WarpRift50.pdf), PDF p. 38 (printed 38))
+
+**WR286. Scavengers Assemble.** What: Attacker and defender: 'the attacker gets the first turn' is printed, but the scenario does not say how the attacker is chosen. The set-up only has the dice roll for the table edge. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR287. Scavengers Assemble.** What: Blast markers: 'place 4d6 blast markers' is printed. The source does not say whether this means roll four dice and place that many (4 to 24), or some other count. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR288. Scavengers Assemble.** What: Token VP: '1d6 x 10 victory points from each token' does not say whether the 1d6 is rolled once for each token or once for the total. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR289. Scavengers Assemble.** What: Tie on the set-up roll: the source does not say what happens if both players roll the same number. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR290. Scavengers Assemble.** What: Token placement order: 'starting from the same player as before' does not say which player placed first before, since the set-up has the higher roller choosing the edge and then placing ships. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR291. Scavengers Assemble.** What: Controlling the battlefield: 'the fleet that controls the battlefield at the end of the game' is printed; the source does not define control. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR292. Scavengers Assemble.** What: Deployment zone diagram: the zones are drawn 30cm deep with a 60cm central band, and a '30cm' label on the right side. The right-hand label is not clearly tied to a dimension on the printed diagram. Checked against the image; shelved for confirmation. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 292.

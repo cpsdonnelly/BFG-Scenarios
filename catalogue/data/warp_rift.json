@@ -2257,5 +2257,51 @@
   "ocr": "no",
   "length": "about 2 pages of rules text",
   "notes": "Warp Rift 49 (June 2026). The background sentence on PDF p.39 is not transcribed. The corpse is a model on a 60mm base, not a printed profile; no map. Art not used."
+ },
+ {
+  "id": "wr-scavengers-assemble",
+  "title": "Scavengers Assemble",
+  "source": "Warp Rift 50, November 2026 (file WarpRift50.pdf)",
+  "pages": "PDF p. 38 (printed 38)",
+  "author": "Benitzcvf",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "yes",
+  "factions_required": "any",
+  "forces": "Agree to a point limit. Both players may spend to the full limit.",
+  "special_rules": [
+   "Battlezone: set up a 180cm x 120cm table if possible. The scenario takes place in Outer Reaches. Before rolling for celestial phenomena, place 4d6 blast markers in the centre of the table to represent a destroyed capital ship or space station. These blast markers are subject to removal at each player's end step as normal. Then randomise or otherwise place celestial phenomena in a mutually agreed fashion, leaving at least a 20cm gap between any celestial phenomenon and the centre of the table.",
+   "Set-up: after the battlezone is determined, both players roll a 1d6. The player who rolls the higher may choose from which long table edge they wish to start, and then begins deploying one escort squadron or capital ship. Players then alternate on deploying until all ships have been placed.",
+   "Loot tokens: when both fleets are deployed, 10 tokens are placed on the table to represent the loot left by the destroyed ship. Each player is to place 5 tokens on their opponent's side of the table, so that each token is at least 10cm away from any other such token, table edge or celestial phenomenon. Players alternate on placing tokens until all have been placed, starting from the same player as before. Size of the tokens should not be larger than an ordnance marker, but smaller is fine. Use whatever is available at the moment.",
+   "Deployment zones: Deployment Zone 1 and Deployment Zone 2 are each 30cm deep, along the long table edges, with a 60cm central band between them (as printed in the diagram).",
+   "First turn: the attacker gets the first turn.",
+   "Game length: the game continues until one fleet disengages or is destroyed.",
+   "Victory conditions: the fleet with the highest victory points total wins. Both fleets gain victory points as normal and may gain additional victory points from the tokens collected.",
+   "Picking up tokens: when any ship's base overlaps with a token, it may choose to pick it up, unless it is on All Ahead Full special orders. If a ship that has collected any tokens is destroyed, the tokens it collected are lost and removed from play.",
+   "End of game: when the game ends, both fleets gain 1d6 x 10 victory points from each token their ships still hold, including those held by disengaged ships. The fleet that controls the battlefield at the end of the game automatically gains any tokens left unclaimed."
+  ],
+  "xr_dependencies": [
+   "Outer Reaches battlezone and celestial phenomena (booklet core rules; not checked)",
+   "Blast markers and end-step removal (booklet core rules; not checked)",
+   "All Ahead Full special orders (booklet 00_core-rules.md, 'All Ahead Full'; not checked)",
+   "Ordnance marker size (booklet core rules; not checked)",
+   "Disengaging (booklet core rules; not checked)"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Attacker and defender: 'the attacker gets the first turn' is printed, but the scenario does not say how the attacker is chosen. The set-up only has the dice roll for the table edge. Shelved.",
+   "Blast markers: 'place 4d6 blast markers' is printed. The source does not say whether this means roll four dice and place that many (4 to 24), or some other count. Shelved.",
+   "Token VP: '1d6 x 10 victory points from each token' does not say whether the 1d6 is rolled once for each token or once for the total. Shelved.",
+   "Tie on the set-up roll: the source does not say what happens if both players roll the same number. Shelved.",
+   "Token placement order: 'starting from the same player as before' does not say which player placed first before, since the set-up has the higher roller choosing the edge and then placing ships. Shelved.",
+   "Controlling the battlefield: 'the fleet that controls the battlefield at the end of the game' is printed; the source does not define control. Shelved.",
+   "Deployment zone diagram: the zones are drawn 30cm deep with a 60cm central band, and a '30cm' label on the right side. The right-hand label is not clearly tied to a dimension on the printed diagram. Checked against the image; shelved for confirmation."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 1 page of rules text, with a dimensioned deployment diagram",
+  "notes": "Warp Rift 50 (November 2026). The scenario background is not transcribed. The page image shows a photo of a game in progress; not used. The deployment diagram is dimensioned and is checked against the image."
  }
 ]
