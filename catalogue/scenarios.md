@@ -1459,7 +1459,7 @@ Imperial convoy vs Ork (index summary: optional Running Battles). Already in the
 
 #### Parol's Bait (`m14-parols-bait`)
 
-*BFG Magazine 14, Magazine 14, printed p.8 (PDF p.10). Author: Battlefleet Armageddon (Magazine 14). Type: battle. Generic: yes. Factions: any. In booklet: variant. OCR: yes (Booklet scenario; short entry only.). Diagram: none. Rules text: about 1 page.*
+*BFG Magazine 14, Magazine 14, printed p.8 (PDF p.10). Author: Battlefleet Armageddon (Magazine 14). Type: battle. Generic: yes. Factions: any. In booklet: variant. OCR: yes (Booklet scenario; short entry only.). Diagram: simple. Rules text: about 1 page.*
 
 Already in the booklet as a variant of The Bait.
 
@@ -1641,7 +1641,7 @@ The Prath Veil campaign, played along a storyline with the scenarios fixed in or
 
 #### Battle 1: Reconnaissance Run of Antioc (Elaysion) (`m18-elaysion-battle-1-reconnaissance`)
 
-*BFG Magazine 18, Magazine 18, printed p.6-7 (PDF p.6-7). Author: Nate Montes. Type: campaign-linked. Generic: no. Factions: Imperial vs Chaos (historical; campaign battle 1). In booklet: no. OCR: no (Text layer reads cleanly; fleet lists are shelved for a page-image check.). Diagram: none. Rules text: about 1 page (campaign version).*
+*BFG Magazine 18, Magazine 18, printed p.6-7 (PDF p.6-7). Author: Nate Montes. Type: campaign-linked. Generic: no. Factions: Imperial vs Chaos (historical; campaign battle 1). In booklet: no. OCR: no (Text layer reads cleanly; fleet lists are shelved for a page-image check.). Diagram: simple. Rules text: about 1 page (campaign version).*
 
 A replay of the Antioc Reconnaissance Run from BFG Magazine 8 (m08-antioc-1), inside the campaign, with the dispersed Imperial fleet. The article says the Imperial player is heavily outnumbered, and the Chaos player must win fast or be worn down over time. Scenario set-up and rules are those of the original scenario (see m08-antioc-1).
 
@@ -1664,7 +1664,7 @@ A replay of the Antioc Reconnaissance Run from BFG Magazine 8 (m08-antioc-1), in
 
 #### Battle 2: Evacuation of Guidus Prime (Elaysion) (`m18-elaysion-battle-2-evacuation`)
 
-*BFG Magazine 18, Magazine 18, printed p.8-9 (PDF p.8-9). Author: Nate Montes. Type: campaign-linked. Generic: no. Factions: Imperial vs Chaos (historical; campaign battle 2). In booklet: no. OCR: no (Text layer reads cleanly; fleet lists are shelved for a page-image check.). Diagram: none. Rules text: about 2 pages.*
+*BFG Magazine 18, Magazine 18, printed p.8-9 (PDF p.8-9). Author: Nate Montes. Type: campaign-linked. Generic: no. Factions: Imperial vs Chaos (historical; campaign battle 2). In booklet: no. OCR: no (Text layer reads cleanly; fleet lists are shelved for a page-image check.). Diagram: simple. Rules text: about 2 pages.*
 
 A replay of the Evacuation of Guidus Prime from BFG Magazine 4 (m04-evacuation), inside the campaign, with the dispersed Chaos fleet. The article describes transports: standard transports are worth victory points, and heavy transports from the 2002 Annual are extrapolated at 20 points each. No more than one heavy transport for every three standard Imperial transports may be used, and no more than three of the other special transport types from BFG Magazine 4; special transports from the 2002 Annual may be used if their cost is taken from the defending fleet list. Q-ships and armed freighters are included in the transport list.
 
@@ -1688,7 +1688,7 @@ A replay of the Evacuation of Guidus Prime from BFG Magazine 4 (m04-evacuation),
 
 #### Battle 3: Liberation of Centris (Elaysion) (`m18-elaysion-battle-3-centris`)
 
-*BFG Magazine 18, Magazine 18, printed p.10 (PDF p.10). Author: Nate Montes. Type: battle. Generic: yes. Factions: Imperial vs Chaos (quick skirmish; campaign battle 3). In booklet: no. OCR: no (Text layer reads cleanly; fleet lists are shelved for a page-image check.). Diagram: none. Rules text: about 0.5 page.*
+*BFG Magazine 18, Magazine 18, printed p.10 (PDF p.10). Author: Nate Montes. Type: battle. Generic: yes. Factions: Imperial vs Chaos (quick skirmish; campaign battle 3). In booklet: no. OCR: no (Text layer reads cleanly; fleet lists are shelved for a page-image check.). Diagram: simple. Rules text: about 0.5 page.*
 
 A quick skirmish between small forces inside the campaign. The article recommends Cruiser Clash as the base scenario because of its simplicity, and says a raid scenario can be used instead. Renown is adjusted after the battle, fleets can move between systems, and repairs and appeals take place as in the campaign.
 
@@ -1763,7 +1763,7 @@ Battlezone: Sy'Lklell in the primary biosphere. A medium planet is set on the ta
 
 #### Death of the Governor (`nem-death-governor`)
 
-*Book of Nemesis, printed p.40 (PDF p.42). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: campaign-linked. Generic: no. Factions: any (Imperial defender). In booklet: no. OCR: no. Diagram: none. Rules text: about 0.5 page.*
+*Book of Nemesis, printed p.40 (PDF p.42). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: campaign-linked. Generic: no. Factions: any (Imperial defender). In booklet: no. OCR: no. Diagram: simple. Rules text: about 0.5 page.*
 
 A small fast force must land strike squads on the Governor's palace. The attack is a hit-and-run on the palace (0 hits, no shields, 2 turrets, cannot be destroyed) that succeeds on a 4+. The defender wins if the Governor lives at the end of turn 6 or the attacker is destroyed or disengaged.
 
@@ -1791,7 +1791,7 @@ A small fast force must land strike squads on the Governor's palace. The attack 
 
 #### Guns of Naravona (`nem-guns-naravona`)
 
-*Book of Nemesis, printed p.41 (PDF p.43). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: campaign-linked. Generic: no. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 0.4 page.*
+*Book of Nemesis, printed p.41 (PDF p.43). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: campaign-linked. Generic: no. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 0.4 page.*
 
 The attacker must destroy the Naravona Battlestation, which guards a passage; no terrain in the middle of the table. On a 4+ the attacker deploys one of the defender's ships or squadrons.
 
@@ -1817,7 +1817,7 @@ The attacker must destroy the Naravona Battlestation, which guards a passage; no
 
 #### Shadow of the Comet (`nem-shadow-comet`)
 
-*Book of Nemesis, printed p.42 (PDF p.44). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: campaign-linked. Generic: no. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 0.5 page.*
+*Book of Nemesis, printed p.42 (PDF p.44). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: campaign-linked. Generic: no. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 0.5 page.*
 
 The attackers use a comet as cover to approach a Mechanicus base. While every attacking ship is within 10cm of the comet and has not opened fire or gone on special orders, the defenders cannot attack them. Detection on a D6 of 6 (+1 if a defender is within 10cm of an attacker) at the start of each defender turn. The attacker wins by boarding the Orbital Command Center and disengaging one ship.
 
@@ -1844,7 +1844,7 @@ The attackers use a comet as cover to approach a Mechanicus base. While every at
 
 #### Line of Gehenna (`nem-line-gehenna`)
 
-*Book of Nemesis, printed p.43 (PDF p.45). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: campaign-linked. Generic: no. Factions: Chaos attacker with a Chaos Space Hulk; Imperial defender. In booklet: no. OCR: no. Diagram: none. Rules text: about 0.5 page.*
+*Book of Nemesis, printed p.43 (PDF p.45). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: campaign-linked. Generic: no. Factions: Chaos attacker with a Chaos Space Hulk; Imperial defender. In booklet: no. OCR: no. Diagram: simple. Rules text: about 0.5 page.*
 
 A Chaos Space Hulk must reach low orbit of the medium planet Gehenna II. The defender sets up first in two defence lines; the attacker deploys at least 65cm from planetary orbit. The attacker wins if the Hulk enters low orbit.
 
@@ -1872,7 +1872,7 @@ A Chaos Space Hulk must reach low orbit of the medium planet Gehenna II. The def
 
 #### Incident at Kravertus II (`nem-kravertus`)
 
-*Book of Nemesis, printed p.46-47 (PDF p.48-49). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: narrative. Generic: no. Factions: Imperial vs Chaos (traitor grand cruiser). In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*Book of Nemesis, printed p.46-47 (PDF p.48-49). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: narrative. Generic: no. Factions: Imperial vs Chaos (traitor grand cruiser). In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 Historical 895.M34: the Event Horizon turns on the Arbitrum near Kravertus II (medium planet, no moons, one asteroid belt). The Chaos player places the Event Horizon by scatter dice and 4D6 from a chosen point. Reinforcement patrol groups arrive from turn 3 on a 4+. Victory is by a points sum from -1/-3/+1/+3/+3 events.
 
@@ -1902,7 +1902,7 @@ Historical 895.M34: the Event Horizon turns on the Arbitrum near Kravertus II (m
 
 #### The Fall of Great Armada (`nem-great-armada`)
 
-*Book of Nemesis, printed p.48-49 (PDF p.50-51). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: narrative. Generic: no. Factions: Imperial vs Chaos. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*Book of Nemesis, printed p.48-49 (PDF p.50-51). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: narrative. Generic: no. Factions: Imperial vs Chaos. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 An Imperial fleet loading regiments is attacked by Chaos fireships. Imperial forces start on stand-by except D3 escort squadrons or light cruisers. VP as normal plus 50% (10% if crippled) of the ship's value for every Imperial vessel that leaves by the Chaos table edge. Eight turns.
 
@@ -1929,7 +1929,7 @@ An Imperial fleet loading regiments is attacked by Chaos fireships. Imperial for
 
 #### The Longest Travel (`nem-longest-travel`)
 
-*Book of Nemesis, printed p.50-51 (PDF p.52-53). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: narrative. Generic: no. Factions: Tau (with Ambassador class Fynd'yon) vs Eldar. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*Book of Nemesis, printed p.50-51 (PDF p.52-53). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: narrative. Generic: no. Factions: Tau (with Ambassador class Fynd'yon) vs Eldar. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 A convoy variant. The Eldar place face-down contact markers (one per capital ship or squadron plus D6 dummies, 30cm apart, 30cm from the edges). The Tau enter from a random short edge, 45cm from the long edges. A marker activates when a Tau vessel comes within 30cm. The Tau win if Fynd'yon exits uncrippled by the far short edge.
 
@@ -1956,7 +1956,7 @@ A convoy variant. The Eldar place face-down contact markers (one per capital shi
 
 #### Recon in Force (`nem-recon-force`)
 
-*Book of Nemesis, printed p.52 (PDF p.54). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 0.4 page.*
+*Book of Nemesis, printed p.52 (PDF p.54). Author: Cypra Probatii; ed. Marcin 'MKG' Gerkowicz. Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 0.4 page.*
 
 Each player deploys one random Battlegroup in a 90 x 60cm corner; the rest arrive from reserve: at the start of each player turn roll a D6 per battlegroup (+1 after turn 2) against 5+/4+/3+ by the slowest ship's speed (20cm or less/25cm/30cm or more) and enter from a random edge.
 
@@ -2558,7 +2558,7 @@ Booklet scenario. See the entry for the quoted rules.
 
 #### Hunter Cadre (`dd-hunter-cadre`)
 
-*Project Distant Darkness Main (Revival), pdf p. 26. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: battle. Generic: no. Factions: Tau vs Pirates. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page of text.*
+*Project Distant Darkness Main (Revival), pdf p. 26. Author: Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor). Type: battle. Generic: no. Factions: Tau vs Pirates. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page of text.*
 
 (No summary written; see the entry fields below.)
 
@@ -3170,7 +3170,7 @@ Battlezone: attack near a planet or in deep space on the way to a jump point; ce
 
 #### Privateer Scenario II: Tau Space, Tau Trade (`privateer-s2-tau-space-tau-trade`)
 
-*Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article, Fanatic Magazine 7, printed p.86 (PDF p.5); Fanatic Online 04 (same article). Author: Matt Keefe. Type: battle. Generic: yes. Factions: Privateer defenders vs Tau Commerce Protection Fleets (escort-only, Privateer scale). In booklet: no. OCR: yes. Diagram: none. Rules text: about 2 pages.*
+*Fanatic Magazine 7 (Privateer); Fanatic Online 04 (Privateer Part 2): same article, Fanatic Magazine 7, printed p.86 (PDF p.5); Fanatic Online 04 (same article). Author: Matt Keefe. Type: battle. Generic: yes. Factions: Privateer defenders vs Tau Commerce Protection Fleets (escort-only, Privateer scale). In booklet: no. OCR: yes. Diagram: simple. Rules text: about 2 pages.*
 
 Battlezone: the system's primary or inner biosphere, where the pirates have their base. Celestial phenomena generated by agreement. Decide which short edge is sunward. Set-up: the defenders set up within 60cm of the sunward edge and at least 45cm from either long edge. The attacker then places one contact marker for each escort, squadron or attack craft marker in its fleet, at least 90cm from the sunward edge and no more than 45cm from a long edge. First turn: highest D6 chooses first or second. Game length: until the last defending ship has left the table or is destroyed. Victory: the defender scores the cost of each of its ships that leaves by the short edge opposite the sunward edge, since it cannot enter warp in the system. The attacker scores the cost of each defending ship destroyed. No other VP are awarded, and the highest total wins.
 
@@ -3944,7 +3944,7 @@ Each player has only the main division on the table at the start. Four deploymen
 
 #### Pirate Hulks (Tactica Voidis version, untitled in Tactica) (`tv-pirate-hulks-revised`)
 
-*Tactica Voidis (printed p.259, PDF p.260, scenario 164; source line reads Warp Rift #28), Tactica Voidis, printed p.259 (PDF p.260), checked on the page image. Author: S.A.N.G.. Type: battle. Generic: no. Factions: any; the source plays it with fighters and bombers, and a pirate base on each hulk. In booklet: no. OCR: partly (Read from OCR, then checked against the page image for the source line and the victory text. Other numbers are from OCR.). Diagram: none. Rules text: about 2 pages.*
+*Tactica Voidis (printed p.259, PDF p.260, scenario 164; source line reads Warp Rift #28), Tactica Voidis, printed p.259 (PDF p.260), checked on the page image. Author: S.A.N.G.. Type: battle. Generic: no. Factions: any; the source plays it with fighters and bombers, and a pirate base on each hulk. In booklet: no. OCR: partly (Read from OCR, then checked against the page image for the source line and the victory text. Other numbers are from OCR.). Diagram: simple. Rules text: about 2 pages.*
 
 (No summary written; see the entry fields below.)
 
@@ -4076,7 +4076,7 @@ Fixed terrain with a warp rift at the centre. At the start of each player's turn
 
 #### A5 Scavenger Hunt (`tp-a5-scavenger-hunt`)
 
-*BFG Tournament Mission Pack, PDF p.8. Author: AdeptiCon 2009 (Mission 3). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*BFG Tournament Mission Pack, PDF p.8. Author: AdeptiCon 2009 (Mission 3). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 Each player places 8 face-down tokens (numbered 1-16) at least 20cm apart and from any edge. A ship stops on a token to pick it up and may not then disengage voluntarily. The organiser names the token holding the stolen plans (300 VP); others are worth 50 VP each if held at the end.
 
@@ -4180,7 +4180,7 @@ A medium planet at the centre. Each non-crippled ship that spends a full game tu
 
 #### B3 An Unexpected Encounter (`tp-b3-unexpected-encounter`)
 
-*BFG Tournament Mission Pack, PDF p.12. Author: AdeptiCon 2010 (Mission 1). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*BFG Tournament Mission Pack, PDF p.12. Author: AdeptiCon 2010 (Mission 1). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 Six 2 x 2 foot sections. Each player deploys one random detachment in a random section; the second and third detachments arrive from a random board section's edge at the start of the player's second and third turns.
 
@@ -4228,7 +4228,7 @@ Two live defence satellites on the centreline at the 1/3 and 2/3 points treat bo
 
 #### B5 Capture the Research Platform (`tp-b5-research-platform`)
 
-*BFG Tournament Mission Pack, PDF p.14. Author: AdeptiCon 2010 (Mission 1). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*BFG Tournament Mission Pack, PDF p.14. Author: AdeptiCon 2010 (Mission 1). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 An automated platform with the broadsides of a Lunar (30cm, 2 lances, 6 batteries a broadside) fires at the closest non-pirate ship each broadside at the end of each turn, then turns 45 degrees clockwise. To capture it a ship must reduce its 8 hits to 0 through boarding actions. Capturing is worth 400 VP.
 
@@ -4257,7 +4257,7 @@ An automated platform with the broadsides of a Lunar (30cm, 2 lances, 6 batterie
 
 #### B6 Retrieve the Salvage (`tp-b6-retrieve-salvage`)
 
-*BFG Tournament Mission Pack, PDF p.15. Author: AdeptiCon 2010 (Mission 2). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 0.75 page.*
+*BFG Tournament Mission Pack, PDF p.15. Author: AdeptiCon 2010 (Mission 2). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 0.75 page.*
 
 Ten face-down salvage markers worth 0, 1 or 2 are set in two lines parallel to the long edge. A ship stops on a marker to pick it up. Markers retrieved by transports count triple, by cruisers and battleships double, by escorts single. The side retrieving more salvage wins.
 
@@ -4283,7 +4283,7 @@ Ten face-down salvage markers worth 0, 1 or 2 are set in two lines parallel to t
 
 #### C1 Protect the Salvage (`tp-c1-protect-salvage`)
 
-*BFG Tournament Mission Pack, PDF p.16. Author: AdeptiCon 2010 (Mission 3). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*BFG Tournament Mission Pack, PDF p.16. Author: AdeptiCon 2010 (Mission 3). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 A fight to the finish in a warp arena: no ship may disengage (Necrons may, standard disengagement, but not their flagship). A ship whose inertial movement would take it off the table instead passes a Burn Retros and turns parallel to the edge. Each flagship is worth double VP. The secondary objective compares surviving transports.
 
@@ -4310,7 +4310,7 @@ A fight to the finish in a warp arena: no ship may disengage (Necrons may, stand
 
 #### C2 Brace for Impact (`tp-c2-brace-for-impact`)
 
-*BFG Tournament Mission Pack, PDF p.17. Author: AdeptiCon 2010 (Mission 1). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*BFG Tournament Mission Pack, PDF p.17. Author: AdeptiCon 2010 (Mission 1). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 Hurtling asteroids arrive from numbered points on a short edge each game turn (D3, origin 2D6, alternating players roll) and move 30cm at the start of every game turn. They count as asteroid fields for hits: Ld on 2D6 or take D6 hits.
 
@@ -4337,7 +4337,7 @@ Hurtling asteroids arrive from numbered points on a short edge each game turn (D
 
 #### C3 Wrecks O' Plenty (`tp-c3-wrecks`)
 
-*BFG Tournament Mission Pack, PDF p.18. Author: AdeptiCon 2010 (Mission 2). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*BFG Tournament Mission Pack, PDF p.18. Author: AdeptiCon 2010 (Mission 2). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 Seven wrecks ring a ringed gas giant, each worth 200 VP. To salvage one, move to its base and declare; roll a D6: on a 1 the drive core overloads (2D6 on the Catastrophic Damage table) and the wreck is treated as a hulk; on 2-6 it is salvaged and left in place.
 
@@ -4364,7 +4364,7 @@ Seven wrecks ring a ringed gas giant, each worth 200 VP. To salvage one, move to
 
 #### C4 Neutron Star (`tp-c4-neutron-star`)
 
-*BFG Tournament Mission Pack, PDF p.19. Author: AdeptiCon 2010 (Mission 3). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1.25 pages.*
+*BFG Tournament Mission Pack, PDF p.19. Author: AdeptiCon 2010 (Mission 3). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1.25 pages.*
 
 A neutron star at the table centre pulls every ship and ordnance marker towards it at the start of every player turn, after special orders but before normal movement: Battleship 1D6, Cruiser 2D6, Escort 3D6, Ordnance 3D6, Defence 3D6, All Ahead Full +1D6, Burn Retros -1D6. Touching the star destroys the object (ships explode as Catastrophic result 12). A mysterious wreck worth 450 VP is pulled 2D6 closer each turn.
 
@@ -4391,7 +4391,7 @@ A neutron star at the table centre pulls every ship and ordnance marker towards 
 
 #### C5 Shepard Moon (`tp-c5-shepard-moon`)
 
-*BFG Tournament Mission Pack, PDF p.20. Author: AdeptiCon 2010 (Mission 2). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*BFG Tournament Mission Pack, PDF p.20. Author: AdeptiCon 2010 (Mission 2). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 Two rings cross the table; a shepherd moon (a small planetoid) can be boarded like a ship. After boarding, roll a D6: 1 Tyranid infestation (D6 boarding torpedoes), 2-3 D6 robotic Eldar fighters, 4-5 D6 robotic Eldar bombers, 6 the moon becomes a Kroot Warsphere. Controlling it is worth 345 VP and the result cannot be taken back.
 
@@ -4418,7 +4418,7 @@ Two rings cross the table; a shepherd moon (a small planetoid) can be boarded li
 
 #### C6 Hide n' Seek (`tp-c6-hide-seek`)
 
-*BFG Tournament Mission Pack, PDF p.21. Author: AdeptiCon 2010 (Mission 2). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: none. Rules text: about 1 page.*
+*BFG Tournament Mission Pack, PDF p.21. Author: AdeptiCon 2010 (Mission 2). Type: tournament/matched. Generic: yes. Factions: any. In booklet: no. OCR: no. Diagram: simple. Rules text: about 1 page.*
 
 An anomaly sits at the centre of a dense asteroid field area. At the end of each player's movement phase, ships with line of sight to its centre suffer a Leadership penalty: -3 within 10cm, -2 within 30cm, -1 beyond. Asteroid fields block line of sight to the anomaly.
 

@@ -2472,7 +2472,7 @@
   "missing_or_unclear": [
    "Whether the article differs from the booklet variant; not compared."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Already in the booklet; short entry only."
  },
@@ -2760,7 +2760,7 @@
    "Imperial dispersed fleet list by group (Monobith, Centris, Guidus): in the article, not transcribed; shelved.",
    "Check whether the campaign version changes any deployment from m08-antioc-1."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page (campaign version)",
   "notes": "Cross-reference: m08-antioc-1. Duplicate: BFG Magazine 8 and Tactica Voidis (per the duplicate map)."
  },
@@ -2797,7 +2797,7 @@
    "Whether the heavy transport value (20 points) matches the booklet's transport entries.",
    "Chaos dispersed fleet list by group: in the article, not transcribed; shelved."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 2 pages",
   "notes": "Cross-reference: m04-evacuation. The article says the fleet compositions are driven by the previous battle, and the transports were changed accordingly."
  },
@@ -2830,7 +2830,7 @@
    "Battle 3 forces are not given in the text read; the historical notes describe the Centris battle only in outline. Shelved.",
    "Whether the article's Centris battle follows Cruiser Clash exactly; not checked."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.5 page",
   "notes": "Skirmish, not a fleet-scale battle. Campaign-linked."
  },
@@ -2962,7 +2962,7 @@
    "Table size ('a square 120-140cm long table').",
    "Whether the low orbit table is used for the hit-and-run (the source asks for one)."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.5 page",
   "notes": "Gehenna campaign special scenario. Needs the Book of Nemesis campaign (tree campaign, pp.36-39) and its defence profiles (pp.24-27). Effect on campaign: D3 random units gain or lose 1 Ld."
  },
@@ -3005,7 +3005,7 @@
    "Whether the attacker deploying a defender ship counts against either fleet's points.",
    "Table size and which edges."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.4 page",
   "notes": "Gehenna campaign special scenario. Needs the Book of Nemesis campaign (tree campaign, pp.36-39) and its defence profiles (pp.24-27)."
  },
@@ -3056,7 +3056,7 @@
    "Orbital Command Center troop rating.",
    "'Disengage at least one of his ships': any disengage route."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.5 page",
   "notes": "Gehenna campaign special scenario. Needs the Book of Nemesis campaign (tree campaign, pp.36-39) and its defence profiles (pp.24-27). Effect on campaign: D3 refits for each fleet of the winning side."
  },
@@ -3113,7 +3113,7 @@
    "Hulk's movement and speed.",
    "Whether the planet's low orbit table is used or the Hulk need only be in the gravity well (the text says 'enters low orbit')."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.5 page",
   "notes": "Gehenna campaign special scenario. Needs the Book of Nemesis campaign (tree campaign, pp.36-39) and its defence profiles (pp.24-27)."
  },
@@ -3182,7 +3182,7 @@
    "Orbital station LCV-67 profile.",
    "Heading of the reinforcements."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Two-ship duel with reinforcements; a small-game. Re-fight forces on the following page."
  },
@@ -3240,7 +3240,7 @@
    "Who is the attacker (Chaos moves first).",
    "Admiral rules ('profile and points cost of an Imperial Admiral' in the booklet is a Vice Admiral or Fleet Admiral)."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Needs the Warhost Nemesis fleet list for the re-fight but runs with any Chaos fleet."
  },
@@ -3291,7 +3291,7 @@
    "Whether a deployed attacker is placed facing any way.",
    "Whether human pirate escorts for the Eldar are legal under the booklet's Eldar list."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Convoy Run variant with a single VIP ship."
  },
@@ -3340,7 +3340,7 @@
    "Terrain method ('mutually agreed fashion or use tables prepared by organisers').",
    "Table size."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.4 page",
   "notes": "Equal points, any factions."
  },
@@ -4359,7 +4359,7 @@
    "'Standard Victory Point rules apply' does not say which set of VP rules. The booklet, the Distant Darkness Revival supplement, and Imperial Armour are possible readings.",
    "The Lar'shi'vre dimensions (600m x 1200m x 150m) are printed in the forces section; they are ship data and are not transcribed here."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "ocr": "no",
   "ocr_note": "",
   "length": "about 1 page of text",
@@ -5286,7 +5286,7 @@
   "ocr": "yes",
   "ocr_note": "",
   "generic": "yes",
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 2 pages",
   "notes": "The OCR heading reads 'Scenario I'; the page image reads 'Scenario II: Tau Space, Tau Trade' (checked, PDF p.5). Duplicate: Fanatic Online 04 (same article), Tactica Voidis reprints it (map: Tau Space, Tau Trade).",
   "missing_or_unclear": [
@@ -6709,7 +6709,7 @@
    "The Tactica introduction and the worked example are not in the Warp Rift 28 text. Whether the other rules differ between the two copies is not compared. Shelved (T2).",
    "No title is printed in Tactica. \"Pirate Hulks\" comes from the duplicates list, as in the Warp Rift 28 entry. Shelved (T4)."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "ocr": "partly",
   "length": "about 2 pages",
   "notes": "Revised copy of wr-pirate-hulks-scenario-2 (Warp Rift 28, Drifting Hulks). The set-up, the 5+ armour and 8 hits, and the elite-squadron fighter rules match. Tactica adds an introduction, a worked example, and a victory paragraph that Warp Rift 28 does not have: \"You can also try taking the enemy hulk by boarding actions, adding assault boat counters and modifying hit and run attacks into some kind of boarding action.\" Tactica gives the source as Warp Rift #28 (image check). Duplicates table row 259.",
@@ -6976,7 +6976,7 @@
    "Whether an 8-token spread is legal with the planet, asteroid fields and fixed terrain.",
    "Table size."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "The organiser decides which token holds the plans, so it needs a referee; a two-player version would need a decision (review item)."
  },
@@ -7172,7 +7172,7 @@
    "Table size (six 2x2ft sections imply a 6x4ft table).",
    "Position of fixed terrain is not given."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Earlier version of adv-unexpected-encounter."
  },
@@ -7288,7 +7288,7 @@
    "Whether pirate ships can be boarded or attacked while on patrol.",
    "Which fire arc 'firing arc where it is being boarded from' means for the 45-degree turn."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Earlier version of adv-capture-station. The boarding system here differs from Barbero's data-core version."
  },
@@ -7337,7 +7337,7 @@
    "Whether Secondary VP matter if salvage is tied.",
    "Table size."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.75 page",
   "notes": "Requires transports in the fleet list (Imperial Navy and some others)."
  },
@@ -7395,7 +7395,7 @@
    "The flotilla of transports is described in the secondary objective only; its size and source are not stated.",
    "Necron Without a Trace (auto-disengage) conflicts with 'may disengage using standard disengagement rules'."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Follow-on to B6."
  },
@@ -7453,7 +7453,7 @@
    "Terrain positions: 'one small planetoid, one large gas planet' placed by the organiser, not given.",
    "Asteroid vs planet impact: blast marker only."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Earlier version of adv-brace-for-impact."
  },
@@ -7510,7 +7510,7 @@
    "Whether salvaging ends movement or allows shooting.",
    "'Auxiliary Fleet' and 'First Blood' are undefined."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Earlier version of adv-wrecks-o-plenty."
  },
@@ -7568,7 +7568,7 @@
    "Size of the neutron star base.",
    "'1 wreck set up 36cm away from the neutron star parallel to the long table edge': which direction."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1.25 pages",
   "notes": "Printed table read from the page text: Battleship 1D6, Cruiser 2D6, Escort 3D6, Ordnance 3D6, Defense 3D6, All Ahead Full +1D6, Burn Retros -1D6."
  },
@@ -7625,7 +7625,7 @@
    "Whether a Kroot Warsphere result uses a scalable hit total (see B4).",
    "'Controlling the Moon First' secondary objective wording."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Needs Tyranid boarding torpedoes and Eldar attack craft even in non-Tyranid/non-Eldar games."
  },
@@ -7675,7 +7675,7 @@
    "When the penalty ends (assumed at the end of the player turn).",
    "'Command Ship Does Not Lose Any Leadership' (secondary objective): it is not defined which ship is the command ship."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": ""
  },

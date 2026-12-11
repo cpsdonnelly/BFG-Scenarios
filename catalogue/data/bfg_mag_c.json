@@ -334,7 +334,7 @@
   "missing_or_unclear": [
    "Whether the article differs from the booklet variant; not compared."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page",
   "notes": "Already in the booklet; short entry only."
  },
@@ -622,7 +622,7 @@
    "Imperial dispersed fleet list by group (Monobith, Centris, Guidus): in the article, not transcribed; shelved.",
    "Check whether the campaign version changes any deployment from m08-antioc-1."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 1 page (campaign version)",
   "notes": "Cross-reference: m08-antioc-1. Duplicate: BFG Magazine 8 and Tactica Voidis (per the duplicate map)."
  },
@@ -659,7 +659,7 @@
    "Whether the heavy transport value (20 points) matches the booklet's transport entries.",
    "Chaos dispersed fleet list by group: in the article, not transcribed; shelved."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 2 pages",
   "notes": "Cross-reference: m04-evacuation. The article says the fleet compositions are driven by the previous battle, and the transports were changed accordingly."
  },
@@ -692,7 +692,7 @@
    "Battle 3 forces are not given in the text read; the historical notes describe the Centris battle only in outline. Shelved.",
    "Whether the article's Centris battle follows Cruiser Clash exactly; not checked."
   ],
-  "diagram": "none",
+  "diagram": "simple",
   "length": "about 0.5 page",
   "notes": "Skirmish, not a fleet-scale battle. Campaign-linked."
  },
