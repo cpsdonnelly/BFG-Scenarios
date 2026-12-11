@@ -1578,5 +1578,178 @@
   "ocr": "no",
   "length": "about 2 pages of rules text",
   "notes": "Variant of the booklet's Convoy scenario, written for roving capital ship squadrons. The page 31 diagram is a simple dimensioned set-up diagram with the attacker's turn deployment bands; it is redrawn in phase 2 only if chosen. Art by John 'Magelord' Reed (not used). Tactica Voidis: not checked for this title."
+ },
+ {
+  "id": "wr-solblade-master-node",
+  "title": "The Master Node (Solblades, scenario one)",
+  "source": "Warp Rift 40, 'Solblades', Scenario One (file WarpRift40.pdf; printed issue number not checked)",
+  "pages": "PDF p. 15 (printed 15)",
+  "author": "not printed on the scenario page (check the article's byline)",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Solblades vs Tyranids",
+  "forces": "Solblade player: up to 250 points. Tyranid player: a fleet of 1500 points.",
+  "special_rules": [
+   "Landing: the Solblade must try to reach the planet. If they manage to land at least two Thunderhawks or Assault Craft on the planet it counts as a win. To do so a Solblade vessel must be within the gravity well of the planet and launch the attack craft; in the ordnance phase they must reach the planet's edge.",
+   "Standby craft: the Solblade keeps two attack craft on standby to be launched. There is no Reload Ordnance needed to activate these.",
+   "Drop pods: if the Solblade has no attack craft, drop pods are used which have the same in-game effect. A capital ship has two drop pods, an escort one drop pod. To be successful with these the ship has to touch the planet template.",
+   "Landing roll: the Solblade rolls a dice; on a 4+ the landing has been a success. For each attack craft or drop pod above the two first, the roll for success is lowered by 1.",
+   "Feeding: the Tyranid fleet is feeding upon the planet before moving on. Every Tyranid squadron and Hiveship must spend one turn on top of the planet before they can move away. Only a maximum of three squadrons or hiveships can be fed per turn.",
+   "First turn: the Solblade takes the first turn.",
+   "Game length: the game continues until the Solblade makes a successful landing or has been destroyed.",
+   "Victory: the Solblade wins if the drop has been a success. It would be a major victory if the Tyranid fleet failed to reach the feeding threshold. The Tyranid fleet wins if the Solblade has been destroyed. For a major victory it should feed at least 50% of the total fleet value."
+  ],
+  "xr_dependencies": [
+   "Celestial phenomena and battlezone generator (booklet core rules)",
+   "Gravity well, ordnance phase, attack craft, drop pods, planet templates (booklet core rules; not checked)",
+   "Tyranid fleet (booklet 13_tyranids.md; not checked)",
+   "Solblade fleet list and ship profiles: not in the booklet; the article's own profiles are not transcribed"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "'Feeding threshold' is used for the Solblade's major victory, but is not defined. The Tyranid's major victory is 'feed at least 50% of the total fleet value'. It is not clear whether the threshold is the same 50%, or a different figure. Shelved.",
+   "Battlezone: 'Place one medium sized planet in the centre of the table' and 'D3-1 asteroid fields and D3-1 gas clouds randomly in each 60cm x 60cm quadrant' are as printed. 'D3-1' is read as D3 minus 1 (0 to 2). Shelved for confirmation.",
+   "Feeding: the source does not say whether a squadron or Hiveship that is fed is removed, or whether the feeding turn counts towards the 50% value. Shelved.",
+   "Drop pods: 'the ship has to touch the planet template' does not say whether a successful landing with drop pods needs the same two-craft minimum as attack craft. Shelved.",
+   "Campaign ideas, Kill Team and Warhammer 40,000 suggestions are printed on the page. They are not scenario rules and are not transcribed."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 1 page of rules text",
+  "notes": "Scenario one of the Solblades article. The page has a dimensioned set-up diagram (Tyranid deployment ring, 30cm and 15cm) which matches the text (between 30cm and 45cm from the planet edge). Scenario two: The Let them burn! entry. Ship names are not in the rules text."
+ },
+ {
+  "id": "wr-solblade-let-them-burn",
+  "title": "Let them burn! (Solblades, scenario two)",
+  "source": "Warp Rift 40, 'Solblades', Scenario Two (file WarpRift40.pdf; printed issue number not checked)",
+  "pages": "PDF p. 16 (printed 16)",
+  "author": "not printed on the scenario page (check the article's byline)",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Solblades vs Tyranids",
+  "forces": "Solblade player: up to 250 points. Tyranid player: a fleet of 1500 points.",
+  "special_rules": [
+   "Shockwave: the shockwave blast enters from turn two on (Tyranid player) the short table edge behind the Tyranid fleet. It will move 15cm onto the table. At the start of each subsequent movement phase (both players) the shockwave moves 15cm forward.",
+   "Destruction: when a creature or ship is caught in the shockwave it is destroyed (stem counts for measuring).",
+   "Special barrage gunnery: the Solblade vessels may choose each turn to fire a barrage instead of their usual weapon batteries. For a capital ship, place a blastmarker up to 15cm away, within the respective arc, per point of weapon battery strength. Escorts will place two blastmarkers per vessel up to 15cm away.",
+   "Barrage blastmarkers: these blastmarkers may not overlap or touch each other. Furthermore, these blastmarkers cannot be removed in the following endphase; in every endphase after they can be removed like a regular blastmarker.",
+   "First turn: the Tyranid fleet takes the first turn.",
+   "Set-up: the Tyranid fleet starts up to 30cm away from a short table edge. The Solblade enters from either one of the long table edges.",
+   "Battlezone: this battle can take place in any battlezone. Set up the celestial phenomena per rulebook, or in a mutually agreeable fashion.",
+   "Game length: the game continues until either the Tyranid fleet has been destroyed or escaped.",
+   "Victory: the Tyranid fleet wins if it manages to escape the shockwave with at least 50% of its fleet value. The Solblade wins if they can prevent this."
+  ],
+  "xr_dependencies": [
+   "Stem measuring (booklet 00_core-rules.md, 'Measuring')",
+   "Blastmarkers and their removal in the endphase (booklet core rules; not checked)",
+   "Weapon batteries and their strength (booklet core rules; not checked)",
+   "Tyranid fleet (booklet 13_tyranids.md; not checked)",
+   "Solblade fleet list: not in the booklet"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "'The shockwave blast enters from turn two on (Tyranid player)' is ambiguous. It is not clear whether the shockwave enters at the start of turn two, or during the Tyranid player's turn two. Shelved.",
+   "'Per point of weapon battery strength' does not say whether a capital ship places one blastmarker for each point of its battery strength, and what 'strength' means for a ship with several batteries. Shelved.",
+   "'Stem counts for measuring' is printed as the rule for destroying a creature or ship caught in the shockwave. The booklet's stem measuring rule covers measuring, but the source does not say which point of the model is tested against the shockwave. Shelved.",
+   "Victory: the Tyranid fleet wins if it escapes 'with at least 50% of its fleet value'. The source does not say how escape is defined (table edge, or beyond the shockwave) or whether the Solblade has a major victory. Shelved.",
+   "Campaign ideas (running scenario, mercurial zone, reinforcements) are printed on the page. They are not scenario rules and are not transcribed.",
+   "The Solblade vessels 'may choose each turn to fire a barrage instead of their usual weapon batteries': the source does not say whether this changes their firing arc or line of fire. Shelved."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 1 page of rules text",
+  "notes": "Scenario two of the Solblades article. The page has a set-up picture with 'SOLBLADE ENTRY' and a 30cm Tyranid deployment label on the table edges. It is a picture, not a dimensioned map, so 'simple' is an estimate. Art not used."
+ },
+ {
+  "id": "wr-solblade-kill-the-hive",
+  "title": "Kill the Hive (Solblades, scenario three)",
+  "source": "Warp Rift 41, 'Solblades', Scenario Three (file WarpRift41.pdf; printed issue number not checked)",
+  "pages": "PDF p. 17 (printed 17)",
+  "author": "not printed on the scenario page (check the article's byline)",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Solblades vs Tyranids",
+  "forces": "Solblade player: up to 175 points. Tyranid player: a fleet of 1000 points. Only one Hiveship may be taken, costing a maximum of 300 points.",
+  "special_rules": [
+   "Hiveship outer shell: the Hiveship's outer shell is so thick that even fearsome bombardment cannons or lances fail to damage the large vessel.",
+   "Boarding: when a Solblade moves into base contact with the Hiveship, resolve a boarding action per usual. Damage points of this result per usual, rolls for critical hits are made as well but the result is not applied; see the victory conditions. However, for every successful hit and run attack versus the Hiveship, the Solblade player may add +1 to the result when determining the boarding action result.",
+   "Set-up: the Tyranid fleet is set up 30cm onto the table from a short table edge. The Solblade is set up 15cm onto the table from the opposite table edge.",
+   "Battlezone: this battle can take place in any of the zones. Set up celestial phenomena according to the rulebook or in mutual agreeable fashion.",
+   "First turn: the Solblade takes the first turn.",
+   "Game length: the game continues until the Solblade makes a boarding attack or the Solblade is destroyed.",
+   "Victory: the Solblade player must score a critical hit through a boarding action versus the Hiveship, or kill the Hiveships through boarding damage only. The Tyranid player wins if the Solblade is destroyed."
+  ],
+  "xr_dependencies": [
+   "Boarding actions and critical hits (booklet 00_core-rules.md, boarding; not checked)",
+   "Hit and run attacks (booklet core rules; not checked)",
+   "Tyranid fleet and Hiveship (booklet 13_tyranids.md; not checked)",
+   "Solblade fleet list: not in the booklet"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "'Kill the Hiveships through boarding damage only' uses the plural, although only one Hiveship may be taken. The source does not say whether this means the one Hiveship, or a general rule for any Hiveships. Shelved.",
+   "Boarding result: 'rolls for critical hits are made as well but the result is not applied, see the victory conditions' is clear, but the source does not say how a critical hit is counted for the victory condition (for example, whether one critical is enough). Shelved.",
+   "'+1 to the result' for each successful hit and run attack: the source does not say whether the hit and run attacks must be made in the same turn. Shelved.",
+   "The Hiveship's outer shell rule ('even fearsome bombardment cannons or lances fail to damage') does not say whether boarding damage is affected. Shelved.",
+   "Campaign ideas (Warhammer 40,000 boarding action, Mind) are printed on the page. They are not scenario rules and are not transcribed."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 1 page of rules text",
+  "notes": "Scenario three of the Solblades series, printed in issue 41. Set-up picture shows 'TYRANID ENTRY' (30cm) and 'SOLBLADE EDGE' (15cm). Image credit: W40K Lecicanum (not used)."
+ },
+ {
+  "id": "wr-solblade-asteroids",
+  "title": "Asteroids? (Solblades, scenario four)",
+  "source": "Warp Rift 41, 'Solblades', Scenario Four (file WarpRift41.pdf; printed issue number not checked)",
+  "pages": "PDF p. 18 (printed 18)",
+  "author": "not printed on the scenario page (check the article's byline)",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Solblades (with Imperial defences) vs Tyranids",
+  "forces": "Solblade player: up to 250 points, plus 250 points of stationary High Orbit Defences. Tyranid player: a fleet of 1500 points, with at least one (preferably more) Hiveships.",
+  "special_rules": [
+   "Asteroid throwing: any Hiveship or Tyranid cruiser may elect not to use its prow weaponry and throw asteroids instead. The presence of an asteroid field is not required. When thrown in the shooting phase, the asteroids move each turn with a speed of 25cm directly forward in a straight line. When they encounter planets, moons or asteroid fields they come to a halt.",
+   "Warp rift: when dropping into a warp rift, roll a D6; on a 4+ they scatter 4D6+30cm away from the centre of the warp rift.",
+   "Contact: when they come into contact with an enemy spaceship (or watch out! another Tyranid vessel), the asteroid rolls 4 dice versus the armour value they are facing. Each success inflicts one point of damage. Shields block these (place blastmarkers as if it were a shooting attack).",
+   "Shooting asteroids: Solblades or any other ship may shoot at these asteroids: treat these as escorts on the gunnery table; they have an 'armour' of 4+. An asteroid must be hit twice before it is removed. Place a blastmarker if this happens. Ordnance ignores and cannot attack these asteroids.",
+   "Set-up: the Solblade player chooses one short table edge as the defensive line. The defences are placed up to 15cm away from this short table edge. The Solblade vessel(s) start in the centre of this short table edge. The Tyranid fleet starts up to 30cm away from the opposite short table edge.",
+   "Battlezone: this battle takes place in the Primary Biosphere. Set up the celestial phenomena per rulebook, or in a mutually agreeable fashion.",
+   "First turn: the Tyranid fleet takes the first turn.",
+   "Game length: the game continues until either the Tyranid fleet has been destroyed or the Solblade plus defences have been destroyed. The maximum number of turns is 8.",
+   "Victory: the goal of the Tyranid fleet is to hurdle as many asteroids as possible past the Imperial defences in eight turns. The printed scale is: +10 = major Tyranid victory; 7-10 = minor Tyranid victory; 3-7 = draw; 3 or less = Solblade victory. (Printed as 'mayor'; corrected to 'major' as a typo fix.)"
+  ],
+  "xr_dependencies": [
+   "High Orbit Defences (booklet 06_support-assets.md, fleet support units are high orbit defences; the source's defence values are not checked)",
+   "Warp rifts (booklet core rules; not checked)",
+   "Escorts on the gunnery table, shields and blastmarkers as shooting attacks, celestial phenomena (booklet core rules; not checked)",
+   "Tyranid fleet (booklet 13_tyranids.md; not checked)"
+  ],
+  "xr_conflicts": [
+   "XR check deferred (owner instruction)."
+  ],
+  "missing_or_unclear": [
+   "Victory scale overlap: '7-10 = minor Tyranid victory' and '3-7 = draw' both include 7. The scale is not a partition, so a result of 7 is unclear. Shelved.",
+   "Victory units: the scale is printed as 'hurdle as many asteroids as possible past the Imperial defences', and the numbers (+10, 7-10, 3-7, 3 or less) are not stated as asteroids or as victory points. The unit of the scale is unclear. Shelved.",
+   "Asteroids' scatter: 'they scatter 4D6+30cm away from the centre of the warp rift' does not say which direction the scatter is measured, or how the 4D6 is applied. Shelved.",
+   "Contact: 'the asteroid rolls 4 dice versus the armour value they are facing' and 'shields block these (place blastmarkers as if it were a shooting attack)': the source does not say whether blastmarkers are placed for each blocked hit or once per contact. Shelved.",
+   "Defences: 'the Solblade player may add 250 points of stationary High Orbit Defences'. The defences' profiles are not in the scenario, and the booklet's fleet support rules are referred to only by the dependency. Shelved.",
+   "Defensive line: 'the defences are placed up to 15cm away from this short table edge' is printed. The source does not say whether the defences may be placed in any order along the line. Shelved.",
+   "Campaign ideas (relating the final victory condition to a planetary assault) are printed on the page. They are not scenario rules and are not transcribed."
+  ],
+  "diagram": "simple",
+  "ocr": "no",
+  "length": "about 1 page of rules text",
+  "notes": "Scenario four of the Solblades series, printed in issue 41. Set-up picture shows 'TYRANID ENTRY' (30cm) and 'SOLBLADE EDGE' (15cm). The asteroid image is art, not a map. Image by Wintermans (not used)."
  }
 ]

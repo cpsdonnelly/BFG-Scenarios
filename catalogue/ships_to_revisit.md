@@ -223,3 +223,7 @@ Warp Beast (Points of Interest): a Tyranid cruiser with claws and 8 hits, no oth
 
 ## M. Warp Rift 16: The Haven (deferred; profiles not transcribed)
 - The Eldar Haven Spire (500 points; a Defence-class base with pulsar lances, weapon batteries, launch bays and torpedoes). Its profile is printed on PDF p.47 of warprift16.pdf.
+
+## N. Warp Rift 40-41: Solblades (deferred; profiles not transcribed)
+- The Solblade vessels in the four scenarios, including the Solblade escorts and capital ships named in the article's fleet lists (not checked).
+- The Hiveship (Kill the Hive; maximum 300 points) and the Tyranid cruisers that throw asteroids (The Asteroids).

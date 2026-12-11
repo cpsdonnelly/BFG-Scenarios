@@ -448,4 +448,58 @@ Shelved items from the Warp Rift catalogue (`catalogue/data/warp_rift.json`). Ea
 
 **WR184. Commerce Raiders.** What: Q-ship placement: 'fleets which can select cargo-carrying ships as part of their normal fleet list can place these as part of the convoy' is printed. The source does not say whether these ships are counted as transports for the defender's number of transports. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
 
-Total items: 184.
+## The Master Node (Solblades, scenario one) (Warp Rift 40, 'Solblades', Scenario One (file WarpRift40.pdf; printed issue number not checked), PDF p. 15 (printed 15))
+
+**WR185. The Master Node (Solblades, scenario one).** What: 'Feeding threshold' is used for the Solblade's major victory, but is not defined. The Tyranid's major victory is 'feed at least 50% of the total fleet value'. It is not clear whether the threshold is the same 50%, or a different figure. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR186. The Master Node (Solblades, scenario one).** What: Battlezone: 'Place one medium sized planet in the centre of the table' and 'D3-1 asteroid fields and D3-1 gas clouds randomly in each 60cm x 60cm quadrant' are as printed. 'D3-1' is read as D3 minus 1 (0 to 2). Shelved for confirmation. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR187. The Master Node (Solblades, scenario one).** What: Feeding: the source does not say whether a squadron or Hiveship that is fed is removed, or whether the feeding turn counts towards the 50% value. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR188. The Master Node (Solblades, scenario one).** What: Drop pods: 'the ship has to touch the planet template' does not say whether a successful landing with drop pods needs the same two-craft minimum as attack craft. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR189. The Master Node (Solblades, scenario one).** What: Campaign ideas, Kill Team and Warhammer 40,000 suggestions are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Let them burn! (Solblades, scenario two) (Warp Rift 40, 'Solblades', Scenario Two (file WarpRift40.pdf; printed issue number not checked), PDF p. 16 (printed 16))
+
+**WR190. Let them burn! (Solblades, scenario two).** What: 'The shockwave blast enters from turn two on (Tyranid player)' is ambiguous. It is not clear whether the shockwave enters at the start of turn two, or during the Tyranid player's turn two. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR191. Let them burn! (Solblades, scenario two).** What: 'Per point of weapon battery strength' does not say whether a capital ship places one blastmarker for each point of its battery strength, and what 'strength' means for a ship with several batteries. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR192. Let them burn! (Solblades, scenario two).** What: 'Stem counts for measuring' is printed as the rule for destroying a creature or ship caught in the shockwave. The booklet's stem measuring rule covers measuring, but the source does not say which point of the model is tested against the shockwave. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR193. Let them burn! (Solblades, scenario two).** What: Victory: the Tyranid fleet wins if it escapes 'with at least 50% of its fleet value'. The source does not say how escape is defined (table edge, or beyond the shockwave) or whether the Solblade has a major victory. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR194. Let them burn! (Solblades, scenario two).** What: Campaign ideas (running scenario, mercurial zone, reinforcements) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR195. Let them burn! (Solblades, scenario two).** What: The Solblade vessels 'may choose each turn to fire a barrage instead of their usual weapon batteries': the source does not say whether this changes their firing arc or line of fire. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Kill the Hive (Solblades, scenario three) (Warp Rift 41, 'Solblades', Scenario Three (file WarpRift41.pdf; printed issue number not checked), PDF p. 17 (printed 17))
+
+**WR196. Kill the Hive (Solblades, scenario three).** What: 'Kill the Hiveships through boarding damage only' uses the plural, although only one Hiveship may be taken. The source does not say whether this means the one Hiveship, or a general rule for any Hiveships. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR197. Kill the Hive (Solblades, scenario three).** What: Boarding result: 'rolls for critical hits are made as well but the result is not applied, see the victory conditions' is clear, but the source does not say how a critical hit is counted for the victory condition (for example, whether one critical is enough). Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR198. Kill the Hive (Solblades, scenario three).** What: '+1 to the result' for each successful hit and run attack: the source does not say whether the hit and run attacks must be made in the same turn. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR199. Kill the Hive (Solblades, scenario three).** What: The Hiveship's outer shell rule ('even fearsome bombardment cannons or lances fail to damage') does not say whether boarding damage is affected. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR200. Kill the Hive (Solblades, scenario three).** What: Campaign ideas (Warhammer 40,000 boarding action, Mind) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+## Asteroids? (Solblades, scenario four) (Warp Rift 41, 'Solblades', Scenario Four (file WarpRift41.pdf; printed issue number not checked), PDF p. 18 (printed 18))
+
+**WR201. Asteroids? (Solblades, scenario four).** What: Victory scale overlap: '7-10 = minor Tyranid victory' and '3-7 = draw' both include 7. The scale is not a partition, so a result of 7 is unclear. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR202. Asteroids? (Solblades, scenario four).** What: Victory units: the scale is printed as 'hurdle as many asteroids as possible past the Imperial defences', and the numbers (+10, 7-10, 3-7, 3 or less) are not stated as asteroids or as victory points. The unit of the scale is unclear. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR203. Asteroids? (Solblades, scenario four).** What: Asteroids' scatter: 'they scatter 4D6+30cm away from the centre of the warp rift' does not say which direction the scatter is measured, or how the 4D6 is applied. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR204. Asteroids? (Solblades, scenario four).** What: Contact: 'the asteroid rolls 4 dice versus the armour value they are facing' and 'shields block these (place blastmarkers as if it were a shooting attack)': the source does not say whether blastmarkers are placed for each blocked hit or once per contact. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR205. Asteroids? (Solblades, scenario four).** What: Defences: 'the Solblade player may add 250 points of stationary High Orbit Defences'. The defences' profiles are not in the scenario, and the booklet's fleet support rules are referred to only by the dependency. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR206. Asteroids? (Solblades, scenario four).** What: Defensive line: 'the defences are placed up to 15cm away from this short table edge' is printed. The source does not say whether the defences may be placed in any order along the line. Shelved. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+**WR207. Asteroids? (Solblades, scenario four).** What: Campaign ideas (relating the final victory condition to a planetary assault) are printed on the page. They are not scenario rules and are not transcribed. Why: the source is silent, contradicts itself, or needs an owner ruling. Proposed: shelve; decide when the scenario is picked. Decision:
+
+Total items: 207.
