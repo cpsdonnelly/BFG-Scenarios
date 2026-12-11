@@ -905,7 +905,7 @@ Each is a place where the source looks wrong on its face and a plain reading fix
 **E1. The Siege (BFG Magazine 9, PDF p.24-25): battlezone table. Approved by the owner, 2026-12-11.** Source: "1: Mercurial Region / 2-3: Inner Biosphere / 3-5: Primary Biosphere / 6: Outer Reaches". A 3 appears twice. Reading: 1, 2-3, 4-5, 6, which covers every D6 result once. Decision: approved.
 
 **E2. Treasure Fleet (BFG Magazine 4, PDF p.8-9): map label.** Source: the top edge label on the map reads "+5". Same pattern as E1: the labels read 1, 2-3, 4-5, 6 only if this is "4-5". Proposed: 4-5.
-Decision: Owner could not find the label in the text. It appears only on the diagram image (`extracted/bfg_magazine_a/diagrams/m04-treasure-fleet.png`), not in the forces text, so it is not in the typed scenario. Reading 4-5 stands unless the owner says otherwise.
+Decision: Confirmed by the owner, 2026-12-11, from the map on PDF p.9: top edge 4-5, right edge 1, bottom edge 2-3, left edge 6. These are the relief force's random entry edges.
 
 **E3. Silent Strike (Distant Darkness Main, PDF p.25): turn numbers.** Source: "The battle last eight turns." / "After turn 8 (at the start of turn 9) a 1000 point strong Kor'vattra fleet arrives." / "Imagine surviving ships at the end of turn 6 to leave just before the Kor'vattra arrives in turn 9." Turn 9 is named three times as the arrival, so the game length of eight is the likelier slip. Proposed: a nine-turn game, and "Imagine" read as "Ensure". Confidence: low. I would check the page image before using it.
 Decision: Rejected by the owner, 2026-12-11. The game lasts eight turns as printed; the Kor'vattra arrival is flavour from the background story, not a rule. No change to the text.

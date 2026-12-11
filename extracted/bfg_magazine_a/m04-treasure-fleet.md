@@ -65,7 +65,7 @@ You don't have to play this game as Imperial verses Chaos fleets. The attackers 
 - Primary/Inner biosphere. A medium sized planet in the centre of the table, with rings and moons as normal. Then the sunward edge and other celestial phenomena as normal. Table size not stated.
 - Eight transports start in stationary orbit within the planet's 20cm gravity well, with all the defender's planetary defences and the defending group not in the relief force.
 - Attackers enter from any table edge of their choice in the first turn.
-- Diagram (planet and random edge map): the planet is shown in the centre of a table with its 20cm gravity well as a circle. Table edges are labelled with D6 results for the relief force: 1 = right edge; 2-3 = bottom edge; 4-5 = top edge (label printed "+5", reading 4-5); 6 = left edge. The orientation is as printed; no other measurements.
+- Diagram (planet and random edge map): the planet is shown in the centre of a table with its 20cm gravity well as a circle. Table edges are labelled with D6 results for the relief force: 1 = right edge; 2-3 = bottom edge; 4-5 = top edge (label printed "+5", reading 4-5, confirmed by the owner 2026-12-11); 6 = left edge. The orientation is as printed; no other measurements.
 
 ## First turn
 
