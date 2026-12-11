@@ -74,3 +74,8 @@ Titles that the index or duplicates table list differently from the catalogue en
 
 ## Tactica Voidis BBGM section (Copilot, OCR pass)
 - PDF p.72-93 OCRed to `ocr_pages/Tactica_Voidis/`. 11 BBGM entries in `catalogue/data/tactica_voidis_bbgm.json`, checked against the page images (PDF p.73-91) and corrected. BBGM = an unofficial fan compilation (Bear, Binexis, DarthGoogle, Mazilka). 
+
+## Verbatim extraction batches (Copilot, 2026-12-11)
+- 190 scenario files in `extracted/` (bundles S-WR1, S-WR2, S-WR3, S-DD, S-NS, S-TP, S-MA, S-MB, S-IW), copied to `scenarios/fanzine/<bundle>/` on `cpsdonnelly/BFG` branch `copilot/scenario-audit`. All claim rows released (build/unclaimed).
+- Skipped as in the booklet: m14-pelucidar, fm03-craftworld-assault.
+- Tournament Pack C1, C3, C6 checked against page images. Open questions are in `review/extraction_open_questions_2026-12-11.md`.
