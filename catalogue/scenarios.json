@@ -3571,6 +3571,339 @@
   "notes": "Solo game; for green crews in a campaign."
  },
  {
+  "id": "dd-hunter-prey",
+  "title": "Hunter-Prey",
+  "source": "Project Distant Darkness Main (Revival)",
+  "pages": "pdf p. 18-19",
+  "author": "Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor)",
+  "in_booklet": "no",
+  "type": "small-game",
+  "generic": "no",
+  "factions_required": "Tau vs Novamarines (Space Marines)",
+  "forces": "Tau: 1x Mantis Class Emissary, commanded by Kor'vre L'ikei. Novamarines: 1x Strike Cruiser (Daedalus), commanded by Captain Veliaz, Leadership 9, 1 re-roll. No points values.",
+  "special_rules": [
+   "Battlezone: 120cm x 120cm inside a dense Nebula. Divide the table into nine 40cm x 40cm quadrants and place D3 + 1 gas/dust clouds in each. The sunward edge has no effect within the Nebula.",
+   "Gas/dust clouds block line of fire and sight. On contact, normal gas/dust cloud rules apply, except that movement is reduced by 10cm.",
+   "Ships may not go on All Ahead Full orders within the Nebula.",
+   "A ship receives no leadership bonus when its opponent is on special orders.",
+   "Ships may not disengage."
+  ],
+  "xr_dependencies": [
+   "Gas/dust cloud rules (booklet core rules, not checked)",
+   "Special orders and leadership bonus (booklet core rules, not checked)",
+   "Hit and Run and boarding actions (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Scenario-specific: the 10cm movement reduction in clouds and the All Ahead Full ban are set by the battlezone text. XR check deferred (owner instruction)"
+  ],
+  "missing_or_unclear": [
+   "The Tau Escape Zone is labelled on the map, but the text does not say which table edge it is or how deep it is.",
+   "Set-up is given as 'See Map'. The map is printed with dimension labels only, so the positions of the Mantis and Daedalus are read from the map image."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "ocr_note": "",
+  "length": "about 2 pages of text, including the story",
+  "notes": "Printed map is a coloured photo-style backdrop with labels, so it would need redrawing. Tactica Voidis reprints this title (row 196): duplicate by title; that file has no text layer, so text not compared. Fleet list for the Tau side is on Main p. 17 (ships deferred)."
+ },
+ {
+  "id": "dd-light-and-darkness",
+  "title": "Light and Darkness",
+  "source": "Project Distant Darkness Main (Revival)",
+  "pages": "pdf p. 20",
+  "author": "Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor)",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Tau vs Imperial Navy",
+  "forces": "Tau: 1x Phase II Protector Class Cruiser, commanded by Kor'O Ry'zon; 4x Castellan Class Escorts. Imperial Navy convoy: 1x Endeavour Class Light Cruiser, commanded by Captain Murinsk (Leadership 8, 1 re-roll); 1x Endurance Class Light Cruiser; 1x Defiant Class Light Cruiser; 1x Firestorm Class Escort; 3x Sword Class Escorts; 6x Cargo Freighters (transports). No points values.",
+  "special_rules": [
+   "Ry'zon's objective (from the Tau victory text): when he gets within weapon range (45cm) of the freighters, the Tau player takes the objective to protect the freighters and take them as hostages, eliminating all enemy forces before any freighter leaves the area.",
+   "The game also ends when all transports have moved off the table edge."
+  ],
+  "xr_dependencies": [
+   "Celestial phenomena (booklet, not checked)",
+   "Escape from a table edge (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Scenario-specific: escape counts decide the result, not points. XR check deferred (owner instruction)"
+  ],
+  "missing_or_unclear": [
+   "No result is given for zero transports escaped. The text covers 5-6, 3-4 and 1-2 only.",
+   "The Tau objective says the Tau must stop every freighter leaving the area, but the Tau result is set only by the escape count (1-2 escape = Major Tau Victory). It is not clear whether both apply, or which governs if the Tau fleet destroys all Imperial forces but some freighters escape.",
+   "The text says the freighters escape 'from the long table edge' but the map marks an Imperial Navy escape zone; the zone's depth is not stated in the text."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "ocr_note": "",
+  "length": "about 1.5 pages of text",
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Fleet deployment, Imperial Navy Escape Zone, Tau Entry Zone), so it needs redrawing. Tactica Voidis reprints this title (row 197): duplicate by title, text not compared. Ship profiles deferred (ships_to_revisit.md section E)."
+ },
+ {
+  "id": "dd-stolen-goods",
+  "title": "Stolen Goods",
+  "source": "Project Distant Darkness Main (Revival)",
+  "pages": "pdf p. 21",
+  "author": "Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor)",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Tau vs Rogue Traders",
+  "forces": "Tau: 3x Castellan Class Escorts, commanded by Kor'vre Sheva's; 2x Warden Class Escorts; 1x Tau Orbital City (130 points, no stats given here). Rogue Trader (rules from Warp Rift 17): 1x Trade Galleon Archis Noca Pattern with an extra turret upgrade, commanded by Captain Lunerton (Leadership 8, 1 re-roll); 2x Recommissioned Escorts; 1x Pinnace; 1x Brigantine; 6x Armed Cargo Vessels.",
+  "special_rules": [
+   "Number the Rogue Trader transports from 1 to 6, in secrecy from the Tau player. Roll a D6: the result is the transport carrying the stolen goods.",
+   "The Rogue Traders take the first turn but may not use any Special Orders.",
+   "The Tau Orbital City has two upgrades: Integrated Tracking Systems and 'Orbital city allows the inclusion of 2 Wardens'. Both are followed by a bracketed [DESCRIPTION] placeholder in the source."
+  ],
+  "xr_dependencies": [
+   "Warp Rift 17 (the Rogue Trader rules, not yet catalogued)",
+   "Boarding actions (booklet core rules, not checked)",
+   "Celestial phenomena (booklet, not checked)"
+  ],
+  "xr_conflicts": [
+   "Rogue Trader rules come from Warp Rift 17, which is not yet catalogued; they are not checked against XR. XR check deferred (owner instruction)"
+  ],
+  "missing_or_unclear": [
+   "The Orbital City upgrade descriptions are placeholders: 'Integrated Tracking Systems [DESCRIPTION]' and 'Orbital City allows the inclusion of 2 Wardens [DESCRIPTION]'. The rules text itself is missing.",
+   "The Tau player's win is 'find the stolen goods' (boarding the right transport), but the source does not define the result if the Rogue Traders escape with the goods and the Tau fail to find them, or if the game ends with no escape and no discovery.",
+   "The set-up says 'Place the celestial phenomena as shown on the map', but the map is not described in the text."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "ocr_note": "",
+  "length": "about 1 page of text",
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Rogue Traders Escape Zone, Tau Entry Zone, Orbital City), and a stats table for the Orbital City that is not transcribed here. Tactica Voidis reprints this title (row 198): duplicate by title, text not compared. Ship stats for the Orbital City, Archis Noca and Armed Cargo Vessels deferred (ships_to_revisit.md)."
+ },
+ {
+  "id": "dd-barrage",
+  "title": "Barrage",
+  "source": "Project Distant Darkness Main (Revival)",
+  "pages": "pdf p. 22-23",
+  "author": "Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor)",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Tau vs Chaos",
+  "forces": "Tau Strike fleet: 1x Custodian Class Battleship; 3x Warden Class Escorts; 2x Emissary Class Light Cruisers; 1x Marauder Class Emissary, commanded by Kor'vre Nua'ta; 6x Castellan Class Escorts. Chaos fleet: 1x Hades Class Heavy Cruiser, Lord Gha'har'hagnish (Leadership 9, 1 re-roll); 1x Devastation Class Cruiser; 2x Murder Class Cruisers; 3x Iconoclast Class Escorts; 2x Idolator Class Escorts. Orbital defences: 2x Weapon Battery platforms; 1x Lance Platform; 1x Minefield. Planetary defences: 1x Torpedo Platform; 1x Weapon Battery. The Reliquary Structure is on the planet: 4 hitpoints, 6+ armour, no weaponry.",
+  "special_rules": [
+   "Battlezone: Flare Region, 180cm x 120cm (as printed on the map). Place a small desert planet with no rings or moons, and other celestial phenomena as usual.",
+   "The Tau fleet takes the first turn.",
+   "The game lasts until the Reliquary has been destroyed or one fleet has been destroyed."
+  ],
+  "xr_dependencies": [
+   "Celestial phenomena (booklet, not checked)",
+   "Minefield and orbital defence rules (booklet, not checked)",
+   "Destroying a planetary structure from low orbit (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Victory text says 'at least one capital ship' survives and then 'if no cruiser remains' it is a draw. The two terms are not used the same way. XR check deferred (owner instruction)"
+  ],
+  "missing_or_unclear": [
+   "Victory: the Tau win needs 'at least one capital ship survived the battle to salvage destroyed Tau vessels'. The source gives no rule for salvage, so the condition cannot be applied.",
+   "Victory: 'If no cruiser remains it only counts as a draw.' This does not say whether a capital ship that is not a cruiser (the Custodian is a battleship) counts.",
+   "Destroying the Reliquary is 'from low orbit'. The source does not define low orbit for this battle."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "ocr_note": "",
+  "length": "about 2 pages of text",
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Chaos Deployment Zone, Kor'vre Nua'ta Tau Entry Zone, distances 10cm, 20cm, 120cm, 150cm), so it needs redrawing. Tactica Voidis reprints this title (row 199): duplicate by title, text not compared. Ship stats deferred."
+ },
+ {
+  "id": "dd-crossfire",
+  "title": "Crossfire",
+  "source": "Project Distant Darkness Main (Revival)",
+  "pages": "pdf p. 24",
+  "author": "Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor)",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Tau (Distant Darkness and Tau ECF) vs Orks",
+  "forces": "Tau Strike fleet: 1x Protector Class Cruiser, commanded by Kor'el Tas'ka; 2x Castellan Class Escorts. Ork fleet: 1x Terror Kroozer, commanded by Warlord Raghaxhor; 1x Kill Kroozer with 6 hits left and port armament damaged; 1x Kill Kroozer; 2x Brute Ram Ships; 4x Ravager Class Escorts; 3x Onslaught Class Escorts. Tau ECF: 1x Hero Class Cruiser; 2x Merchant Class Light Cruisers with Grav Hooks; 4x Orka Class Escorts; 3x Defender Class Escorts. No points values.",
+  "special_rules": [
+   "The Tau ECF fleet must act independently and concentrate on destroying the Ork fleet. It may not hunt Kor'el Tas'ka. The source adds: 'Acting in the spirit of the game and story'.",
+   "Whenever Kor'el Tas'ka moves within 30cm of a Tau ECF vessel, that side makes a Leadership test. If it is passed, Tas'ka has been discovered.",
+   "If Tas'ka has shot at an Ork vessel in the same turn, the Tau ECF gain +1 to their Leadership roll to detect him.",
+   "The Orks may attack all Tau vessels present. They are facing the Ork ECF when the battle starts.",
+   "Kor'el Tas'ka must escape from the Tau table edge. He cannot escape from the other edges or by a disengage order, because of the celestial phenomena surrounding the battlefield.",
+   "The Tau fleet, Tas'ka in this case, takes the first turn.",
+   "The game lasts until Tas'ka has been detected or has escaped unnoticed."
+  ],
+  "xr_dependencies": [
+   "Leadership tests and detection (booklet core rules, not checked)",
+   "Disengage orders (booklet core rules, not checked)",
+   "Celestial phenomena (booklet, not checked)"
+  ],
+  "xr_conflicts": [
+   "Scenario-specific: a Tau ECF side that is not under the Tas'ka player's control. Who plays the Tau ECF is not stated. XR check deferred (owner instruction)"
+  ],
+  "missing_or_unclear": [
+   "Who controls the Tau ECF is not stated. The rule that it 'may not hunt' Tas'ka depends on its controller following the spirit of the game.",
+   "Victory: Tas'ka wins by escaping the Tau entry zone, the Tau ECF win by destroying the Ork fleet, and the Orks win by destroying the Tau ECF. The source gives no result if Tas'ka is detected and the Orks and Tau ECF both survive.",
+   "The Tau ECF and Ork deployment zones are shown on the map, but no dimensions are given beyond the printed labels."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "ocr_note": "",
+  "length": "about 1.5 pages of text",
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Ork deployment zone, Tau Entry Zone, Kor'el Tas'ka start). Tactica Voidis reprints this title (row 200): duplicate by title, text not compared. Ship profiles deferred."
+ },
+ {
+  "id": "dd-silent-strike",
+  "title": "Silent Strike",
+  "source": "Project Distant Darkness Main (Revival)",
+  "pages": "pdf p. 25",
+  "author": "Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor)",
+  "in_booklet": "no",
+  "type": "raid",
+  "generic": "no",
+  "factions_required": "Tau vs Imperial Navy",
+  "forces": "Tau Strike fleet: up to 1000 points, which may include one or more Distant Darkness commanders. Imperial Navy: up to 1500 points, led by Fleet Admiral Starking (Leadership 8, 2 re-rolls; his cost is included in the 1500). It may take 150 points of orbital defences, except Space Stations or Orbital Dockyards. 500 points are deployed in the patrol zone. Four depots (each: 4 hitpoints, 5+ armour, 2 shields, 3 turrets, strength 4 weapon battery at 30cm all round). Kor'vattra fleet: 1000 points, arriving after turn 8.",
+  "special_rules": [
+   "The Tau may shoot at their own hulked vessels to destroy them, to prevent being discovered by the Kor'vattra.",
+   "The Imperial Navy suffers -2 Leadership for the first D3 turns.",
+   "After turn 8 (at the start of turn 9) a 1000 point Kor'vattra fleet arrives.",
+   "Battlezone: Outer Reaches, 180cm x 120cm. One large asteroid field along one long table edge, reaching 30cm onto the table. The Imperial depots are deployed in their zone within 30cm of the asteroid field.",
+   "The Tau fleet takes the first turn.",
+   "The battle lasts eight turns."
+  ],
+  "xr_dependencies": [
+   "Orbital defences and space stations rules (booklet, not checked)",
+   "Reinforcement and arrival rules (booklet, not checked)",
+   "Hulks (booklet core rules, not checked)"
+  ],
+  "xr_conflicts": [
+   "Scenario-specific: a timed reinforcement and a turn limit. XR check deferred (owner instruction)"
+  ],
+  "missing_or_unclear": [
+   "The battle lasts eight turns, but the Kor'vattra arrives 'after turn 8 (at the start of turn 9)'. As printed, the reinforcement never arrives within the game. The victory text also mentions the Kor'vattra arriving in turn 9.",
+   "Victory: 'Imagine surviving ships at the end of turn 6 to leave just before the Kor'vattra arrives in turn 9.' This is unclear. It may be a typo or an instruction, and it does not say what happens.",
+   "The Tau win at least 3 depots destroyed, and the hulks at end of turn 8 uncover Distant Darkness. The source does not say what a draw is, or what happens if the Tau destroy three depots but leave no hulks.",
+   "The Imperial victory is 'if they protect the depots', with no definition of protect (for example, a depot that is crippled but not destroyed)."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "ocr_note": "",
+  "length": "about 1.5 pages of text",
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Imperial Navy patrol, Tau Strike Fleet, 30cm, 40cm, 60cm, 80cm). Tactica Voidis reprints this title (row 201; the contents text also repeats 'Silent Strike' on the next line, see the review file). Depot and fleet stats are not transcribed here."
+ },
+ {
+  "id": "dd-hunter-cadre",
+  "title": "Hunter Cadre",
+  "source": "Project Distant Darkness Main (Revival)",
+  "pages": "pdf p. 26",
+  "author": "Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor)",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Tau vs Pirates",
+  "forces": "Tau Strike fleet: 1x Phase 2 Protector Class Cruiser, commanded by Kor'O Ry'zon, with Tigershark fighter-bombers; 1x Phase 3 Protector Class Cruiser, commanded by Kor'el Tas'ka; 3x Castellan Class Escorts. Pirate fleet: 1x Murder Class Cruiser, commanded by Master DuPouzin (Leadership 8, 2 re-rolls); 1x Endeavour Class Light Cruiser; 2x Escort Carriers; 3x Iconoclast Class Destroyers; 2x Sword Class Frigates; 2x Firestorm Class Frigates. No points values.",
+  "special_rules": [
+   "The surprised Pirate fleet has a -2 Leadership modifier for the first D3 turns.",
+   "Tau ships may enter from any board edge.",
+   "Battlezone: Outer Biosphere, 120cm x 120cm. Place celestial phenomena per usual.",
+   "The Pirate fleet is set up with all ships facing the same direction, 40cm from its table edge. The Tau entry zone is 40cm deep.",
+   "The Tau fleet takes the first turn.",
+   "The battle lasts until either fleet has been destroyed or has disengaged. Standard Victory Point rules apply."
+  ],
+  "xr_dependencies": [
+   "Standard victory point rules (booklet, not checked)",
+   "Leadership modifiers and special orders (booklet core rules, not checked)",
+   "Celestial phenomena (booklet, not checked)"
+  ],
+  "xr_conflicts": [
+   "'Standard Victory Point rules' is not defined in the scenario; the source's standard is not stated. XR check deferred (owner instruction)"
+  ],
+  "missing_or_unclear": [
+   "The forces text says 'Tau ships may enter from any board edge', but the set-up gives a Tau entry zone 40cm deep. The source does not say which governs.",
+   "'Standard Victory Point rules apply' does not say which set of VP rules. The booklet, the Distant Darkness Revival supplement, and Imperial Armour are possible readings.",
+   "The Lar'shi'vre dimensions (600m x 1200m x 150m) are printed in the forces section; they are ship data and are not transcribed here."
+  ],
+  "diagram": "none",
+  "ocr": "no",
+  "ocr_note": "",
+  "length": "about 1 page of text",
+  "notes": "Text set-up only, with no printed map seen on the page image (checked at low resolution). Tactica Voidis reprints this title (row 203): duplicate by title, text not compared. Ship profiles deferred."
+ },
+ {
+  "id": "dd-another-day",
+  "title": "Another Day, Another Plan",
+  "source": "Project Distant Darkness Main (Revival)",
+  "pages": "pdf p. 27-28",
+  "author": "Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor)",
+  "in_booklet": "no",
+  "type": "battle",
+  "generic": "no",
+  "factions_required": "Tau vs Corsair Eldar",
+  "forces": "Tau 'Ly'tan' fleet: 1x Explorer 'Ly'tan' Class Battleship (Leadership 9, 1 re-roll); 2x Warden Class 'Xi's'or Shi'ntai' Escorts. Corsair Eldar: 1x Solaris Class Light Cruiser, commanded by Prince Makaviel (Leadership 9, 2 re-rolls); 2x Hellebore Class Escorts; 2x Nightshade Class Escorts; 1x Aconite Class Escort, squadroned with the Nightshades. Tau Sheva's rescue fleet: 1x Protector Class Cruiser, commanded by Sheva's; 1x Protector Class Cruiser with Tigershark fighter-bombers; 3x Castellan Class Escorts. No points values.",
+  "special_rules": [
+   "Use the rules from 'The bait' scenario from the rulebook. In this booklet that is The Bait (14_scenarios.md).",
+   "Ships may not disengage voluntarily.",
+   "Battlezone: Deep Space, 180cm x 120cm. Place celestial phenomena per usual.",
+   "The Tau fleet, Ly'tan in this case, takes the first turn.",
+   "The Corsair Eldar entry zone is 60cm deep."
+  ],
+  "xr_dependencies": [
+   "The Bait (booklet 14_scenarios.md)",
+   "Corsair Eldar rules (booklet Eldar section is MMS v2.0; the Corsair rules used here are not checked)",
+   "Celestial phenomena (booklet, not checked)"
+  ],
+  "xr_conflicts": [
+   "Corsair Eldar fleet: the booklet's Eldar are the fan MMS v2.0 rules, which take priority over XR's Eldar. The source's Corsair rules are not checked against MMS. XR check deferred (owner instruction)"
+  ],
+  "missing_or_unclear": [
+   "Victory: 'Tau: Ly'tan and Sheva's must survive. Eldar: destroy all Tau vessels.' There is no win or draw result beyond those two lines, and no victory points are given, although the heading is 'Victory Points'.",
+   "No game length is given.",
+   "The Tau entry zone is not described; only the Corsair entry zone (60cm) is.",
+   "The Bait is referenced as 'the rulebook'. The pointer is to The Bait in the booklet (14_scenarios.md), which is a pointer swap and needs no decision, but the source's rulebook may not be the booklet."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "ocr_note": "",
+  "length": "about 2 pages of text",
+  "notes": "Map not checked against the page image; the entry zones are in the text only. Tactica Voidis reprints this title (row 204): duplicate by title, text not compared. Ship profiles for Ly'tan's Explorer, its Wardens and the Solaris deferred (ships_to_revisit.md)."
+ },
+ {
+  "id": "dd-into-darkness",
+  "title": "Into Darkness",
+  "source": "Project Distant Darkness Main (Revival)",
+  "pages": "pdf p. 29",
+  "author": "Roy 'Horizon' Amkreutz (project leader) and Chris 'Zhai Morenn' Lautermilch (project advisor)",
+  "in_booklet": "no",
+  "type": "narrative",
+  "generic": "no",
+  "factions_required": "Tau vs Dark Eldar",
+  "forces": "Tau: Kor'vre Nua'ta, Marauder Class Emissary; Kor'vre L'ikei, Mantis Class Emissary. Dark Eldar: 1x Corsair Class Escort with weapon batteries; 1x Corsair Class Escort with torpedoes. No points values.",
+  "special_rules": [
+   "Battlezone: Inner Biosphere, 180cm x 120cm. Place one medium planet and a moon as shown on the map.",
+   "Kor'vre Nua'ta has the first turn.",
+   "At the start of the second turn, Kor'vre L'ikei's Mantis may enter the battle using its special stealth rules.",
+   "Nua'ta may not initiate a firefight with L'ikei's ship. If either Tau ship is crippled, or takes damage when already crippled, as a result of battling one another, Nua'ta snaps out of it and stands down, and the mission is a success for L'ikei.",
+   "L'ikei may fire on Nua'ta in an attempt to cripple his ship, and he may return fire, but Nua'ta may not initiate a firefight.",
+   "Once the Dark Eldar are destroyed, Nua'ta must enter low orbit at the earliest opportunity and use the Marauder's special missiles to bomb a target that counts as a 4 hits, 5+ armour ground defence with no turrets or shields.",
+   "If, after the Dark Eldar have been destroyed, L'ikei's ship is within 15cm of Nua'ta's ship, she may roll 2D6. On a 9 or higher she has talked him down and her mission is a success."
+  ],
+  "xr_dependencies": [
+   "Special stealth system (Project Distant Darkness Main special rules, pp. 15-16, not checked)",
+   "Ground targets and bombardment (booklet core rules, not checked)",
+   "Stealth and entry rules (booklet, not checked)"
+  ],
+  "xr_conflicts": [
+   "The 'special stealth rules' are defined in the Main special rules (the experimental stealth system), not in XR. XR check deferred (owner instruction)"
+  ],
+  "missing_or_unclear": [
+   "No game length is given.",
+   "The victory text says 'the city' is destroyed, and the Tau lose if it is. The city is not listed as a force, and its stats are only the bombing target's '4 hits, 5+ armour'. It is not clear whether it is a planet, a city, or a ground defence.",
+   "Victory: if both Tau ships survive and L'ikei prevents Nua'ta destroying the colony, the Tau win. The source does not say what happens if Nua'ta bombs the target without destroying it.",
+   "'Appaling Dark Eldar Victory' is corrected to 'appalling' (typo fix, allowed under the standing rules). The result is 'Dark Eldar Victory' if both Tau ships are destroyed or disengage with at least one Dark Eldar escort still in play."
+  ],
+  "diagram": "complex",
+  "ocr": "no",
+  "ocr_note": "",
+  "length": "about 2 pages of text",
+  "notes": "Printed map is a coloured photo-style backdrop with labels (Dark Eldar Corsair, Kor'vre Nua'ta, 40cm, 60cm, 100cm). Tactica Voidis reprints this title (row 205): duplicate by title, text not compared. Ships deferred."
+ },
+ {
   "in_booklet": "no",
   "ocr": "yes",
   "ocr_note": "",
