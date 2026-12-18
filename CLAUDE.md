@@ -28,21 +28,15 @@ Scenarios are the current goal. The content index is so other material can be pi
 
 This repo is separate from Ciarán's BFG simulator project (`cpsdonnelly/bfg`). Never edit the simulator's code or `bfgxr/`. The only things this project adds there are the extracted scenario files and its own rows in the claims file (see "Working with the simulator project").
 
-Do phase 1 completely before starting phase 2. Don't build any scenario until Ciarán has picked it.
+## Where the work stands (owner, December 2026)
+
+Phase 1 (index, catalogue, shortlist) is done. The scenarios are now built as scenario sheets in the Spawn game @thepangaean/battlefleet-heretek-s-tactica, checked against XR and the printed sources, and every one has played to an end from both seats. Work here now means extracting source texts and PDFs for that game and recording what a source does or doesn't settle. The .docx supplement (phase 2 below) is not being built at the moment; ask the owner before starting it.
 
 ## How to work (owner instruction, December 2026)
 
 - **Report, do not ask.** Do not stop to ask for approval. Do the work, tell Ciarán what you did, and let him review it afterwards. The review files (`review/`) are where he reviews; changes that need his sign-off before they enter the supplement go there, so nothing reaches the supplement unreviewed.
 - **Shelve what is unclear.** If something is unclear or a source does not settle it, say exactly what is unclear, record it (`missing_or_unclear` in the catalogue entry and the relevant review file), shelve it, and carry on with other work. Return to shelved items later. Never guess silently, and never block the whole task on one question.
 - **Other bots work alongside you. Use the claim system.** Before starting any batch (an extraction bundle, or a catalogue batch such as "BFG Magazine 11-19"), fetch `docs/CLAIMS.md` in `cpsdonnelly/BFG` on every working branch, check nobody holds it, add your own row (one active, up to three next), push at once, then start. Never edit another session's row. Release the claim when the batch is merged. Also fetch `origin` here before each batch: another bot may have pushed catalogue files; merge rather than overwrite, and add a new `catalogue/data/<batch>.json` per batch so two bots do not edit the same file. As of 2026-12-10 the Scenario bundles table in `CLAIMS.md` was empty.
-
-## Current focus (owner instruction, December 2026)
-
-Look primarily at scenarios, and do not read the rules. For now:
-
-- Index and catalogue scenarios first. Skip rules articles, tactics and fiction beyond a one-line index row.
-- Do not do deep XR rules checks. Leave `xr_conflicts` as a short note of what is visible in the scenario itself plus "XR check deferred (owner instruction)". The detailed checks come back later.
-- Note every ship, fleet vessel or character ship you meet in `catalogue/ships_to_revisit.md` and move on. Do not read or transcribe ship stats until the owner asks.
 
 ## Folder layout
 
@@ -156,7 +150,7 @@ The `xr_conflicts` field matters most. Many magazine scenarios predate XR. Check
 
 ### Step 3: hand the audit to Ciarán
 
-Send the content index and the scenario catalogue as Markdown files. At the top, give a short ranked shortlist with a one-line reason for each. Ciarán picks. Stop and wait for his choice.
+Send the content index and the scenario catalogue as Markdown files. At the top, give a short ranked shortlist with a one-line reason for each. Ciarán picks. (Done: the picked scenarios are built in the Spawn game.)
 
 ## Phase 2: the supplement (only for scenarios Ciarán picks)
 
