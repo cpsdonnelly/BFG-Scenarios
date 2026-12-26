@@ -2,7 +2,7 @@
 
 Auditor: Copilot session, branch `copilot/scenario-audit` (claim in `cpsdonnelly/BFG` `docs/CLAIMS.md`). Scope: documents, catalogue data, build tooling, checklist coverage. No catalogue entries were changed and no source PDFs were re-read, so nothing here duplicates the Claude Warp Rift batch.
 
-Read: `CLAUDE.md`, `README.md`, `catalogue/HANDOFF.md`, `catalogue/PROGRESS.md`, the review files (headers and samples), `reference/scenario_checklist.md`, `tools/build_scenarios.py`. Checked: all `catalogue/data/*.json` with a script (198 entries at commit 84e2fe5).
+Read: `CLAUDE.md`, `README.md`, `catalogue/HANDOFF.md (since removed; see git history)`, `catalogue/PROGRESS.md`, the review files (headers and samples), `reference/scenario_checklist.md`, `tools/build_scenarios.py`. Checked: all `catalogue/data/*.json` with a script (198 entries at commit 84e2fe5).
 
 ## What is sound
 
@@ -13,7 +13,7 @@ Read: `CLAUDE.md`, `README.md`, `catalogue/HANDOFF.md`, `catalogue/PROGRESS.md`,
 
 ## Findings
 
-**A1. Stale status in `catalogue/HANDOFF.md`.** It says 79 entries and lists BFG Magazine 11-19, Fanatic, Distant Darkness, Warp Storm/Planet Killer and Warp Rift as not catalogued. All but Warp Rift are done (198 entries; Warp Rift has 49 and is in progress). `PROGRESS.md` is also behind for Warp Rift ("17 entries so far"). Anyone starting from HANDOFF would repeat finished work. Proposed: the Claude session that owns Warp Rift updates both files at the end of its batch (not edited here, to avoid a merge clash).
+**A1. Stale status in `catalogue/HANDOFF.md (since removed; see git history)`.** It says 79 entries and lists BFG Magazine 11-19, Fanatic, Distant Darkness, Warp Storm/Planet Killer and Warp Rift as not catalogued. All but Warp Rift are done (198 entries; Warp Rift has 49 and is in progress). `PROGRESS.md` is also behind for Warp Rift ("17 entries so far"). Anyone starting from HANDOFF would repeat finished work. Proposed: the Claude session that owns Warp Rift updates both files at the end of its batch (not edited here, to avoid a merge clash).
 
 **A2. `tools/gen/common.py` hard-codes `OUT = "/home/user/bfg-scenarios/catalogue/data"`.** The generators only run on the original machine. Low risk because the JSON is now the source of truth, but the README implies they can be rerun. Proposed: derive the path from `__file__` if the generators are kept.
 
